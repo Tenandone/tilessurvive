@@ -38,17 +38,33 @@ function inspect(html,label='HTML'){
   }
   return{document:true,installed:scripts.length===1};
 }
+// Only protect pages with explicit calculation/plan actions. Catalogue filters,
+// live previews and ordinary data tables keep the normal advertising policy.
+// Legacy event-helper copies have no local controls but share a canonical tool.
+// Keep route protection when a form is mounted by JS, and detect the same
+// widgets on newly published routes before an Auto ads loader can run.
+const calculatorRoutes=new Set([
+  'tools/speedup-calculator','tools/event-helper','event-helper','calculators',
+  'events','events/calendar','eras/nuclear-age','heroes/alita','heroes/furiosa','heroes/lava',
+  'database/pet-system/chompy','database/pet-system/hopper','database/pet-system/snowy'
+]);
+function calculatorPage(html,label){
+  const file=label.replaceAll('\\','/').replace(/^\//,'');
+  const route=file.match(/^[a-z-]+\/(.+)\/index\.html$/)?.[1];
+  return file==='makeup/vipcalc.html'||calculatorRoutes.has(route)
+    || /<(?:main|form|section|button)\b[^>]*\s(?:data-(?:speedup-calculator-page|v3-plan-form|nuclear-planner|xssr-calculate|pets-phase2-exp|power-button|speed-button)\b|id=["']speedupCalculate["'])/i.test(html);
+}
 // Search, legal, transactional and redirect screens are permanent exclusions.
 // Keep verification metadata and analytics. Never remove an unknown publisher.
 function excludedPage(html,label='HTML'){
   const file=label.replaceAll('\\','/').replace(/^\//,'');
-  return file==='404.html'||file==='tiktok-live-match/index.html'||/^[a-z-]+\/(?:search|contact|privacy|terms|about|affiliate-disclosure|top-up|guides\/discount-topup(?:-promotion)?)\/index\.html$/.test(file)
+  return calculatorPage(html,file)||file==='404.html'||file==='tiktok-live-match/index.html'||/^[a-z-]+\/(?:search|contact|privacy|terms|about|affiliate-disclosure|top-up|guides\/discount-topup(?:-promotion)?)\/index\.html$/.test(file)
     || /<meta\b[^>]*(?:http-equiv=["']refresh["']|\bnoindex\b)/i.test(html);
 }
 function removeLoader(html,label){
   if(!html.includes('adsbygoogle.js'))return html;
   inspect(html,label);
-  const out=html.replace(/<script\b[^>]*\bsrc=["']https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-9189957764761115["'][^>]*>\s*<\/script>/i,'');
+  const out=html.replace(/[ \t]*<script\b[^>]*\bsrc=["']https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-9189957764761115["'][^>]*>\s*<\/script>/i,'');
   if(out.includes('adsbygoogle.js'))throw Error(label+': unrecognized loader');
   return out;
 }
@@ -72,7 +88,7 @@ function run({root=ROOT,apply=false,check=false}={}){
   if(apply)for(const p of missing)fs.writeFileSync(p.file,p.after);
   return{publisher:PUBLISHER,pages:plans.length,excluded:excludedCount,installed:plans.filter(p=>(apply?p.after:p.before).includes('adsbygoogle.js')).length,missing:apply?0:missing.length,changed:apply?missing.length:0,mode:apply?'apply':check?'check':'dry-run',pass:!check||missing.length===0};
 }
-module.exports={PUBLISHER,SRC,SNIPPET,htmlFiles,inspect,excludedPage,removeLoader,project,run};
+module.exports={PUBLISHER,SRC,SNIPPET,htmlFiles,inspect,calculatorPage,excludedPage,removeLoader,project,run};
 if(require.main===module){
   const args=process.argv.slice(2);
   if(args.some(x=>!['--apply','--check'].includes(x))||args.includes('--apply')&&args.includes('--check'))throw Error('Usage: node scripts/install-adsense.js [--apply|--check]');
