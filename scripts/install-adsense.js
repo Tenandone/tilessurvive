@@ -58,7 +58,7 @@ function calculatorPage(html,label){
 // Keep verification metadata and analytics. Never remove an unknown publisher.
 function excludedPage(html,label='HTML'){
   const file=label.replaceAll('\\','/').replace(/^\//,'');
-  return calculatorPage(html,file)||file==='404.html'||file==='tiktok-live-match/index.html'||/^[a-z-]+\/(?:search|contact|privacy|terms|about|affiliate-disclosure|top-up|guides\/discount-topup(?:-promotion)?)\/index\.html$/.test(file)
+  return calculatorPage(html,file)||file==='404.html'||file==='tiktok-live-match/index.html'||file==='slot/index.html'||/^[a-z-]+\/(?:search|contact|privacy|terms|about|affiliate-disclosure|top-up|guides\/discount-topup(?:-promotion)?)\/index\.html$/.test(file)
     || /<meta\b[^>]*(?:http-equiv=["']refresh["']|\bnoindex\b)/i.test(html);
 }
 function removeLoader(html,label){

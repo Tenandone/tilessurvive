@@ -68,10 +68,29 @@ function reduceLinks(html,l){
  assert(html.includes('data-affiliate-placement="contextual_primary"')&&html.includes('data-affiliate-placement="banner_guides_discount-topup'),l+' lost campaign');
  return html;
 }
+// Reuse the current localized statement from the linked Season IV page.
+// The announcement describes rollout by server, never a global maximum.
+function seasonText(html,l,slug){
+ const source=parseHTML(read(l+'/seasons/season-4/index.html')).document;
+ const title=text(source.querySelector('main h1')),description=text(source.querySelector('main .hero-card > p'));
+ const d=parseHTML(html).document;
+ if(slug==='seasons/'){
+  const summary=d.querySelector('main .visually-hidden-seo p');
+  assert(summary&&html.includes(summary.outerHTML),l+' season index summary');
+  const current=text(summary);
+  return current.includes(title)?html:html.replace(summary.outerHTML,'<p>'+esc(current)+' · '+esc(title)+'</p>');
+ }
+ const intro=d.querySelector('main section[aria-labelledby="introTitle"]');
+ const previous=intro.querySelector('[data-season-rollout]')||[...intro.children].find(n=>n.localName==='p'&&/\b3|3[^0-9]/.test(n.textContent));
+ assert(previous&&html.includes(previous.outerHTML),l+' season introduction');
+ const next='<p data-season-rollout="">'+esc(description)+' <a href="/'+l+'/seasons/season-4/">'+esc(title)+'</a></p>';
+ return html.replace(previous.outerHTML,next);
+}
 function project(html,l,route){
  const file=route.slice(1)+(route.endsWith('/')?'index.html':''),slug=route.slice(l.length+2);
  html=html.replace(marker,'');
  if(Ads.excludedPage(html,file))html=Ads.removeLoader(html,file);
+ if(slug==='seasons/'||slug==='guides/beginner-guide/')html=seasonText(html,l,slug);
  if(slug==='search/'){
   const links=['heroes','buildings','guides','tools','events','codes'].map(k=>'<a href="/'+l+'/'+k+'/">'+esc(ui(l)[k])+'</a>').join(' · ');
   html=html.replace(/<meta\b[^>]*name="robots"[^>]*>/i,'<meta name="robots" content="noindex,follow">')

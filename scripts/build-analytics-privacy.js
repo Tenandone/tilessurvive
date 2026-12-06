@@ -12,18 +12,19 @@ function validate(data=model()){
  for(const locale of codes){const c=data.locales[locale];for(const key of ['title','intro','stop','resume','stopped','active','updatedLabel','adSettings','vendorList','rights','corrections','affiliate'])assert(typeof c[key]==='string'&&c[key].trim(),locale+' '+key);assert.equal(c.sections.length,7);assert(c.sections[4].body.includes('AdSense')&&c.sections[4].body.includes('YourAdChoices')&&c.sections[4].storage.includes('localStorage'),locale+' privacy choices');for(const section of c.sections)assert(section.heading&&section.body);}
  return {locales:codes.length,sections:7};
 }
-function advertising(c){
+function advertising(c,locale){
+ const [label]=require('../data/privacy-choices.json')[locale];
  const links=[
   ['https://myadcenter.google.com/',c.adSettings],
   ['https://www.aboutads.info/choices/','YourAdChoices'],
   ['https://policies.google.com/technologies/partner-sites','Google · '+c.sections[4].heading],
   ['https://support.google.com/admanager/answer/94149',c.vendorList]
  ];
- return '<ul>'+links.map(([url,text])=>'<li><a href="'+url+'" rel="noopener noreferrer">'+escape(text)+'</a></li>').join('')+'</ul><p>'+escape(c.sections[4].storage)+'</p><p>'+escape(c.affiliate)+'</p>';
+ return '<p><a href="/'+locale+'/#privacy-choices">'+escape(label)+'</a></p><ul>'+links.map(([url,text])=>'<li><a href="'+url+'" rel="noopener noreferrer">'+escape(text)+'</a></li>').join('')+'</ul><p>'+escape(c.sections[4].storage)+'</p><p>'+escape(c.affiliate)+'</p>';
 }
 function render(locale,data=model()){
  validate(data);const c=data.locales[locale];assert(c,'Unsupported policy locale');
- return `<article class="analytics-policy" data-analytics-policy="1"><header class="hero-card"><span class="eyebrow">PRIVACY</span><h1>${escape(c.title)}</h1><p>${escape(c.intro)}</p><p>${escape(c.updatedLabel)} <time datetime="${data.updatedOn}">${data.updatedOn}</time></p></header>${c.sections.map((s,i)=>`<section class="section-card"><h2 id="article-section-${i+1}">${escape(s.heading)}</h2><p>${escape(s.body)}</p>${i===4?advertising(c):''}${i===3?`<div class="analytics-controls"><button type="button" data-analytics-stop>${escape(c.stop)}</button><button type="button" data-analytics-resume>${escape(c.resume)}</button></div><p data-analytics-status data-active="${escape(c.active)}" data-stopped="${escape(c.stopped)}" role="status"></p>`:''}${i===6?`<p><a href="mailto:${data.contact}">${data.contact}</a></p>`:''}</section>`).join('')}<nav class="analytics-policy-links" aria-label="Google"><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a><a href="https://support.google.com/analytics/answer/9976101" rel="noopener noreferrer">Google Consent Mode</a></nav></article>`;
+ return `<article class="analytics-policy" data-analytics-policy="1"><header class="hero-card"><span class="eyebrow">PRIVACY</span><h1>${escape(c.title)}</h1><p>${escape(c.intro)}</p><p>${escape(c.updatedLabel)} <time datetime="${data.updatedOn}">${data.updatedOn}</time></p></header>${c.sections.map((s,i)=>`<section class="section-card"><h2 id="article-section-${i+1}">${escape(s.heading)}</h2><p>${escape(s.body)}</p>${i===4?advertising(c,locale):''}${i===3?`<div class="analytics-controls"><button type="button" data-analytics-stop>${escape(c.stop)}</button><button type="button" data-analytics-resume>${escape(c.resume)}</button></div><p data-analytics-status data-active="${escape(c.active)}" data-stopped="${escape(c.stopped)}" role="status"></p>`:''}${i===6?`<p><a href="mailto:${data.contact}">${data.contact}</a></p>`:''}</section>`).join('')}<nav class="analytics-policy-links" aria-label="Google"><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a><a href="https://support.google.com/analytics/answer/9976101" rel="noopener noreferrer">Google Consent Mode</a></nav></article>`;
 }
 function project(input,locale){
  const data=model();validate(data);const stripped=require('./build-v6-system').strip(input),d=parseHTML(stripped).document,main=d.querySelector('main');assert(main,'Privacy main missing');

@@ -22,7 +22,34 @@
 })(typeof window !== 'undefined' ? window : globalThis, function (common, formState) {
  'use strict';
  const {KEY,PREF_KEY,hydrate,preferences} = formState;
+ // Google exposes the choice only in applicable regions. Never clear an
+ // existing choice on navigation, on hash changes, or before an explicit click.
+ function consentControl(document,host){
+  const button=document.querySelector('#privacy-choices button');
+  if(!button)return;
+  let queued=false;
+  function connect(){
+   if(queued||host.location?.hash!=='#privacy-choices')return;
+   queued=true;
+   const fc=host.googlefc=host.googlefc||{};
+   fc.callbackQueue=fc.callbackQueue||[];
+   fc.callbackQueue.push({CONSENT_API_READY:()=>{
+    if(typeof host.__tcfapi!=='function')return;
+    host.__tcfapi('addEventListener',0,(data,ok)=>{
+     button.hidden=!(ok&&data?.gdprApplies===true&&typeof host.googlefc?.showRevocationMessage==='function');
+    });
+   }});
+  }
+  button.addEventListener('click',()=>{
+   if(button.hidden||typeof host.googlefc?.showRevocationMessage!=='function')return;
+   host.googlefc.callbackQueue.push({CONSENT_API_READY:()=>{
+    if(!button.hidden)host.googlefc.showRevocationMessage();
+   }});
+  });
+  connect();host.addEventListener('hashchange',connect);
+ }
  function mount(document,host){const root=document.querySelector('[data-v5-home]'),payload=document.querySelector('[data-v5-config]');if(!root||!payload||root.dataset.mounted)return null;const data=JSON.parse(payload.textContent),c=data.copy,s=data.seasonCopy,facts=data.commonEvents,nf=new Intl.NumberFormat(data.numberLocale),digits=new Intl.NumberFormat(data.numberLocale,{minimumIntegerDigits:2,useGrouping:false}),nodes=new Map(),groups=new Map(),get=q=>{if(!nodes.has(q))nodes.set(q,root.querySelector(q));return nodes.get(q);},all=q=>{if(!groups.has(q))groups.set(q,Array.from(root.querySelectorAll(q)));return groups.get(q);};const state=formState.take(document)||formState.read(host,data.profiles);let {saved,prefs}=state,displayOffset=state.displayOffset??prefs.offset;
+  consentControl(document,host);
   const track=(action,section)=>host.TS_V3_AFFILIATE?.trackLanding?.(action,section);
   const make=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
   const persist=(key,value)=>formState.persist(host,key,value);
@@ -77,5 +104,5 @@
   function sync(event){if(event.key===KEY){saved=hydrate(event.newValue,data.profiles);points();}if(event.key===PREF_KEY){prefs=preferences(event.newValue);displayOffset=prefs.offset;offset.value=String(prefs.offset/60);tick();}}
   host.addEventListener('storage',sync);const interval=host.setInterval(()=>{if(!document.hidden)tick();},1000),visible=()=>{if(!document.hidden)tick();};document.addEventListener('visibilitychange',visible);root.dataset.mounted='true';points(state.scoreEdited);tick();return {refresh(){points();tick();},destroy(){destroyed=true;host.clearInterval(interval);host.removeEventListener('storage',sync);document.removeEventListener('visibilitychange',visible);nearby?.disconnect();carousels.forEach(c=>c.destroy());for(const r of records){r.viewport.removeEventListener('focusin',r.focus);r.viewport.nextElementSibling.removeEventListener('focusin',r.focus);r.prev.removeEventListener('click',r.previous);r.next.removeEventListener('click',r.forward);r.viewport.style.touchAction=r.touchAction;delete r.viewport.dataset.carouselReady;if(r.tabindex===null)r.viewport.removeAttribute('tabindex');else r.viewport.setAttribute('tabindex',r.tabindex);}}};
  }
- return {KEY,PREF_KEY,hydrate,preferences,mount};
+ return {KEY,PREF_KEY,hydrate,preferences,mount,consentControl};
 });
