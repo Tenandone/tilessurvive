@@ -109,8 +109,8 @@ test('localized resource/item/prerequisite names and existing anchors are retain
       const file=path.join(ROOT,url.pathname,'index.html');
       assert(fs.existsSync(file),'Missing related route '+link.href);
       if(url.hash) {
-        if(!docs.has(file))docs.set(file,parseHTML(fs.readFileSync(file,'utf8')).document);
-        assert(docs.get(file).getElementById(url.hash.slice(1)),'Missing related anchor '+link.href);
+        if(!docs.has(file))docs.set(file,new Set([...parseHTML(fs.readFileSync(file,'utf8')).document.querySelectorAll('[id]')].map(n=>n.id)));
+        assert(docs.get(file).has(url.hash.slice(1)),'Missing related anchor '+link.href);
       }
     }
   }

@@ -94,6 +94,9 @@ function createTranslator(locale, { exact = {}, templates = [], phrases = {}, un
 function routeGroups(root = ROOT) {
   const xml = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
   const urls = [...xml.matchAll(/<loc>(https:\/\/tilessurvive\.net\/en\/[^<]*)<\/loc>/g)].map(m => m[1]);
+  // Search is a translated utility. Keep its language switcher and internal search records independent of crawlable URLs.
+  const search=publicOrigin+'/en/search/';
+  if(!urls.includes(search)&&fs.existsSync(path.join(root,'en/search/index.html')))urls.push(search);
   return urls.map(url => {
     const pathname = new URL(url).pathname;
     const file = pathname.slice(1) + 'index.html';

@@ -11,9 +11,9 @@ test('Empty, partial, all-target, duplicate-ID, over-target and invalid-input ca
 for(const lang of ['ko','en','ja','ru','zh-tw','de'])test(lang+' static metadata, links, accessible table and client events',()=>{
  const file=path.join(R,lang,'events/daily-missions/index.html'),html=fs.readFileSync(file,'utf8'),{document,Event}=parseHTML(html),url='https://tilessurvive.net/'+lang+'/events/daily-missions/';
  assert.equal(document.querySelectorAll('h1').length,1);assert.equal(document.querySelector('link[rel="canonical"]').href,url);
- assert.equal(document.querySelectorAll('[data-daily-mission]').length,18);assert.equal(document.querySelectorAll('.ts40-daily-milestones li').length,7);assert.equal(document.querySelectorAll('link[hreflang]').length,7);
- for(const alt of document.querySelectorAll('link[hreflang]'))assert.equal(alt.href,'https://tilessurvive.net/'+(alt.hreflang==='x-default'?'en':alt.hreflang)+'/events/daily-missions/');
- const languageLinks=[...document.querySelectorAll('.ts3-language a[lang]')];assert.deepEqual(languageLinks.map(a=>a.getAttribute('lang')),['ko','en','ja','ru','zh-tw','de']);for(const a of languageLinks)assert.equal(a.href,'/'+a.getAttribute('lang')+'/events/daily-missions/');
+ assert.equal(document.querySelectorAll('[data-daily-mission]').length,18);assert.equal(document.querySelectorAll('.ts40-daily-milestones li').length,7);const locales=require('../data/i18n/locales.json').locales;assert.equal(document.querySelectorAll('link[hreflang]').length,locales.length+1);
+ for(const alt of document.querySelectorAll('link[hreflang]'))assert.equal(alt.href,'https://tilessurvive.net/'+(alt.hreflang==='x-default'?'en':locales.find(l=>l.hreflang===alt.hreflang).code)+'/events/daily-missions/');
+ const languageLinks=[...document.querySelectorAll('.ts3-language a[lang]')];assert.deepEqual(languageLinks.map(a=>a.getAttribute('lang')),locales.map(l=>l.htmlLang));for(const [i,a] of languageLinks.entries())assert.equal(a.href,'/'+locales[i].code+'/events/daily-missions/');
  assert.equal(document.querySelector('.ts-skip').href,'/'+lang+'/events/daily-missions/#main');
  assert.ok(document.querySelector('header nav a[aria-current="page"][href="/'+lang+'/events/"]'));
  for(const node of document.querySelectorAll('main [id]'))assert.equal(document.querySelectorAll('[id="'+node.id+'"]').length,1,'No duplicate ID '+node.id);

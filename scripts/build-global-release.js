@@ -141,7 +141,7 @@ function prepare({locales,apply=false,rebuild=true}={}) {
   const root=RootHome.compile(L.ROOT,available,{homes,assetURLs:{'js/site-locales.js':'/js/site-locales.js?v='+runtimeHash}});
   for(const [file,body] of root.files)plans.push({file:path.join(L.ROOT,file),body});
   plans.push({file:path.join(L.ROOT,'index.html'),body:root.html},{file:runtimeFile,body:runtime},{file:path.join(L.ROOT,'data/i18n/locales.json'),body:JSON.stringify(nextRegistry,null,2)+'\n'});
-  const xml=sitemap(fs.readFileSync(path.join(L.ROOT,'sitemap.xml'),'utf8'),groups.flatMap(g=>available.map(c=>L.publicOrigin+g.routes[c])));
+  const xml=sitemap(fs.readFileSync(path.join(L.ROOT,'sitemap.xml'),'utf8'),groups.flatMap(g=>available.filter(c=>g.routes[c]!=='/'+c+'/search/').map(c=>L.publicOrigin+g.routes[c])));
   plans.push({file:path.join(L.ROOT,'sitemap.xml'),body:xml});
   plans.push(...require('./refresh-global-asset-versions').legacyPlans(new Set(plans.map(p=>p.file))));
   for(const [code,snapshot]of uiSnapshots)assert.equal(L.digest(fs.readFileSync(snapshot.file,'utf8')),snapshot.hash,code+' UI changed during release preparation');

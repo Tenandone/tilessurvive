@@ -11,7 +11,7 @@ test('release pipeline projects every unified building before Nuclear links and 
  assert(building<plan.indexOf('scripts/build-site-identity.js'));
  assert.equal(plan.at(-1),'scripts/build-root-home.js','The root inherits the finished localized homes');
  assert.equal(new Set(plan).size,plan.length,'Each release owner runs once');
- assert.deepEqual([...plan].sort(),['build-v3-platform','build-analytics-privacy','build-hero-atlas','build-hero-pet-pages','v4-workbench-content','build-gift-codes','build-buildings-unified','build-nuclear-age','build-v5-landing','build-hero-atlas-search','build-v4-search','build-answer-guides','build-v3-search','build-v6-system','build-site-identity','build-root-home'].map(name=>'scripts/'+name+'.js').sort());
+ assert.deepEqual([...plan].sort(),['build-v3-platform','build-analytics-privacy','build-hero-atlas','build-hero-pet-pages','v4-workbench-content','build-gift-codes','build-buildings-unified','build-nuclear-age','build-v5-landing','build-hero-atlas-search','build-v4-search','build-answer-guides','build-v3-search','build-reader-quality','build-v6-system','build-site-identity','build-root-home'].map(name=>'scripts/'+name+'.js').sort());
  assert(!plan.some(file=>/build-(?:global-locales|german-50|simplified-chinese|building-system)\.js$/.test(file)),'Legacy regeneration must not run in release publication');
 });
 

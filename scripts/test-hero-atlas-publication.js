@@ -2,6 +2,7 @@
 // Read-only publication checks. No builder, network, fixture regeneration or source writes.
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process'),crypto=require('node:crypto'),vm=require('node:vm');
 const {parseHTML}=require('linkedom');
+const Quality=require('./build-reader-quality');
 const TASK_BASELINE='c24bf28940a8e2322b71764140e3c687377e12a1';
 const ROOT=path.resolve(__dirname,'..'),BASELINE='c0cd3a3aea12e5e16550c36e0f77b63846d13948';
 const GUIDE=require('../data/hero-guide-copy.json'),X=require('./lib/xssr-catalog'),catalogById=new Map(X.heroes().map(h=>[h.id,h]));
@@ -39,6 +40,10 @@ function normalizeAnalyticsMigration(html,sourceFile,historical=false){
   if(sig.runtime)html=html.replace(/<script\b[^>]*src=["']\/js\/v3-affiliate\.js[^>]*><\/script>/,m=>V3.fileAsset('js/analytics-contract.js')+m);
  }else if(!historical){
   for(const n of doc(html).querySelectorAll('script[src]')){const url=new URL(n.getAttribute('src'),'https://tilessurvive.net');if(url.origin==='https://tilessurvive.net'&&V3.runtimeFiles.includes(url.pathname.slice(1)))assert.equal(url.search,'?v='+runtimeStamp(url.pathname.slice(1)),'Only current reviewed asset hashes may normalize');}
+ }
+ if(historical&&sourceFile){
+  const locale=sourceFile.split('/')[0],route='/'+sourceFile.replace(/index\.html$/,'');
+  if(allLocales.includes(locale)||sourceFile==='404.html')html=Quality.project(V3.refreshRuntimeAssets(html),locale,route);
  }
  return historical?refreshReviewedRuntimeHashes(html):html;
 }
@@ -185,13 +190,19 @@ test('unrelated tracked HTML remains unchanged across the atlas and relation upd
  const affiliateHash=sha(fs.readFileSync(path.join(ROOT,'js/v3-affiliate.js'))).slice(0,12);
  for(const file of sharedRefresh){const html=read(file),locale=file.split('/')[0],route='/'+file.replace(/index\.html$/,'');
   if(!allLocales.includes(locale)){assert.equal(normalizeSharedHash(html,file),normalizeSharedHash(before(file),file,true),file+' only reviewed identity head may change');continue;}
-  if(route===`/${locale}/privacy/`){const Policy=require('./build-analytics-privacy'),source=taskBefore(file);Policy.validateOwnership(html,locale);const expected=Policy.project(V3.project(source,locale,route),locale);assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' exact reviewed privacy projection');require('./analytics-invariants').preserved(source,html);assert.deepEqual(require('./client-release-gate').preservedContent(html).ads,require('./client-release-gate').preservedContent(source).ads);continue;}
+  if(route===`/${locale}/privacy/`){const Policy=require('./build-analytics-privacy'),source=taskBefore(file);Policy.validateOwnership(html,locale);const expected=Quality.project(Policy.project(V3.project(source,locale,route),locale),locale,route);assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' exact reviewed privacy projection');require('./analytics-invariants').preserved(source,html);assert.deepEqual(require('./client-release-gate').preservedContent(html).ads,require('./client-release-gate').preservedContent(expected).ads);continue;}
+  const Privacy=require('./build-analytics-privacy'),slug=route.split('/')[2];
+  if(Privacy.infoPages.includes(slug)){
+   const source=taskBefore(file),expected=Quality.project(Privacy.projectInfo(V3.project(source,locale,route),locale,slug),locale,route);
+   assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' exact informational copy');
+   require('./analytics-invariants').preserved(source,html);continue;
+  }
   const Buildings=require('./build-buildings-unified');
-  if(Buildings.pages.includes(file)){const source=taskBefore(file);Buildings.validateOwnership(html,locale,file.split('/')[2]);let expected=V3.project(source,locale,route);if(Era.linkRoutes(locale).includes(route))expected=Era.projectLinks(expected,locale,route);assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' pinned unified building plus exact analytics migration');require('./client-release-gate').verifyPreserved(source,html,file);continue;}
-  if(Era.linkRoutes(locale).includes(route)){assert.equal(Era.validateLinks(html,locale,route),true);const expected=Era.projectLinks(V3.project(before(file),locale,route),locale,route);assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' exact reviewed era navigation only');require('./client-release-gate').verifyPreserved(before(file),html,file);continue;}
+  if(Buildings.pages.includes(file)){const source=taskBefore(file);Buildings.validateOwnership(html,locale,file.split('/')[2]);let expected=Quality.project(V3.project(source,locale,route),locale,route);if(Era.linkRoutes(locale).includes(route))expected=Era.projectLinks(expected,locale,route);assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' pinned unified building plus exact analytics migration');require('./client-release-gate').verifyPreserved(source,html,file);continue;}
+  if(Era.linkRoutes(locale).includes(route)){assert.equal(Era.validateLinks(html,locale,route),true);const expected=Quality.project(Era.projectLinks(V3.project(before(file),locale,route),locale,route),locale,route);assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' exact reviewed era navigation only');require('./client-release-gate').verifyPreserved(before(file),html,file);continue;}
   if(route===`/${locale}/codes/`||route===`/${locale}/top-up/`){
    const Gift=require('./build-gift-codes');let expected=V3.project(before(file),locale,route);if(route===`/${locale}/codes/`){expected=Gift.project(expected,locale);Gift.validateOwnership(html,locale);}else V3.validateOwnership(html,locale,route);
-   require('./client-release-gate').verifyPreserved(before(file),html,file);
+   expected=Quality.project(expected,locale,route);require('./client-release-gate').verifyPreserved(Quality.project(before(file),locale,route),html,file);
    assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' exact reviewed gift/TEN projection');continue;
   }
   // Most global refreshes change only this one hash. Byte equality after that
@@ -240,8 +251,8 @@ test('existing non-search game data preserves the task-start models and the one 
  const newFiles=git('ls-files','--others','--exclude-standard').trim().split(/\r?\n/).filter(Boolean);assert.deepEqual(newFiles.filter(f=>/normalized-complete-v1|authorized-decryption|decoded-language|ingame-apk-|full-client-evidence|\.(?:apk|aab|bundle|bytes|jsonl)$/i.test(f)),[],'Full retained client material entered public worktree');
  for(const file of newModels){const model=read(file);assert(!/(?:[A-Z]:[\\/]|\\\\Users\\|\/Users\/)/.test(model),file+' private absolute path leaked');}
 });
-test('sitemap adds exactly reviewed X-SSR and nuclear-age canonical URLs and removes none',{skip:!complete?'Diagnostic subset; final 21-locale run required':false},()=>{
- const extract=s=>[...s.matchAll(/<loc>([^<]+)<\/loc>/g)].map(x=>x[1]),old=extract(before('sitemap.xml')),now=extract(read('sitemap.xml')),oldSet=new Set(old),nowSet=new Set(now);assert.equal(now.length,nowSet.size);assert.deepEqual(old.filter(u=>!nowSet.has(u)),[]);assert.deepEqual(now.filter(u=>!oldSet.has(u)).sort(),[...allLocales.flatMap(l=>['lava','furiosa','alita'].map(id=>'https://tilessurvive.net'+routeFor(id,l))),...require('./reviewed-routes').routes().map(r=>'https://tilessurvive.net'+r.route)].sort());
+test('sitemap retains editorial routes plus reviewed additions and omits only translated search utilities',{skip:!complete?'Diagnostic subset; final 21-locale run required':false},()=>{
+ const extract=s=>[...s.matchAll(/<loc>([^<]+)<\/loc>/g)].map(x=>x[1]),old=extract(before('sitemap.xml')),now=extract(read('sitemap.xml')),oldSet=new Set(old),nowSet=new Set(now);assert.equal(now.length,nowSet.size);assert.deepEqual(old.filter(u=>!nowSet.has(u)).sort(),allLocales.map(l=>'https://tilessurvive.net/'+l+'/search/').sort());assert.deepEqual(now.filter(u=>!oldSet.has(u)).sort(),[...allLocales.flatMap(l=>['lava','furiosa','alita'].map(id=>'https://tilessurvive.net'+routeFor(id,l))),...require('./reviewed-routes').routes().map(r=>'https://tilessurvive.net'+r.route)].sort());
 });
 test('targeted search retains old URLs and aliases, permits reviewed hero/home/hub metadata, and adds only reviewed anchors',{skip:!complete?'Diagnostic subset; final 21-locale run required':false},()=>{
  const permittedMainUrls=new Set(R.heroes.filter(h=>h.id!=='lava').flatMap(h=>Object.values(h.routes)));

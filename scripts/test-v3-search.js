@@ -9,6 +9,12 @@ const before=Object.fromEntries(sourceFiles.map(file=>[file,digest(file)]));
 const result=B.collect(),shards=result.shards;
 const atlasRoutes=require('./build-hero-atlas-search').atlasRoutes();
 function verifyNameProvenance(item,alias){
+  if(alias.source==='site-question'){
+    assert.equal(alias.language,item.language);
+    assert(require('./answer-guide-content').guide(item.language,item.url)?.answers.some(a=>a.question===alias.value));
+    assert.deepEqual(Object.keys(alias).sort(),['language','source','value']);
+    return false;
+  }
   assert(['site-label','site-alias','retained-client','retained-english-fallback','official-announcement','official-english-fallback'].includes(alias.source));
   const hero=atlasRoutes.get(item.url)?.hero;
   if(hero?.catalogKind==='official-introduction'&&!['site-label','site-alias'].includes(alias.source)){

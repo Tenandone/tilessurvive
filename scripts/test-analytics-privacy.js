@@ -22,3 +22,29 @@ test('policy ownership rejects duplicated or added content and stale stylesheets
  const page=P.project(fs.readFileSync(path.join(ROOT,'ko/privacy/index.html'),'utf8'),'ko');
  for(const altered of [page.replace('</main>',P.render('ko')+'</main>'),page.replace('</main>','<p>unreviewed policy</p></main>'),page.replace(/analytics-policy\.css\?v=[a-f0-9]+/,'analytics-policy.css?v=stale'),page.replace('</head>','<link data-analytics-policy-asset rel="stylesheet" href="/css/analytics-policy.css"></head>')])assert.throws(()=>P.validateOwnership(altered,'ko'));
 });
+test('ad choices, storage and affiliate notices are served in every locale',()=>{
+ const data=require('../data/analytics-privacy-copy.json');
+ for(const locale of codes){
+  const c=data.locales[locale],d=parseHTML(P.render(locale)).document;
+  for(const host of ['myadcenter.google.com','www.aboutads.info','policies.google.com','support.google.com']){
+   assert(d.querySelector('a[href^="https://'+host+'/"]'),locale+' '+host);
+  }
+  for(const text of [c.affiliate,c.sections[4].storage,'AdSense','YourAdChoices','localStorage','GA4'])assert(d.querySelector('article').textContent.includes(text),locale+' privacy details');
+  assert(!d.querySelector('article').textContent.includes('CMP'),locale+' no unverified consent claims');
+ }
+});
+test('information pages replace repeated introductions without altering the surrounding page',()=>{
+ for(const locale of codes)for(const slug of P.infoPages){
+  const source=fs.readFileSync(path.join(ROOT,locale,slug,'index.html'),'utf8');
+  const after=P.projectInfo(source,locale,slug),d=parseHTML(after).document;
+  assert.equal(P.projectInfo(after,locale,slug),after);
+  const info=d.querySelectorAll('[data-site-info="'+slug+'"]');
+  assert.equal(info.length,1);
+  assert.notEqual(info[0].textContent,d.querySelector('.hero-card p')?.textContent);
+  if(slug==='contact'||slug==='about')assert(info[0].querySelector('a[href="mailto:ant79798@gmail.com"]'));
+  if(slug==='contact')assert(info[0].querySelector('a[href="/'+locale+'/privacy/"]'));
+  assert.deepEqual(G.preservedContent(after).ads,G.preservedContent(source).ads);
+  const old=parseHTML(source).document;
+  for(const selector of ['link[rel="canonical"]','title','meta[name="description"]','h1','header.ts-header','footer.ts-footer'])assert.equal(d.querySelector(selector)?.textContent,old.querySelector(selector)?.textContent,locale+' '+selector);
+ }
+});

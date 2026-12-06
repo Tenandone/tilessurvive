@@ -13,13 +13,19 @@ function refreshRuntimeAssets(html){
   const hash=digest(fs.readFileSync(path.join(ROOT,file))),pattern=new RegExp('(<script\\b[^>]*\\bsrc=["\'])(/'+file.replaceAll('.','\\.')+')(?:\\?v=[a-f0-9]+)?(["\'])','g');
   html=html.replace(pattern,(_,prefix,src,quote)=>prefix+src+'?v='+hash+quote);
  }
- return html;
+ // Some inherited templates registered the same deferred script twice.
+ let seenDatabase=false;
+ return html.replace(/<script defer src="\/js\/database-22\.js\?v=[a-f0-9]+"><\/script>/g,tag=>{
+  if(seenDatabase)return '';
+  seenDatabase=true;
+  return tag;
+ });
 }
 function project(input,locale,route){
  if(!registry.locales.some(l=>l.code===locale))throw Error('Unsupported V3 locale '+locale);
  let html=strip(require('./build-v6-system').strip(input));const d=parseHTML(html).document;
  route=route||new URL(d.querySelector('link[rel="canonical"]')?.href||'https://tilessurvive.net/').pathname;
- if(!d.querySelector('main')||!route.startsWith('/'+locale+'/')||/noindex/i.test(d.querySelector('meta[name="robots"]')?.content||''))return refreshRuntimeAssets(html);
+ if(!d.querySelector('main')||!route.startsWith('/'+locale+'/')||(route!=='/'+locale+'/search/'&&/noindex/i.test(d.querySelector('meta[name="robots"]')?.content||'')))return refreshRuntimeAssets(html);
  const rel=route.slice(locale.length+2),isPower=rel==='buildings/power-plant/',isCalendar=rel==='events/calendar/',isTopup=rel==='top-up/',isHub=['','tools/','events/','tools/event-helper/'].includes(rel),isSearch=rel==='search/';
  // A saved consent choice must apply when a reader follows a link to any detail page.
  const affine=true;

@@ -9,12 +9,21 @@ function validate(data=model()){
  assert.equal(data.contact,'ant79798@gmail.com');
  assert.deepEqual(Object.keys(data.locales).sort(),[...codes].sort());
  assert(/^\d{4}-\d{2}-\d{2}$/.test(data.updatedOn));
- for(const locale of codes){const c=data.locales[locale];for(const key of ['title','intro','stop','resume','stopped','active','updatedLabel'])assert(typeof c[key]==='string'&&c[key].trim(),locale+' '+key);assert.equal(c.sections.length,7);for(const section of c.sections)assert(section.heading&&section.body);}
+ for(const locale of codes){const c=data.locales[locale];for(const key of ['title','intro','stop','resume','stopped','active','updatedLabel','adSettings','vendorList','rights','corrections','affiliate'])assert(typeof c[key]==='string'&&c[key].trim(),locale+' '+key);assert.equal(c.sections.length,7);assert(c.sections[4].body.includes('AdSense')&&c.sections[4].body.includes('YourAdChoices')&&c.sections[4].storage.includes('localStorage'),locale+' privacy choices');for(const section of c.sections)assert(section.heading&&section.body);}
  return {locales:codes.length,sections:7};
+}
+function advertising(c){
+ const links=[
+  ['https://myadcenter.google.com/',c.adSettings],
+  ['https://www.aboutads.info/choices/','YourAdChoices'],
+  ['https://policies.google.com/technologies/partner-sites','Google · '+c.sections[4].heading],
+  ['https://support.google.com/admanager/answer/94149',c.vendorList]
+ ];
+ return '<ul>'+links.map(([url,text])=>'<li><a href="'+url+'" rel="noopener noreferrer">'+escape(text)+'</a></li>').join('')+'</ul><p>'+escape(c.sections[4].storage)+'</p><p>'+escape(c.affiliate)+'</p>';
 }
 function render(locale,data=model()){
  validate(data);const c=data.locales[locale];assert(c,'Unsupported policy locale');
- return `<article class="analytics-policy" data-analytics-policy="1"><header class="hero-card"><span class="eyebrow">PRIVACY</span><h1>${escape(c.title)}</h1><p>${escape(c.intro)}</p><p>${escape(c.updatedLabel)} <time datetime="${data.updatedOn}">${data.updatedOn}</time></p></header>${c.sections.map((s,i)=>`<section class="section-card"><h2 id="article-section-${i+1}">${escape(s.heading)}</h2><p>${escape(s.body)}</p>${i===3?`<div class="analytics-controls"><button type="button" data-analytics-stop>${escape(c.stop)}</button><button type="button" data-analytics-resume>${escape(c.resume)}</button></div><p data-analytics-status data-active="${escape(c.active)}" data-stopped="${escape(c.stopped)}" role="status"></p>`:''}${i===6?`<p><a href="mailto:${data.contact}">${data.contact}</a></p>`:''}</section>`).join('')}<nav class="analytics-policy-links" aria-label="Google"><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a><a href="https://support.google.com/analytics/answer/9976101" rel="noopener noreferrer">Google Consent Mode</a></nav></article>`;
+ return `<article class="analytics-policy" data-analytics-policy="1"><header class="hero-card"><span class="eyebrow">PRIVACY</span><h1>${escape(c.title)}</h1><p>${escape(c.intro)}</p><p>${escape(c.updatedLabel)} <time datetime="${data.updatedOn}">${data.updatedOn}</time></p></header>${c.sections.map((s,i)=>`<section class="section-card"><h2 id="article-section-${i+1}">${escape(s.heading)}</h2><p>${escape(s.body)}</p>${i===4?advertising(c):''}${i===3?`<div class="analytics-controls"><button type="button" data-analytics-stop>${escape(c.stop)}</button><button type="button" data-analytics-resume>${escape(c.resume)}</button></div><p data-analytics-status data-active="${escape(c.active)}" data-stopped="${escape(c.stopped)}" role="status"></p>`:''}${i===6?`<p><a href="mailto:${data.contact}">${data.contact}</a></p>`:''}</section>`).join('')}<nav class="analytics-policy-links" aria-label="Google"><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a><a href="https://support.google.com/analytics/answer/9976101" rel="noopener noreferrer">Google Consent Mode</a></nav></article>`;
 }
 function project(input,locale){
  const data=model();validate(data);const stripped=require('./build-v6-system').strip(input),d=parseHTML(stripped).document,main=d.querySelector('main');assert(main,'Privacy main missing');
@@ -40,5 +49,41 @@ function validateOwnership(html,locale){
  assert.equal(assets[0].tagName,'LINK');assert.equal(assets[0].getAttribute('rel'),'stylesheet');assert.equal(assets[0].getAttribute('href'),'/css/analytics-policy.css?v='+digest,'Privacy stylesheet drift');
  return true;
 }
-function build(){validate();let changed=0;for(const locale of codes){const file=path.join(ROOT,locale,'privacy/index.html'),before=fs.readFileSync(file,'utf8'),after=project(before,locale);if(before!==after){fs.writeFileSync(file,after);changed++;}}const result={locales:codes.length,changed};console.log(JSON.stringify(result));return result;}
-module.exports={validate,render,project,validateOwnership,build};if(require.main===module)build();
+const infoPages=['about','contact','terms','affiliate-disclosure'];
+// Keep the opening summary and replace only the duplicate paragraph. Later
+// builds own that precise node, leaving surrounding headings and links intact.
+function projectInfo(input,locale,slug,data=model()){
+ const c=data.locales[locale];
+ assert(c && infoPages.includes(slug),'Unknown information page '+locale+'/'+slug);
+ const html=require('./build-v6-system').strip(input);
+ const d=parseHTML(html).document,main=d.querySelector('main');
+ const link='<a href="mailto:'+data.contact+'">'+data.contact+'</a>';
+ const blocks={
+  about:escape(c.corrections)+' '+link,
+  terms:escape(c.rights),
+  contact:escape(c.corrections)+' <a href="/'+locale+'/privacy/">'+escape(c.sections[6].heading)+'</a> · '+link,
+  'affiliate-disclosure':escape(c.affiliate)
+ };
+ const marker='data-site-info="'+slug+'"', prior=main.querySelectorAll('['+marker+']');
+ assert(prior.length<=1,'Duplicate info paragraph '+locale+'/'+slug);
+ const extended=slug==='about'&&['ko','ru'].includes(locale);
+ const old=prior[0] || (extended?main.querySelector('#article-section-3')?.closest('section')?.querySelector('p:last-child'):main.querySelector('.legal-copy p'));
+ assert(old&&old.tagName==='P','Missing source paragraph '+locale+'/'+slug);
+ if(!prior.length&&!extended)assert.equal(old.textContent,main.querySelector('.hero-card p')?.textContent,'Review new source copy before replacing '+locale+'/'+slug);
+ const source=old.outerHTML,offset=html.indexOf(source,html.indexOf('<main'));
+ assert(offset>=0,'Missing exact source markup '+locale+'/'+slug);
+ // The same paragraph may also occur in the hero. Use the legal section's position.
+ const start=prior.length||extended?offset:html.indexOf(source,html.indexOf('legal-copy',html.indexOf('<main')));
+ assert(start>=0&&start<html.indexOf('</main>',html.indexOf('<main')),'Invalid legal paragraph '+locale+'/'+slug);
+ return html.slice(0,start)+'<p '+marker+'>'+blocks[slug]+'</p>'+html.slice(start+source.length);
+}
+function build(){
+ const data=model();validate(data);let changed=0;
+ for(const locale of codes)for(const slug of ['privacy',...infoPages]){
+  const file=path.join(ROOT,locale,slug,'index.html'),before=fs.readFileSync(file,'utf8');
+  const after=slug==='privacy'?project(before,locale):projectInfo(before,locale,slug,data);
+  if(before!==after){fs.writeFileSync(file,after);changed++;}
+ }
+ const result={locales:codes.length,changed};console.log(JSON.stringify(result));return result;
+}
+module.exports={validate,render,project,validateOwnership,build,projectInfo,infoPages};if(require.main===module)build();

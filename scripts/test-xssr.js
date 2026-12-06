@@ -3,7 +3,13 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const {parseHTML}=require('linkedom'),X=require('./lib/xssr-catalog'),A=require('./build-hero-atlas');
 const ROOT=path.resolve(__dirname,'..'),read=f=>fs.readFileSync(path.join(ROOT,f),'utf8'),codes=require('../data/i18n/locales.json').locales.map(l=>l.code),R=require('../data/hero-atlas-routes.json'),D=require('../data/hero-atlas-client.json'),M=require('../data/v4-formation.json');
 test('retains every client identity, calculation model and trusted pet pairing',()=>{
- for(const f of ['data/hero-atlas-client.json','data/hero-pet-relations.json','data/v4-economy.json'])assert.deepEqual(JSON.parse(read(f)),JSON.parse(cp.execFileSync('git',['show','1b07e46e:'+f],{cwd:ROOT,encoding:'utf8',maxBuffer:32e6})));
+ for(const f of ['data/hero-atlas-client.json','data/hero-pet-relations.json','data/v4-economy.json']){
+  const original=JSON.parse(cp.execFileSync('git',['show','1b07e46e:'+f],{cwd:ROOT,encoding:'utf8',maxBuffer:32e6}));
+  // The reviewed building unification replaced A/B profiles only. Reconstruct
+  // that exact projection and retain all non-building data from the old model.
+  const expected=f==='data/v4-economy.json'?require('./sync-v4-building-projection').project(original):original;
+  assert.deepEqual(JSON.parse(read(f)),expected);
+ }
  assert.deepEqual(X.counts(),{total:31,released:30,development:1,xssr:3});assert.equal(D.heroes.length,35);assert.equal(M.heroes.length,31);
  for(const id of ['furiosa','alita']){assert(!D.heroes.some(h=>h.id===id));assert(M.heroes.some(h=>h.id===id));assert.equal(X.record(id).clientId,id==='furiosa'?25300243:25300244);}
  assert.equal(X.record('lava').release.status,'released');assert.equal(X.record('furiosa').release.status,'released');assert.equal(X.record('alita').release.status,'upcoming');

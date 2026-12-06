@@ -14,14 +14,29 @@ const published = () => L.registry.locales.filter(x => x.status === 'published')
 const compactJSON = value => JSON.stringify(value).replace(/</g, '\\u003c');
 const jsonTypes = new Set(['application/json', 'application/ld+json']);
 const earlyScripts = ['js/site-locales.js','js/home-form-state.js'];
-// Only the root uses these short titles. Keep localized homepage titles that already fit.
+// The locale-aware root has its own title even after it displays a preferred home.
 const shortRootLabels = {
-  en:'Tiles Survive Guide', de:'Events und Spieltipps', ru:'События и гайды',
-  ar:'الفعاليات وأدلة اللعب', nl:'Evenementen en tips', fr:'Événements et guides',
-  id:'Event dan panduan', it:'Eventi e guide', pl:'Wydarzenia i porady',
-  pt:'Eventos e guias', es:'Eventos y guías', sv:'Evenemang och guider',
-  th:'กิจกรรมและคู่มือเกม', tr:'Etkinlik rehberi', vi:'Sự kiện và hướng dẫn',
-  ms:'Acara dan panduan', nb:'Hendelser og guider',
+  "en": "Tiles Survive Guide",
+  "ko": "게임 가이드 · 언어 선택",
+  "ja": "ゲームガイド・言語選択",
+  "zh-tw": "遊戲攻略與語言選擇",
+  "zh-cn": "游戏攻略与语言选择",
+  "de": "Events und Spieltipps",
+  "ru": "События и гайды",
+  "ar": "الفعاليات وأدلة اللعب",
+  "nl": "Evenementen en tips",
+  "fr": "Événements et guides",
+  "id": "Event dan panduan",
+  "it": "Eventi e guide",
+  "pl": "Wydarzenia i porady",
+  "pt": "Eventos e guias",
+  "es": "Eventos y guías",
+  "sv": "Evenemang och guider",
+  "th": "กิจกรรมและคู่มือเกม",
+  "tr": "Etkinlik rehberi",
+  "vi": "Sự kiện và hướng dẫn",
+  "ms": "Acara dan panduan",
+  "nb": "Hendelser og guider"
 };
 const headSelectors = [
   'title', 'meta[name="description"]', 'meta[name="keywords"]',
@@ -42,19 +57,27 @@ function prepareHome(source, locale, available, root) {
   const info = L.byCode.get(locale);
   html.setAttribute('data-root-home', '');
   html.dir = info.dir;
-  const ogTitle = document.querySelector('meta[property="og:title"]');
-  if (locale === 'en' || [document.title,ogTitle.content].some(t => [...t].length > 40)) {
-    assert(shortRootLabels[locale], 'Missing short root title: ' + locale);
-    const title = shortRootLabels[locale] + ' | TilesSurvive.net';
-    assert([...title].length <= 40, 'Root title exceeds 40 characters: ' + locale);
-    document.title = title;
-    ogTitle.content = title;
-  }
+  const help = require('./root-locale-help')[locale];
+  assert(help, 'Missing language guidance: '+locale);
+  const note = document.createElement('p');
+  note.setAttribute('data-root-language-help','');
+  note.textContent = help;
+  document.querySelector('main').appendChild(note);
+  const rootDescription = document.querySelector('meta[name="description"]').content + ' ' + help.split(/[.。]/)[0] + (['ja','zh-cn','zh-tw'].includes(locale) ? '。' : '.');
+  for(const field of document.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]')) field.content = rootDescription;
+  assert(shortRootLabels[locale], 'Missing short root title: ' + locale);
+  const title = shortRootLabels[locale] + ' | TilesSurvive.net';
+  assert([...title].length <= 40, 'Root title exceeds 40 characters: ' + locale);
+  assert.notEqual(title,document.title,'Root title matches a localized home: '+locale);
+  document.title = title;
+  for(const field of document.querySelectorAll('meta[property="og:title"],meta[name="twitter:title"]')) field.content = title;
   document.querySelector('link[rel="canonical"]').setAttribute('href', origin + '/');
   document.querySelector('meta[property="og:url"]').content = origin + '/';
   const pageSchema = document.querySelector('script[type="application/ld+json"][data-v5-owned="metadata"]');
   const page = JSON.parse(pageSchema.textContent);
   assert.equal(page['@type'], 'WebPage');
+  page.name = title;
+  page.description = rootDescription;
   page.url = origin + '/';
   page['@id'] = page.url + '#webpage';
   pageSchema.textContent = compactJSON(page);

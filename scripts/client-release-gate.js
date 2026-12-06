@@ -42,7 +42,7 @@ function officialAdditions(data,routes,registry=officialRegistry(),locales=json(
 function reviewedSitemap(root=ROOT){
  const data=json(root,'data/hero-atlas-client.json'),routes=json(root,'data/hero-atlas-routes.json'),locales=json(root,'data/i18n/locales.json').locales;
  const additions=officialAdditions(data,routes,officialRegistry(root),locales),baseline=urls(cp.execFileSync('git',['show',BASELINE+':sitemap.xml'],{cwd:root,encoding:'utf8'}));
- const added=[...additions.flatMap(h=>locales.map(l=>ORIGIN+routes.heroes.find(r=>r.id===h.id).routes[l.code])),...Reviewed.routes(root).map(r=>ORIGIN+r.route)];assert(added.every(u=>!baseline.includes(u)),'Official additions overlap retained sitemap');return {baseline,added,expected:[...baseline,...added]};
+ const added=[...additions.flatMap(h=>locales.map(l=>ORIGIN+routes.heroes.find(r=>r.id===h.id).routes[l.code])),...Reviewed.routes(root).map(r=>ORIGIN+r.route)];assert(added.every(u=>!baseline.includes(u)),'Official additions overlap retained sitemap');return {baseline,added,expected:[...baseline,...added].filter(url=>!locales.some(l=>url===ORIGIN+'/'+l.code+'/search/'))};
 }
 function validateOfficialIsolation(root=ROOT,overrides={}){
  const data=json(root,'data/hero-atlas-client.json'),routes=json(root,'data/hero-atlas-routes.json'),registry=officialRegistry(root),locales=json(root,'data/i18n/locales.json').locales,additions=officialAdditions(data,routes,registry,locales);
@@ -76,7 +76,7 @@ function validatePublication(data,publication,routes,registry=officialRegistry()
 function validateDocument(html,{locale,route,routes,registry}){
  const head=parseHTML(html.match(/<head\b[^>]*>[\s\S]*?<\/head>/i)?.[0]||'').document;
  assert.equal(head.querySelector('link[rel="canonical"]')?.getAttribute('href'),ORIGIN+route,route+' canonical');
- assert(!/noindex/i.test(head.querySelector('meta[name="robots"]')?.getAttribute('content')||''),route+' indexability');
+ assert.equal(/noindex/i.test(head.querySelector('meta[name="robots"]')?.getAttribute('content')||''),route==='/'+locale+'/search/',route+' indexability');
  const lang=html.match(/<html\b[^>]*\blang=["']([^"']+)["']/i)?.[1];
  const l=registry.find(x=>x.code===locale);assert([l.code,l.htmlLang,l.numberLocale].some(x=>x?.toLowerCase()===lang?.toLowerCase()),route+' document language');
  const alternatives=[...head.querySelectorAll('link[rel="alternate"][hreflang]')];assert.equal(alternatives.length,registry.length+1,route+' complete hreflang');
@@ -153,6 +153,7 @@ function validateBuildings(root=ROOT,{readPage=file=>read(root,file)}={}){
  return {locales:codes.length,routes:registry.slugs.length,pages:expected.length,buildingIds:registry.model.buildings.length};
 }
 function validate(root=ROOT,{before,backup,allowUnprojectedIdentity=false}={}){
+ if(!allowUnprojectedIdentity)require('./build-reader-quality').validate(root);
  const identity=Identity.validate(root,{required:!allowUnprojectedIdentity}),reviewedRoutes=Reviewed.validate(root);
  const buildingsUnified=validateBuildings(root),growthBuildings=require(path.join(root,'scripts/sync-v4-building-projection')).validate(undefined,{root});
  for(const file of Identity.standaloneFiles(root)){const html=read(root,file);Analytics.signature(html);if(before&&backup&&before.files[file])Analytics.preserved(read(backup,file),html);}

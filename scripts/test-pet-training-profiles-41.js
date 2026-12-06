@@ -49,7 +49,10 @@ test('exactly seven approved lossless imprint images have safe metadata, real ha
    const locale=file.split('/')[0],route='/'+file.replace(/index\.html$/,''),current=fs.readFileSync(path.join(root,file),'utf8');
    S.validateOwnership(current,locale,route);HP.validateOwnership(current,locale);assertAlternates(parseHTML(current).document,'starhorn');
    const approved=execFileSync('git',['show',taskStart+':'+file],{cwd:root,encoding:'utf8',maxBuffer:8e6});
-   const projected=S.project(HP.project(V3.project(approved,locale,route),locale),locale,route);
+   const answers=require('./answer-guide-content');
+   const inherited=HP.project(V3.project(approved,locale,route),locale);
+   const projected=S.project(answers.project(inherited,locale,route),locale,route);
+   answers.validateAndStrip(S.strip(current),locale,route,{required:true});
    assert.equal(parseHTML(current).document.documentElement.outerHTML,parseHTML(projected).document.documentElement.outerHTML,file+' exact current page outside approved analytics/presentation owners');
   } else P50.equal(fs.readFileSync(path.join(root,file),'utf8'),expected,file);
  }

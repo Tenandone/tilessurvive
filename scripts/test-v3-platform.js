@@ -3,12 +3,13 @@
 // browser automation, network request, or public write is performed here.
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const {execFileSync}=require('node:child_process'),{parseHTML}=require('linkedom');
-const ROOT=path.resolve(__dirname,'..'),BASE='c1d9151593f621249338409c6fcbc8972f0514a5',ORIGINAL='edbac42bb41ba4289c24caa5635e388f1cd80e53',TASK_START='c24bf28940a8e2322b71764140e3c687377e12a1';
+const ROOT=path.resolve(__dirname,'..'),BASE='c1d9151593f621249338409c6fcbc8972f0514a5',ORIGINAL='edbac42bb41ba4289c24caa5635e388f1cd80e53',TASK_START='81935165aa0589a9a55aa859d6f290d89e27ca9c';
 const P=require('./build-v3-platform'),A=require('./v3-affiliate-content'),registry=require('../data/i18n/locales.json'),codes=registry.locales.map(l=>l.code);
 const Atlas=require('./build-hero-atlas');
 const HeroPet=require('./build-hero-pet-pages');
 const V4=require('./v4-workbench-content');
 const System=require('./build-v6-system'),Privacy=require('./build-analytics-privacy'),Analytics=require('./analytics-invariants'),Reviewed=require('./reviewed-routes');
+const Quality=require('./build-reader-quality');
 const petRoutes=new Set(codes.flatMap(locale=>[null,...require('../data/hero-pet-relations.json').pets.map(p=>p.id)].map(id=>`/${locale}/database/pet-system/${id?id+'/':''}`)));
 const read=file=>fs.readFileSync(path.join(ROOT,file),'utf8'),lf=value=>value.replaceAll('\r\n','\n'),sha=value=>crypto.createHash('sha256').update(value).digest('hex');
 const git=(args,options={})=>execFileSync('git',args,{cwd:ROOT,maxBuffer:150e6,...options});
@@ -70,6 +71,9 @@ function canonicalInherited(html){
 function sameContent(before,after,file,locale){
   const route='/'+file.replace(/index\.html$/,'');Analytics.preserved(before,after);System.validateOwnership(after,locale,route);
   if(file===locale+'/privacy/index.html'){before=Privacy.project(before,locale);Privacy.validateOwnership(after,locale);}
+  const slug=route.split('/')[2];
+  if(Privacy.infoPages.includes(slug))before=Privacy.projectInfo(before,locale,slug);
+  before=Quality.project(before,locale,route);
   P.validateOwnership(System.strip(after),locale,route);
   for(const script of parseHTML(after).document.querySelectorAll('script[src]')){const url=new URL(script.getAttribute('src'),'https://tilessurvive.net'),relative=url.pathname.slice(1);if(url.origin==='https://tilessurvive.net'&&P.runtimeFiles.includes(relative))assert.equal(url.searchParams.get('v'),sha(fs.readFileSync(path.join(ROOT,relative))).slice(0,12),file+' current registered runtime '+relative);}
   const expected=canonicalInherited(before),actual=canonicalInherited(after);
@@ -135,12 +139,12 @@ if(require.main===module){
       }else assert.equal(sha(lf(read(file))),sha(lf(old.get(file))),file+' source content unchanged (LF-normalized checkout)');
     }
   });
-  test('sitemap preserves 2522 original entries plus exactly 63 X-SSR and 21 reviewed Nuclear Age URLs; robots stays exact',()=>{
+  test('sitemap retains all editorial URLs and excludes only 21 translated search utilities',()=>{
     const old=batch(['sitemap.xml','robots.txt']);assert.equal(lf(read('robots.txt')),lf(old.get('robots.txt')),'robots directives');
     const entries=html=>new Map([...html.matchAll(/<url>\s*<loc>(.*?)<\/loc>[\s\S]*?<\/url>/g)].map(m=>[m[1],m[0]]));
-    const before=entries(lf(old.get('sitemap.xml'))),after=entries(lf(read('sitemap.xml')));assert.equal(before.size,2522);assert.equal(after.size,2606);assert.equal(lf(read('sitemap.xml')),lf(batch(['sitemap.xml'],TASK_START).get('sitemap.xml')),'Sitemap remains exact from task start');
+    const before=entries(Quality.sitemap(lf(old.get('sitemap.xml')))),after=entries(lf(read('sitemap.xml')));assert.equal(before.size,2501);assert.equal(after.size,2585);assert.equal(lf(read('sitemap.xml')),Quality.sitemap(lf(batch(['sitemap.xml'],TASK_START).get('sitemap.xml'))),'Only on-site search is omitted');
     assert.equal([...read('sitemap.xml').matchAll(/<loc>/g)].length,after.size,'unique sitemap entries');
-    for(const [url,entry]of before)assert.equal(after.get(url),entry,'preserved sitemap node '+url);
+    for(const [url,entry]of before)assert.equal(after.get(url),require('./build-answer-guides').projectSitemap(entry),'preserved sitemap node '+url);
     assert.deepEqual([...after.keys()].filter(url=>!before.has(url)).sort(),[...codes.flatMap(locale=>['lava','furiosa','alita'].map(id=>'https://tilessurvive.net/'+locale+'/heroes/'+id+'/')),...Reviewed.routes().map(r=>'https://tilessurvive.net'+r.route)].sort());
   });
   const legacyTracked=filesAt(BASE).filter(f=>codes.includes(f.split('/')[0])&&f.endsWith('/index.html')),tracked=filesAt(TASK_START).filter(f=>codes.includes(f.split('/')[0])&&f.endsWith('/index.html'));
@@ -151,8 +155,8 @@ if(require.main===module){
     const isCanonical=(d,route)=>d.querySelector('link[rel="canonical"]')?.getAttribute('href')==='https://tilessurvive.net'+route&&!/noindex/i.test(d.querySelector('meta[name="robots"]')?.content||'');
     for(const file of files){try{
       const before=old.get(file),current=read(file),d=parseHTML(current).document,prior=parseHTML(before).document,route='/'+file.replace(/index\.html$/,'');
-      if(isCanonical(prior,route))expectedCanonical.push(route);if(isCanonical(d,route))actualCanonical.push(route);
-      assert.deepEqual(metadata(current),metadata(before),file+' exact task-start SEO/schema');assert.deepEqual(ads(current),ads(before),file+' exact AdSense/CMP scripts');
+      const projected=Quality.project(before,locale,route);if(isCanonical(prior,route)&&route!=='/'+locale+'/search/')expectedCanonical.push(route);if(isCanonical(d,route))actualCanonical.push(route);
+      assert.deepEqual(metadata(current),metadata(projected),file+' exact task-start SEO/schema');assert.deepEqual(ads(current),ads(projected),file+' exact AdSense/CMP scripts');
       if(d.documentElement.hasAttribute('data-v3-platform')&&!/noindex/i.test(d.querySelector('meta[name="robots"]')?.content||''))verifyManifest(d,locale,route,file);
       sameContent(before,current,file,locale);
       if(Atlas.isOwnedRoute(route))Atlas.validateOwnership(current,locale,route);
@@ -181,7 +185,7 @@ if(require.main===module){
       }
       assert.deepEqual(original.items.slice(baseline.length).map(item=>item.url).sort(),['/'+locale+'/heroes/furiosa/','/'+locale+'/heroes/alita/','/'+locale+'/heroes/lava/','/'+locale+'/heroes/lava/#lava-skills','/'+locale+'/heroes/lava/#lava-growth',...require('./build-v4-search').records(locale).map(r=>r.url),...Reviewed.searchRecords(locale).map(r=>r.url)].sort(),locale+' exact reviewed atlas, V4 and Nuclear Age additions');
       for(const item of derived.items){const u=new URL(item.url,'https://tilessurvive.net');assert.equal(u.origin,'https://tilessurvive.net');assert(u.pathname.startsWith('/'+locale+'/'));const file=u.pathname.slice(1)+'index.html';if(!pages.has(file))pages.set(file,read(file));if(u.hash){const id=decodeURIComponent(u.hash.slice(1));assert(new RegExp('\\bid=["\\\']'+id.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'["\\\']').test(pages.get(file)),item.url+' real fragment');}
-        for(const a of item.search.aliases){assert(codes.includes(a.language));assert.equal(typeof a.value,'string');assert(['site-label','site-alias','retained-client','retained-english-fallback','official-announcement','official-english-fallback'].includes(a.source));if(['ar','vi','nb'].includes(a.language))assert.notEqual(a.source,'retained-client');
+        for(const a of item.search.aliases){assert(codes.includes(a.language));assert.equal(typeof a.value,'string');if(a.source==='site-question'){assert.equal(a.language,locale);assert(require('./answer-guide-content').guide(locale,item.url)?.answers.some(x=>x.question===a.value));continue;}assert(['site-label','site-alias','retained-client','retained-english-fallback','official-announcement','official-english-fallback'].includes(a.source));if(['ar','vi','nb'].includes(a.language))assert.notEqual(a.source,'retained-client');
           if(a.source==='retained-english-fallback'){assert(['ar','vi','nb'].includes(a.language));assert(item.search.hero,'Fallback is tied to an explicit client hero');const hero=require('./lib/xssr-catalog').heroes().find(h=>h.id===item.search.hero.formId);assert(hero);assert.equal(a.termKey,hero.nameKey);assert.equal(hero.names[a.language].status,'english-fallback');assert.equal(a.value,hero.names.en.value,'English fallback never claims a verified local client name');}
         }count++;
       }

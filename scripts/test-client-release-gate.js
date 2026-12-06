@@ -76,5 +76,7 @@ test('building migration normalizes only registered before sheets while retainin
  for(const [a,b]of [['"cost":"420"','"cost":"421"'],['window.unownedFixture=420','window.unownedFixture=421'],['<td>420</td>','<td>421</td>'],['adsbygoogle-fixture.js','adsbygoogle-removed.js'],['/shop/ten/fixture','/shop/other/fixture']])assert.throws(()=>G.verifyPreserved(before,after.replace(a,b),file),/protected|numeric table/);
  const tampered=parseHTML(after).document,model=tampered.querySelector('[data-building-system-model]'),cfg=JSON.parse(model.textContent);cfg.buildings[0].profiles[0].rows[1].resources[0]++;model.textContent=JSON.stringify(cfg);assert.throws(()=>G.verifyPreserved(before,tampered.toString(),file),/A numeric values changed|unified building owner/);
  const injected=after.replace('<div class="sheet-heading">','<p>Unreviewed building claim</p><div class="sheet-heading">');assert.notEqual(injected,after);assert.throws(()=>G.verifyPreserved(before,injected,file),/unified building owner/);
- assert.throws(()=>G.verifyPreserved(before,after,'en/buildings/hospital-unregistered/index.html'),/protected models|numeric table/,'Unregistered routes cannot borrow the building migration allowance');
+ const unregistered='en/buildings/hospital-unregistered/index.html',answers=require('./answer-guide-content');
+ assert.throws(()=>G.verifyPreserved(before,after,unregistered),/Answer owner on unsupported route/);
+ assert.throws(()=>G.verifyPreserved(answers.strip(before),answers.strip(after),unregistered),/protected models|numeric table/,'Unregistered routes cannot borrow the building migration allowance');
 });

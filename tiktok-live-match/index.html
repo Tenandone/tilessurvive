@@ -608,7 +608,7 @@
       }
     }
   </script>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9189957764761115" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-9189957764761115">
 </head>
 <body>
   <main class="match-page" id="main">
@@ -768,6 +768,7 @@
 
     <footer class="footer">
       <p>© 2026 TilesSurvive.net · TikTok LIVE Match side guide</p>
+      <p><a data-policy="privacy" href="/ko/privacy/">개인정보처리방침</a> · <a data-policy="contact" href="/ko/contact/">문의</a></p>
     </footer>
   </main>
 
@@ -992,6 +993,11 @@
       const dictionary = translations[lang] || translations.ko;
       page.lang = lang === "pt" ? "pt-BR" : lang;
       page.dataset.pageLang = lang;
+      const links = {ko:['개인정보처리방침','문의'],en:['Privacy','Contact'],es:['Privacidad','Contacto'],pt:['Privacidade','Contato']};
+      document.querySelectorAll('[data-policy]').forEach((link,i) => {
+        link.href = '/' + lang + '/' + link.dataset.policy + '/';
+        link.textContent = links[lang][i];
+      });
       textNodes.forEach((node) => {
         const key = node.dataset.i18n;
         if (dictionary[key]) node.textContent = dictionary[key];

@@ -38,7 +38,22 @@ function inspect(html,label='HTML'){
   }
   return{document:true,installed:scripts.length===1};
 }
+// Search, legal, transactional and redirect screens are permanent exclusions.
+// Keep verification metadata and analytics. Never remove an unknown publisher.
+function excludedPage(html,label='HTML'){
+  const file=label.replaceAll('\\','/').replace(/^\//,'');
+  return file==='404.html'||file==='tiktok-live-match/index.html'||/^[a-z-]+\/(?:search|contact|privacy|terms|about|affiliate-disclosure|top-up|guides\/discount-topup(?:-promotion)?)\/index\.html$/.test(file)
+    || /<meta\b[^>]*(?:http-equiv=["']refresh["']|\bnoindex\b)/i.test(html);
+}
+function removeLoader(html,label){
+  if(!html.includes('adsbygoogle.js'))return html;
+  inspect(html,label);
+  const out=html.replace(/<script\b[^>]*\bsrc=["']https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-9189957764761115["'][^>]*>\s*<\/script>/i,'');
+  if(out.includes('adsbygoogle.js'))throw Error(label+': unrecognized loader');
+  return out;
+}
 function project(html,label='HTML'){
+  if(excludedPage(html,label))return removeLoader(html,label);
   const status=inspect(html,label);
   if(!status.document||status.installed)return html;
   // Preserve existing GA4, consent, SEO and body markup byte-for-byte.
@@ -51,13 +66,13 @@ function run({root=ROOT,apply=false,check=false}={}){
   // Validate the complete set before writing any file.
   const plans=htmlFiles(root).map(file=>{
     const before=fs.readFileSync(file,'utf8'),after=project(before,path.relative(root,file));
-    return{file,before,after};
+    return{file,before,after,excluded:excludedPage(before,path.relative(root,file))};
   });
-  const missing=plans.filter(p=>p.before!==p.after);
+  const missing=plans.filter(p=>p.before!==p.after),excludedCount=plans.filter(p=>p.excluded).length;
   if(apply)for(const p of missing)fs.writeFileSync(p.file,p.after);
-  return{publisher:PUBLISHER,pages:plans.length,installed:plans.length-missing.length+(apply?missing.length:0),missing:apply?0:missing.length,changed:apply?missing.length:0,mode:apply?'apply':check?'check':'dry-run',pass:!check||missing.length===0};
+  return{publisher:PUBLISHER,pages:plans.length,excluded:excludedCount,installed:plans.filter(p=>(apply?p.after:p.before).includes('adsbygoogle.js')).length,missing:apply?0:missing.length,changed:apply?missing.length:0,mode:apply?'apply':check?'check':'dry-run',pass:!check||missing.length===0};
 }
-module.exports={PUBLISHER,SRC,SNIPPET,htmlFiles,inspect,project,run};
+module.exports={PUBLISHER,SRC,SNIPPET,htmlFiles,inspect,excludedPage,removeLoader,project,run};
 if(require.main===module){
   const args=process.argv.slice(2);
   if(args.some(x=>!['--apply','--check'].includes(x))||args.includes('--apply')&&args.includes('--check'))throw Error('Usage: node scripts/install-adsense.js [--apply|--check]');

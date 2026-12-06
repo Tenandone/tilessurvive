@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "contact": "ant79798@gmail.com",
-  "updatedOn": "2026-11-06",
+  "updatedOn": "2026-12-06",
   "locales": {
     "en": {
       "title": "Site usage statistics and privacy",
@@ -25,7 +25,8 @@
         },
         {
           "heading": "Google and other service providers",
-          "body": "Search Console provides aggregated Google Search performance, separate from on-site usage. GA4, GitHub Pages and AdSense continue to process data under their respective terms. Required advertising consent and CMP controls remain available. This notice does not describe the entire site or these providers as cookie-free."
+          "body": "When Google AdSense ads are shown, Google and other vendors may use cookies. Google and its partners can use advertising cookies to personalize ads based on previous visits to this and other sites. Turn off personalization in My Ad Center or use the participating vendors’ choices at YourAdChoices.",
+          "storage": "Your browser keeps language, plans and the statistics preference in localStorage until cleared or replaced. Clearing site data may erase plans and reset your choice. GA4 retention follows the property settings. We use your email address and message to handle your request and retain them as needed for that purpose or by law."
         },
         {
           "heading": "What the numbers mean",
@@ -40,7 +41,12 @@
       "resume": "Resume cookieless statistics",
       "stopped": "Statistics transmission is stopped in this browser.",
       "active": "Cookieless statistics transmission is enabled. This does not grant consent to cookies.",
-      "updatedLabel": "Last updated"
+      "updatedLabel": "Last updated",
+      "rights": "This is an unofficial fan site. Game artwork and trademarks belong to their respective owners.",
+      "corrections": "For corrections, include the page URL, game version, and the value you saw. Hide account details in screenshots.",
+      "affiliate": "Advertising and eligible purchases through LootBar referral links can fund this site. Referral codes identify the source of a visit. The seller’s privacy and payment terms apply after you follow a link.",
+      "adSettings": "My Ad Center",
+      "vendorList": "Google-certified ad vendors"
     },
     "ko": {
       "title": "사이트 이용 통계와 개인정보",
@@ -64,7 +70,8 @@
         },
         {
           "heading": "Google 및 외부 서비스",
-          "body": "Search Console은 사이트 내 이용 통계와 구분되는 Google 검색 실적 집계를 제공합니다. GA4, GitHub Pages, AdSense는 각 서비스의 약관에 따라 데이터를 처리합니다. 필요한 광고 동의와 CMP 선택 기능은 유지합니다. 이 안내는 사이트 전체나 외부 서비스가 모두 쿠키를 사용하지 않는다는 뜻이 아닙니다."
+          "body": "Google AdSense 광고가 게재될 때 Google과 제3자 광고 공급업체는 쿠키를 사용할 수 있습니다. Google과 파트너는 광고 쿠키를 통해 이 사이트와 다른 사이트의 이전 방문 기록을 바탕으로 맞춤 광고를 제공할 수 있습니다. 내 광고 센터에서 개인 맞춤 광고를 끄거나 YourAdChoices에서 참여 업체별로 거부할 수 있습니다.",
+          "storage": "브라우저의 localStorage에는 언어, 계획, 통계 선택이 삭제하거나 변경할 때까지 남습니다. 사이트 데이터를 지우면 계획과 통계 설정이 사라질 수 있습니다. GA4 보관 기간은 속성 설정에 따릅니다. 문의 이메일 주소와 내용은 답변 및 법적 의무에 필요한 기간 동안 처리·보관합니다."
         },
         {
           "heading": "통계 수치의 의미",
@@ -79,7 +86,12 @@
       "resume": "쿠키 없는 통계 재개",
       "stopped": "이 브라우저의 통계 전송이 중지되었습니다.",
       "active": "쿠키 없는 통계 전송이 활성화되어 있습니다. 쿠키 사용에 동의한 것은 아닙니다.",
-      "updatedLabel": "최종 수정일"
+      "updatedLabel": "최종 수정일",
+      "rights": "비공식 팬사이트입니다. 게임 이미지의 저작권과 상표권은 각 권리자에게 있습니다.",
+      "corrections": "수정할 페이지 주소와 게임 버전, 실제로 확인한 값을 알려주세요. 화면을 첨부할 때 계정 정보는 가려주세요.",
+      "affiliate": "광고나 LootBar 제휴 링크를 통한 구매로 운영자가 수익을 받을 수 있습니다. 추천 코드는 유입 경로를 구분합니다. 이동 후에는 판매자의 개인정보처리방침과 결제 조건이 적용됩니다.",
+      "adSettings": "내 광고 센터",
+      "vendorList": "Google 인증 광고 공급업체"
     },
     "ja": {
       "title": "サイト利用統計とプライバシー",
@@ -103,7 +115,8 @@
         },
         {
           "heading": "Googleと外部サービス",
-          "body": "Search Consoleは、サイト内の利用統計とは別にGoogle検索の実績を集計します。GA4、GitHub Pages、AdSenseは各サービスの規約に従ってデータを処理します。必要な広告同意とCMPの選択機能は維持します。この案内は、サイト全体や外部サービスが一切Cookieを使わないという意味ではありません。"
+          "body": "Google AdSense の広告掲載時には、Google と第三者の広告配信事業者が Cookie を使用する場合があります。Google とパートナーは広告 Cookie を使い、当サイトや他のサイトへの過去の訪問に基づいて広告をパーソナライズできます。マイ アド センターで無効にするか、YourAdChoices で参加事業者ごとに拒否できます。",
+          "storage": "言語、保存した計画、統計の設定は変更・削除までブラウザの localStorage に残ります。サイトデータを消すと計画や設定も消える場合があります。GA4 の保持期間はプロパティの設定に従います。メールアドレスとお問い合わせ内容は、対応と法令上の義務に必要な期間保管します。"
         },
         {
           "heading": "統計の意味",
@@ -118,7 +131,12 @@
       "resume": "Cookieなしの統計を再開",
       "stopped": "このブラウザからの統計送信は停止しています。",
       "active": "Cookieなしの統計送信が有効です。Cookieの使用に同意したことにはなりません。",
-      "updatedLabel": "最終更新日"
+      "updatedLabel": "最終更新日",
+      "rights": "非公式のファンサイトです。ゲーム画像の著作権と商標権は各権利者に帰属します。",
+      "corrections": "訂正の際はページの URL、ゲームのバージョン、実際の数値をお知らせください。画像のアカウント情報は隠してください。",
+      "affiliate": "広告や LootBar の提携リンク経由の購入により運営者に報酬が入る場合があります。紹介コードは流入元の識別に使われます。移動先では販売者のプライバシーポリシーと決済条件が適用されます。",
+      "adSettings": "マイ アド センター",
+      "vendorList": "Google 認定広告配信事業者"
     },
     "zh-tw": {
       "title": "網站使用統計與隱私",
@@ -142,7 +160,8 @@
         },
         {
           "heading": "Google與其他服務",
-          "body": "Search Console提供Google搜尋成效的彙整資料，與網站內使用統計分開。GA4、GitHub Pages與AdSense依各自條款處理資料。必要的廣告同意與CMP選項仍予保留。本說明不表示整個網站或外部服務完全不使用Cookie。"
+          "body": "刊登 Google AdSense 廣告時，Google 和第三方廣告供應商可能使用 Cookie。Google 及合作夥伴可透過廣告 Cookie，根據您過去瀏覽本站或其他網站的紀錄提供個人化廣告。您可以在「我的廣告中心」關閉個人化廣告，或透過 YourAdChoices 拒絕參與廠商的個人化廣告。",
+          "storage": "語言、計畫和統計偏好會保留在瀏覽器的 localStorage，直到變更或刪除。清除網站資料可能會移除計畫和偏好。GA4 保留期限依資源設定而定。電子郵件地址和來信內容僅在處理詢問或履行法定義務所需期間保留。"
         },
         {
           "heading": "統計數字的意義",
@@ -157,7 +176,12 @@
       "resume": "恢復無Cookie統計",
       "stopped": "此瀏覽器已停止傳送統計。",
       "active": "無Cookie統計傳送已啟用，並不代表同意使用Cookie。",
-      "updatedLabel": "最後更新"
+      "updatedLabel": "最後更新",
+      "rights": "本站為非官方粉絲網站，遊戲圖片著作權和商標權歸各權利人所有。",
+      "corrections": "回報錯誤時請附上網址、遊戲版本及實際看到的數值。截圖請遮住帳號資訊。",
+      "affiliate": "廣告及經 LootBar 合作連結完成的購買可能為本站帶來收益。推薦碼用於識別流量來源。前往外部網站後適用賣方的隱私權政策和付款條款。",
+      "adSettings": "我的廣告中心",
+      "vendorList": "Google 認證廣告供應商"
     },
     "de": {
       "title": "Nutzungsstatistik und Datenschutz",
@@ -181,7 +205,8 @@
         },
         {
           "heading": "Google und weitere Dienste",
-          "body": "Search Console liefert aggregierte Google-Suchergebnisse, getrennt von der Nutzung auf der Website. GA4, GitHub Pages und AdSense verarbeiten Daten weiterhin nach ihren jeweiligen Bedingungen. Erforderliche Werbeeinwilligungen und CMP-Auswahlmöglichkeiten bleiben bestehen. Dieser Hinweis erklärt nicht die gesamte Website oder diese Anbieter für cookie-frei."
+          "body": "Bei Google AdSense können Google und Drittanbieter Cookies verwenden. Google und seine Partner können mit Werbe-Cookies Anzeigen anhand früherer Besuche auf dieser und anderen Websites personalisieren. Schalten Sie dies in Mein Anzeigen-Center oder für teilnehmende Anbieter bei YourAdChoices aus.",
+          "storage": "Sprache, Pläne und Statistikoption bleiben bis zur Änderung oder Löschung im localStorage des Browsers. Beim Löschen der Websitedaten können Pläne und Einstellungen verloren gehen. Für GA4 gilt die Aufbewahrungsdauer der Property. Wir speichern E-Mail-Adresse und Nachricht so lange, wie für die Bearbeitung oder gesetzlich erforderlich."
         },
         {
           "heading": "Bedeutung der Zahlen",
@@ -196,7 +221,12 @@
       "resume": "Statistik ohne Cookies fortsetzen",
       "stopped": "Die Statistikübertragung ist in diesem Browser gestoppt.",
       "active": "Die Statistikübertragung ohne Cookies ist aktiviert. Dadurch wird keine Einwilligung in Cookies erteilt.",
-      "updatedLabel": "Zuletzt aktualisiert"
+      "updatedLabel": "Zuletzt aktualisiert",
+      "rights": "Dies ist eine inoffizielle Fanseite. Die Rechte an Spielgrafiken und Marken liegen bei den jeweiligen Inhabern.",
+      "corrections": "Bitte nennen Sie für Korrekturen die URL, die Spielversion und den angezeigten Wert. Decken Sie Kontodaten in Screenshots ab.",
+      "affiliate": "Werbung und Käufe über LootBar-Partnerlinks können Einnahmen bringen. Empfehlungscodes kennzeichnen die Herkunft des Besuchs. Auf der Zielseite gelten die Datenschutz- und Zahlungsbedingungen des Händlers.",
+      "adSettings": "Mein Anzeigen-Center",
+      "vendorList": "Von Google zertifizierte Werbeanbieter"
     },
     "ru": {
       "title": "Статистика использования и конфиденциальность",
@@ -220,7 +250,8 @@
         },
         {
           "heading": "Google и другие сервисы",
-          "body": "Search Console предоставляет сводные результаты Google Поиска отдельно от статистики использования сайта. GA4, GitHub Pages и AdSense обрабатывают данные по своим условиям. Необходимое согласие на рекламу и настройки CMP сохраняются. Это уведомление не утверждает, что весь сайт или эти сервисы не используют cookie."
+          "body": "При показе рекламы Google AdSense Google и сторонние поставщики могут использовать файлы cookie. Рекламные cookie позволяют Google и партнёрам подбирать объявления с учётом прошлых посещений этого и других сайтов. Отключить персонализацию можно в «Моём центре рекламы», а у участвующих поставщиков — через YourAdChoices.",
+          "storage": "Язык, планы и выбор статистики хранятся в localStorage браузера до изменения или удаления. Очистка данных сайта может удалить планы и сбросить настройки. Срок хранения GA4 зависит от настроек ресурса. Адрес и текст письма храним на время рассмотрения обращения и в течение предусмотренного законом срока."
         },
         {
           "heading": "Значение показателей",
@@ -235,7 +266,12 @@
       "resume": "Возобновить статистику без cookie",
       "stopped": "Передача статистики в этом браузере остановлена.",
       "active": "Передача статистики без cookie включена. Это не означает согласие на cookie.",
-      "updatedLabel": "Последнее обновление"
+      "updatedLabel": "Последнее обновление",
+      "rights": "Это неофициальный фан-сайт. Права на изображения игры и товарные знаки принадлежат их владельцам.",
+      "corrections": "Для исправления укажите адрес страницы, версию игры и фактическое значение. Скройте данные аккаунта на снимках экрана.",
+      "affiliate": "Реклама и покупки по партнёрским ссылкам LootBar могут приносить сайту доход. Код показывает источник перехода. На сайте продавца действуют его политика конфиденциальности и условия оплаты.",
+      "adSettings": "Мой центр рекламы",
+      "vendorList": "Поставщики рекламы, сертифицированные Google"
     },
     "zh-cn": {
       "title": "网站使用统计与隐私",
@@ -259,7 +295,8 @@
         },
         {
           "heading": "Google及其他服务",
-          "body": "Search Console提供Google搜索表现的汇总数据，与站内使用统计分开。GA4、GitHub Pages和AdSense根据各自条款处理数据。必要的广告同意和CMP选项仍予保留。本说明不表示整个网站或外部服务完全不使用Cookie。"
+          "body": "展示 Google AdSense 广告时，Google 和第三方广告供应商可能使用 Cookie。Google 及其合作伙伴可通过广告 Cookie，根据您过去访问本站或其他网站的记录投放个性化广告。您可以在“我的广告中心”关闭个性化广告，或在 YourAdChoices 拒绝参与商家的个性化广告。",
+          "storage": "语言、计划和统计偏好保存在浏览器的 localStorage 中，直至更改或删除。清除网站数据可能会移除计划和偏好。GA4 保留期限取决于媒体资源设置。电子邮箱地址和来信内容仅在处理咨询或履行法定义务所需的时间内保留。"
         },
         {
           "heading": "统计数字的含义",
@@ -274,7 +311,12 @@
       "resume": "恢复无Cookie统计",
       "stopped": "此浏览器已停止发送统计。",
       "active": "无Cookie统计发送已启用，并不代表同意使用Cookie。",
-      "updatedLabel": "最后更新"
+      "updatedLabel": "最后更新",
+      "rights": "本站为非官方粉丝网站。游戏图片版权和商标权归各权利人所有。",
+      "corrections": "反馈错误时请附上网址、游戏版本和实际看到的数值。请遮挡截图中的账号信息。",
+      "affiliate": "广告和通过 LootBar 推广链接完成的购买可能为本站带来收益。推荐码用于识别访问来源。跳转后适用卖家的隐私政策和支付条款。",
+      "adSettings": "我的广告中心",
+      "vendorList": "Google 认证广告供应商"
     },
     "ar": {
       "title": "إحصاءات استخدام الموقع والخصوصية",
@@ -298,7 +340,8 @@
         },
         {
           "heading": "Google والخدمات الأخرى",
-          "body": "توفر Search Console إحصاءات مجمعة لأداء بحث Google، منفصلة عن استخدام الموقع. تواصل GA4 وGitHub Pages وAdSense معالجة البيانات وفق شروط كل خدمة. تبقى الموافقات الإعلانية المطلوبة وخيارات CMP متاحة. لا يعني هذا الإشعار أن الموقع كله أو هذه الجهات لا تستخدم ملفات تعريف ارتباط."
+          "body": "عند عرض إعلانات Google AdSense قد تستخدم Google ومورّدو الإعلانات الآخرون ملفات تعريف الارتباط. يمكن أن تعرض Google وشركاؤها إعلانات مخصّصة حسب زياراتك السابقة لهذا الموقع ومواقع أخرى باستخدام ملفات تعريف ارتباط الإعلانات. يمكنك إيقاف التخصيص في «مركز إدارة الإعلانات» أو لدى المورّدين المشاركين عبر YourAdChoices.",
+          "storage": "يحتفظ المتصفح باللغة والخطط وخيار الإحصاءات في localStorage إلى أن تغيّرها أو تحذفها. قد تفقد الخطط والإعدادات عند مسح بيانات الموقع. تتبع مدة الاحتفاظ في GA4 إعدادات الموقع في الخدمة. نحتفظ بعنوان بريدك ورسالتك للمدة اللازمة للرد أو للوفاء بالتزام قانوني."
         },
         {
           "heading": "معنى الأرقام",
@@ -313,7 +356,12 @@
       "resume": "استئناف الإحصاءات دون ملفات تعريف ارتباط",
       "stopped": "إرسال الإحصاءات متوقف في هذا المتصفح.",
       "active": "إرسال الإحصاءات دون ملفات تعريف ارتباط مفعّل. هذا لا يعني الموافقة على ملفات تعريف الارتباط.",
-      "updatedLabel": "آخر تحديث"
+      "updatedLabel": "آخر تحديث",
+      "rights": "هذا موقع غير رسمي للمعجبين. حقوق صور اللعبة والعلامات التجارية محفوظة لأصحابها.",
+      "corrections": "لطلب تصحيح أرسل رابط الصفحة وإصدار اللعبة والقيمة التي رأيتها. أخفِ بيانات الحساب في لقطات الشاشة.",
+      "affiliate": "قد يحصل الموقع على عائد من الإعلانات والمشتريات عبر روابط الإحالة إلى LootBar. تحدد الرموز مصدر الزيارة. تنطبق سياسة خصوصية البائع وشروط الدفع لديه بعد الانتقال إليه.",
+      "adSettings": "مركز إدارة الإعلانات",
+      "vendorList": "مورّدو الإعلانات المعتمدون من Google"
     },
     "nl": {
       "title": "Gebruiksstatistieken en privacy",
@@ -337,7 +385,8 @@
         },
         {
           "heading": "Google en andere diensten",
-          "body": "Search Console levert samengevoegde prestaties van Google Zoeken, los van het gebruik op de site. GA4, GitHub Pages en AdSense verwerken gegevens volgens hun eigen voorwaarden. Vereiste advertentietoestemming en CMP-keuzes blijven beschikbaar. Deze melding stelt niet dat de hele site of deze aanbieders geen cookies gebruiken."
+          "body": "Bij advertenties via Google AdSense kunnen Google en externe leveranciers cookies gebruiken. Met advertentiecookies kunnen Google en partners advertenties afstemmen op eerdere bezoeken aan deze en andere sites. Zet personalisatie uit in Mijn advertentiecentrum of voor deelnemende aanbieders via YourAdChoices.",
+          "storage": "Taal, plannen en de statistiekkeuze blijven in localStorage van de browser tot u ze wijzigt of verwijdert. Als u sitegegevens wist, kunt u ze kwijtraken. De GA4-property bepaalt de bewaartermijn. We bewaren uw e-mailadres en bericht zolang nodig voor de afhandeling of wettelijk vereist."
         },
         {
           "heading": "Wat de cijfers betekenen",
@@ -352,7 +401,12 @@
       "resume": "Statistieken zonder cookies hervatten",
       "stopped": "De verzending van statistieken is in deze browser gestopt.",
       "active": "Statistieken zonder cookies worden verstuurd. Dit geeft geen toestemming voor cookies.",
-      "updatedLabel": "Laatst bijgewerkt"
+      "updatedLabel": "Laatst bijgewerkt",
+      "rights": "Dit is een onofficiële fansite. De rechten op spelafbeeldingen en merken berusten bij hun eigenaren.",
+      "corrections": "Vermeld voor correcties de pagina-URL, de spelversie en de getoonde waarde. Maak accountgegevens onleesbaar op schermafbeeldingen.",
+      "affiliate": "Advertenties en aankopen via LootBar-partnerlinks kunnen inkomsten opleveren. Verwijscodes geven de herkomst van een bezoek aan. Op de site van de verkoper gelden diens privacybeleid en betaalvoorwaarden.",
+      "adSettings": "Mijn advertentiecentrum",
+      "vendorList": "Door Google gecertificeerde advertentieleveranciers"
     },
     "fr": {
       "title": "Statistiques d’utilisation et confidentialité",
@@ -376,7 +430,8 @@
         },
         {
           "heading": "Google et autres services",
-          "body": "Search Console fournit des résultats agrégés de Google Search, distincts de l’utilisation du site. GA4, GitHub Pages et AdSense traitent les données selon leurs conditions respectives. Les consentements publicitaires nécessaires et les choix de la CMP sont maintenus. Cette notice ne présente pas l’ensemble du site ou ces prestataires comme exempts de cookies."
+          "body": "Lorsque des annonces Google AdSense sont diffusées, Google et des fournisseurs tiers peuvent utiliser des cookies. Les cookies publicitaires permettent à Google et à ses partenaires de personnaliser les annonces selon vos visites précédentes sur ce site et ailleurs. Désactivez la personnalisation dans Mes préférences publicitaires ou via YourAdChoices pour les fournisseurs participants.",
+          "storage": "La langue, les plans et le choix de mesure restent dans le localStorage du navigateur jusqu’à modification ou suppression. Effacer les données du site peut les supprimer. La conservation dans GA4 dépend des paramètres de la propriété. Nous conservons votre adresse et votre message le temps de traiter votre demande et de respecter nos obligations légales."
         },
         {
           "heading": "Interprétation des chiffres",
@@ -391,7 +446,12 @@
       "resume": "Reprendre les statistiques sans cookies",
       "stopped": "L’envoi des statistiques est arrêté dans ce navigateur.",
       "active": "L’envoi de statistiques sans cookies est activé. Cela ne vaut pas consentement aux cookies.",
-      "updatedLabel": "Dernière mise à jour"
+      "updatedLabel": "Dernière mise à jour",
+      "rights": "Ce site de fans est indépendant. Les droits sur les images du jeu et les marques appartiennent à leurs titulaires.",
+      "corrections": "Pour une correction, indiquez l’adresse de la page, la version du jeu et la valeur observée. Masquez vos données de compte sur les captures.",
+      "affiliate": "Les publicités et les achats via des liens affiliés LootBar peuvent financer ce site. Les codes indiquent la source de la visite. Sur le site du vendeur, sa politique de confidentialité et ses conditions de paiement s’appliquent.",
+      "adSettings": "Mes préférences publicitaires",
+      "vendorList": "Fournisseurs publicitaires agréés par Google"
     },
     "id": {
       "title": "Statistik penggunaan dan privasi",
@@ -415,7 +475,8 @@
         },
         {
           "heading": "Google dan layanan lainnya",
-          "body": "Search Console menyediakan kinerja Google Penelusuran yang diagregasi, terpisah dari penggunaan situs. GA4, GitHub Pages, dan AdSense memproses data sesuai ketentuannya masing-masing. Persetujuan iklan yang diperlukan dan pilihan CMP tetap tersedia. Pemberitahuan ini tidak menyatakan bahwa seluruh situs atau penyedia tersebut bebas cookie."
+          "body": "Saat iklan Google AdSense ditampilkan, Google dan penyedia pihak ketiga dapat memakai cookie. Dengan cookie iklan, Google dan mitranya dapat menyesuaikan iklan berdasarkan kunjungan sebelumnya ke situs ini dan situs lain. Nonaktifkan personalisasi di Pusat Iklan Saya atau melalui YourAdChoices untuk penyedia yang berpartisipasi.",
+          "storage": "Bahasa, rencana, dan pilihan statistik disimpan di localStorage peramban hingga diubah atau dihapus. Menghapus data situs dapat menghilangkan semuanya. Retensi GA4 mengikuti setelan properti. Kami menyimpan alamat email dan pesan selama diperlukan untuk menanggapi permintaan atau memenuhi kewajiban hukum."
         },
         {
           "heading": "Arti angka statistik",
@@ -430,7 +491,12 @@
       "resume": "Lanjutkan statistik tanpa cookie",
       "stopped": "Pengiriman statistik dihentikan di browser ini.",
       "active": "Pengiriman statistik tanpa cookie aktif. Ini tidak memberikan persetujuan untuk cookie.",
-      "updatedLabel": "Terakhir diperbarui"
+      "updatedLabel": "Terakhir diperbarui",
+      "rights": "Ini situs penggemar tidak resmi. Hak atas gambar gim dan merek dagang ada pada masing-masing pemilik.",
+      "corrections": "Untuk koreksi, sertakan URL halaman, versi gim, dan nilai yang terlihat. Tutupi informasi akun pada tangkapan layar.",
+      "affiliate": "Iklan dan pembelian melalui tautan afiliasi LootBar dapat menghasilkan pendapatan. Kode rujukan menandai sumber kunjungan. Kebijakan privasi dan ketentuan pembayaran penjual berlaku di situsnya.",
+      "adSettings": "Pusat Iklan Saya",
+      "vendorList": "Penyedia iklan bersertifikasi Google"
     },
     "it": {
       "title": "Statistiche di utilizzo e privacy",
@@ -454,7 +520,8 @@
         },
         {
           "heading": "Google e altri servizi",
-          "body": "Search Console fornisce dati aggregati sul rendimento nella Ricerca Google, separati dall’uso del sito. GA4, GitHub Pages e AdSense trattano i dati secondo i rispettivi termini. Restano disponibili i consensi pubblicitari necessari e le scelte della CMP. Questa informativa non afferma che l’intero sito o questi fornitori siano privi di cookie."
+          "body": "Quando vengono mostrati annunci Google AdSense, Google e fornitori terzi possono usare cookie. Con i cookie pubblicitari Google e i partner possono personalizzare gli annunci in base alle visite precedenti a questo e ad altri siti. Disattiva la personalizzazione in Il mio centro per gli annunci o su YourAdChoices per i fornitori aderenti.",
+          "storage": "Lingua, piani e preferenze statistiche restano nel localStorage del browser finché non li modifichi o elimini. Cancellando i dati del sito potresti perderli. La conservazione in GA4 dipende dalle impostazioni della proprietà. Conserviamo indirizzo email e messaggio per il tempo necessario alla risposta o richiesto dalla legge."
         },
         {
           "heading": "Significato dei numeri",
@@ -469,7 +536,12 @@
       "resume": "Riprendi le statistiche senza cookie",
       "stopped": "L’invio delle statistiche è interrotto in questo browser.",
       "active": "L’invio delle statistiche senza cookie è attivo. Ciò non concede il consenso ai cookie.",
-      "updatedLabel": "Ultimo aggiornamento"
+      "updatedLabel": "Ultimo aggiornamento",
+      "rights": "Questo è un sito di fan non ufficiale. I diritti su immagini di gioco e marchi appartengono ai rispettivi titolari.",
+      "corrections": "Per le correzioni, indica URL, versione del gioco e valore osservato. Oscura i dati dell’account nelle schermate.",
+      "affiliate": "La pubblicità e gli acquisti tramite link affiliati LootBar possono generare ricavi. I codici identificano la provenienza della visita. Sul sito del venditore valgono la sua informativa sulla privacy e le sue condizioni di pagamento.",
+      "adSettings": "Il mio centro per gli annunci",
+      "vendorList": "Fornitori di annunci certificati da Google"
     },
     "pl": {
       "title": "Statystyki korzystania i prywatność",
@@ -493,7 +565,8 @@
         },
         {
           "heading": "Google i inne usługi",
-          "body": "Search Console dostarcza zbiorcze wyniki wyszukiwarki Google, oddzielnie od korzystania z witryny. GA4, GitHub Pages i AdSense przetwarzają dane zgodnie ze swoimi warunkami. Wymagane zgody reklamowe i opcje CMP pozostają dostępne. Ta informacja nie oznacza, że cała witryna lub ci dostawcy nie używają cookie."
+          "body": "Przy wyświetlaniu reklam Google AdSense Google i dostawcy zewnętrzni mogą używać plików cookie. Google i partnerzy mogą dzięki reklamowym plikom cookie personalizować reklamy na podstawie wcześniejszych wizyt w tej i innych witrynach. Personalizację można wyłączyć w Moim centrum reklam lub u uczestniczących dostawców przez YourAdChoices.",
+          "storage": "Język, plany i wybór statystyk pozostają w localStorage przeglądarki do zmiany lub usunięcia. Wyczyszczenie danych witryny może je usunąć. Okres przechowywania w GA4 zależy od ustawień usługi. Adres e-mail i wiadomość przechowujemy przez czas potrzebny do obsługi zgłoszenia lub wymagany prawem."
         },
         {
           "heading": "Znaczenie liczb",
@@ -508,7 +581,12 @@
       "resume": "Wznów statystyki bez cookie",
       "stopped": "Wysyłanie statystyk jest zatrzymane w tej przeglądarce.",
       "active": "Wysyłanie statystyk bez cookie jest włączone. Nie oznacza to zgody na cookie.",
-      "updatedLabel": "Ostatnia aktualizacja"
+      "updatedLabel": "Ostatnia aktualizacja",
+      "rights": "To nieoficjalna strona fanów. Prawa do grafik gry i znaków towarowych należą do ich właścicieli.",
+      "corrections": "Zgłaszając poprawkę, podaj adres strony, wersję gry i widoczną wartość. Ukryj dane konta na zrzutach ekranu.",
+      "affiliate": "Reklamy i zakupy przez linki partnerskie LootBar mogą przynosić dochód. Kody identyfikują źródło wizyty. Po przejściu obowiązują zasady prywatności i warunki płatności sprzedawcy.",
+      "adSettings": "Moje centrum reklam",
+      "vendorList": "Dostawcy reklam certyfikowani przez Google"
     },
     "pt": {
       "title": "Estatísticas de uso e privacidade",
@@ -532,7 +610,8 @@
         },
         {
           "heading": "Google e outros serviços",
-          "body": "O Search Console fornece dados agregados da Pesquisa Google, separados do uso do site. GA4, GitHub Pages e AdSense tratam dados conforme seus respectivos termos. O consentimento de publicidade necessário e as opções da CMP são mantidos. Este aviso não afirma que todo o site ou esses provedores sejam livres de cookies."
+          "body": "Ao exibir anúncios do Google AdSense, o Google e fornecedores externos podem usar cookies. Com cookies de publicidade, o Google e seus parceiros podem personalizar anúncios com base em visitas anteriores a este e a outros sites. Desative a personalização na Minha central de anúncios ou no YourAdChoices para os fornecedores participantes.",
+          "storage": "Idioma, planos e escolha de estatísticas ficam no localStorage do navegador até alteração ou exclusão. Limpar os dados do site pode apagá-los. A retenção no GA4 segue as configurações da propriedade. Guardamos seu endereço de e-mail e a mensagem pelo tempo necessário para responder ou cumprir obrigações legais."
         },
         {
           "heading": "O significado dos números",
@@ -547,7 +626,12 @@
       "resume": "Retomar estatísticas sem cookies",
       "stopped": "O envio de estatísticas está interrompido neste navegador.",
       "active": "O envio de estatísticas sem cookies está ativado. Isso não concede consentimento para cookies.",
-      "updatedLabel": "Última atualização"
+      "updatedLabel": "Última atualização",
+      "rights": "Este site de fãs não é oficial. Os direitos sobre as imagens do jogo e as marcas pertencem aos respectivos titulares.",
+      "corrections": "Para correções, informe a URL da página, a versão do jogo e o valor observado. Oculte os dados da conta nas capturas de tela.",
+      "affiliate": "Anúncios e compras por links de afiliado da LootBar podem gerar receita. Os códigos identificam a origem da visita. No site do vendedor, aplicam-se a política de privacidade e as condições de pagamento dele.",
+      "adSettings": "Minha central de anúncios",
+      "vendorList": "Fornecedores de anúncios certificados pelo Google"
     },
     "es": {
       "title": "Estadísticas de uso y privacidad",
@@ -571,7 +655,8 @@
         },
         {
           "heading": "Google y otros servicios",
-          "body": "Search Console ofrece datos agregados de Google Search, separados del uso del sitio. GA4, GitHub Pages y AdSense siguen tratando datos conforme a sus respectivas condiciones. Se mantienen el consentimiento publicitario necesario y las opciones de la CMP. Este aviso no afirma que todo el sitio o estos proveedores estén libres de cookies."
+          "body": "Al mostrar anuncios de Google AdSense, Google y otros proveedores pueden usar cookies. Con las cookies publicitarias, Google y sus socios pueden personalizar anuncios según las visitas anteriores a este y otros sitios. Desactiva la personalización en Mi centro de anuncios o mediante YourAdChoices para los proveedores participantes.",
+          "storage": "El idioma, los planes y la opción de estadísticas se guardan en localStorage del navegador hasta que se cambian o eliminan. Borrar los datos del sitio puede suprimirlos. La conservación en GA4 depende de la configuración de la propiedad. Guardamos tu correo y mensaje el tiempo necesario para responder o cumplir obligaciones legales."
         },
         {
           "heading": "Qué significan las cifras",
@@ -586,7 +671,12 @@
       "resume": "Reanudar estadísticas sin cookies",
       "stopped": "El envío de estadísticas está detenido en este navegador.",
       "active": "El envío de estadísticas sin cookies está activado. Esto no concede consentimiento para cookies.",
-      "updatedLabel": "Última actualización"
+      "updatedLabel": "Última actualización",
+      "rights": "Este sitio de aficionados no es oficial. Los derechos de las imágenes del juego y las marcas corresponden a sus titulares.",
+      "corrections": "Para solicitar correcciones, indica la URL, la versión del juego y el valor observado. Oculta los datos de tu cuenta en las capturas.",
+      "affiliate": "La publicidad y las compras mediante enlaces de afiliado de LootBar pueden generar ingresos. Los códigos identifican el origen de la visita. En la web del vendedor se aplican su política de privacidad y sus condiciones de pago.",
+      "adSettings": "Mi centro de anuncios",
+      "vendorList": "Proveedores de anuncios certificados por Google"
     },
     "sv": {
       "title": "Användningsstatistik och integritet",
@@ -610,7 +700,8 @@
         },
         {
           "heading": "Google och andra tjänster",
-          "body": "Search Console ger sammanställda resultat från Google Sök, separat från användningen av webbplatsen. GA4, GitHub Pages och AdSense behandlar uppgifter enligt sina respektive villkor. Nödvändigt annonssamtycke och CMP-val finns kvar. Denna information innebär inte att hela webbplatsen eller dessa leverantörer är fria från kakor."
+          "body": "När Google AdSense visar annonser kan Google och andra leverantörer använda cookies. Med annonscookies kan Google och dess partner anpassa annonser efter tidigare besök på den här och andra webbplatser. Stäng av anpassning i Mitt annonscenter eller via YourAdChoices för anslutna leverantörer.",
+          "storage": "Språk, planer och statistikval sparas i webbläsarens localStorage tills de ändras eller tas bort. Om du rensar webbplatsdata kan de försvinna. Lagringstiden i GA4 styrs av egendomens inställningar. Vi sparar din e-postadress och ditt meddelande så länge hanteringen eller lagen kräver."
         },
         {
           "heading": "Vad siffrorna betyder",
@@ -625,7 +716,12 @@
       "resume": "Återuppta statistik utan kakor",
       "stopped": "Statistiköverföringen är stoppad i den här webbläsaren.",
       "active": "Statistiköverföring utan kakor är aktiverad. Det innebär inte samtycke till kakor.",
-      "updatedLabel": "Senast uppdaterad"
+      "updatedLabel": "Senast uppdaterad",
+      "rights": "Det här är en inofficiell fansida. Spelbilder och varumärken tillhör respektive rättighetsinnehavare.",
+      "corrections": "För rättelser, ange sidans adress, spelversion och det värde du såg. Dölj kontouppgifter i skärmbilder.",
+      "affiliate": "Annonser och köp via partnerlänkar till LootBar kan ge intäkter. Koderna visar varifrån besöket kommer. Hos säljaren gäller dennes integritetspolicy och betalningsvillkor.",
+      "adSettings": "Mitt annonscenter",
+      "vendorList": "Annonsleverantörer som certifierats av Google"
     },
     "th": {
       "title": "สถิติการใช้งานและความเป็นส่วนตัว",
@@ -649,7 +745,8 @@
         },
         {
           "heading": "Google และบริการอื่น",
-          "body": "Search Console ให้ข้อมูลประสิทธิภาพการค้นหาบน Google แบบรวม ซึ่งแยกจากการใช้งานภายในเว็บไซต์ GA4, GitHub Pages และ AdSense ประมวลผลข้อมูลตามข้อกำหนดของแต่ละบริการ ความยินยอมโฆษณาที่จำเป็นและตัวเลือก CMP ยังคงมีอยู่ ประกาศนี้ไม่ได้ระบุว่าทั้งเว็บไซต์หรือผู้ให้บริการเหล่านี้ไม่ใช้คุกกี้เลย"
+          "body": "เมื่อแสดงโฆษณา Google AdSense ทาง Google และผู้ให้บริการภายนอกอาจใช้คุกกี้ โดย Google และพาร์ทเนอร์อาจใช้คุกกี้โฆษณาเพื่อปรับโฆษณาตามประวัติการเข้าชมเว็บไซต์นี้และเว็บไซต์อื่น คุณปิดการปรับเปลี่ยนโฆษณาในแบบของคุณได้ที่ศูนย์โฆษณาของฉัน หรือเลือกปฏิเสธผู้ให้บริการที่เข้าร่วมผ่าน YourAdChoices",
+          "storage": "เบราว์เซอร์เก็บภาษา แผน และตัวเลือกสถิติไว้ใน localStorage จนกว่าจะแก้ไขหรือลบ การล้างข้อมูลเว็บไซต์อาจลบรายการเหล่านี้ ระยะเวลาเก็บข้อมูลของ GA4 ขึ้นกับการตั้งค่าพร็อพเพอร์ตี้ เราเก็บอีเมลและข้อความเท่าที่จำเป็นเพื่อตอบคำถามหรือปฏิบัติตามกฎหมาย"
         },
         {
           "heading": "ความหมายของตัวเลข",
@@ -664,7 +761,12 @@
       "resume": "กลับมาส่งสถิติที่ไม่ใช้คุกกี้",
       "stopped": "หยุดส่งสถิติในเบราว์เซอร์นี้แล้ว",
       "active": "เปิดการส่งสถิติที่ไม่ใช้คุกกี้อยู่ ซึ่งไม่ได้หมายถึงการยินยอมให้ใช้คุกกี้",
-      "updatedLabel": "อัปเดตล่าสุด"
+      "updatedLabel": "อัปเดตล่าสุด",
+      "rights": "นี่คือเว็บไซต์แฟนเกมที่ไม่เป็นทางการ ลิขสิทธิ์ภาพเกมและสิทธิ์ในเครื่องหมายการค้าเป็นของเจ้าของแต่ละราย",
+      "corrections": "หากแจ้งแก้ไข โปรดระบุ URL ของหน้า เวอร์ชันเกม และค่าที่เห็นจริง โดยปิดบังข้อมูลบัญชีในภาพหน้าจอ",
+      "affiliate": "เว็บไซต์อาจมีรายได้จากโฆษณาและการซื้อผ่านลิงก์แนะนำของ LootBar รหัสแนะนำใช้ระบุที่มาของผู้เข้าชม เมื่อไปยังเว็บไซต์ของผู้ขาย จะใช้นโยบายความเป็นส่วนตัวและเงื่อนไขการชำระเงินของผู้ขาย",
+      "adSettings": "ศูนย์โฆษณาของฉัน",
+      "vendorList": "ผู้ให้บริการโฆษณาที่ผ่านการรับรองจาก Google"
     },
     "tr": {
       "title": "Kullanım istatistikleri ve gizlilik",
@@ -688,7 +790,8 @@
         },
         {
           "heading": "Google ve diğer hizmetler",
-          "body": "Search Console, site içi kullanımdan ayrı olarak toplu Google Arama performansı sağlar. GA4, GitHub Pages ve AdSense kendi koşullarına göre veri işlemeyi sürdürür. Gerekli reklam onayı ve CMP seçenekleri korunur. Bu bildirim, sitenin tamamının veya bu sağlayıcıların çerezsiz olduğunu söylemez."
+          "body": "Google AdSense reklamları gösterilirken Google ve üçüncü taraf sağlayıcılar çerez kullanabilir. Google ve iş ortakları, bu ve diğer sitelere önceki ziyaretlerinize göre reklam çerezleriyle reklamları kişiselleştirebilir. Kişiselleştirmeyi Reklam Merkezim üzerinden veya katılan sağlayıcılar için YourAdChoices üzerinden kapatabilirsiniz.",
+          "storage": "Dil, planlar ve istatistik tercihi değiştirilene veya silinene kadar tarayıcının localStorage alanında kalır. Site verilerini temizlemek bunları silebilir. GA4 saklama süresi mülk ayarlarına bağlıdır. E-posta adresinizi ve mesajınızı yanıt için gerekli olan veya yasanın öngördüğü süre boyunca saklarız."
         },
         {
           "heading": "Sayıların anlamı",
@@ -703,7 +806,12 @@
       "resume": "Çerezsiz istatistikleri sürdür",
       "stopped": "Bu tarayıcıda istatistik iletimi durduruldu.",
       "active": "Çerezsiz istatistik iletimi açık. Bu, çerezlere onay verildiği anlamına gelmez.",
-      "updatedLabel": "Son güncelleme"
+      "updatedLabel": "Son güncelleme",
+      "rights": "Burası resmî olmayan bir hayran sitesidir. Oyun görsellerinin ve ticari markaların hakları ilgili hak sahiplerine aittir.",
+      "corrections": "Düzeltmeler için sayfa adresini, oyun sürümünü ve gördüğünüz değeri belirtin. Ekran görüntülerinde hesap bilgilerinizi gizleyin.",
+      "affiliate": "Reklamlar ve LootBar ortaklık bağlantıları üzerinden yapılan alışverişler gelir sağlayabilir. Yönlendirme kodları ziyaretin kaynağını belirler. Satıcının sitesinde kendi gizlilik ve ödeme koşulları geçerlidir.",
+      "adSettings": "Reklam Merkezim",
+      "vendorList": "Google sertifikalı reklam sağlayıcılar"
     },
     "vi": {
       "title": "Thống kê sử dụng và quyền riêng tư",
@@ -727,7 +835,8 @@
         },
         {
           "heading": "Google và các dịch vụ khác",
-          "body": "Search Console cung cấp hiệu suất tổng hợp của Google Tìm kiếm, tách biệt với hoạt động trên trang. GA4, GitHub Pages và AdSense xử lý dữ liệu theo điều khoản riêng. Các yêu cầu đồng ý quảng cáo và lựa chọn CMP vẫn được giữ lại. Thông báo này không khẳng định toàn bộ trang hoặc các nhà cung cấp đều không dùng cookie."
+          "body": "Khi hiển thị quảng cáo Google AdSense, Google và các nhà cung cấp bên thứ ba có thể dùng cookie. Google và đối tác có thể dùng cookie quảng cáo để cá nhân hóa quảng cáo dựa trên các lần truy cập trước vào trang này và các trang khác. Bạn có thể tắt tính năng này trong Trung tâm quảng cáo của tôi hoặc qua YourAdChoices đối với nhà cung cấp tham gia.",
+          "storage": "Ngôn ngữ, kế hoạch và lựa chọn thống kê được lưu trong localStorage của trình duyệt đến khi thay đổi hoặc xóa. Xóa dữ liệu trang có thể làm mất các mục này. Thời hạn lưu của GA4 tùy cài đặt thuộc tính. Chúng tôi lưu địa chỉ email và nội dung thư trong thời gian cần thiết để phản hồi hoặc theo luật định."
         },
         {
           "heading": "Ý nghĩa của số liệu",
@@ -742,7 +851,12 @@
       "resume": "Tiếp tục thống kê không cookie",
       "stopped": "Việc gửi thống kê đã dừng trong trình duyệt này.",
       "active": "Đang bật gửi thống kê không dùng cookie. Điều này không có nghĩa là đồng ý dùng cookie.",
-      "updatedLabel": "Cập nhật lần cuối"
+      "updatedLabel": "Cập nhật lần cuối",
+      "rights": "Đây là trang người hâm mộ không chính thức. Quyền đối với hình ảnh trò chơi và nhãn hiệu thuộc về chủ sở hữu tương ứng.",
+      "corrections": "Khi đề nghị sửa, hãy gửi URL, phiên bản trò chơi và giá trị bạn thấy. Che thông tin tài khoản trong ảnh chụp màn hình.",
+      "affiliate": "Quảng cáo và giao dịch qua liên kết tiếp thị của LootBar có thể tạo doanh thu. Mã giới thiệu xác định nguồn truy cập. Khi sang trang của người bán, chính sách quyền riêng tư và điều khoản thanh toán của họ được áp dụng.",
+      "adSettings": "Trung tâm quảng cáo của tôi",
+      "vendorList": "Nhà cung cấp quảng cáo được Google chứng nhận"
     },
     "ms": {
       "title": "Statistik penggunaan dan privasi",
@@ -766,7 +880,8 @@
         },
         {
           "heading": "Google dan perkhidmatan lain",
-          "body": "Search Console menyediakan prestasi Carian Google yang diagregatkan, berasingan daripada penggunaan laman. GA4, GitHub Pages dan AdSense memproses data mengikut terma masing-masing. Persetujuan iklan yang diperlukan dan pilihan CMP dikekalkan. Notis ini tidak menyatakan bahawa seluruh laman atau penyedia ini bebas kuki."
+          "body": "Apabila iklan Google AdSense dipaparkan, Google dan pembekal pihak ketiga mungkin menggunakan kuki. Google dan rakan kongsinya boleh menggunakan kuki pengiklanan untuk memperibadikan iklan berdasarkan lawatan lalu ke laman ini dan laman lain. Matikan pemperibadian di Pusat Iklan Saya atau melalui YourAdChoices bagi pembekal yang mengambil bahagian.",
+          "storage": "Bahasa, pelan dan pilihan statistik kekal dalam localStorage pelayar sehingga ditukar atau dipadamkan. Mengosongkan data laman boleh memadamkannya. Tempoh simpanan GA4 mengikut tetapan hartanah. Kami menyimpan alamat e-mel dan mesej anda selama yang diperlukan untuk menjawab atau memenuhi kewajipan undang-undang."
         },
         {
           "heading": "Maksud angka statistik",
@@ -781,7 +896,12 @@
       "resume": "Sambung statistik tanpa kuki",
       "stopped": "Penghantaran statistik dihentikan dalam pelayar ini.",
       "active": "Penghantaran statistik tanpa kuki diaktifkan. Ini tidak memberikan persetujuan untuk kuki.",
-      "updatedLabel": "Kemas kini terakhir"
+      "updatedLabel": "Kemas kini terakhir",
+      "rights": "Ini laman peminat tidak rasmi. Hak terhadap imej permainan dan tanda dagangan milik pemegang hak masing-masing.",
+      "corrections": "Untuk pembetulan, berikan URL halaman, versi permainan dan nilai yang dilihat. Sembunyikan butiran akaun dalam tangkap layar.",
+      "affiliate": "Iklan dan pembelian melalui pautan ahli gabungan LootBar boleh menjana pendapatan. Kod rujukan mengenal pasti sumber lawatan. Dasar privasi dan syarat bayaran penjual terpakai di laman mereka.",
+      "adSettings": "Pusat Iklan Saya",
+      "vendorList": "Pembekal iklan yang diperakui Google"
     },
     "nb": {
       "title": "Bruksstatistikk og personvern",
@@ -805,7 +925,8 @@
         },
         {
           "heading": "Google og andre tjenester",
-          "body": "Search Console gir samlede resultater fra Google Søk, separat fra bruken av nettstedet. GA4, GitHub Pages og AdSense behandler data etter sine respektive vilkår. Nødvendig annonsesamtykke og CMP-valg beholdes. Denne informasjonen sier ikke at hele nettstedet eller disse leverandørene er uten informasjonskapsler."
+          "body": "Når Google AdSense viser annonser, kan Google og tredjepartsleverandører bruke informasjonskapsler. Med annonseinformasjonskapsler kan Google og partnere tilpasse annonser basert på tidligere besøk på dette og andre nettsteder. Slå av tilpasning i Mitt annonsesenter eller via YourAdChoices for deltakende leverandører.",
+          "storage": "Språk, planer og statistikkvalg blir liggende i nettleserens localStorage til de endres eller slettes. Hvis du sletter nettstedsdata, kan du miste dem. Lagringstiden i GA4 følger innstillingene for området. Vi beholder e-postadressen og meldingen så lenge det trengs for å svare eller loven krever det."
         },
         {
           "heading": "Hva tallene betyr",
@@ -820,7 +941,12 @@
       "resume": "Gjenoppta statistikk uten informasjonskapsler",
       "stopped": "Sending av statistikk er stoppet i denne nettleseren.",
       "active": "Statistikk uten informasjonskapsler sendes. Dette gir ikke samtykke til informasjonskapsler.",
-      "updatedLabel": "Sist oppdatert"
+      "updatedLabel": "Sist oppdatert",
+      "rights": "Dette er et uoffisielt nettsted for fans. Rettighetene til spillbilder og varemerker tilhører de respektive eierne.",
+      "corrections": "For rettelser, oppgi nettadressen, spillversjonen og verdien du så. Skjul kontoinformasjon i skjermbilder.",
+      "affiliate": "Annonser og kjøp via partnerlenker til LootBar kan gi inntekter. Henvisningskoder viser hvor besøket kom fra. På selgerens nettsted gjelder selgerens personvern- og betalingsvilkår.",
+      "adSettings": "Mitt annonsesenter",
+      "vendorList": "Annonseleverandører godkjent av Google"
     }
   }
 }
