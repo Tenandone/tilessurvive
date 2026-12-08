@@ -186,3 +186,80 @@ test('legacy step correction touches only step 2 and is idempotent across all 21
     assert.deepEqual(content.projectLegacyTopup(document,locale),[]);
   }
 });
+
+test('a real back/forward cache restoration gets exactly one view, without replaying other events', () => {
+  const a = setup();
+  const views = () => a.events('page_view').length;
+  a.handlers.pageshow({persisted:false});
+  assert.equal(views(), 1);
+  for (const expected of [2,3]) {
+    a.handlers.pagehide({persisted:true});
+    a.handlers.pageshow({persisted:true});
+    a.handlers.pageshow({persisted:true});
+    a.window.TS_ANALYTICS.resume();
+    assert.equal(views(), expected);
+    assert.equal(a.events('topup_guide_view').length, 1);
+    assert.equal(a.document.querySelectorAll('script[data-v3-ga-loader]').length, 1);
+    assert.equal(a.calls.filter(c=>c[0]==='config').length,1);
+  }
+  assert.equal(a.calls.filter(c=>c[0]==='consent').length,1);
+  assert.equal(JSON.stringify(a.events('page_view')).includes('private'),false);
+});
+test('cached pages respect the newest objection before restoration and fail closed if storage is unavailable', () => {
+  const key='tiles.analytics.objection.v1';
+  const a=setup();
+  a.handlers.pagehide({persisted:true});
+  a.values.set(key,'true');
+  a.handlers.pageshow({persisted:true});
+  assert.equal(a.events('page_view').length,1);
+  assert.equal(a.window.TS_ANALYTICS.isEnabled(),false);
+  a.handlers.storage({key,newValue:'true'});
+  assert.equal(a.events('page_view').length,1);
+  a.window.TS_ANALYTICS.resume();
+  assert.equal(a.events('page_view').length,2);
+  a.handlers.pagehide({persisted:true});
+  a.window.localStorage.getItem=()=>{throw Error('disabled')};
+  a.handlers.pageshow({persisted:true});
+  assert.equal(a.events('page_view').length,2);
+  assert.equal(a.window.TS_ANALYTICS.isEnabled(),false);
+  const b=setup({objection:true});
+  b.handlers.pagehide({persisted:true});
+  b.values.delete(key);
+  b.handlers.storage({key,newValue:null});
+  assert.equal(b.events('page_view').length,0);
+  b.handlers.pageshow({persisted:true});
+  assert.equal(b.events('page_view').length,1);
+  b.handlers.storage({key,newValue:null});
+  assert.equal(b.events('page_view').length,1);
+  for(const opts of [{navigator:{globalPrivacyControl:true}},{navigator:{doNotTrack:'1'}},{search:'?analytics_test=1'},{objection:true}]) {
+    const c=setup(opts);
+    c.handlers.pagehide({persisted:true});
+    c.handlers.pageshow({persisted:true});
+    assert.equal(c.calls.length,0);
+  }
+});
+
+test('failed Google script stops dispatch until explicit resume, without a second config or automatic retry', () => {
+  const a = setup();
+  const scripts = () => a.document.querySelectorAll('script[data-v3-ga-loader]');
+  assert.equal(scripts().length,1);
+  scripts()[0].onerror();
+  assert.equal(a.window.TS_ANALYTICS.isEnabled(),false);
+  assert.equal(a.window['ga-disable-'+content.MEASUREMENT_ID],true);
+  a.handlers.storage({key:'tiles.analytics.objection.v1',newValue:null});
+  assert.equal(scripts().length,0);
+  a.window.TS_ANALYTICS.stop();
+  assert.equal(scripts().length,0);
+  a.window.TS_ANALYTICS.resume();
+  a.window.TS_ANALYTICS.resume();
+  assert.equal(scripts().length,1);
+  assert.equal(a.calls.filter(c=>c[0]==='config').length,1);
+  assert.equal(a.events('page_view').length,1);
+  assert.equal(a.calls.filter(c=>c[0]==='consent').length,1);
+  assert.equal(a.window['ga-disable-'+content.MEASUREMENT_ID],false);
+  const b = setup();
+  b.document.querySelector('script[data-v3-ga-loader]').onerror();
+  b.window.navigator.globalPrivacyControl=true;
+  b.window.TS_ANALYTICS.resume();
+  assert.equal(b.document.querySelectorAll('script[data-v3-ga-loader]').length,0);
+});

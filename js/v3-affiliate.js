@@ -16,10 +16,11 @@
   var gaReady = false, pageSent = false, guideSent = false, landingSent = false, objection = false;
   try { objection = window.localStorage.getItem(OBJECTION_KEY) === 'true'; } catch (_) { objection = true; }
   function uiVersion(){var home=document.querySelector('[data-v5-home]'),version=home&&home.getAttribute('data-ui-version');return ['v6','v6.1'].includes(version)?version:'v5';}
+  var parked = false, loadFailed = false, configured = false;
   function restricted() {
     var nav = window.navigator || {}, dnt = nav.doNotTrack || window.doNotTrack || nav.msDoNotTrack;
     var test = false;try { test = new URLSearchParams(location.search).get('analytics_test') === '1'; } catch (_) {}
-    return objection || nav.globalPrivacyControl === true || dnt === '1' || dnt === 'yes' || nav.webdriver === true || test;
+    return loadFailed || parked || objection || nav.globalPrivacyControl === true || dnt === '1' || dnt === 'yes' || nav.webdriver === true || test;
   }
   function enabled() { return production() && idsValid && !restricted() && !!pageMetadata(); }
   function syncGACollection() {
@@ -59,11 +60,24 @@
       window.gtag('set','ads_data_redaction',true);window.gtag('set','url_passthrough',false);
       window.TS_ANALYTICS_BOOTSTRAPPED=true;
     }
-    window.gtag('js', new Date());
-    window.gtag('config', GA_ID, {send_page_view: false, page_location: 'https://tilessurvive.net' + safePath(), page_referrer: '', page_title: 'TilesSurvive.net | ' + pageType(), allow_google_signals: false, allow_ad_personalization_signals: false, ignore_referrer: true, campaign_id:'',campaign_name:'',campaign_source:'',campaign_medium:'',campaign_term:'',campaign_content:''});
+    if (!configured) {
+      window.gtag('js', new Date());
+      window.gtag('config', GA_ID, {send_page_view: false, page_location: 'https://tilessurvive.net' + safePath(), page_referrer: '', page_title: 'TilesSurvive.net | ' + pageType(), allow_google_signals: false, allow_ad_personalization_signals: false, ignore_referrer: true, campaign_id:'',campaign_name:'',campaign_source:'',campaign_medium:'',campaign_term:'',campaign_content:''});
+      configured = true;
+    }
     var script = document.createElement('script');script.async = true;
     script.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
-    script.dataset.v3GaLoader = '';document.head.appendChild(script);gaReady = true;
+    script.dataset.v3GaLoader = '';
+    script.onerror = function () {
+      // Never bypass a blocker or schedule automatic retries. Only a local,
+      // explicit Resume action may retry this failed download.
+      loadFailed = true;
+      gaReady = false;
+      script.remove();
+      syncGACollection();
+      updateControls();
+    };
+    document.head.appendChild(script);gaReady = true;
     } catch (_) { gaReady = false; }
   }
   function send(name, extra) {
@@ -127,7 +141,7 @@
     return enabled();
   }
   function stopAnalytics() {objection=true;try {window.localStorage.setItem(OBJECTION_KEY,'true');} catch (_) {}applyPreference();return true;}
-  function resumeAnalytics() {objection=false;try {window.localStorage.removeItem(OBJECTION_KEY);} catch (_) {}return applyPreference();}
+  function resumeAnalytics() {loadFailed=false;objection=false;try {window.localStorage.removeItem(OBJECTION_KEY);} catch (_) {}return applyPreference();}
   window.TS_ANALYTICS = Object.freeze({track:send,isEnabled:enabled,stop:stopAnalytics,resume:resumeAnalytics});
   window.TS_V3_AFFILIATE = Object.freeze({
     trackFeature: function (feature, action) {
@@ -182,6 +196,19 @@
       else ratios.forEach(function (_, a) { start(a); });
     });
   }
+  // A restored document has a new visible visit but does not rerun this script.
+  // Read the current objection before the delayed cross-document storage event.
+  window.addEventListener('pagehide', function (event) {
+    if (event.persisted) parked = true;
+  });
+  window.addEventListener('pageshow', function (event) {
+    if (!event.persisted || !parked) return;
+    try { objection = window.localStorage.getItem(OBJECTION_KEY) === 'true'; }
+    catch (_) { objection = true; }
+    parked = false;
+    pageSent = false;
+    applyPreference();
+  });
   window.addEventListener('storage', function (event) {
     if (event.key === OLD_KEY) {try {window.localStorage.removeItem(OLD_KEY);} catch (_) {}return;}
     if (event.key === OBJECTION_KEY) {objection=event.newValue === 'true';applyPreference();}
