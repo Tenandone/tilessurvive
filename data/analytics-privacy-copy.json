@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "contact": "ant79798@gmail.com",
-  "updatedOn": "2026-12-07",
+  "updatedOn": "2026-12-08",
   "locales": {
     "en": {
       "title": "Site usage statistics and privacy",
@@ -9,24 +9,24 @@
       "sections": [
         {
           "heading": "What we measure",
-          "body": "GA4 (G-Z2MJ6TXZHK) measures page views, language, approximate country, tool use, gift-code copies and TEN link clicks. Events use an explicit allowlist. Measurement parameters exclude raw URL queries, fragments, calculator or form inputs, and full external URLs."
+          "body": "GA4 (G-Z2MJ6TXZHK) measures page views, language, approximate country, tool use, gift-code copies and TEN link clicks. Events use an explicit allowlist. Measurement parameters exclude raw URL queries, fragments, calculator or form inputs, and full external URLs. For search referrals, we may record the name of a recognized search engine. We exclude search terms and values you enter about your game."
         },
         {
-          "heading": "Cookieless signals",
-          "body": "Analytics and advertising consent states default to denied and are not automatically granted. GA4 can still send cookieless signals, including technical request information. The site does not create individual visitor profiles or its own persistent analytics identifiers."
+          "heading": "Analytics cookies",
+          "body": "Analytics is off by default worldwide. Until you allow it, including if you decline, this site does not load the GA4 tag or send measurement requests. If you agree, Google may use _ga* cookies for up to 180 days without automatic extension. Google may process data abroad. We do not assume consent to an international transfer if additional requirements are unclear."
         },
         {
           "heading": "IP address processing",
-          "body": "Google and hosting infrastructure process IP addresses to handle requests. Google states that EU, Swiss and UK IP addresses are discarded after deriving location. Elsewhere, Google uses IP addresses for basic services; linked advertising services may also use encrypted IP data under their settings. Cookieless does not mean no data is transmitted or processed."
+          "body": "Google and hosting infrastructure process IP addresses to handle requests. Google states that EU, Swiss and UK IP addresses are discarded after deriving location. Elsewhere, Google uses IP addresses for basic services; linked advertising services may also use encrypted IP data under their settings."
         },
         {
-          "heading": "Stop or resume transmission",
-          "body": "The controls below stop or resume this site's GA4 transmission in this browser. The preference is stored only here and does not inherit previous consent records. Resuming never changes consent to granted. Transmission remains stopped while GPC or DNT is enabled. These controls do not change advertising consent or your saved tool plans."
+          "heading": "Usage statistics",
+          "body": "You can change or withdraw your choice here. This browser remembers approval for 180 days. A refusal, including an earlier opt-out, stays in effect until you change it or clear site data. GPC or DNT keeps analytics off. Your ad choices and saved plans are separate. If the applicable Google ad consent settings deny the storage needed for analytics, analytics stays off."
         },
         {
           "heading": "Google and other service providers",
           "body": "When Google AdSense ads are shown, Google and other vendors may use cookies. Google and its partners can use advertising cookies to personalize ads based on previous visits to this and other sites. Turn off personalization in My Ad Center or use the participating vendors’ choices at YourAdChoices.",
-          "storage": "Your browser keeps language, plans and the statistics preference in localStorage until cleared or replaced. Clearing site data may erase plans and reset your choice. GA4 retention follows the property settings. We use your email address and message to handle your request and retain them as needed for that purpose or by law."
+          "storage": "Your browser stores your language, plans and analytics choice in localStorage. Clearing site data may erase plans and reset your choice. GA4 retention follows the property settings. We use your email address and message to handle your request and retain them as needed for that purpose or by law."
         },
         {
           "heading": "What the numbers mean",
@@ -37,16 +37,21 @@
           "body": "Contact ant79798@gmail.com about privacy, objections or regional rights. We review requests and applicable requirements. A common global configuration does not override local obligations, and this notice does not replace any separately required consent."
         }
       ],
-      "stop": "Stop statistics transmission",
-      "resume": "Resume cookieless statistics",
-      "stopped": "Statistics transmission is stopped in this browser.",
-      "active": "Cookieless statistics transmission is enabled. This does not grant consent to cookies.",
+      "stop": "Decline analytics",
+      "resume": "Allow analytics",
+      "stopped": "Analytics is off in this browser.",
+      "active": "You have allowed analytics in this browser.",
       "updatedLabel": "Last updated",
       "rights": "This is an unofficial fan site. Game artwork and trademarks belong to their respective owners.",
       "corrections": "For corrections, include the page URL, game version, and the value you saw. Hide account details in screenshots.",
       "affiliate": "Advertising and eligible purchases through LootBar referral links can fund this site. Referral codes identify the source of a visit. The seller’s privacy and payment terms apply after you follow a link.",
       "adSettings": "My Ad Center",
-      "vendorList": "Google-certified ad vendors"
+      "vendorList": "Google-certified ad vendors",
+      "pending": "You haven’t chosen yet. Analytics is off.",
+      "blocked": "Analytics is unavailable in this browser.",
+      "bannerTitle": "Usage statistics",
+      "bannerBody": "GA4 cookies help us understand visits and tool use. For search referrals we record only the recognized search engine’s name. Google may process data abroad. Allow or decline now and change your choice under Privacy.",
+      "settings": "Change analytics settings"
     },
     "ko": {
       "title": "사이트 이용 통계와 개인정보",
@@ -54,24 +59,24 @@
       "sections": [
         {
           "heading": "측정하는 항목",
-          "body": "GA4(G-Z2MJ6TXZHK)로 페이지 조회, 언어, 대략적인 국가, 도구 이용, 게임 기프트 코드 복사, TEN 링크 클릭을 측정합니다. 이벤트는 명시된 허용 목록으로 제한합니다. 측정 매개변수에는 URL 쿼리·해시 원문, 계산기·양식 입력값, 외부 URL 전체를 포함하지 않습니다."
+          "body": "GA4(G-Z2MJ6TXZHK)로 페이지 조회, 언어, 대략적인 국가, 도구 이용, 게임 기프트 코드 복사, TEN 링크 클릭을 측정합니다. 이벤트는 명시된 허용 목록으로 제한합니다. 측정 매개변수에는 URL 쿼리·해시 원문, 계산기·양식 입력값, 외부 URL 전체를 포함하지 않습니다. 검색을 통해 방문한 경우 식별된 검색엔진 이름만 기록할 수 있습니다. 검색어와 게임에서 가져와 입력한 값은 전송하지 않습니다."
         },
         {
-          "heading": "쿠키 없는 측정 신호",
-          "body": "분석·광고 관련 동의 상태는 기본 거부이며 자동으로 허용되지 않습니다. 이 상태에서도 GA4는 요청의 기술 정보 등을 포함한 쿠키 없는 신호를 전송할 수 있습니다. 사이트는 개인별 방문 프로필이나 자체적인 지속 분석 식별자를 만들지 않습니다."
+          "heading": "분석 쿠키",
+          "body": "모든 지역에서 분석은 기본적으로 꺼져 있습니다. 선택하지 않거나 거부하면 사이트는 GA4 태그를 불러오지 않고 분석 요청도 보내지 않습니다. 허용하면 Google이 _ga* 쿠키를 자동 연장 없이 최장 180일 동안 사용할 수 있습니다. Google이 국외에서 데이터를 처리할 수 있으며, 국외 이전에 필요한 추가 요건이 확인되지 않은 경우 이전에 동의한 것으로 간주하지 않습니다."
         },
         {
           "heading": "IP 주소 처리",
-          "body": "Google과 호스팅 인프라는 요청 처리 과정에서 IP 주소를 처리합니다. Google은 EU·스위스·영국의 IP를 위치 정보 산출 후 폐기한다고 설명합니다. 그 외 지역에서는 기본 서비스에 IP를 사용하며, 연결된 광고 서비스가 설정에 따라 암호화된 IP 정보를 사용할 수도 있습니다. 쿠키가 없다는 것은 데이터 전송이나 처리가 없다는 뜻이 아닙니다."
+          "body": "Google과 호스팅 인프라는 요청 처리 과정에서 IP 주소를 처리합니다. Google은 EU·스위스·영국의 IP를 위치 정보 산출 후 폐기한다고 설명합니다. 그 외 지역에서는 기본 서비스에 IP를 사용하며, 연결된 광고 서비스가 설정에 따라 암호화된 IP 정보를 사용할 수도 있습니다."
         },
         {
-          "heading": "통계 전송 중지와 재개",
-          "body": "아래 버튼은 이 브라우저에서 사이트의 GA4 전송을 중지하거나 재개합니다. 설정은 이 브라우저에만 저장하며 과거 동의 기록을 승계하지 않습니다. 재개해도 동의 상태는 허용으로 바뀌지 않습니다. GPC 또는 DNT가 켜져 있으면 전송 중지를 유지합니다. 광고 동의와 저장한 도구 계획은 변경하지 않습니다."
+          "heading": "방문 통계 설정",
+          "body": "여기에서 언제든 선택을 바꾸거나 동의를 철회할 수 있습니다. 이 브라우저에서 허용은 180일간 유효합니다. 기존 전송 중지 등 거부 선택은 변경하거나 사이트 데이터를 지울 때까지 유지됩니다. GPC 또는 DNT가 켜져 있으면 분석은 중지됩니다. 광고 동의와 저장한 계획은 영향을 받지 않습니다. Google 광고 동의 설정이 적용되는 경우 분석에 필요한 저장이 거부되면 분석도 중지됩니다."
         },
         {
           "heading": "Google 및 외부 서비스",
           "body": "Google AdSense 광고가 게재될 때 Google과 제3자 광고 공급업체는 쿠키를 사용할 수 있습니다. Google과 파트너는 광고 쿠키를 통해 이 사이트와 다른 사이트의 이전 방문 기록을 바탕으로 맞춤 광고를 제공할 수 있습니다. 내 광고 센터에서 개인 맞춤 광고를 끄거나 YourAdChoices에서 참여 업체별로 거부할 수 있습니다.",
-          "storage": "브라우저의 localStorage에는 언어, 계획, 통계 선택이 삭제하거나 변경할 때까지 남습니다. 사이트 데이터를 지우면 계획과 통계 설정이 사라질 수 있습니다. GA4 보관 기간은 속성 설정에 따릅니다. 문의 이메일 주소와 내용은 답변 및 법적 의무에 필요한 기간 동안 처리·보관합니다."
+          "storage": "이 브라우저는 언어, 계획과 분석 선택을 localStorage에 저장합니다. 사이트 데이터를 지우면 계획과 통계 설정이 사라질 수 있습니다. GA4 보관 기간은 속성 설정에 따릅니다. 문의 이메일 주소와 내용은 답변 및 법적 의무에 필요한 기간 동안 처리·보관합니다."
         },
         {
           "heading": "통계 수치의 의미",
@@ -82,16 +87,21 @@
           "body": "개인정보 문의, 이의제기, 지역별 권리 요청은 ant79798@gmail.com으로 보내주세요. 요청과 적용 요건을 검토합니다. 전 세계 공통 설정이 지역별 의무를 없애지는 않으며, 이 안내는 법적으로 필요한 별도 동의를 대신하지 않습니다."
         }
       ],
-      "stop": "통계 전송 중지",
-      "resume": "쿠키 없는 통계 재개",
-      "stopped": "이 브라우저의 통계 전송이 중지되었습니다.",
-      "active": "쿠키 없는 통계 전송이 활성화되어 있습니다. 쿠키 사용에 동의한 것은 아닙니다.",
+      "stop": "분석 거부",
+      "resume": "분석 허용",
+      "stopped": "이 브라우저에서 분석을 거부했습니다.",
+      "active": "이 브라우저에서 분석을 허용했습니다.",
       "updatedLabel": "최종 수정일",
       "rights": "비공식 팬사이트입니다. 게임 이미지의 저작권과 상표권은 각 권리자에게 있습니다.",
       "corrections": "수정할 페이지 주소와 게임 버전, 실제로 확인한 값을 알려주세요. 화면을 첨부할 때 계정 정보는 가려주세요.",
       "affiliate": "광고나 LootBar 제휴 링크를 통한 구매로 운영자가 수익을 받을 수 있습니다. 추천 코드는 유입 경로를 구분합니다. 이동 후에는 판매자의 개인정보처리방침과 결제 조건이 적용됩니다.",
       "adSettings": "내 광고 센터",
-      "vendorList": "Google 인증 광고 공급업체"
+      "vendorList": "Google 인증 광고 공급업체",
+      "pending": "아직 선택하지 않아 분석이 꺼져 있습니다.",
+      "blocked": "현재 이 브라우저에서 분석을 사용할 수 없습니다.",
+      "bannerTitle": "방문 통계 설정",
+      "bannerBody": "GA4 쿠키로 방문과 도구 이용을 분석합니다. 검색 유입은 확인된 검색엔진 이름만 기록하며 Google이 국외에서 데이터를 처리할 수 있습니다. 허용하거나 거부한 뒤 개인정보처리방침에서 선택을 바꿀 수 있습니다.",
+      "settings": "통계 설정 변경"
     },
     "ja": {
       "title": "サイト利用統計とプライバシー",
@@ -99,24 +109,24 @@
       "sections": [
         {
           "heading": "計測する項目",
-          "body": "GA4（G-Z2MJ6TXZHK）でページ閲覧、言語、おおよその国、ツール利用、ゲームギフトコードのコピー、TENリンクのクリックを計測します。イベントは明示した許可リストに限定します。計測パラメータにURLのクエリやフラグメントの原文、計算機・フォームの入力値、外部URL全体は含めません。"
+          "body": "GA4（G-Z2MJ6TXZHK）でページ閲覧、言語、おおよその国、ツール利用、ゲームギフトコードのコピー、TENリンクのクリックを計測します。イベントは明示した許可リストに限定します。計測パラメータにURLのクエリやフラグメントの原文、計算機・フォームの入力値、外部URL全体は含めません。検索からの訪問では、判別できた検索エンジンの名前だけを記録する場合があります。検索語や入力したゲーム内の数値は送信しません。"
         },
         {
-          "heading": "Cookieを使わない計測信号",
-          "body": "分析・広告に関する同意状態は既定で拒否となり、自動的に許可へ変更されません。その状態でもGA4は、リクエストの技術情報などを含むCookieなしの信号を送信する場合があります。当サイトは訪問者ごとのプロフィールや独自の永続的な分析識別子を作成しません。"
+          "heading": "アクセス解析用の Cookie",
+          "body": "すべての地域で解析は初期状態でオフです。未選択または拒否の場合、当サイトは GA4 タグを読み込まず、計測リクエストも送りません。許可すると、Google は _ga* Cookie を自動延長なしで最長180日間使用する場合があります。Google が国外でデータを処理することがあります。国外移転の追加要件が不明な場合、移転に同意したとはみなしません。"
         },
         {
           "heading": "IPアドレスの処理",
-          "body": "Googleとホスティング基盤はリクエスト処理にIPアドレスを使用します。GoogleはEU・スイス・英国のIPを位置情報の算出後に破棄すると説明しています。それ以外の地域では基本サービスにIPを使用し、連携する広告サービスが設定に応じて暗号化されたIP情報を使用する場合もあります。Cookieなしでも、データの送信や処理は行われます。"
+          "body": "Googleとホスティング基盤はリクエスト処理にIPアドレスを使用します。GoogleはEU・スイス・英国のIPを位置情報の算出後に破棄すると説明しています。それ以外の地域では基本サービスにIPを使用し、連携する広告サービスが設定に応じて暗号化されたIP情報を使用する場合もあります。"
         },
         {
-          "heading": "統計送信の停止と再開",
-          "body": "下のボタンで、このブラウザからの当サイトのGA4送信を停止・再開できます。設定はこのブラウザにのみ保存され、過去の同意記録を引き継ぎません。再開しても同意は許可に変わりません。GPCまたはDNTが有効な間は送信停止を維持します。広告への同意や保存済みツールの計画は変更しません。"
+          "heading": "アクセス解析の設定",
+          "body": "ここでいつでも選択を変更し、同意を撤回できます。このブラウザでの許可は180日間有効です。以前の送信停止を含む拒否の設定は、変更するかサイトデータを削除するまで有効です。GPC または DNT が有効な間は解析を停止します。広告の同意や保存した計画には影響しません。Google の広告同意設定が適用され、解析に必要な保存が拒否されている場合も、解析は停止します。"
         },
         {
           "heading": "Googleと外部サービス",
           "body": "Google AdSense の広告掲載時には、Google と第三者の広告配信事業者が Cookie を使用する場合があります。Google とパートナーは広告 Cookie を使い、当サイトや他のサイトへの過去の訪問に基づいて広告をパーソナライズできます。マイ アド センターで無効にするか、YourAdChoices で参加事業者ごとに拒否できます。",
-          "storage": "言語、保存した計画、統計の設定は変更・削除までブラウザの localStorage に残ります。サイトデータを消すと計画や設定も消える場合があります。GA4 の保持期間はプロパティの設定に従います。メールアドレスとお問い合わせ内容は、対応と法令上の義務に必要な期間保管します。"
+          "storage": "言語、計画、解析の選択はこのブラウザの localStorage に保存されます。サイトデータを消すと計画や設定も消える場合があります。GA4 の保持期間はプロパティの設定に従います。メールアドレスとお問い合わせ内容は、対応と法令上の義務に必要な期間保管します。"
         },
         {
           "heading": "統計の意味",
@@ -127,16 +137,21 @@
           "body": "プライバシーに関する質問、異議申し立て、地域の権利に関する請求はant79798@gmail.comへお送りください。請求内容と適用要件を確認します。世界共通の設定でも地域ごとの義務はなくならず、この案内は別途必要な同意に代わるものではありません。"
         }
       ],
-      "stop": "統計の送信を停止",
-      "resume": "Cookieなしの統計を再開",
-      "stopped": "このブラウザからの統計送信は停止しています。",
-      "active": "Cookieなしの統計送信が有効です。Cookieの使用に同意したことにはなりません。",
+      "stop": "解析を拒否",
+      "resume": "解析を許可",
+      "stopped": "このブラウザでは解析を拒否しています。",
+      "active": "このブラウザでは解析を許可しています。",
       "updatedLabel": "最終更新日",
       "rights": "非公式のファンサイトです。ゲーム画像の著作権と商標権は各権利者に帰属します。",
       "corrections": "訂正の際はページの URL、ゲームのバージョン、実際の数値をお知らせください。画像のアカウント情報は隠してください。",
       "affiliate": "広告や LootBar の提携リンク経由の購入により運営者に報酬が入る場合があります。紹介コードは流入元の識別に使われます。移動先では販売者のプライバシーポリシーと決済条件が適用されます。",
       "adSettings": "マイ アド センター",
-      "vendorList": "Google 認定広告配信事業者"
+      "vendorList": "Google 認定広告配信事業者",
+      "pending": "まだ選択していないため、解析はオフです。",
+      "blocked": "現在、このブラウザでは解析を利用できません。",
+      "bannerTitle": "アクセス解析の設定",
+      "bannerBody": "訪問状況やツールの利用状況を把握するために GA4 の Cookie を使います。検索元として記録するのは、判別できた検索エンジン名だけです。Google が国外でデータを処理する場合があります。許可または拒否を選び、後でプライバシーポリシーから変更できます。",
+      "settings": "解析設定を変更"
     },
     "zh-tw": {
       "title": "網站使用統計與隱私",
@@ -144,24 +159,24 @@
       "sections": [
         {
           "heading": "統計項目",
-          "body": "GA4（G-Z2MJ6TXZHK）用於統計頁面瀏覽、語言、概略國家、工具使用、遊戲禮包碼複製與TEN連結點擊。事件限於明確的允許清單。統計參數不包含網址查詢字串或片段的原文、計算器或表單輸入值，以及完整外部網址。"
+          "body": "GA4（G-Z2MJ6TXZHK）用於統計頁面瀏覽、語言、概略國家、工具使用、遊戲禮包碼複製與TEN連結點擊。事件限於明確的允許清單。統計參數不包含網址查詢字串或片段的原文、計算器或表單輸入值，以及完整外部網址。若您透過搜尋進入本站，我們只會記錄可辨識的搜尋引擎名稱，不會傳送搜尋詞或您輸入的遊戲數值。"
         },
         {
-          "heading": "無Cookie統計訊號",
-          "body": "分析與廣告相關同意狀態預設為拒絕，不會自動改為同意。即使如此，GA4仍可能傳送包含請求技術資訊的無Cookie訊號。本網站不建立個別訪客的行為檔案或自行設定持續性的分析識別碼。"
+          "heading": "分析用 Cookie",
+          "body": "所有地區的分析功能預設關閉。您尚未選擇或選擇拒絕時，本站不會載入 GA4 標記或傳送分析請求。若您允許，Google 可使用 _ga* Cookie，效期最長 180 天，不會自動延長。Google 可能在境外處理資料。若跨境傳輸的額外要求尚未確認，我們不會推定您已同意傳輸。"
         },
         {
           "heading": "IP位址處理",
-          "body": "Google及代管基礎設施會為處理請求而處理IP位址。Google表示，歐盟、瑞士及英國的IP會在推算位置後捨棄。其他地區的IP會用於基本服務；已連結的廣告服務也可能依設定使用加密IP資料。無Cookie不代表沒有資料傳送或處理。"
+          "body": "Google及代管基礎設施會為處理請求而處理IP位址。Google表示，歐盟、瑞士及英國的IP會在推算位置後捨棄。其他地區的IP會用於基本服務；已連結的廣告服務也可能依設定使用加密IP資料。"
         },
         {
-          "heading": "停止或恢復統計傳送",
-          "body": "下方按鈕可停止或恢復本瀏覽器向GA4傳送本站統計。設定只儲存在此瀏覽器，不承接過去的同意紀錄。恢復不會將同意狀態改為允許。GPC或DNT啟用時，仍維持停止傳送。廣告同意及已儲存的工具計畫不受影響。"
+          "heading": "瀏覽統計設定",
+          "body": "您可隨時在此變更選擇或撤回同意。在此瀏覽器中，允許的效期為 180 天。拒絕或先前停止傳送的設定會保留到您變更選擇或清除網站資料為止。開啟 GPC 或 DNT 時，分析功能會保持關閉。廣告同意和已儲存的計畫不受影響。若適用的 Google 廣告同意設定拒絕分析所需的儲存權限，分析功能也會關閉。"
         },
         {
           "heading": "Google與其他服務",
           "body": "刊登 Google AdSense 廣告時，Google 和第三方廣告供應商可能使用 Cookie。Google 及合作夥伴可透過廣告 Cookie，根據您過去瀏覽本站或其他網站的紀錄提供個人化廣告。您可以在「我的廣告中心」關閉個人化廣告，或透過 YourAdChoices 拒絕參與廠商的個人化廣告。",
-          "storage": "語言、計畫和統計偏好會保留在瀏覽器的 localStorage，直到變更或刪除。清除網站資料可能會移除計畫和偏好。GA4 保留期限依資源設定而定。電子郵件地址和來信內容僅在處理詢問或履行法定義務所需期間保留。"
+          "storage": "此瀏覽器會將語言、計畫和分析選擇儲存在 localStorage。清除網站資料可能會移除計畫和偏好。GA4 保留期限依資源設定而定。電子郵件地址和來信內容僅在處理詢問或履行法定義務所需期間保留。"
         },
         {
           "heading": "統計數字的意義",
@@ -172,16 +187,21 @@
           "body": "隱私詢問、異議或地區性權利請求，請寄至ant79798@gmail.com。我們會審查請求與適用要求。全球共通設定不排除當地義務，本說明也不取代依法另行取得的同意。"
         }
       ],
-      "stop": "停止統計傳送",
-      "resume": "恢復無Cookie統計",
-      "stopped": "此瀏覽器已停止傳送統計。",
-      "active": "無Cookie統計傳送已啟用，並不代表同意使用Cookie。",
+      "stop": "拒絕分析",
+      "resume": "允許分析",
+      "stopped": "您已在此瀏覽器拒絕分析。",
+      "active": "您已在此瀏覽器允許分析。",
       "updatedLabel": "最後更新",
       "rights": "本站為非官方粉絲網站，遊戲圖片著作權和商標權歸各權利人所有。",
       "corrections": "回報錯誤時請附上網址、遊戲版本及實際看到的數值。截圖請遮住帳號資訊。",
       "affiliate": "廣告及經 LootBar 合作連結完成的購買可能為本站帶來收益。推薦碼用於識別流量來源。前往外部網站後適用賣方的隱私權政策和付款條款。",
       "adSettings": "我的廣告中心",
-      "vendorList": "Google 認證廣告供應商"
+      "vendorList": "Google 認證廣告供應商",
+      "pending": "您尚未選擇，分析功能已關閉。",
+      "blocked": "目前無法在此瀏覽器使用分析功能。",
+      "bannerTitle": "瀏覽統計設定",
+      "bannerBody": "我們使用 GA4 Cookie 瞭解瀏覽和工具使用情況。搜尋來源只記錄可辨識的搜尋引擎名稱。Google 可能在境外處理資料。您可選擇允許或拒絕，日後可在隱私權政策中變更。",
+      "settings": "變更統計設定"
     },
     "de": {
       "title": "Nutzungsstatistik und Datenschutz",
@@ -189,24 +209,24 @@
       "sections": [
         {
           "heading": "Was wir messen",
-          "body": "GA4 (G-Z2MJ6TXZHK) erfasst Seitenaufrufe, Sprache, ungefähres Land, Werkzeugnutzung, kopierte Spielcodes und TEN-Linkklicks. Ereignisse sind auf eine ausdrückliche Positivliste beschränkt. Messparameter enthalten keine unbearbeiteten URL-Abfragen oder Fragmente, Rechner- oder Formulareingaben und keine vollständigen externen URLs."
+          "body": "GA4 (G-Z2MJ6TXZHK) erfasst Seitenaufrufe, Sprache, ungefähres Land, Werkzeugnutzung, kopierte Spielcodes und TEN-Linkklicks. Ereignisse sind auf eine ausdrückliche Positivliste beschränkt. Messparameter enthalten keine unbearbeiteten URL-Abfragen oder Fragmente, Rechner- oder Formulareingaben und keine vollständigen externen URLs. Bei Zugriffen über eine Suche erfassen wir gegebenenfalls den Namen der erkannten Suchmaschine. Suchbegriffe und eingegebene Spielwerte werden nicht übermittelt."
         },
         {
-          "heading": "Signale ohne Cookies",
-          "body": "Die Einwilligungszustände für Analyse und Werbung stehen standardmäßig auf abgelehnt und werden nicht automatisch auf erteilt gesetzt. GA4 kann trotzdem Signale ohne Cookies mit technischen Anfragedaten senden. Die Website erstellt keine individuellen Besucherprofile oder eigenen dauerhaften Analysekennungen."
+          "heading": "Analyse-Cookies",
+          "body": "Die Analyse ist weltweit standardmäßig aus. Ohne Ihre Zustimmung oder bei Ablehnung lädt diese Website weder das GA4-Tag noch sendet sie Messanfragen. Nach Ihrer Zustimmung kann Google _ga*-Cookies bis zu 180 Tage ohne automatische Verlängerung nutzen. Google kann Daten im Ausland verarbeiten. Sind zusätzliche Anforderungen an die Übermittlung ins Ausland unklar, gehen wir nicht von Ihrer Zustimmung zur Übermittlung aus."
         },
         {
           "heading": "Verarbeitung von IP-Adressen",
-          "body": "Google und die Hosting-Infrastruktur verarbeiten IP-Adressen zur Bearbeitung von Anfragen. Laut Google werden IP-Adressen aus der EU, der Schweiz und dem Vereinigten Königreich nach der Standortermittlung verworfen. Andernorts nutzt Google sie für grundlegende Dienste; verknüpfte Werbedienste können je nach Einstellung auch verschlüsselte IP-Daten nutzen. Ohne Cookies bedeutet nicht ohne Datenübertragung oder Verarbeitung."
+          "body": "Google und die Hosting-Infrastruktur verarbeiten IP-Adressen zur Bearbeitung von Anfragen. Laut Google werden IP-Adressen aus der EU, der Schweiz und dem Vereinigten Königreich nach der Standortermittlung verworfen. Andernorts nutzt Google sie für grundlegende Dienste; verknüpfte Werbedienste können je nach Einstellung auch verschlüsselte IP-Daten nutzen."
         },
         {
-          "heading": "Übertragung stoppen oder fortsetzen",
-          "body": "Die Schaltflächen unten stoppen oder starten die GA4-Übertragung dieser Website in diesem Browser. Die Einstellung wird nur hier gespeichert und übernimmt keine früheren Einwilligungen. Fortsetzen erteilt keine Einwilligung. Bei aktiviertem GPC oder DNT bleibt die Übertragung gestoppt. Werbeeinwilligungen und gespeicherte Werkzeugpläne bleiben unverändert."
+          "heading": "Nutzungsstatistik",
+          "body": "Hier können Sie Ihre Auswahl ändern oder Ihre Einwilligung widerrufen. Eine Zustimmung gilt in diesem Browser 180 Tage. Eine Ablehnung, auch eine frühere Deaktivierung, gilt bis zur Änderung oder zum Löschen der Websitedaten. Bei aktivem GPC oder DNT bleibt die Analyse aus. Werbeeinstellungen und gespeicherte Pläne bleiben unverändert. Verweigern die geltenden Google-Werbeeinstellungen die für die Analyse erforderliche Speicherung, bleibt die Analyse ebenfalls aus."
         },
         {
           "heading": "Google und weitere Dienste",
           "body": "Bei Google AdSense können Google und Drittanbieter Cookies verwenden. Google und seine Partner können mit Werbe-Cookies Anzeigen anhand früherer Besuche auf dieser und anderen Websites personalisieren. Schalten Sie dies in Mein Anzeigen-Center oder für teilnehmende Anbieter bei YourAdChoices aus.",
-          "storage": "Sprache, Pläne und Statistikoption bleiben bis zur Änderung oder Löschung im localStorage des Browsers. Beim Löschen der Websitedaten können Pläne und Einstellungen verloren gehen. Für GA4 gilt die Aufbewahrungsdauer der Property. Wir speichern E-Mail-Adresse und Nachricht so lange, wie für die Bearbeitung oder gesetzlich erforderlich."
+          "storage": "Ihr Browser speichert Sprache, Pläne und die Analyseauswahl im localStorage. Beim Löschen der Websitedaten können Pläne und Einstellungen verloren gehen. Für GA4 gilt die Aufbewahrungsdauer der Property. Wir speichern E-Mail-Adresse und Nachricht so lange, wie für die Bearbeitung oder gesetzlich erforderlich."
         },
         {
           "heading": "Bedeutung der Zahlen",
@@ -217,16 +237,21 @@
           "body": "Fragen zum Datenschutz, Widersprüche und Anfragen zu regionalen Rechten richten Sie an ant79798@gmail.com. Wir prüfen Anfragen und geltende Anforderungen. Eine weltweit einheitliche Konfiguration setzt lokale Pflichten nicht außer Kraft; dieser Hinweis ersetzt keine gesondert erforderliche Einwilligung."
         }
       ],
-      "stop": "Statistikübertragung stoppen",
-      "resume": "Statistik ohne Cookies fortsetzen",
-      "stopped": "Die Statistikübertragung ist in diesem Browser gestoppt.",
-      "active": "Die Statistikübertragung ohne Cookies ist aktiviert. Dadurch wird keine Einwilligung in Cookies erteilt.",
+      "stop": "Analyse ablehnen",
+      "resume": "Analyse erlauben",
+      "stopped": "Sie haben die Analyse in diesem Browser abgelehnt.",
+      "active": "Sie haben die Analyse in diesem Browser erlaubt.",
       "updatedLabel": "Zuletzt aktualisiert",
       "rights": "Dies ist eine inoffizielle Fanseite. Die Rechte an Spielgrafiken und Marken liegen bei den jeweiligen Inhabern.",
       "corrections": "Bitte nennen Sie für Korrekturen die URL, die Spielversion und den angezeigten Wert. Decken Sie Kontodaten in Screenshots ab.",
       "affiliate": "Werbung und Käufe über LootBar-Partnerlinks können Einnahmen bringen. Empfehlungscodes kennzeichnen die Herkunft des Besuchs. Auf der Zielseite gelten die Datenschutz- und Zahlungsbedingungen des Händlers.",
       "adSettings": "Mein Anzeigen-Center",
-      "vendorList": "Von Google zertifizierte Werbeanbieter"
+      "vendorList": "Von Google zertifizierte Werbeanbieter",
+      "pending": "Sie haben noch keine Auswahl getroffen. Die Analyse ist aus.",
+      "blocked": "Die Analyse ist in diesem Browser derzeit nicht verfügbar.",
+      "bannerTitle": "Nutzungsstatistik",
+      "bannerBody": "Mit GA4-Cookies messen wir Besuche und die Nutzung unserer Tools. Bei Suchzugriffen speichern wir nur den Namen der erkannten Suchmaschine. Google kann Daten im Ausland verarbeiten. Sie können zustimmen oder ablehnen und Ihre Wahl im Datenschutzbereich ändern.",
+      "settings": "Analyseeinstellungen ändern"
     },
     "ru": {
       "title": "Статистика использования и конфиденциальность",
@@ -234,24 +259,24 @@
       "sections": [
         {
           "heading": "Что мы измеряем",
-          "body": "GA4 (G-Z2MJ6TXZHK) измеряет просмотры страниц, язык, примерную страну, использование инструментов, копирование игровых подарочных кодов и клики по ссылкам TEN. События ограничены явным списком разрешённых. Параметры не содержат исходные строки запроса и фрагменты URL, введённые в калькуляторы или формы данные и полные внешние URL."
+          "body": "GA4 (G-Z2MJ6TXZHK) измеряет просмотры страниц, язык, примерную страну, использование инструментов, копирование игровых подарочных кодов и клики по ссылкам TEN. События ограничены явным списком разрешённых. Параметры не содержат исходные строки запроса и фрагменты URL, введённые в калькуляторы или формы данные и полные внешние URL. При переходе из поиска мы можем записать название распознанной поисковой системы. Поисковые запросы и введённые игровые показатели не передаются."
         },
         {
-          "heading": "Сигналы без cookie",
-          "body": "Состояния согласия на аналитику и рекламу по умолчанию установлены в «отказано» и автоматически не меняются на «разрешено». При этом GA4 может отправлять сигналы без cookie, включая техническую информацию о запросах. Сайт не создаёт индивидуальные профили посетителей или собственные постоянные аналитические идентификаторы."
+          "heading": "Файлы cookie для аналитики",
+          "body": "Во всех регионах аналитика по умолчанию отключена. Если вы не сделали выбор или отказались, сайт не загружает тег GA4 и не отправляет запросы аналитики. С вашего согласия Google может использовать файлы cookie _ga* до 180 дней без автоматического продления. Google может обрабатывать данные за рубежом. Если дополнительные требования к трансграничной передаче неясны, мы не считаем, что вы дали согласие на неё."
         },
         {
           "heading": "Обработка IP-адресов",
-          "body": "Google и инфраструктура хостинга обрабатывают IP-адреса для обслуживания запросов. Google сообщает, что IP из ЕС, Швейцарии и Великобритании удаляются после определения местоположения. В других регионах IP используются для базовых сервисов; связанные рекламные сервисы также могут использовать зашифрованные IP согласно настройкам. Отсутствие cookie не означает отсутствие передачи и обработки данных."
+          "body": "Google и инфраструктура хостинга обрабатывают IP-адреса для обслуживания запросов. Google сообщает, что IP из ЕС, Швейцарии и Великобритании удаляются после определения местоположения. В других регионах IP используются для базовых сервисов; связанные рекламные сервисы также могут использовать зашифрованные IP согласно настройкам."
         },
         {
-          "heading": "Остановка и возобновление передачи",
-          "body": "Кнопки ниже останавливают или возобновляют передачу этого сайта в GA4 в данном браузере. Настройка хранится только здесь и не наследует прежние записи согласия. Возобновление не означает предоставление согласия. При включённом GPC или DNT передача остаётся остановленной. Рекламное согласие и сохранённые планы инструментов не меняются."
+          "heading": "Статистика посещений",
+          "body": "Здесь можно изменить выбор или отозвать согласие. В этом браузере согласие действует 180 дней. Отказ, в том числе прежнее отключение, сохраняется до изменения выбора или очистки данных сайта. При включённом GPC или DNT аналитика отключена. Настройки рекламы и сохранённые планы не меняются. Если применимые настройки согласия на рекламу Google запрещают хранение данных, необходимое для аналитики, аналитика также отключается."
         },
         {
           "heading": "Google и другие сервисы",
           "body": "При показе рекламы Google AdSense Google и сторонние поставщики могут использовать файлы cookie. Рекламные cookie позволяют Google и партнёрам подбирать объявления с учётом прошлых посещений этого и других сайтов. Отключить персонализацию можно в «Моём центре рекламы», а у участвующих поставщиков — через YourAdChoices.",
-          "storage": "Язык, планы и выбор статистики хранятся в localStorage браузера до изменения или удаления. Очистка данных сайта может удалить планы и сбросить настройки. Срок хранения GA4 зависит от настроек ресурса. Адрес и текст письма храним на время рассмотрения обращения и в течение предусмотренного законом срока."
+          "storage": "Браузер хранит язык, планы и ваш выбор по аналитике в localStorage. Очистка данных сайта может удалить планы и сбросить настройки. Срок хранения GA4 зависит от настроек ресурса. Адрес и текст письма храним на время рассмотрения обращения и в течение предусмотренного законом срока."
         },
         {
           "heading": "Значение показателей",
@@ -262,16 +287,21 @@
           "body": "По вопросам конфиденциальности, возражений и региональных прав пишите на ant79798@gmail.com. Мы рассматриваем запросы и применимые требования. Общая глобальная конфигурация не отменяет местных обязанностей, а это уведомление не заменяет отдельно требуемое согласие."
         }
       ],
-      "stop": "Остановить передачу статистики",
-      "resume": "Возобновить статистику без cookie",
-      "stopped": "Передача статистики в этом браузере остановлена.",
-      "active": "Передача статистики без cookie включена. Это не означает согласие на cookie.",
+      "stop": "Отклонить аналитику",
+      "resume": "Разрешить аналитику",
+      "stopped": "Вы отключили аналитику в этом браузере.",
+      "active": "Вы разрешили аналитику в этом браузере.",
       "updatedLabel": "Последнее обновление",
       "rights": "Это неофициальный фан-сайт. Права на изображения игры и товарные знаки принадлежат их владельцам.",
       "corrections": "Для исправления укажите адрес страницы, версию игры и фактическое значение. Скройте данные аккаунта на снимках экрана.",
       "affiliate": "Реклама и покупки по партнёрским ссылкам LootBar могут приносить сайту доход. Код показывает источник перехода. На сайте продавца действуют его политика конфиденциальности и условия оплаты.",
       "adSettings": "Мой центр рекламы",
-      "vendorList": "Поставщики рекламы, сертифицированные Google"
+      "vendorList": "Поставщики рекламы, сертифицированные Google",
+      "pending": "Вы ещё не сделали выбор. Аналитика отключена.",
+      "blocked": "В этом браузере аналитика сейчас недоступна.",
+      "bannerTitle": "Статистика посещений",
+      "bannerBody": "Файлы cookie GA4 помогают оценить посещаемость и использование инструментов. Для поиска мы записываем только название распознанной поисковой системы. Google может обрабатывать данные за рубежом. Вы можете разрешить или отклонить аналитику и изменить выбор в политике конфиденциальности.",
+      "settings": "Изменить настройки аналитики"
     },
     "zh-cn": {
       "title": "网站使用统计与隐私",
@@ -279,24 +309,24 @@
       "sections": [
         {
           "heading": "统计项目",
-          "body": "GA4（G-Z2MJ6TXZHK）用于统计页面浏览、语言、大致国家、工具使用、游戏礼包码复制和TEN链接点击。事件仅限明确的允许列表。统计参数不包含网址查询字符串或片段的原文、计算器或表单输入值，以及完整的外部网址。"
+          "body": "GA4（G-Z2MJ6TXZHK）用于统计页面浏览、语言、大致国家、工具使用、游戏礼包码复制和TEN链接点击。事件仅限明确的允许列表。统计参数不包含网址查询字符串或片段的原文、计算器或表单输入值，以及完整的外部网址。通过搜索进入本站时，我们只会记录能识别的搜索引擎名称，不会发送搜索词或你输入的游戏数值。"
         },
         {
-          "heading": "无Cookie统计信号",
-          "body": "分析和广告相关同意状态默认为拒绝，不会自动改为同意。即使如此，GA4仍可能发送包含请求技术信息的无Cookie信号。本站不建立个人访客画像或自行设置持久性的分析标识符。"
+          "heading": "分析 Cookie",
+          "body": "所有地区的分析功能默认关闭。你尚未选择或选择拒绝时，本站不会加载 GA4 代码，也不会发送分析请求。允许后，Google 可能会使用 _ga* Cookie，有效期最长为 180 天，不会自动延长。Google 可能在境外处理数据。跨境传输的额外要求尚未确认时，我们不会推定你已同意传输。"
         },
         {
           "heading": "IP地址处理",
-          "body": "Google和托管基础设施会为处理请求而处理IP地址。Google表示，欧盟、瑞士和英国的IP会在推算位置后丢弃。其他地区的IP会用于基本服务；已关联的广告服务也可能根据设置使用加密IP信息。无Cookie不代表没有数据传输或处理。"
+          "body": "Google和托管基础设施会为处理请求而处理IP地址。Google表示，欧盟、瑞士和英国的IP会在推算位置后丢弃。其他地区的IP会用于基本服务；已关联的广告服务也可能根据设置使用加密IP信息。"
         },
         {
-          "heading": "停止或恢复统计发送",
-          "body": "下方按钮可停止或恢复本浏览器向GA4发送本站统计。设置仅保存在此浏览器，不继承过去的同意记录。恢复不会将同意状态改为允许。GPC或DNT启用时，仍保持停止发送。广告同意和已保存的工具计划不受影响。"
+          "heading": "访问统计设置",
+          "body": "你可以随时在此更改选择或撤回同意。在此浏览器中，允许的有效期为 180 天。拒绝或先前停止发送的设置会保留到你更改选择或清除网站数据为止。启用 GPC 或 DNT 时，分析功能保持关闭。广告同意和已保存的计划不受影响。如果适用的 Google 广告同意设置拒绝分析所需的存储权限，分析功能也会关闭。"
         },
         {
           "heading": "Google及其他服务",
           "body": "展示 Google AdSense 广告时，Google 和第三方广告供应商可能使用 Cookie。Google 及其合作伙伴可通过广告 Cookie，根据您过去访问本站或其他网站的记录投放个性化广告。您可以在“我的广告中心”关闭个性化广告，或在 YourAdChoices 拒绝参与商家的个性化广告。",
-          "storage": "语言、计划和统计偏好保存在浏览器的 localStorage 中，直至更改或删除。清除网站数据可能会移除计划和偏好。GA4 保留期限取决于媒体资源设置。电子邮箱地址和来信内容仅在处理咨询或履行法定义务所需的时间内保留。"
+          "storage": "浏览器将语言、计划和分析选择保存在 localStorage 中。清除网站数据可能会移除计划和偏好。GA4 保留期限取决于媒体资源设置。电子邮箱地址和来信内容仅在处理咨询或履行法定义务所需的时间内保留。"
         },
         {
           "heading": "统计数字的含义",
@@ -307,16 +337,21 @@
           "body": "隐私咨询、异议或地区性权利请求，请发送至ant79798@gmail.com。我们会审查请求和适用要求。全球统一设置不排除当地义务，本说明也不替代依法另行取得的同意。"
         }
       ],
-      "stop": "停止统计发送",
-      "resume": "恢复无Cookie统计",
-      "stopped": "此浏览器已停止发送统计。",
-      "active": "无Cookie统计发送已启用，并不代表同意使用Cookie。",
+      "stop": "拒绝分析",
+      "resume": "允许分析",
+      "stopped": "你已在此浏览器中拒绝分析。",
+      "active": "你已在此浏览器中允许分析。",
       "updatedLabel": "最后更新",
       "rights": "本站为非官方粉丝网站。游戏图片版权和商标权归各权利人所有。",
       "corrections": "反馈错误时请附上网址、游戏版本和实际看到的数值。请遮挡截图中的账号信息。",
       "affiliate": "广告和通过 LootBar 推广链接完成的购买可能为本站带来收益。推荐码用于识别访问来源。跳转后适用卖家的隐私政策和支付条款。",
       "adSettings": "我的广告中心",
-      "vendorList": "Google 认证广告供应商"
+      "vendorList": "Google 认证广告供应商",
+      "pending": "你尚未选择，分析功能已关闭。",
+      "blocked": "此浏览器目前无法使用分析功能。",
+      "bannerTitle": "访问统计设置",
+      "bannerBody": "我们使用 GA4 Cookie 了解访问和工具使用情况。对于搜索来源，只记录可识别的搜索引擎名称。Google 可能在境外处理数据。你可以允许或拒绝，之后可在隐私政策中更改选择。",
+      "settings": "更改统计设置"
     },
     "ar": {
       "title": "إحصاءات استخدام الموقع والخصوصية",
@@ -324,24 +359,24 @@
       "sections": [
         {
           "heading": "ما الذي نقيسه؟",
-          "body": "يقيس GA4 ‏(G-Z2MJ6TXZHK) مشاهدات الصفحات واللغة والبلد التقريبي واستخدام الأدوات ونسخ رموز هدايا اللعبة والنقرات على روابط TEN. تقتصر الأحداث على قائمة سماح محددة. لا تتضمن معلمات القياس نصوص استعلامات الروابط أو أجزائها، ولا مدخلات الحاسبات والنماذج، ولا الروابط الخارجية الكاملة."
+          "body": "يقيس GA4 ‏(G-Z2MJ6TXZHK) مشاهدات الصفحات واللغة والبلد التقريبي واستخدام الأدوات ونسخ رموز هدايا اللعبة والنقرات على روابط TEN. تقتصر الأحداث على قائمة سماح محددة. لا تتضمن معلمات القياس نصوص استعلامات الروابط أو أجزائها، ولا مدخلات الحاسبات والنماذج، ولا الروابط الخارجية الكاملة. عند الوصول من نتائج بحث، قد نسجّل اسم محرّك البحث فقط إذا تعرّفنا عليه. لا نرسل عبارات البحث أو قيم اللعبة التي تُدخلها."
         },
         {
-          "heading": "إشارات دون ملفات تعريف ارتباط",
-          "body": "تكون حالات الموافقة المتعلقة بالتحليلات والإعلانات مرفوضة افتراضياً، ولا تتحول إلى موافقة تلقائياً. ومع ذلك، قد يرسل GA4 إشارات دون ملفات تعريف ارتباط تتضمن معلومات تقنية عن الطلبات. لا ينشئ الموقع ملفات شخصية للزوار أو معرّفات تحليلية دائمة خاصة به."
+          "heading": "ملفات تعريف الارتباط الخاصة بالتحليلات",
+          "body": "التحليلات متوقفة تلقائيًا في جميع المناطق. إذا لم تختَر أو رفضت، فلن يحمّل الموقع علامة GA4 ولن يرسل طلبات قياس. إذا وافقت، قد تستخدم Google ملفات تعريف الارتباط _ga* لمدة تصل إلى 180 يومًا من دون تمديد تلقائي. قد تعالج Google البيانات خارج بلدك. إذا لم تتضح المتطلبات الإضافية لنقل البيانات إلى الخارج، فلن نفترض موافقتك على النقل."
         },
         {
           "heading": "معالجة عناوين IP",
-          "body": "تعالج Google وبنية الاستضافة عناوين IP لتنفيذ الطلبات. وتوضح Google أنها تتخلص من عناوين IP الخاصة بالاتحاد الأوروبي وسويسرا والمملكة المتحدة بعد استنتاج الموقع. وفي المناطق الأخرى تستخدمها للخدمات الأساسية؛ وقد تستخدم الخدمات الإعلانية المرتبطة بيانات IP مشفرة وفق إعداداتها. غياب ملفات تعريف الارتباط لا يعني غياب نقل البيانات أو معالجتها."
+          "body": "تعالج Google وبنية الاستضافة عناوين IP لتنفيذ الطلبات. وتوضح Google أنها تتخلص من عناوين IP الخاصة بالاتحاد الأوروبي وسويسرا والمملكة المتحدة بعد استنتاج الموقع. وفي المناطق الأخرى تستخدمها للخدمات الأساسية؛ وقد تستخدم الخدمات الإعلانية المرتبطة بيانات IP مشفرة وفق إعداداتها."
         },
         {
-          "heading": "إيقاف الإرسال أو استئنافه",
-          "body": "توقف الأزرار أدناه إرسال هذا الموقع إلى GA4 أو تستأنفه في هذا المتصفح. يُحفظ التفضيل هنا فقط ولا يرث سجلات الموافقة السابقة. الاستئناف لا يحوّل حالة الموافقة إلى السماح. يبقى الإرسال متوقفاً عند تفعيل GPC أو DNT. لا تتغير موافقة الإعلانات أو الخطط المحفوظة في الأدوات."
+          "heading": "إعدادات إحصاءات الزيارات",
+          "body": "يمكنك هنا تغيير اختيارك أو سحب موافقتك في أي وقت. تسري الموافقة في هذا المتصفّح لمدة 180 يومًا. يظل الرفض، بما في ذلك أي إيقاف سابق، ساريًا إلى أن تغيّر اختيارك أو تمسح بيانات الموقع. تبقى التحليلات متوقفة عند تفعيل GPC أو DNT. لا تتأثر خيارات الإعلانات أو الخطط المحفوظة. إذا منعت إعدادات الموافقة على إعلانات Google السارية التخزين اللازم للتحليلات، تبقى التحليلات متوقفة أيضًا."
         },
         {
           "heading": "Google والخدمات الأخرى",
           "body": "عند عرض إعلانات Google AdSense قد تستخدم Google ومورّدو الإعلانات الآخرون ملفات تعريف الارتباط. يمكن أن تعرض Google وشركاؤها إعلانات مخصّصة حسب زياراتك السابقة لهذا الموقع ومواقع أخرى باستخدام ملفات تعريف ارتباط الإعلانات. يمكنك إيقاف التخصيص في «مركز إدارة الإعلانات» أو لدى المورّدين المشاركين عبر YourAdChoices.",
-          "storage": "يحتفظ المتصفح باللغة والخطط وخيار الإحصاءات في localStorage إلى أن تغيّرها أو تحذفها. قد تفقد الخطط والإعدادات عند مسح بيانات الموقع. تتبع مدة الاحتفاظ في GA4 إعدادات الموقع في الخدمة. نحتفظ بعنوان بريدك ورسالتك للمدة اللازمة للرد أو للوفاء بالتزام قانوني."
+          "storage": "يخزّن المتصفّح اللغة والخطط وخيار التحليلات في localStorage. قد تفقد الخطط والإعدادات عند مسح بيانات الموقع. تتبع مدة الاحتفاظ في GA4 إعدادات الموقع في الخدمة. نحتفظ بعنوان بريدك ورسالتك للمدة اللازمة للرد أو للوفاء بالتزام قانوني."
         },
         {
           "heading": "معنى الأرقام",
@@ -352,16 +387,21 @@
           "body": "للاستفسار عن الخصوصية أو الاعتراض أو الحقوق الإقليمية، تواصل عبر ant79798@gmail.com. نراجع الطلبات والمتطلبات المنطبقة. الإعداد العالمي الموحد لا يلغي الالتزامات المحلية، وهذا الإشعار لا يحل محل أي موافقة منفصلة مطلوبة."
         }
       ],
-      "stop": "إيقاف إرسال الإحصاءات",
-      "resume": "استئناف الإحصاءات دون ملفات تعريف ارتباط",
-      "stopped": "إرسال الإحصاءات متوقف في هذا المتصفح.",
-      "active": "إرسال الإحصاءات دون ملفات تعريف ارتباط مفعّل. هذا لا يعني الموافقة على ملفات تعريف الارتباط.",
+      "stop": "رفض التحليلات",
+      "resume": "السماح بالتحليلات",
+      "stopped": "رفضت التحليلات في هذا المتصفّح.",
+      "active": "سمحت بالتحليلات في هذا المتصفّح.",
       "updatedLabel": "آخر تحديث",
       "rights": "هذا موقع غير رسمي للمعجبين. حقوق صور اللعبة والعلامات التجارية محفوظة لأصحابها.",
       "corrections": "لطلب تصحيح أرسل رابط الصفحة وإصدار اللعبة والقيمة التي رأيتها. أخفِ بيانات الحساب في لقطات الشاشة.",
       "affiliate": "قد يحصل الموقع على عائد من الإعلانات والمشتريات عبر روابط الإحالة إلى LootBar. تحدد الرموز مصدر الزيارة. تنطبق سياسة خصوصية البائع وشروط الدفع لديه بعد الانتقال إليه.",
       "adSettings": "مركز إدارة الإعلانات",
-      "vendorList": "مورّدو الإعلانات المعتمدون من Google"
+      "vendorList": "مورّدو الإعلانات المعتمدون من Google",
+      "pending": "لم تختَر بعد، لذا فالتحليلات متوقفة.",
+      "blocked": "التحليلات غير متاحة حاليًا في هذا المتصفّح.",
+      "bannerTitle": "إعدادات إحصاءات الزيارات",
+      "bannerBody": "تساعدنا ملفات تعريف الارتباط في GA4 على فهم الزيارات واستخدام الأدوات. عند الوصول من بحث، نسجّل اسم محرّك البحث المعروف فقط. قد تعالج Google البيانات خارج بلدك. يمكنك السماح أو الرفض وتغيير اختيارك لاحقًا في سياسة الخصوصية.",
+      "settings": "تغيير إعدادات التحليلات"
     },
     "nl": {
       "title": "Gebruiksstatistieken en privacy",
@@ -369,24 +409,24 @@
       "sections": [
         {
           "heading": "Wat we meten",
-          "body": "GA4 (G-Z2MJ6TXZHK) meet paginaweergaven, taal, het geschatte land, gebruik van hulpmiddelen, gekopieerde spelcodes en klikken op TEN-links. Gebeurtenissen volgen een expliciete lijst van toegestane waarden. Meetparameters bevatten geen ruwe URL-query's of fragmenten, invoer uit rekenhulpen of formulieren, of volledige externe URL's."
+          "body": "GA4 (G-Z2MJ6TXZHK) meet paginaweergaven, taal, het geschatte land, gebruik van hulpmiddelen, gekopieerde spelcodes en klikken op TEN-links. Gebeurtenissen volgen een expliciete lijst van toegestane waarden. Meetparameters bevatten geen ruwe URL-query's of fragmenten, invoer uit rekenhulpen of formulieren, of volledige externe URL's. Bij een bezoek via een zoekmachine kunnen we de naam van de herkende zoekmachine vastleggen. Zoektermen en ingevoerde spelwaarden worden niet verzonden."
         },
         {
-          "heading": "Signalen zonder cookies",
-          "body": "Toestemmingsstatussen voor analyse en advertenties staan standaard op geweigerd en worden niet automatisch toegestaan. GA4 kan toch signalen zonder cookies versturen, met technische informatie over verzoeken. De site maakt geen individuele bezoekersprofielen of eigen blijvende analyse-ID's."
+          "heading": "Analysecookies",
+          "body": "Analyse staat overal standaard uit. Zolang je niet kiest of als je weigert, laadt de site de GA4-tag niet en verstuurt de site geen meetverzoeken. Met je toestemming kan Google _ga*-cookies maximaal 180 dagen gebruiken, zonder automatische verlenging. Google kan gegevens in het buitenland verwerken. Als aanvullende eisen voor doorgifte naar het buitenland onduidelijk zijn, gaan we niet uit van toestemming voor die doorgifte."
         },
         {
           "heading": "Verwerking van IP-adressen",
-          "body": "Google en de hostinginfrastructuur verwerken IP-adressen om verzoeken af te handelen. Volgens Google worden IP-adressen uit de EU, Zwitserland en het VK verwijderd na het afleiden van de locatie. Elders gebruikt Google IP-adressen voor basisdiensten; gekoppelde advertentiediensten kunnen ook versleutelde IP-gegevens gebruiken volgens hun instellingen. Zonder cookies betekent niet zonder gegevensoverdracht of verwerking."
+          "body": "Google en de hostinginfrastructuur verwerken IP-adressen om verzoeken af te handelen. Volgens Google worden IP-adressen uit de EU, Zwitserland en het VK verwijderd na het afleiden van de locatie. Elders gebruikt Google IP-adressen voor basisdiensten; gekoppelde advertentiediensten kunnen ook versleutelde IP-gegevens gebruiken volgens hun instellingen."
         },
         {
-          "heading": "Verzending stoppen of hervatten",
-          "body": "Met de knoppen hieronder stop of hervat je de GA4-verzending van deze site in deze browser. De voorkeur wordt alleen hier bewaard en neemt eerdere toestemmingsgegevens niet over. Hervatten geeft nooit toestemming. Bij ingeschakelde GPC of DNT blijft de verzending gestopt. Advertentietoestemming en opgeslagen hulpmiddelplannen veranderen niet."
+          "heading": "Bezoekstatistieken",
+          "body": "Hier kun je je keuze wijzigen of je toestemming intrekken. Toestemming geldt in deze browser 180 dagen. Een weigering, ook een eerdere afmelding, blijft gelden totdat je je keuze wijzigt of de sitegegevens wist. Met GPC of DNT aan blijft analyse uit. Je advertentiekeuzes en opgeslagen plannen veranderen niet. Als de toepasselijke toestemmingsinstellingen voor Google-advertenties de benodigde opslag weigeren, blijft analyse ook uit."
         },
         {
           "heading": "Google en andere diensten",
           "body": "Bij advertenties via Google AdSense kunnen Google en externe leveranciers cookies gebruiken. Met advertentiecookies kunnen Google en partners advertenties afstemmen op eerdere bezoeken aan deze en andere sites. Zet personalisatie uit in Mijn advertentiecentrum of voor deelnemende aanbieders via YourAdChoices.",
-          "storage": "Taal, plannen en de statistiekkeuze blijven in localStorage van de browser tot u ze wijzigt of verwijdert. Als u sitegegevens wist, kunt u ze kwijtraken. De GA4-property bepaalt de bewaartermijn. We bewaren uw e-mailadres en bericht zolang nodig voor de afhandeling of wettelijk vereist."
+          "storage": "Je browser bewaart je taal, plannen en analysekeuze in localStorage. Als u sitegegevens wist, kunt u ze kwijtraken. De GA4-property bepaalt de bewaartermijn. We bewaren uw e-mailadres en bericht zolang nodig voor de afhandeling of wettelijk vereist."
         },
         {
           "heading": "Wat de cijfers betekenen",
@@ -397,16 +437,21 @@
           "body": "Mail ant79798@gmail.com voor privacyvragen, bezwaar of regionale rechten. We beoordelen verzoeken en toepasselijke vereisten. Een gezamenlijke wereldwijde configuratie heft lokale verplichtingen niet op en deze melding vervangt geen afzonderlijk vereiste toestemming."
         }
       ],
-      "stop": "Verzending van statistieken stoppen",
-      "resume": "Statistieken zonder cookies hervatten",
-      "stopped": "De verzending van statistieken is in deze browser gestopt.",
-      "active": "Statistieken zonder cookies worden verstuurd. Dit geeft geen toestemming voor cookies.",
+      "stop": "Analyse weigeren",
+      "resume": "Analyse toestaan",
+      "stopped": "Je hebt analyse in deze browser geweigerd.",
+      "active": "Je hebt analyse in deze browser toegestaan.",
       "updatedLabel": "Laatst bijgewerkt",
       "rights": "Dit is een onofficiële fansite. De rechten op spelafbeeldingen en merken berusten bij hun eigenaren.",
       "corrections": "Vermeld voor correcties de pagina-URL, de spelversie en de getoonde waarde. Maak accountgegevens onleesbaar op schermafbeeldingen.",
       "affiliate": "Advertenties en aankopen via LootBar-partnerlinks kunnen inkomsten opleveren. Verwijscodes geven de herkomst van een bezoek aan. Op de site van de verkoper gelden diens privacybeleid en betaalvoorwaarden.",
       "adSettings": "Mijn advertentiecentrum",
-      "vendorList": "Door Google gecertificeerde advertentieleveranciers"
+      "vendorList": "Door Google gecertificeerde advertentieleveranciers",
+      "pending": "Je hebt nog niet gekozen. Analyse staat uit.",
+      "blocked": "Analyse is momenteel niet beschikbaar in deze browser.",
+      "bannerTitle": "Bezoekstatistieken",
+      "bannerBody": "Met GA4-cookies meten we bezoeken en het gebruik van hulpmiddelen. Bij zoekverkeer registreren we alleen de naam van de herkende zoekmachine. Google kan gegevens in het buitenland verwerken. Je kunt toestaan of weigeren en je keuze later wijzigen in het privacybeleid.",
+      "settings": "Analyse-instellingen wijzigen"
     },
     "fr": {
       "title": "Statistiques d’utilisation et confidentialité",
@@ -414,24 +459,24 @@
       "sections": [
         {
           "heading": "Ce que nous mesurons",
-          "body": "GA4 (G-Z2MJ6TXZHK) mesure les pages vues, la langue, le pays approximatif, l’utilisation des outils, les copies de codes cadeaux du jeu et les clics sur les liens TEN. Les événements suivent une liste autorisée explicite. Les paramètres excluent les requêtes et fragments d’URL bruts, les saisies des calculateurs ou formulaires et les URL externes complètes."
+          "body": "GA4 (G-Z2MJ6TXZHK) mesure les pages vues, la langue, le pays approximatif, l’utilisation des outils, les copies de codes cadeaux du jeu et les clics sur les liens TEN. Les événements suivent une liste autorisée explicite. Les paramètres excluent les requêtes et fragments d’URL bruts, les saisies des calculateurs ou formulaires et les URL externes complètes. Si vous arrivez par un moteur de recherche reconnu, nous pouvons en enregistrer le nom. Les termes recherchés et les valeurs de jeu que vous saisissez ne sont pas transmis."
         },
         {
-          "heading": "Signaux sans cookies",
-          "body": "Les états de consentement à l’analyse et à la publicité sont refusés par défaut et ne passent pas automatiquement à accordés. GA4 peut néanmoins envoyer des signaux sans cookies contenant des informations techniques de requête. Le site ne crée ni profil individuel des visiteurs ni identifiant d’analyse persistant propre au site."
+          "heading": "Cookies d’analyse",
+          "body": "L’analyse est désactivée par défaut dans tous les pays. Sans choix de votre part ou en cas de refus, le site ne charge pas la balise GA4 et n’envoie aucune requête de mesure. Avec votre accord, Google peut utiliser des cookies _ga* pendant 180 jours au maximum, sans prolongation automatique. Google peut traiter des données à l’étranger. Si les exigences supplémentaires liées à un transfert international restent incertaines, nous ne présumons pas de votre accord pour ce transfert."
         },
         {
           "heading": "Traitement des adresses IP",
-          "body": "Google et l’infrastructure d’hébergement traitent les adresses IP pour gérer les requêtes. Google indique supprimer les IP de l’UE, de la Suisse et du Royaume-Uni après avoir déduit la localisation. Ailleurs, les IP servent aux services de base ; les services publicitaires associés peuvent aussi utiliser des IP chiffrées selon leurs réglages. Sans cookies ne signifie pas sans transmission ni traitement de données."
+          "body": "Google et l’infrastructure d’hébergement traitent les adresses IP pour gérer les requêtes. Google indique supprimer les IP de l’UE, de la Suisse et du Royaume-Uni après avoir déduit la localisation. Ailleurs, les IP servent aux services de base ; les services publicitaires associés peuvent aussi utiliser des IP chiffrées selon leurs réglages."
         },
         {
-          "heading": "Arrêter ou reprendre l’envoi",
-          "body": "Les boutons ci-dessous arrêtent ou reprennent l’envoi GA4 du site dans ce navigateur. Le choix est enregistré uniquement ici, sans reprendre les anciens consentements. Reprendre ne vaut jamais consentement accordé. L’envoi reste arrêté si GPC ou DNT est activé. Le consentement publicitaire et les plans enregistrés dans les outils restent inchangés."
+          "heading": "Statistiques de visite",
+          "body": "Vous pouvez modifier votre choix ou retirer votre accord ici. L’accord vaut 180 jours dans ce navigateur. Un refus, y compris une désactivation antérieure, reste valable jusqu’à ce que vous changiez d’avis ou effaciez les données du site. L’analyse reste désactivée si GPC ou DNT est actif. Vos choix publicitaires et vos plans enregistrés restent inchangés. Si les paramètres de consentement publicitaire de Google qui s’appliquent refusent le stockage requis pour l’analyse, celle-ci reste désactivée."
         },
         {
           "heading": "Google et autres services",
           "body": "Lorsque des annonces Google AdSense sont diffusées, Google et des fournisseurs tiers peuvent utiliser des cookies. Les cookies publicitaires permettent à Google et à ses partenaires de personnaliser les annonces selon vos visites précédentes sur ce site et ailleurs. Désactivez la personnalisation dans Mes préférences publicitaires ou via YourAdChoices pour les fournisseurs participants.",
-          "storage": "La langue, les plans et le choix de mesure restent dans le localStorage du navigateur jusqu’à modification ou suppression. Effacer les données du site peut les supprimer. La conservation dans GA4 dépend des paramètres de la propriété. Nous conservons votre adresse et votre message le temps de traiter votre demande et de respecter nos obligations légales."
+          "storage": "Votre navigateur conserve la langue, les plans et votre choix d’analyse dans localStorage. Effacer les données du site peut les supprimer. La conservation dans GA4 dépend des paramètres de la propriété. Nous conservons votre adresse et votre message le temps de traiter votre demande et de respecter nos obligations légales."
         },
         {
           "heading": "Interprétation des chiffres",
@@ -442,16 +487,21 @@
           "body": "Pour la confidentialité, une opposition ou vos droits régionaux, écrivez à ant79798@gmail.com. Nous examinons les demandes et les exigences applicables. Une configuration mondiale commune n’écarte pas les obligations locales et cette notice ne remplace aucun consentement distinct requis."
         }
       ],
-      "stop": "Arrêter l’envoi des statistiques",
-      "resume": "Reprendre les statistiques sans cookies",
-      "stopped": "L’envoi des statistiques est arrêté dans ce navigateur.",
-      "active": "L’envoi de statistiques sans cookies est activé. Cela ne vaut pas consentement aux cookies.",
+      "stop": "Refuser l’analyse",
+      "resume": "Autoriser l’analyse",
+      "stopped": "Vous avez refusé l’analyse dans ce navigateur.",
+      "active": "Vous avez autorisé l’analyse dans ce navigateur.",
       "updatedLabel": "Dernière mise à jour",
       "rights": "Ce site de fans est indépendant. Les droits sur les images du jeu et les marques appartiennent à leurs titulaires.",
       "corrections": "Pour une correction, indiquez l’adresse de la page, la version du jeu et la valeur observée. Masquez vos données de compte sur les captures.",
       "affiliate": "Les publicités et les achats via des liens affiliés LootBar peuvent financer ce site. Les codes indiquent la source de la visite. Sur le site du vendeur, sa politique de confidentialité et ses conditions de paiement s’appliquent.",
       "adSettings": "Mes préférences publicitaires",
-      "vendorList": "Fournisseurs publicitaires agréés par Google"
+      "vendorList": "Fournisseurs publicitaires agréés par Google",
+      "pending": "Vous n’avez pas encore choisi. L’analyse est désactivée.",
+      "blocked": "L’analyse est indisponible dans ce navigateur pour le moment.",
+      "bannerTitle": "Statistiques de visite",
+      "bannerBody": "Les cookies GA4 nous aident à mesurer les visites et l’utilisation des outils. Pour une recherche, seul le nom du moteur reconnu est enregistré. Google peut traiter les données à l’étranger. Vous pouvez accepter ou refuser et modifier votre choix dans la politique de confidentialité.",
+      "settings": "Modifier les réglages d’analyse"
     },
     "id": {
       "title": "Statistik penggunaan dan privasi",
@@ -459,24 +509,24 @@
       "sections": [
         {
           "heading": "Yang kami ukur",
-          "body": "GA4 (G-Z2MJ6TXZHK) mengukur tayangan halaman, bahasa, perkiraan negara, penggunaan alat, penyalinan kode hadiah game, dan klik tautan TEN. Peristiwa dibatasi pada daftar izin yang jelas. Parameter pengukuran tidak menyertakan kueri atau fragmen URL mentah, masukan kalkulator atau formulir, maupun URL eksternal lengkap."
+          "body": "GA4 (G-Z2MJ6TXZHK) mengukur tayangan halaman, bahasa, perkiraan negara, penggunaan alat, penyalinan kode hadiah game, dan klik tautan TEN. Peristiwa dibatasi pada daftar izin yang jelas. Parameter pengukuran tidak menyertakan kueri atau fragmen URL mentah, masukan kalkulator atau formulir, maupun URL eksternal lengkap. Jika Anda datang melalui pencarian, kami hanya dapat mencatat nama mesin pencari yang dikenali. Kata pencarian dan nilai permainan yang Anda masukkan tidak dikirim."
         },
         {
-          "heading": "Sinyal tanpa cookie",
-          "body": "Status persetujuan analitik dan iklan secara default ditolak dan tidak otomatis diizinkan. GA4 tetap dapat mengirim sinyal tanpa cookie yang mencakup informasi teknis permintaan. Situs tidak membuat profil pengunjung individual atau pengenal analitik persisten milik sendiri."
+          "heading": "Cookie analitik",
+          "body": "Analitik dinonaktifkan secara default di semua wilayah. Jika Anda belum memilih atau menolak, situs ini tidak memuat tag GA4 atau mengirim permintaan pengukuran. Jika diizinkan, Google dapat menggunakan cookie _ga* hingga 180 hari tanpa perpanjangan otomatis. Google dapat memproses data di luar negeri. Jika persyaratan tambahan untuk transfer lintas negara belum jelas, kami tidak menganggap Anda telah menyetujui transfer tersebut."
         },
         {
           "heading": "Pemrosesan alamat IP",
-          "body": "Google dan infrastruktur hosting memproses alamat IP untuk menangani permintaan. Google menyatakan bahwa IP dari UE, Swiss, dan Inggris dibuang setelah menentukan lokasi. Di wilayah lain, Google menggunakan IP untuk layanan dasar; layanan iklan tertaut juga dapat menggunakan IP terenkripsi sesuai pengaturannya. Tanpa cookie bukan berarti tidak ada pengiriman atau pemrosesan data."
+          "body": "Google dan infrastruktur hosting memproses alamat IP untuk menangani permintaan. Google menyatakan bahwa IP dari UE, Swiss, dan Inggris dibuang setelah menentukan lokasi. Di wilayah lain, Google menggunakan IP untuk layanan dasar; layanan iklan tertaut juga dapat menggunakan IP terenkripsi sesuai pengaturannya."
         },
         {
-          "heading": "Hentikan atau lanjutkan pengiriman",
-          "body": "Tombol di bawah menghentikan atau melanjutkan pengiriman situs ini ke GA4 di browser ini. Preferensi hanya disimpan di sini dan tidak mewarisi catatan persetujuan lama. Melanjutkan tidak pernah mengubah status menjadi setuju. Pengiriman tetap dihentikan selama GPC atau DNT aktif. Persetujuan iklan dan rencana alat yang tersimpan tidak berubah."
+          "heading": "Statistik kunjungan",
+          "body": "Anda dapat mengubah pilihan atau mencabut persetujuan di sini. Izin berlaku selama 180 hari di browser ini. Penolakan, termasuk pilihan sebelumnya untuk menghentikan pengiriman, tetap berlaku hingga Anda mengubah pilihan atau menghapus data situs. Analitik tetap nonaktif saat GPC atau DNT aktif. Pilihan iklan dan rencana tersimpan tidak berubah. Analitik juga tetap nonaktif jika setelan persetujuan iklan Google yang berlaku menolak penyimpanan yang diperlukan untuk analitik."
         },
         {
           "heading": "Google dan layanan lainnya",
           "body": "Saat iklan Google AdSense ditampilkan, Google dan penyedia pihak ketiga dapat memakai cookie. Dengan cookie iklan, Google dan mitranya dapat menyesuaikan iklan berdasarkan kunjungan sebelumnya ke situs ini dan situs lain. Nonaktifkan personalisasi di Pusat Iklan Saya atau melalui YourAdChoices untuk penyedia yang berpartisipasi.",
-          "storage": "Bahasa, rencana, dan pilihan statistik disimpan di localStorage peramban hingga diubah atau dihapus. Menghapus data situs dapat menghilangkan semuanya. Retensi GA4 mengikuti setelan properti. Kami menyimpan alamat email dan pesan selama diperlukan untuk menanggapi permintaan atau memenuhi kewajiban hukum."
+          "storage": "Browser menyimpan bahasa, rencana, dan pilihan analitik Anda di localStorage. Menghapus data situs dapat menghilangkan semuanya. Retensi GA4 mengikuti setelan properti. Kami menyimpan alamat email dan pesan selama diperlukan untuk menanggapi permintaan atau memenuhi kewajiban hukum."
         },
         {
           "heading": "Arti angka statistik",
@@ -487,16 +537,21 @@
           "body": "Hubungi ant79798@gmail.com untuk pertanyaan privasi, keberatan, atau hak regional. Kami meninjau permintaan dan persyaratan yang berlaku. Konfigurasi global yang sama tidak menghapus kewajiban lokal, dan pemberitahuan ini tidak menggantikan persetujuan terpisah yang diwajibkan."
         }
       ],
-      "stop": "Hentikan pengiriman statistik",
-      "resume": "Lanjutkan statistik tanpa cookie",
-      "stopped": "Pengiriman statistik dihentikan di browser ini.",
-      "active": "Pengiriman statistik tanpa cookie aktif. Ini tidak memberikan persetujuan untuk cookie.",
+      "stop": "Tolak analitik",
+      "resume": "Izinkan analitik",
+      "stopped": "Anda menolak analitik di browser ini.",
+      "active": "Anda mengizinkan analitik di browser ini.",
       "updatedLabel": "Terakhir diperbarui",
       "rights": "Ini situs penggemar tidak resmi. Hak atas gambar gim dan merek dagang ada pada masing-masing pemilik.",
       "corrections": "Untuk koreksi, sertakan URL halaman, versi gim, dan nilai yang terlihat. Tutupi informasi akun pada tangkapan layar.",
       "affiliate": "Iklan dan pembelian melalui tautan afiliasi LootBar dapat menghasilkan pendapatan. Kode rujukan menandai sumber kunjungan. Kebijakan privasi dan ketentuan pembayaran penjual berlaku di situsnya.",
       "adSettings": "Pusat Iklan Saya",
-      "vendorList": "Penyedia iklan bersertifikasi Google"
+      "vendorList": "Penyedia iklan bersertifikasi Google",
+      "pending": "Anda belum memilih. Analitik dinonaktifkan.",
+      "blocked": "Analitik saat ini tidak tersedia di browser ini.",
+      "bannerTitle": "Statistik kunjungan",
+      "bannerBody": "Cookie GA4 membantu kami mengukur kunjungan dan penggunaan alat. Untuk kunjungan dari pencarian, kami hanya mencatat nama mesin pencari yang dikenali. Google dapat memproses data di luar negeri. Anda dapat mengizinkan atau menolak dan mengubah pilihan di kebijakan privasi.",
+      "settings": "Ubah setelan analitik"
     },
     "it": {
       "title": "Statistiche di utilizzo e privacy",
@@ -504,24 +559,24 @@
       "sections": [
         {
           "heading": "Cosa misuriamo",
-          "body": "GA4 (G-Z2MJ6TXZHK) misura visualizzazioni di pagina, lingua, paese approssimativo, uso degli strumenti, copie dei codici regalo del gioco e clic sui link TEN. Gli eventi seguono una lista esplicita di valori consentiti. I parametri escludono query e frammenti URL grezzi, dati inseriti in calcolatori o moduli e URL esterni completi."
+          "body": "GA4 (G-Z2MJ6TXZHK) misura visualizzazioni di pagina, lingua, paese approssimativo, uso degli strumenti, copie dei codici regalo del gioco e clic sui link TEN. Gli eventi seguono una lista esplicita di valori consentiti. I parametri escludono query e frammenti URL grezzi, dati inseriti in calcolatori o moduli e URL esterni completi. Per le visite provenienti da una ricerca possiamo registrare il nome del motore di ricerca riconosciuto. Non inviamo i termini cercati né i valori di gioco inseriti."
         },
         {
-          "heading": "Segnali senza cookie",
-          "body": "Gli stati di consenso per analisi e pubblicità sono negati per impostazione predefinita e non vengono concessi automaticamente. GA4 può comunque inviare segnali senza cookie con informazioni tecniche delle richieste. Il sito non crea profili dei singoli visitatori né propri identificatori analitici persistenti."
+          "heading": "Cookie di analisi",
+          "body": "L’analisi è disattivata per impostazione predefinita in tutto il mondo. Se non scegli o rifiuti, il sito non carica il tag GA4 né invia richieste di misurazione. Con il tuo consenso Google può usare i cookie _ga* per un massimo di 180 giorni, senza rinnovo automatico. Google può trattare i dati all’estero. Se i requisiti aggiuntivi per il trasferimento all’estero non sono chiari, non presumiamo il tuo consenso al trasferimento."
         },
         {
           "heading": "Trattamento degli indirizzi IP",
-          "body": "Google e l’infrastruttura di hosting trattano gli indirizzi IP per gestire le richieste. Google dichiara di eliminare gli IP di UE, Svizzera e Regno Unito dopo aver ricavato la posizione. Altrove usa gli IP per i servizi di base; i servizi pubblicitari collegati possono anche usare IP cifrati secondo le impostazioni. Senza cookie non significa senza trasmissione o trattamento dei dati."
+          "body": "Google e l’infrastruttura di hosting trattano gli indirizzi IP per gestire le richieste. Google dichiara di eliminare gli IP di UE, Svizzera e Regno Unito dopo aver ricavato la posizione. Altrove usa gli IP per i servizi di base; i servizi pubblicitari collegati possono anche usare IP cifrati secondo le impostazioni."
         },
         {
-          "heading": "Interrompere o riprendere l’invio",
-          "body": "I pulsanti seguenti interrompono o riprendono l’invio del sito a GA4 in questo browser. La preferenza è salvata solo qui e non eredita i vecchi consensi. Riprendere non concede mai il consenso. L’invio resta interrotto se GPC o DNT è attivo. Il consenso pubblicitario e i piani salvati negli strumenti non cambiano."
+          "heading": "Statistiche sulle visite",
+          "body": "Qui puoi modificare la scelta o revocare il consenso. Il consenso vale 180 giorni in questo browser. Il rifiuto, anche se hai già disattivato la trasmissione in passato, resta valido finché non cambi scelta o cancelli i dati del sito. Con GPC o DNT attivi l’analisi rimane disattivata. Le preferenze pubblicitarie e i piani salvati non cambiano. L’analisi resta disattivata anche se le impostazioni applicabili per il consenso agli annunci Google negano l’archiviazione necessaria."
         },
         {
           "heading": "Google e altri servizi",
           "body": "Quando vengono mostrati annunci Google AdSense, Google e fornitori terzi possono usare cookie. Con i cookie pubblicitari Google e i partner possono personalizzare gli annunci in base alle visite precedenti a questo e ad altri siti. Disattiva la personalizzazione in Il mio centro per gli annunci o su YourAdChoices per i fornitori aderenti.",
-          "storage": "Lingua, piani e preferenze statistiche restano nel localStorage del browser finché non li modifichi o elimini. Cancellando i dati del sito potresti perderli. La conservazione in GA4 dipende dalle impostazioni della proprietà. Conserviamo indirizzo email e messaggio per il tempo necessario alla risposta o richiesto dalla legge."
+          "storage": "Il browser salva la lingua, i piani e la scelta sull’analisi in localStorage. Cancellando i dati del sito potresti perderli. La conservazione in GA4 dipende dalle impostazioni della proprietà. Conserviamo indirizzo email e messaggio per il tempo necessario alla risposta o richiesto dalla legge."
         },
         {
           "heading": "Significato dei numeri",
@@ -532,16 +587,21 @@
           "body": "Per privacy, opposizioni o diritti regionali, scrivi a ant79798@gmail.com. Esaminiamo richieste e requisiti applicabili. Una configurazione globale comune non annulla gli obblighi locali e questa informativa non sostituisce alcun consenso separato richiesto."
         }
       ],
-      "stop": "Interrompi l’invio delle statistiche",
-      "resume": "Riprendi le statistiche senza cookie",
-      "stopped": "L’invio delle statistiche è interrotto in questo browser.",
-      "active": "L’invio delle statistiche senza cookie è attivo. Ciò non concede il consenso ai cookie.",
+      "stop": "Rifiuta l’analisi",
+      "resume": "Consenti l’analisi",
+      "stopped": "Hai rifiutato l’analisi in questo browser.",
+      "active": "Hai autorizzato l’analisi in questo browser.",
       "updatedLabel": "Ultimo aggiornamento",
       "rights": "Questo è un sito di fan non ufficiale. I diritti su immagini di gioco e marchi appartengono ai rispettivi titolari.",
       "corrections": "Per le correzioni, indica URL, versione del gioco e valore osservato. Oscura i dati dell’account nelle schermate.",
       "affiliate": "La pubblicità e gli acquisti tramite link affiliati LootBar possono generare ricavi. I codici identificano la provenienza della visita. Sul sito del venditore valgono la sua informativa sulla privacy e le sue condizioni di pagamento.",
       "adSettings": "Il mio centro per gli annunci",
-      "vendorList": "Fornitori di annunci certificati da Google"
+      "vendorList": "Fornitori di annunci certificati da Google",
+      "pending": "Non hai ancora scelto. L’analisi è disattivata.",
+      "blocked": "L’analisi non è al momento disponibile in questo browser.",
+      "bannerTitle": "Statistiche sulle visite",
+      "bannerBody": "Usiamo i cookie di GA4 per misurare le visite e l’uso degli strumenti. Per le ricerche registriamo solo il nome del motore riconosciuto. Google può trattare i dati all’estero. Puoi accettare o rifiutare e modificare la scelta nell’informativa sulla privacy.",
+      "settings": "Modifica le impostazioni di analisi"
     },
     "pl": {
       "title": "Statystyki korzystania i prywatność",
@@ -549,24 +609,24 @@
       "sections": [
         {
           "heading": "Co mierzymy",
-          "body": "GA4 (G-Z2MJ6TXZHK) mierzy odsłony, język, przybliżony kraj, użycie narzędzi, kopiowanie kodów prezentowych gry i kliknięcia linków TEN. Zdarzenia są ograniczone do jawnej listy dozwolonych. Parametry nie zawierają surowych zapytań i fragmentów URL, danych wpisanych do kalkulatorów lub formularzy ani pełnych zewnętrznych URL."
+          "body": "GA4 (G-Z2MJ6TXZHK) mierzy odsłony, język, przybliżony kraj, użycie narzędzi, kopiowanie kodów prezentowych gry i kliknięcia linków TEN. Zdarzenia są ograniczone do jawnej listy dozwolonych. Parametry nie zawierają surowych zapytań i fragmentów URL, danych wpisanych do kalkulatorów lub formularzy ani pełnych zewnętrznych URL. W przypadku wejścia z wyszukiwarki możemy zapisać nazwę rozpoznanej wyszukiwarki. Nie wysyłamy wyszukiwanych haseł ani wpisanych wartości z gry."
         },
         {
-          "heading": "Sygnały bez plików cookie",
-          "body": "Stany zgody na analitykę i reklamy są domyślnie ustawione na odmowę i nie zmieniają się automatycznie na zgodę. GA4 może mimo to wysyłać sygnały bez cookie, zawierające techniczne informacje o żądaniach. Witryna nie tworzy indywidualnych profili odwiedzających ani własnych trwałych identyfikatorów analitycznych."
+          "heading": "Analityczne pliki cookie",
+          "body": "Analityka jest domyślnie wyłączona we wszystkich regionach. Bez wyboru lub po odmowie witryna nie wczytuje tagu GA4 ani nie wysyła żądań pomiarowych. Za Twoją zgodą Google może używać plików cookie _ga* przez maksymalnie 180 dni bez automatycznego przedłużania. Google może przetwarzać dane za granicą. Jeśli dodatkowe wymagania dotyczące przekazania danych za granicę nie są jasne, nie zakładamy Twojej zgody na taki transfer."
         },
         {
           "heading": "Przetwarzanie adresów IP",
-          "body": "Google i infrastruktura hostingowa przetwarzają adresy IP do obsługi żądań. Google informuje, że usuwa IP z UE, Szwajcarii i Wielkiej Brytanii po ustaleniu lokalizacji. W innych regionach używa IP do podstawowych usług; powiązane usługi reklamowe mogą też używać zaszyfrowanych IP zgodnie z ustawieniami. Brak cookie nie oznacza braku przesyłania lub przetwarzania danych."
+          "body": "Google i infrastruktura hostingowa przetwarzają adresy IP do obsługi żądań. Google informuje, że usuwa IP z UE, Szwajcarii i Wielkiej Brytanii po ustaleniu lokalizacji. W innych regionach używa IP do podstawowych usług; powiązane usługi reklamowe mogą też używać zaszyfrowanych IP zgodnie z ustawieniami."
         },
         {
-          "heading": "Zatrzymanie lub wznowienie wysyłania",
-          "body": "Poniższe przyciski zatrzymują lub wznawiają wysyłanie danych witryny do GA4 w tej przeglądarce. Ustawienie jest zapisane tylko tutaj i nie dziedziczy dawnych zgód. Wznowienie nigdy nie oznacza udzielenia zgody. Przy włączonym GPC lub DNT wysyłanie pozostaje zatrzymane. Zgoda reklamowa i zapisane plany narzędzi nie zmieniają się."
+          "heading": "Statystyki odwiedzin",
+          "body": "Tutaj możesz zmienić wybór lub wycofać zgodę. Zgoda obowiązuje w tej przeglądarce przez 180 dni. Odmowa, w tym wcześniejsze wyłączenie przesyłania, obowiązuje do zmiany decyzji lub usunięcia danych witryny. Gdy włączono GPC lub DNT, analityka pozostaje wyłączona. Ustawienia reklam i zapisane plany pozostają bez zmian. Analityka pozostaje wyłączona również wtedy, gdy obowiązujące ustawienia zgody na reklamy Google nie zezwalają na wymagane przechowywanie danych."
         },
         {
           "heading": "Google i inne usługi",
           "body": "Przy wyświetlaniu reklam Google AdSense Google i dostawcy zewnętrzni mogą używać plików cookie. Google i partnerzy mogą dzięki reklamowym plikom cookie personalizować reklamy na podstawie wcześniejszych wizyt w tej i innych witrynach. Personalizację można wyłączyć w Moim centrum reklam lub u uczestniczących dostawców przez YourAdChoices.",
-          "storage": "Język, plany i wybór statystyk pozostają w localStorage przeglądarki do zmiany lub usunięcia. Wyczyszczenie danych witryny może je usunąć. Okres przechowywania w GA4 zależy od ustawień usługi. Adres e-mail i wiadomość przechowujemy przez czas potrzebny do obsługi zgłoszenia lub wymagany prawem."
+          "storage": "Przeglądarka przechowuje język, plany i wybór dotyczący analityki w localStorage. Wyczyszczenie danych witryny może je usunąć. Okres przechowywania w GA4 zależy od ustawień usługi. Adres e-mail i wiadomość przechowujemy przez czas potrzebny do obsługi zgłoszenia lub wymagany prawem."
         },
         {
           "heading": "Znaczenie liczb",
@@ -577,16 +637,21 @@
           "body": "Pytania o prywatność, sprzeciwy i wnioski dotyczące praw regionalnych kieruj na ant79798@gmail.com. Rozpatrujemy wnioski i obowiązujące wymogi. Wspólna konfiguracja globalna nie znosi lokalnych obowiązków, a ta informacja nie zastępuje odrębnie wymaganej zgody."
         }
       ],
-      "stop": "Zatrzymaj wysyłanie statystyk",
-      "resume": "Wznów statystyki bez cookie",
-      "stopped": "Wysyłanie statystyk jest zatrzymane w tej przeglądarce.",
-      "active": "Wysyłanie statystyk bez cookie jest włączone. Nie oznacza to zgody na cookie.",
+      "stop": "Odrzuć analitykę",
+      "resume": "Zezwól na analitykę",
+      "stopped": "Analityka w tej przeglądarce jest wyłączona zgodnie z Twoim wyborem.",
+      "active": "Analityka w tej przeglądarce jest włączona za Twoją zgodą.",
       "updatedLabel": "Ostatnia aktualizacja",
       "rights": "To nieoficjalna strona fanów. Prawa do grafik gry i znaków towarowych należą do ich właścicieli.",
       "corrections": "Zgłaszając poprawkę, podaj adres strony, wersję gry i widoczną wartość. Ukryj dane konta na zrzutach ekranu.",
       "affiliate": "Reklamy i zakupy przez linki partnerskie LootBar mogą przynosić dochód. Kody identyfikują źródło wizyty. Po przejściu obowiązują zasady prywatności i warunki płatności sprzedawcy.",
       "adSettings": "Moje centrum reklam",
-      "vendorList": "Dostawcy reklam certyfikowani przez Google"
+      "vendorList": "Dostawcy reklam certyfikowani przez Google",
+      "pending": "Nie wybrano opcji. Analityka jest wyłączona.",
+      "blocked": "Analityka jest obecnie niedostępna w tej przeglądarce.",
+      "bannerTitle": "Statystyki odwiedzin",
+      "bannerBody": "Pliki cookie GA4 pomagają mierzyć wizyty i korzystanie z narzędzi. W przypadku wyszukiwania zapisujemy tylko nazwę rozpoznanej wyszukiwarki. Google może przetwarzać dane za granicą. Możesz wyrazić zgodę lub odmówić i zmienić decyzję w polityce prywatności.",
+      "settings": "Zmień ustawienia analityki"
     },
     "pt": {
       "title": "Estatísticas de uso e privacidade",
@@ -594,24 +659,24 @@
       "sections": [
         {
           "heading": "O que medimos",
-          "body": "O GA4 (G-Z2MJ6TXZHK) mede visualizações de páginas, idioma, país aproximado, uso de ferramentas, cópias de códigos de presente do jogo e cliques em links TEN. Os eventos seguem uma lista explícita de permissões. Os parâmetros excluem consultas e fragmentos brutos de URL, entradas de calculadoras ou formulários e URLs externas completas."
+          "body": "O GA4 (G-Z2MJ6TXZHK) mede visualizações de páginas, idioma, país aproximado, uso de ferramentas, cópias de códigos de presente do jogo e cliques em links TEN. Os eventos seguem uma lista explícita de permissões. Os parâmetros excluem consultas e fragmentos brutos de URL, entradas de calculadoras ou formulários e URLs externas completas. Nas visitas pela pesquisa, podemos registrar o nome do mecanismo de busca reconhecido. Não enviamos as palavras pesquisadas nem os valores do jogo que você digita."
         },
         {
-          "heading": "Sinais sem cookies",
-          "body": "Os estados de consentimento para análise e publicidade são negados por padrão e não são concedidos automaticamente. Mesmo assim, o GA4 pode enviar sinais sem cookies com informações técnicas das solicitações. O site não cria perfis individuais de visitantes nem identificadores próprios e persistentes de análise."
+          "heading": "Cookies de análise",
+          "body": "A análise começa desativada em todas as regiões. Se você não escolher ou recusar, o site não carrega a tag do GA4 nem envia solicitações de medição. Com sua permissão, o Google pode usar cookies _ga* por até 180 dias, sem renovação automática. O Google pode processar dados no exterior. Se houver dúvidas sobre requisitos adicionais para uma transferência internacional, não presumimos que você tenha autorizado essa transferência."
         },
         {
           "heading": "Tratamento de endereços IP",
-          "body": "O Google e a infraestrutura de hospedagem processam endereços IP para atender às solicitações. O Google informa que descarta os IPs da UE, Suíça e Reino Unido após determinar a localização. Em outras regiões, usa IPs para serviços básicos; serviços de publicidade vinculados também podem usar IPs criptografados conforme suas configurações. Sem cookies não significa ausência de transmissão ou tratamento de dados."
+          "body": "O Google e a infraestrutura de hospedagem processam endereços IP para atender às solicitações. O Google informa que descarta os IPs da UE, Suíça e Reino Unido após determinar a localização. Em outras regiões, usa IPs para serviços básicos; serviços de publicidade vinculados também podem usar IPs criptografados conforme suas configurações."
         },
         {
-          "heading": "Interromper ou retomar o envio",
-          "body": "Os botões abaixo interrompem ou retomam o envio deste site ao GA4 neste navegador. A preferência é salva apenas aqui, sem herdar consentimentos anteriores. Retomar nunca concede consentimento. O envio permanece interrompido enquanto GPC ou DNT estiver ativado. O consentimento de publicidade e os planos salvos nas ferramentas não são alterados."
+          "heading": "Estatísticas de visitas",
+          "body": "Aqui você pode mudar sua escolha ou retirar o consentimento. A permissão vale por 180 dias neste navegador. A recusa, incluindo uma desativação anterior, vale até você alterar a escolha ou limpar os dados do site. Com GPC ou DNT ativo, a análise permanece desativada. Suas opções de anúncios e seus planos salvos não mudam. A análise também permanece desativada se as configurações de consentimento de anúncios do Google aplicáveis negarem o armazenamento necessário."
         },
         {
           "heading": "Google e outros serviços",
           "body": "Ao exibir anúncios do Google AdSense, o Google e fornecedores externos podem usar cookies. Com cookies de publicidade, o Google e seus parceiros podem personalizar anúncios com base em visitas anteriores a este e a outros sites. Desative a personalização na Minha central de anúncios ou no YourAdChoices para os fornecedores participantes.",
-          "storage": "Idioma, planos e escolha de estatísticas ficam no localStorage do navegador até alteração ou exclusão. Limpar os dados do site pode apagá-los. A retenção no GA4 segue as configurações da propriedade. Guardamos seu endereço de e-mail e a mensagem pelo tempo necessário para responder ou cumprir obrigações legais."
+          "storage": "O navegador armazena o idioma, os planos e sua escolha de análise no localStorage. Limpar os dados do site pode apagá-los. A retenção no GA4 segue as configurações da propriedade. Guardamos seu endereço de e-mail e a mensagem pelo tempo necessário para responder ou cumprir obrigações legais."
         },
         {
           "heading": "O significado dos números",
@@ -622,16 +687,21 @@
           "body": "Para questões de privacidade, oposição ou direitos regionais, entre em contato por ant79798@gmail.com. Avaliamos as solicitações e os requisitos aplicáveis. Uma configuração global comum não elimina obrigações locais, e este aviso não substitui qualquer consentimento separado exigido."
         }
       ],
-      "stop": "Interromper envio de estatísticas",
-      "resume": "Retomar estatísticas sem cookies",
-      "stopped": "O envio de estatísticas está interrompido neste navegador.",
-      "active": "O envio de estatísticas sem cookies está ativado. Isso não concede consentimento para cookies.",
+      "stop": "Recusar análise",
+      "resume": "Permitir análise",
+      "stopped": "Você recusou a análise neste navegador.",
+      "active": "Você permitiu a análise neste navegador.",
       "updatedLabel": "Última atualização",
       "rights": "Este site de fãs não é oficial. Os direitos sobre as imagens do jogo e as marcas pertencem aos respectivos titulares.",
       "corrections": "Para correções, informe a URL da página, a versão do jogo e o valor observado. Oculte os dados da conta nas capturas de tela.",
       "affiliate": "Anúncios e compras por links de afiliado da LootBar podem gerar receita. Os códigos identificam a origem da visita. No site do vendedor, aplicam-se a política de privacidade e as condições de pagamento dele.",
       "adSettings": "Minha central de anúncios",
-      "vendorList": "Fornecedores de anúncios certificados pelo Google"
+      "vendorList": "Fornecedores de anúncios certificados pelo Google",
+      "pending": "Você ainda não escolheu. A análise está desativada.",
+      "blocked": "A análise não está disponível neste navegador no momento.",
+      "bannerTitle": "Estatísticas de visitas",
+      "bannerBody": "Usamos cookies do GA4 para medir visitas e o uso das ferramentas. Nas visitas pela pesquisa, registramos apenas o nome do mecanismo de busca reconhecido. O Google pode processar dados no exterior. Você pode permitir ou recusar e alterar sua escolha na política de privacidade.",
+      "settings": "Alterar configurações de análise"
     },
     "es": {
       "title": "Estadísticas de uso y privacidad",
@@ -639,24 +709,24 @@
       "sections": [
         {
           "heading": "Qué medimos",
-          "body": "GA4 (G-Z2MJ6TXZHK) mide visitas a páginas, idioma, país aproximado, uso de herramientas, copias de códigos de regalo del juego y clics en enlaces TEN. Los eventos se limitan a una lista explícita de permitidos. Los parámetros excluyen consultas y fragmentos de URL sin procesar, entradas de calculadoras o formularios y URL externas completas."
+          "body": "GA4 (G-Z2MJ6TXZHK) mide visitas a páginas, idioma, país aproximado, uso de herramientas, copias de códigos de regalo del juego y clics en enlaces TEN. Los eventos se limitan a una lista explícita de permitidos. Los parámetros excluyen consultas y fragmentos de URL sin procesar, entradas de calculadoras o formularios y URL externas completas. Si llegas desde un buscador que reconocemos, podemos registrar su nombre. No enviamos las palabras buscadas ni los valores del juego que introduzcas."
         },
         {
-          "heading": "Señales sin cookies",
-          "body": "Los estados de consentimiento para análisis y publicidad están denegados por defecto y no se conceden automáticamente. Aun así, GA4 puede enviar señales sin cookies que incluyen información técnica de las solicitudes. El sitio no crea perfiles individuales de visitantes ni identificadores analíticos persistentes propios."
+          "heading": "Cookies de análisis",
+          "body": "El análisis está desactivado por defecto en todas las regiones. Si no eliges o lo rechazas, el sitio no carga la etiqueta de GA4 ni envía solicitudes de medición. Con tu permiso, Google puede usar cookies _ga* durante un máximo de 180 días, sin renovación automática. Google puede tratar los datos en el extranjero. Si no están claros los requisitos adicionales para una transferencia internacional, no damos por hecho que la hayas autorizado."
         },
         {
           "heading": "Tratamiento de direcciones IP",
-          "body": "Google y la infraestructura de alojamiento procesan direcciones IP para atender solicitudes. Google indica que descarta las IP de la UE, Suiza y Reino Unido tras deducir la ubicación. En otros lugares las utiliza para servicios básicos; los servicios publicitarios vinculados también pueden usar IP cifradas según sus ajustes. Sin cookies no significa sin transmisión ni tratamiento de datos."
+          "body": "Google y la infraestructura de alojamiento procesan direcciones IP para atender solicitudes. Google indica que descarta las IP de la UE, Suiza y Reino Unido tras deducir la ubicación. En otros lugares las utiliza para servicios básicos; los servicios publicitarios vinculados también pueden usar IP cifradas según sus ajustes."
         },
         {
-          "heading": "Detener o reanudar el envío",
-          "body": "Los botones siguientes detienen o reanudan el envío a GA4 de este sitio en este navegador. La preferencia se guarda solo aquí y no hereda consentimientos anteriores. Reanudar nunca concede consentimiento. El envío permanece detenido mientras GPC o DNT estén activados. No se modifican el consentimiento publicitario ni los planes guardados en las herramientas."
+          "heading": "Estadísticas de visitas",
+          "body": "Aquí puedes cambiar tu elección o retirar el consentimiento. El permiso dura 180 días en este navegador. El rechazo, incluida cualquier desactivación anterior, se mantiene hasta que cambies de opción o borres los datos del sitio. Con GPC o DNT activado, el análisis sigue desactivado. Tus preferencias de anuncios y tus planes guardados no cambian. El análisis también se desactiva si los ajustes de consentimiento publicitario de Google aplicables deniegan el almacenamiento necesario."
         },
         {
           "heading": "Google y otros servicios",
           "body": "Al mostrar anuncios de Google AdSense, Google y otros proveedores pueden usar cookies. Con las cookies publicitarias, Google y sus socios pueden personalizar anuncios según las visitas anteriores a este y otros sitios. Desactiva la personalización en Mi centro de anuncios o mediante YourAdChoices para los proveedores participantes.",
-          "storage": "El idioma, los planes y la opción de estadísticas se guardan en localStorage del navegador hasta que se cambian o eliminan. Borrar los datos del sitio puede suprimirlos. La conservación en GA4 depende de la configuración de la propiedad. Guardamos tu correo y mensaje el tiempo necesario para responder o cumplir obligaciones legales."
+          "storage": "Tu navegador guarda el idioma, los planes y tu elección sobre el análisis en localStorage. Borrar los datos del sitio puede suprimirlos. La conservación en GA4 depende de la configuración de la propiedad. Guardamos tu correo y mensaje el tiempo necesario para responder o cumplir obligaciones legales."
         },
         {
           "heading": "Qué significan las cifras",
@@ -667,16 +737,21 @@
           "body": "Para consultas de privacidad, oposición o derechos regionales, escribe a ant79798@gmail.com. Revisamos las solicitudes y los requisitos aplicables. Una configuración global común no anula las obligaciones locales y este aviso no sustituye ningún consentimiento adicional exigido."
         }
       ],
-      "stop": "Detener el envío de estadísticas",
-      "resume": "Reanudar estadísticas sin cookies",
-      "stopped": "El envío de estadísticas está detenido en este navegador.",
-      "active": "El envío de estadísticas sin cookies está activado. Esto no concede consentimiento para cookies.",
+      "stop": "Rechazar el análisis",
+      "resume": "Permitir el análisis",
+      "stopped": "Has rechazado el análisis en este navegador.",
+      "active": "Has permitido el análisis en este navegador.",
       "updatedLabel": "Última actualización",
       "rights": "Este sitio de aficionados no es oficial. Los derechos de las imágenes del juego y las marcas corresponden a sus titulares.",
       "corrections": "Para solicitar correcciones, indica la URL, la versión del juego y el valor observado. Oculta los datos de tu cuenta en las capturas.",
       "affiliate": "La publicidad y las compras mediante enlaces de afiliado de LootBar pueden generar ingresos. Los códigos identifican el origen de la visita. En la web del vendedor se aplican su política de privacidad y sus condiciones de pago.",
       "adSettings": "Mi centro de anuncios",
-      "vendorList": "Proveedores de anuncios certificados por Google"
+      "vendorList": "Proveedores de anuncios certificados por Google",
+      "pending": "Aún no has elegido. El análisis está desactivado.",
+      "blocked": "El análisis no está disponible en este navegador por el momento.",
+      "bannerTitle": "Estadísticas de visitas",
+      "bannerBody": "Usamos cookies de GA4 para medir las visitas y el uso de las herramientas. Si llegas desde un buscador, solo registramos su nombre cuando lo reconocemos. Google puede tratar los datos en el extranjero. Puedes aceptar o rechazar y cambiar tu elección en la política de privacidad.",
+      "settings": "Cambiar ajustes de análisis"
     },
     "sv": {
       "title": "Användningsstatistik och integritet",
@@ -684,24 +759,24 @@
       "sections": [
         {
           "heading": "Vad vi mäter",
-          "body": "GA4 (G-Z2MJ6TXZHK) mäter sidvisningar, språk, ungefärligt land, verktygsanvändning, kopiering av spelkoder och klick på TEN-länkar. Händelser begränsas till en uttrycklig tillåtelselista. Mätparametrar innehåller inte råa URL-frågesträngar eller fragment, inmatningar i kalkylatorer eller formulär eller fullständiga externa URL:er."
+          "body": "GA4 (G-Z2MJ6TXZHK) mäter sidvisningar, språk, ungefärligt land, verktygsanvändning, kopiering av spelkoder och klick på TEN-länkar. Händelser begränsas till en uttrycklig tillåtelselista. Mätparametrar innehåller inte råa URL-frågesträngar eller fragment, inmatningar i kalkylatorer eller formulär eller fullständiga externa URL:er. Om du kommer via en sökmotor som vi känner igen kan vi registrera dess namn. Vi skickar inga sökord eller spelvärden som du anger."
         },
         {
-          "heading": "Signaler utan kakor",
-          "body": "Samtyckesstatus för analys och annonsering är nekad som standard och ändras inte automatiskt till beviljad. GA4 kan ändå skicka signaler utan kakor med teknisk information om anrop. Webbplatsen skapar inte individuella besökarprofiler eller egna beständiga analysidentifierare."
+          "heading": "Analyskakor",
+          "body": "Analys är avstängd som standard i alla länder. Om du inte har valt eller om du nekar laddar webbplatsen inte GA4-taggen och skickar inga mätförfrågningar. Med ditt samtycke kan Google använda _ga*-kakor i högst 180 dagar utan automatisk förlängning. Google kan behandla uppgifter utomlands. Om ytterligare krav för utlandsöverföring är oklara förutsätter vi inte att du samtyckt till överföringen."
         },
         {
           "heading": "Behandling av IP-adresser",
-          "body": "Google och webbhotellsinfrastrukturen behandlar IP-adresser för att hantera anrop. Google uppger att IP-adresser från EU, Schweiz och Storbritannien raderas efter att platsen har härletts. I andra regioner används IP-adresser för grundläggande tjänster; kopplade annonstjänster kan även använda krypterade IP-uppgifter enligt sina inställningar. Utan kakor betyder inte utan dataöverföring eller behandling."
+          "body": "Google och webbhotellsinfrastrukturen behandlar IP-adresser för att hantera anrop. Google uppger att IP-adresser från EU, Schweiz och Storbritannien raderas efter att platsen har härletts. I andra regioner används IP-adresser för grundläggande tjänster; kopplade annonstjänster kan även använda krypterade IP-uppgifter enligt sina inställningar."
         },
         {
-          "heading": "Stoppa eller återuppta överföring",
-          "body": "Knapparna nedan stoppar eller återupptar webbplatsens GA4-överföring i den här webbläsaren. Valet sparas bara här och ärver inte tidigare samtycken. Att återuppta innebär aldrig att samtycke ges. Överföringen förblir stoppad när GPC eller DNT är aktiverat. Annonssamtycke och sparade verktygsplaner ändras inte."
+          "heading": "Besöksstatistik",
+          "body": "Här kan du ändra ditt val eller återkalla ditt samtycke. Samtycket gäller i 180 dagar i den här webbläsaren. Ett nej, även om du tidigare stängt av överföringen, gäller tills du ändrar valet eller rensar webbplatsens data. Analys är avstängd när GPC eller DNT är på. Dina annonsval och sparade planer påverkas inte. Analys förblir också avstängd om de samtyckesinställningar som gäller för Google-annonser inte tillåter den lagring som behövs."
         },
         {
           "heading": "Google och andra tjänster",
           "body": "När Google AdSense visar annonser kan Google och andra leverantörer använda cookies. Med annonscookies kan Google och dess partner anpassa annonser efter tidigare besök på den här och andra webbplatser. Stäng av anpassning i Mitt annonscenter eller via YourAdChoices för anslutna leverantörer.",
-          "storage": "Språk, planer och statistikval sparas i webbläsarens localStorage tills de ändras eller tas bort. Om du rensar webbplatsdata kan de försvinna. Lagringstiden i GA4 styrs av egendomens inställningar. Vi sparar din e-postadress och ditt meddelande så länge hanteringen eller lagen kräver."
+          "storage": "Webbläsaren sparar språk, planer och ditt analysval i localStorage. Om du rensar webbplatsdata kan de försvinna. Lagringstiden i GA4 styrs av egendomens inställningar. Vi sparar din e-postadress och ditt meddelande så länge hanteringen eller lagen kräver."
         },
         {
           "heading": "Vad siffrorna betyder",
@@ -712,16 +787,21 @@
           "body": "Kontakta ant79798@gmail.com om integritet, invändningar eller regionala rättigheter. Vi granskar begäranden och tillämpliga krav. En gemensam global konfiguration upphäver inte lokala skyldigheter, och denna information ersätter inte något separat samtycke som krävs."
         }
       ],
-      "stop": "Stoppa statistiköverföring",
-      "resume": "Återuppta statistik utan kakor",
-      "stopped": "Statistiköverföringen är stoppad i den här webbläsaren.",
-      "active": "Statistiköverföring utan kakor är aktiverad. Det innebär inte samtycke till kakor.",
+      "stop": "Neka analys",
+      "resume": "Tillåt analys",
+      "stopped": "Du har nekat analys i den här webbläsaren.",
+      "active": "Du har tillåtit analys i den här webbläsaren.",
       "updatedLabel": "Senast uppdaterad",
       "rights": "Det här är en inofficiell fansida. Spelbilder och varumärken tillhör respektive rättighetsinnehavare.",
       "corrections": "För rättelser, ange sidans adress, spelversion och det värde du såg. Dölj kontouppgifter i skärmbilder.",
       "affiliate": "Annonser och köp via partnerlänkar till LootBar kan ge intäkter. Koderna visar varifrån besöket kommer. Hos säljaren gäller dennes integritetspolicy och betalningsvillkor.",
       "adSettings": "Mitt annonscenter",
-      "vendorList": "Annonsleverantörer som certifierats av Google"
+      "vendorList": "Annonsleverantörer som certifierats av Google",
+      "pending": "Du har inte valt än. Analys är avstängd.",
+      "blocked": "Analys är inte tillgänglig i den här webbläsaren just nu.",
+      "bannerTitle": "Besöksstatistik",
+      "bannerBody": "Med GA4-kakor mäter vi besök och hur verktygen används. För söktrafik registrerar vi bara namnet på sökmotorer vi känner igen. Google kan behandla uppgifter utomlands. Du kan tillåta eller neka och senare ändra ditt val i integritetspolicyn.",
+      "settings": "Ändra analysinställningar"
     },
     "th": {
       "title": "สถิติการใช้งานและความเป็นส่วนตัว",
@@ -729,24 +809,24 @@
       "sections": [
         {
           "heading": "สิ่งที่เราวัดผล",
-          "body": "GA4 (G-Z2MJ6TXZHK) วัดยอดดูหน้าเว็บ ภาษา ประเทศโดยประมาณ การใช้เครื่องมือ การคัดลอกรหัสของขวัญเกม และการคลิกลิงก์ TEN เหตุการณ์จำกัดตามรายการที่อนุญาตไว้อย่างชัดเจน พารามิเตอร์ไม่รวมข้อความค้นหาหรือส่วนย่อยของ URL แบบดิบ ข้อมูลที่กรอกในเครื่องคำนวณหรือแบบฟอร์ม และ URL ภายนอกแบบเต็ม"
+          "body": "GA4 (G-Z2MJ6TXZHK) วัดยอดดูหน้าเว็บ ภาษา ประเทศโดยประมาณ การใช้เครื่องมือ การคัดลอกรหัสของขวัญเกม และการคลิกลิงก์ TEN เหตุการณ์จำกัดตามรายการที่อนุญาตไว้อย่างชัดเจน พารามิเตอร์ไม่รวมข้อความค้นหาหรือส่วนย่อยของ URL แบบดิบ ข้อมูลที่กรอกในเครื่องคำนวณหรือแบบฟอร์ม และ URL ภายนอกแบบเต็ม หากเข้าชมผ่านการค้นหา เราอาจบันทึกเฉพาะชื่อเครื่องมือค้นหาที่ระบุได้ โดยไม่ส่งคำค้นหาหรือค่าจากเกมที่คุณกรอก"
         },
         {
-          "heading": "สัญญาณที่ไม่ใช้คุกกี้",
-          "body": "สถานะความยินยอมด้านการวิเคราะห์และโฆษณาเริ่มต้นเป็นปฏิเสธ และจะไม่เปลี่ยนเป็นยินยอมโดยอัตโนมัติ อย่างไรก็ตาม GA4 ยังอาจส่งสัญญาณที่ไม่ใช้คุกกี้ รวมถึงข้อมูลทางเทคนิคของคำขอ เว็บไซต์ไม่สร้างโปรไฟล์ผู้เข้าชมรายบุคคลหรือตัวระบุถาวรสำหรับการวิเคราะห์ของตนเอง"
+          "heading": "คุกกี้วิเคราะห์",
+          "body": "ระบบปิดการวิเคราะห์ไว้โดยค่าเริ่มต้นในทุกภูมิภาค หากคุณยังไม่ได้เลือกหรือเลือกปฏิเสธ เว็บไซต์จะไม่โหลดแท็ก GA4 และไม่ส่งคำขอวัดผล เมื่อคุณอนุญาต Google อาจใช้คุกกี้ _ga* ได้นานสูงสุด 180 วันโดยไม่ต่ออายุอัตโนมัติ Google อาจประมวลผลข้อมูลในต่างประเทศ หากข้อกำหนดเพิ่มเติมสำหรับการโอนข้อมูลไปต่างประเทศยังไม่ชัดเจน เราจะไม่ถือว่าคุณยินยอมให้โอนข้อมูล"
         },
         {
           "heading": "การประมวลผลที่อยู่ IP",
-          "body": "Google และโครงสร้างพื้นฐานโฮสติ้งประมวลผลที่อยู่ IP เพื่อจัดการคำขอ Google ระบุว่าจะทิ้ง IP จากสหภาพยุโรป สวิตเซอร์แลนด์ และสหราชอาณาจักรหลังจากระบุตำแหน่งโดยประมาณแล้ว ในภูมิภาคอื่น Google ใช้ IP สำหรับบริการพื้นฐาน และบริการโฆษณาที่เชื่อมโยงอาจใช้ IP ที่เข้ารหัสตามการตั้งค่า การไม่ใช้คุกกี้ไม่ได้แปลว่าไม่มีการส่งหรือประมวลผลข้อมูล"
+          "body": "Google และโครงสร้างพื้นฐานโฮสติ้งประมวลผลที่อยู่ IP เพื่อจัดการคำขอ Google ระบุว่าจะทิ้ง IP จากสหภาพยุโรป สวิตเซอร์แลนด์ และสหราชอาณาจักรหลังจากระบุตำแหน่งโดยประมาณแล้ว ในภูมิภาคอื่น Google ใช้ IP สำหรับบริการพื้นฐาน และบริการโฆษณาที่เชื่อมโยงอาจใช้ IP ที่เข้ารหัสตามการตั้งค่า"
         },
         {
-          "heading": "หยุดหรือกลับมาส่งสถิติ",
-          "body": "ปุ่มด้านล่างใช้หยุดหรือกลับมาส่งข้อมูลของเว็บไซต์ไปยัง GA4 ในเบราว์เซอร์นี้ การตั้งค่าถูกบันทึกไว้ที่นี่เท่านั้นและไม่รับช่วงบันทึกความยินยอมเดิม การกลับมาส่งไม่เปลี่ยนสถานะเป็นยินยอม หากเปิด GPC หรือ DNT การส่งจะยังคงหยุดอยู่ ความยินยอมโฆษณาและแผนที่บันทึกในเครื่องมือจะไม่เปลี่ยนแปลง"
+          "heading": "ตั้งค่าสถิติการเข้าชม",
+          "body": "คุณเปลี่ยนตัวเลือกหรือถอนความยินยอมได้ที่นี่ การอนุญาตมีผลในเบราว์เซอร์นี้ 180 วัน การปฏิเสธรวมถึงการเลือกหยุดส่งข้อมูลไว้ก่อนหน้านี้จะมีผลจนกว่าคุณจะเปลี่ยนตัวเลือกหรือล้างข้อมูลเว็บไซต์ เมื่อเปิด GPC หรือ DNT การวิเคราะห์จะยังคงปิดอยู่ ตัวเลือกโฆษณาและแผนที่บันทึกไว้จะไม่เปลี่ยนแปลง หากการตั้งค่าความยินยอมสำหรับโฆษณา Google ที่มีผลกับคุณไม่อนุญาตให้จัดเก็บข้อมูลที่จำเป็นต่อการวิเคราะห์ ระบบจะปิดการวิเคราะห์ด้วย"
         },
         {
           "heading": "Google และบริการอื่น",
           "body": "เมื่อแสดงโฆษณา Google AdSense ทาง Google และผู้ให้บริการภายนอกอาจใช้คุกกี้ โดย Google และพาร์ทเนอร์อาจใช้คุกกี้โฆษณาเพื่อปรับโฆษณาตามประวัติการเข้าชมเว็บไซต์นี้และเว็บไซต์อื่น คุณปิดการปรับเปลี่ยนโฆษณาในแบบของคุณได้ที่ศูนย์โฆษณาของฉัน หรือเลือกปฏิเสธผู้ให้บริการที่เข้าร่วมผ่าน YourAdChoices",
-          "storage": "เบราว์เซอร์เก็บภาษา แผน และตัวเลือกสถิติไว้ใน localStorage จนกว่าจะแก้ไขหรือลบ การล้างข้อมูลเว็บไซต์อาจลบรายการเหล่านี้ ระยะเวลาเก็บข้อมูลของ GA4 ขึ้นกับการตั้งค่าพร็อพเพอร์ตี้ เราเก็บอีเมลและข้อความเท่าที่จำเป็นเพื่อตอบคำถามหรือปฏิบัติตามกฎหมาย"
+          "storage": "เบราว์เซอร์จะเก็บภาษา แผน และตัวเลือกการวิเคราะห์ไว้ใน localStorage การล้างข้อมูลเว็บไซต์อาจลบรายการเหล่านี้ ระยะเวลาเก็บข้อมูลของ GA4 ขึ้นกับการตั้งค่าพร็อพเพอร์ตี้ เราเก็บอีเมลและข้อความเท่าที่จำเป็นเพื่อตอบคำถามหรือปฏิบัติตามกฎหมาย"
         },
         {
           "heading": "ความหมายของตัวเลข",
@@ -757,16 +837,21 @@
           "body": "ติดต่อ ant79798@gmail.com สำหรับเรื่องความเป็นส่วนตัว การคัดค้าน หรือสิทธิในแต่ละภูมิภาค เราจะตรวจสอบคำขอและข้อกำหนดที่ใช้บังคับ การตั้งค่าร่วมกันทั่วโลกไม่ได้ลบล้างหน้าที่ตามกฎหมายท้องถิ่น และประกาศนี้ไม่ทดแทนความยินยอมอื่นที่กฎหมายกำหนดให้ต้องขอแยกต่างหาก"
         }
       ],
-      "stop": "หยุดส่งสถิติ",
-      "resume": "กลับมาส่งสถิติที่ไม่ใช้คุกกี้",
-      "stopped": "หยุดส่งสถิติในเบราว์เซอร์นี้แล้ว",
-      "active": "เปิดการส่งสถิติที่ไม่ใช้คุกกี้อยู่ ซึ่งไม่ได้หมายถึงการยินยอมให้ใช้คุกกี้",
+      "stop": "ปฏิเสธการวิเคราะห์",
+      "resume": "อนุญาตการวิเคราะห์",
+      "stopped": "คุณปฏิเสธการวิเคราะห์ในเบราว์เซอร์นี้แล้ว",
+      "active": "คุณอนุญาตการวิเคราะห์ในเบราว์เซอร์นี้แล้ว",
       "updatedLabel": "อัปเดตล่าสุด",
       "rights": "นี่คือเว็บไซต์แฟนเกมที่ไม่เป็นทางการ ลิขสิทธิ์ภาพเกมและสิทธิ์ในเครื่องหมายการค้าเป็นของเจ้าของแต่ละราย",
       "corrections": "หากแจ้งแก้ไข โปรดระบุ URL ของหน้า เวอร์ชันเกม และค่าที่เห็นจริง โดยปิดบังข้อมูลบัญชีในภาพหน้าจอ",
       "affiliate": "เว็บไซต์อาจมีรายได้จากโฆษณาและการซื้อผ่านลิงก์แนะนำของ LootBar รหัสแนะนำใช้ระบุที่มาของผู้เข้าชม เมื่อไปยังเว็บไซต์ของผู้ขาย จะใช้นโยบายความเป็นส่วนตัวและเงื่อนไขการชำระเงินของผู้ขาย",
       "adSettings": "ศูนย์โฆษณาของฉัน",
-      "vendorList": "ผู้ให้บริการโฆษณาที่ผ่านการรับรองจาก Google"
+      "vendorList": "ผู้ให้บริการโฆษณาที่ผ่านการรับรองจาก Google",
+      "pending": "คุณยังไม่ได้เลือก ระบบจึงปิดการวิเคราะห์ไว้",
+      "blocked": "ขณะนี้เบราว์เซอร์นี้ไม่สามารถใช้การวิเคราะห์ได้",
+      "bannerTitle": "ตั้งค่าสถิติการเข้าชม",
+      "bannerBody": "เราใช้คุกกี้ GA4 เพื่อวัดการเข้าชมและการใช้เครื่องมือ สำหรับการเข้าชมจากการค้นหา เราบันทึกเฉพาะชื่อเครื่องมือค้นหาที่ระบุได้ Google อาจประมวลผลข้อมูลในต่างประเทศ คุณเลือกอนุญาตหรือปฏิเสธและเปลี่ยนใจภายหลังได้ในนโยบายความเป็นส่วนตัว",
+      "settings": "เปลี่ยนการตั้งค่าการวิเคราะห์"
     },
     "tr": {
       "title": "Kullanım istatistikleri ve gizlilik",
@@ -774,24 +859,24 @@
       "sections": [
         {
           "heading": "Neleri ölçüyoruz?",
-          "body": "GA4 (G-Z2MJ6TXZHK); sayfa görüntülemelerini, dili, yaklaşık ülkeyi, araç kullanımını, oyun hediye kodu kopyalamalarını ve TEN bağlantısı tıklamalarını ölçer. Olaylar açık bir izin listesiyle sınırlıdır. Ölçüm parametreleri ham URL sorgularını veya parçalarını, hesaplayıcı ya da form girdilerini ve tam harici URL’leri içermez."
+          "body": "GA4 (G-Z2MJ6TXZHK); sayfa görüntülemelerini, dili, yaklaşık ülkeyi, araç kullanımını, oyun hediye kodu kopyalamalarını ve TEN bağlantısı tıklamalarını ölçer. Olaylar açık bir izin listesiyle sınırlıdır. Ölçüm parametreleri ham URL sorgularını veya parçalarını, hesaplayıcı ya da form girdilerini ve tam harici URL’leri içermez. Arama yoluyla geldiğinizde tanınan arama motorunun adını kaydedebiliriz. Arama terimleriniz ve girdiğiniz oyun değerleri gönderilmez."
         },
         {
-          "heading": "Çerezsiz sinyaller",
-          "body": "Analiz ve reklam onay durumları varsayılan olarak reddedilmiştir ve otomatik olarak onaylanmaz. GA4 yine de isteklerin teknik bilgilerini içeren çerezsiz sinyaller gönderebilir. Site, ziyaretçilere ait bireysel profiller veya kendine ait kalıcı analiz tanımlayıcıları oluşturmaz."
+          "heading": "Analiz çerezleri",
+          "body": "Analiz tüm bölgelerde varsayılan olarak kapalıdır. Seçim yapmaz veya reddederseniz site GA4 etiketini yüklemez ve ölçüm isteği göndermez. İzin verirseniz Google, _ga* çerezlerini otomatik uzatma olmadan en fazla 180 gün kullanabilir. Google verileri yurt dışında işleyebilir. Yurt dışına aktarım için ek koşullar net değilse aktarıma onay verdiğinizi varsaymayız."
         },
         {
           "heading": "IP adreslerinin işlenmesi",
-          "body": "Google ve barındırma altyapısı, istekleri işlemek için IP adreslerini işler. Google, AB, İsviçre ve Birleşik Krallık IP’lerini konum çıkarıldıktan sonra sildiğini belirtir. Diğer bölgelerde IP’ler temel hizmetler için kullanılır; bağlantılı reklam hizmetleri de ayarlara göre şifrelenmiş IP verilerini kullanabilir. Çerezsiz olması, veri iletimi veya işlenmesi olmadığı anlamına gelmez."
+          "body": "Google ve barındırma altyapısı, istekleri işlemek için IP adreslerini işler. Google, AB, İsviçre ve Birleşik Krallık IP’lerini konum çıkarıldıktan sonra sildiğini belirtir. Diğer bölgelerde IP’ler temel hizmetler için kullanılır; bağlantılı reklam hizmetleri de ayarlara göre şifrelenmiş IP verilerini kullanabilir."
         },
         {
-          "heading": "İletimi durdurma veya sürdürme",
-          "body": "Aşağıdaki düğmeler, bu tarayıcıda sitenin GA4 iletimini durdurur veya sürdürür. Tercih yalnızca burada saklanır ve eski onay kayıtlarını devralmaz. Sürdürmek hiçbir zaman onay verildiği anlamına gelmez. GPC veya DNT açıkken iletim durdurulmuş kalır. Reklam onayı ve araçlarda kaydedilen planlar değişmez."
+          "heading": "Ziyaret istatistikleri",
+          "body": "Burada seçiminizi değiştirebilir veya izninizi geri çekebilirsiniz. İzin bu tarayıcıda 180 gün geçerlidir. Daha önce iletimi durdurma tercihiniz dâhil olmak üzere ret kararı, seçimi değiştirene veya site verilerini silene kadar geçerlidir. GPC veya DNT açıksa analiz kapalı kalır. Reklam tercihleriniz ve kayıtlı planlarınız değişmez. Geçerli Google reklam izni ayarları analiz için gerekli depolamaya izin vermiyorsa analiz de kapalı kalır."
         },
         {
           "heading": "Google ve diğer hizmetler",
           "body": "Google AdSense reklamları gösterilirken Google ve üçüncü taraf sağlayıcılar çerez kullanabilir. Google ve iş ortakları, bu ve diğer sitelere önceki ziyaretlerinize göre reklam çerezleriyle reklamları kişiselleştirebilir. Kişiselleştirmeyi Reklam Merkezim üzerinden veya katılan sağlayıcılar için YourAdChoices üzerinden kapatabilirsiniz.",
-          "storage": "Dil, planlar ve istatistik tercihi değiştirilene veya silinene kadar tarayıcının localStorage alanında kalır. Site verilerini temizlemek bunları silebilir. GA4 saklama süresi mülk ayarlarına bağlıdır. E-posta adresinizi ve mesajınızı yanıt için gerekli olan veya yasanın öngördüğü süre boyunca saklarız."
+          "storage": "Tarayıcınız dili, planları ve analiz tercihinizi localStorage alanında saklar. Site verilerini temizlemek bunları silebilir. GA4 saklama süresi mülk ayarlarına bağlıdır. E-posta adresinizi ve mesajınızı yanıt için gerekli olan veya yasanın öngördüğü süre boyunca saklarız."
         },
         {
           "heading": "Sayıların anlamı",
@@ -802,16 +887,21 @@
           "body": "Gizlilik, itiraz veya bölgesel haklar için ant79798@gmail.com adresine yazın. Talepleri ve geçerli gereklilikleri inceliyoruz. Ortak küresel yapılandırma yerel yükümlülükleri geçersiz kılmaz; bu bildirim ayrıca gerekli olan hiçbir onayın yerine geçmez."
         }
       ],
-      "stop": "İstatistik iletimini durdur",
-      "resume": "Çerezsiz istatistikleri sürdür",
-      "stopped": "Bu tarayıcıda istatistik iletimi durduruldu.",
-      "active": "Çerezsiz istatistik iletimi açık. Bu, çerezlere onay verildiği anlamına gelmez.",
+      "stop": "Analizi reddet",
+      "resume": "Analize izin ver",
+      "stopped": "Bu tarayıcıda analizi reddettiniz.",
+      "active": "Bu tarayıcıda analize izin verdiniz.",
       "updatedLabel": "Son güncelleme",
       "rights": "Burası resmî olmayan bir hayran sitesidir. Oyun görsellerinin ve ticari markaların hakları ilgili hak sahiplerine aittir.",
       "corrections": "Düzeltmeler için sayfa adresini, oyun sürümünü ve gördüğünüz değeri belirtin. Ekran görüntülerinde hesap bilgilerinizi gizleyin.",
       "affiliate": "Reklamlar ve LootBar ortaklık bağlantıları üzerinden yapılan alışverişler gelir sağlayabilir. Yönlendirme kodları ziyaretin kaynağını belirler. Satıcının sitesinde kendi gizlilik ve ödeme koşulları geçerlidir.",
       "adSettings": "Reklam Merkezim",
-      "vendorList": "Google sertifikalı reklam sağlayıcılar"
+      "vendorList": "Google sertifikalı reklam sağlayıcılar",
+      "pending": "Henüz seçim yapmadınız. Analiz kapalı.",
+      "blocked": "Şu anda bu tarayıcıda analiz kullanılamıyor.",
+      "bannerTitle": "Ziyaret istatistikleri",
+      "bannerBody": "GA4 çerezleriyle ziyaretleri ve araç kullanımını ölçüyoruz. Arama trafiğinde yalnızca tanınan arama motorunun adını kaydederiz. Google verileri yurt dışında işleyebilir. İzin verebilir veya reddedebilir, seçiminizi gizlilik politikasından değiştirebilirsiniz.",
+      "settings": "Analiz ayarlarını değiştir"
     },
     "vi": {
       "title": "Thống kê sử dụng và quyền riêng tư",
@@ -819,24 +909,24 @@
       "sections": [
         {
           "heading": "Những gì được đo lường",
-          "body": "GA4 (G-Z2MJ6TXZHK) đo lượt xem trang, ngôn ngữ, quốc gia ước tính, lượt dùng công cụ, sao chép mã quà tặng trò chơi và nhấp liên kết TEN. Sự kiện được giới hạn bằng danh sách cho phép rõ ràng. Tham số đo lường không chứa truy vấn hoặc đoạn URL nguyên gốc, dữ liệu nhập vào máy tính hay biểu mẫu, hoặc URL bên ngoài đầy đủ."
+          "body": "GA4 (G-Z2MJ6TXZHK) đo lượt xem trang, ngôn ngữ, quốc gia ước tính, lượt dùng công cụ, sao chép mã quà tặng trò chơi và nhấp liên kết TEN. Sự kiện được giới hạn bằng danh sách cho phép rõ ràng. Tham số đo lường không chứa truy vấn hoặc đoạn URL nguyên gốc, dữ liệu nhập vào máy tính hay biểu mẫu, hoặc URL bên ngoài đầy đủ. Nếu bạn đến từ một công cụ tìm kiếm mà chúng tôi nhận diện được, chúng tôi có thể ghi nhận tên công cụ đó. Chúng tôi không gửi từ khóa tìm kiếm hoặc các chỉ số trò chơi bạn nhập."
         },
         {
-          "heading": "Tín hiệu không dùng cookie",
-          "body": "Trạng thái đồng ý cho phân tích và quảng cáo mặc định là từ chối và không tự chuyển sang cho phép. GA4 vẫn có thể gửi tín hiệu không dùng cookie, gồm thông tin kỹ thuật của yêu cầu. Trang không tạo hồ sơ riêng cho từng khách truy cập hoặc mã nhận dạng phân tích lâu dài của riêng mình."
+          "heading": "Cookie phân tích",
+          "body": "Tính năng phân tích mặc định tắt ở mọi khu vực. Nếu bạn chưa chọn hoặc từ chối, trang web không tải thẻ GA4 và không gửi yêu cầu đo lường. Khi bạn cho phép, Google có thể sử dụng cookie _ga* trong tối đa 180 ngày, không tự động gia hạn. Google có thể xử lý dữ liệu ở nước ngoài. Nếu các yêu cầu bổ sung về chuyển dữ liệu ra nước ngoài chưa rõ, chúng tôi không mặc nhiên coi bạn đã đồng ý cho chuyển dữ liệu."
         },
         {
           "heading": "Xử lý địa chỉ IP",
-          "body": "Google và hạ tầng lưu trữ xử lý địa chỉ IP để phục vụ yêu cầu. Google cho biết IP từ EU, Thụy Sĩ và Vương quốc Anh bị loại bỏ sau khi suy ra vị trí. Ở nơi khác, Google dùng IP cho dịch vụ cơ bản; dịch vụ quảng cáo liên kết cũng có thể dùng IP được mã hóa tùy cài đặt. Không dùng cookie không có nghĩa là không truyền hoặc xử lý dữ liệu."
+          "body": "Google và hạ tầng lưu trữ xử lý địa chỉ IP để phục vụ yêu cầu. Google cho biết IP từ EU, Thụy Sĩ và Vương quốc Anh bị loại bỏ sau khi suy ra vị trí. Ở nơi khác, Google dùng IP cho dịch vụ cơ bản; dịch vụ quảng cáo liên kết cũng có thể dùng IP được mã hóa tùy cài đặt."
         },
         {
-          "heading": "Dừng hoặc tiếp tục gửi",
-          "body": "Các nút bên dưới dừng hoặc tiếp tục việc trang gửi dữ liệu tới GA4 trong trình duyệt này. Tùy chọn chỉ được lưu tại đây và không kế thừa hồ sơ đồng ý cũ. Tiếp tục không bao giờ chuyển trạng thái thành đồng ý. Việc gửi vẫn dừng khi GPC hoặc DNT được bật. Sự đồng ý quảng cáo và các kế hoạch đã lưu trong công cụ không thay đổi."
+          "heading": "Thống kê lượt truy cập",
+          "body": "Bạn có thể thay đổi lựa chọn hoặc rút lại sự đồng ý tại đây. Sự đồng ý có hiệu lực 180 ngày trên trình duyệt này. Việc từ chối, kể cả lựa chọn ngừng gửi trước đây, vẫn có hiệu lực đến khi bạn đổi lựa chọn hoặc xóa dữ liệu trang web. Khi bật GPC hoặc DNT, tính năng phân tích vẫn tắt. Lựa chọn quảng cáo và các kế hoạch đã lưu không bị ảnh hưởng. Tính năng phân tích cũng sẽ tắt nếu chế độ đồng ý với quảng cáo của Google áp dụng cho bạn không cho phép lưu trữ dữ liệu cần thiết."
         },
         {
           "heading": "Google và các dịch vụ khác",
           "body": "Khi hiển thị quảng cáo Google AdSense, Google và các nhà cung cấp bên thứ ba có thể dùng cookie. Google và đối tác có thể dùng cookie quảng cáo để cá nhân hóa quảng cáo dựa trên các lần truy cập trước vào trang này và các trang khác. Bạn có thể tắt tính năng này trong Trung tâm quảng cáo của tôi hoặc qua YourAdChoices đối với nhà cung cấp tham gia.",
-          "storage": "Ngôn ngữ, kế hoạch và lựa chọn thống kê được lưu trong localStorage của trình duyệt đến khi thay đổi hoặc xóa. Xóa dữ liệu trang có thể làm mất các mục này. Thời hạn lưu của GA4 tùy cài đặt thuộc tính. Chúng tôi lưu địa chỉ email và nội dung thư trong thời gian cần thiết để phản hồi hoặc theo luật định."
+          "storage": "Trình duyệt lưu ngôn ngữ, kế hoạch và lựa chọn phân tích trong localStorage. Xóa dữ liệu trang có thể làm mất các mục này. Thời hạn lưu của GA4 tùy cài đặt thuộc tính. Chúng tôi lưu địa chỉ email và nội dung thư trong thời gian cần thiết để phản hồi hoặc theo luật định."
         },
         {
           "heading": "Ý nghĩa của số liệu",
@@ -847,16 +937,21 @@
           "body": "Liên hệ ant79798@gmail.com về quyền riêng tư, phản đối hoặc quyền theo khu vực. Chúng tôi xem xét yêu cầu và quy định áp dụng. Cấu hình chung toàn cầu không loại bỏ nghĩa vụ địa phương, và thông báo này không thay thế bất kỳ sự đồng ý riêng nào được yêu cầu."
         }
       ],
-      "stop": "Dừng gửi thống kê",
-      "resume": "Tiếp tục thống kê không cookie",
-      "stopped": "Việc gửi thống kê đã dừng trong trình duyệt này.",
-      "active": "Đang bật gửi thống kê không dùng cookie. Điều này không có nghĩa là đồng ý dùng cookie.",
+      "stop": "Từ chối phân tích",
+      "resume": "Cho phép phân tích",
+      "stopped": "Bạn đã từ chối phân tích trên trình duyệt này.",
+      "active": "Bạn đã cho phép phân tích trên trình duyệt này.",
       "updatedLabel": "Cập nhật lần cuối",
       "rights": "Đây là trang người hâm mộ không chính thức. Quyền đối với hình ảnh trò chơi và nhãn hiệu thuộc về chủ sở hữu tương ứng.",
       "corrections": "Khi đề nghị sửa, hãy gửi URL, phiên bản trò chơi và giá trị bạn thấy. Che thông tin tài khoản trong ảnh chụp màn hình.",
       "affiliate": "Quảng cáo và giao dịch qua liên kết tiếp thị của LootBar có thể tạo doanh thu. Mã giới thiệu xác định nguồn truy cập. Khi sang trang của người bán, chính sách quyền riêng tư và điều khoản thanh toán của họ được áp dụng.",
       "adSettings": "Trung tâm quảng cáo của tôi",
-      "vendorList": "Nhà cung cấp quảng cáo được Google chứng nhận"
+      "vendorList": "Nhà cung cấp quảng cáo được Google chứng nhận",
+      "pending": "Bạn chưa chọn. Tính năng phân tích đang tắt.",
+      "blocked": "Trình duyệt này hiện không thể sử dụng tính năng phân tích.",
+      "bannerTitle": "Thống kê lượt truy cập",
+      "bannerBody": "Cookie GA4 giúp đo lượt truy cập và việc sử dụng công cụ. Với lượt truy cập từ tìm kiếm, chúng tôi chỉ ghi tên công cụ tìm kiếm nhận diện được. Google có thể xử lý dữ liệu ở nước ngoài. Bạn có thể cho phép hoặc từ chối rồi đổi lựa chọn trong chính sách quyền riêng tư.",
+      "settings": "Đổi chế độ phân tích"
     },
     "ms": {
       "title": "Statistik penggunaan dan privasi",
@@ -864,24 +959,24 @@
       "sections": [
         {
           "heading": "Perkara yang diukur",
-          "body": "GA4 (G-Z2MJ6TXZHK) mengukur paparan halaman, bahasa, anggaran negara, penggunaan alat, penyalinan kod hadiah permainan dan klik pautan TEN. Peristiwa dihadkan kepada senarai dibenarkan yang jelas. Parameter pengukuran tidak mengandungi pertanyaan atau fragmen URL mentah, input kalkulator atau borang, atau URL luaran penuh."
+          "body": "GA4 (G-Z2MJ6TXZHK) mengukur paparan halaman, bahasa, anggaran negara, penggunaan alat, penyalinan kod hadiah permainan dan klik pautan TEN. Peristiwa dihadkan kepada senarai dibenarkan yang jelas. Parameter pengukuran tidak mengandungi pertanyaan atau fragmen URL mentah, input kalkulator atau borang, atau URL luaran penuh. Jika anda tiba melalui carian, kami mungkin merekodkan nama enjin carian yang dikenal pasti sahaja. Kata carian dan nilai permainan yang anda masukkan tidak dihantar."
         },
         {
-          "heading": "Isyarat tanpa kuki",
-          "body": "Status persetujuan analitik dan pengiklanan ditetapkan kepada ditolak secara lalai dan tidak dibenarkan secara automatik. GA4 masih boleh menghantar isyarat tanpa kuki yang merangkumi maklumat teknikal permintaan. Laman ini tidak membina profil pelawat individu atau pengecam analitik kekal miliknya sendiri."
+          "heading": "Kuki analitik",
+          "body": "Analitik dimatikan secara lalai di semua rantau. Jika anda belum memilih atau menolak, laman ini tidak memuatkan teg GA4 atau menghantar permintaan pengukuran. Dengan izin anda, Google boleh menggunakan kuki _ga* sehingga 180 hari tanpa pelanjutan automatik. Google mungkin memproses data di luar negara. Jika syarat tambahan bagi pemindahan data ke luar negara belum jelas, kami tidak menganggap anda telah bersetuju dengan pemindahan itu."
         },
         {
           "heading": "Pemprosesan alamat IP",
-          "body": "Google dan infrastruktur pengehosan memproses alamat IP untuk mengendalikan permintaan. Google menyatakan bahawa IP dari EU, Switzerland dan UK dibuang selepas lokasi ditentukan. Di tempat lain, Google menggunakan IP untuk perkhidmatan asas; perkhidmatan iklan yang dipautkan juga mungkin menggunakan IP disulitkan mengikut tetapan. Tanpa kuki tidak bermaksud tiada penghantaran atau pemprosesan data."
+          "body": "Google dan infrastruktur pengehosan memproses alamat IP untuk mengendalikan permintaan. Google menyatakan bahawa IP dari EU, Switzerland dan UK dibuang selepas lokasi ditentukan. Di tempat lain, Google menggunakan IP untuk perkhidmatan asas; perkhidmatan iklan yang dipautkan juga mungkin menggunakan IP disulitkan mengikut tetapan."
         },
         {
-          "heading": "Hentikan atau sambung penghantaran",
-          "body": "Butang di bawah menghentikan atau menyambung penghantaran laman ini ke GA4 dalam pelayar ini. Pilihan hanya disimpan di sini dan tidak mewarisi rekod persetujuan lama. Menyambung tidak pernah memberikan persetujuan. Penghantaran kekal dihentikan semasa GPC atau DNT diaktifkan. Persetujuan iklan dan pelan alat yang disimpan tidak berubah."
+          "heading": "Statistik lawatan",
+          "body": "Anda boleh menukar pilihan atau menarik balik persetujuan di sini. Kebenaran sah selama 180 hari dalam pelayar ini. Penolakan, termasuk pilihan terdahulu untuk menghentikan penghantaran, kekal sehingga anda mengubah pilihan atau memadamkan data laman. Analitik kekal dimatikan apabila GPC atau DNT diaktifkan. Pilihan iklan dan pelan yang disimpan tidak berubah. Analitik juga kekal dimatikan jika tetapan persetujuan iklan Google yang berkenaan tidak membenarkan storan yang diperlukan untuk analitik."
         },
         {
           "heading": "Google dan perkhidmatan lain",
           "body": "Apabila iklan Google AdSense dipaparkan, Google dan pembekal pihak ketiga mungkin menggunakan kuki. Google dan rakan kongsinya boleh menggunakan kuki pengiklanan untuk memperibadikan iklan berdasarkan lawatan lalu ke laman ini dan laman lain. Matikan pemperibadian di Pusat Iklan Saya atau melalui YourAdChoices bagi pembekal yang mengambil bahagian.",
-          "storage": "Bahasa, pelan dan pilihan statistik kekal dalam localStorage pelayar sehingga ditukar atau dipadamkan. Mengosongkan data laman boleh memadamkannya. Tempoh simpanan GA4 mengikut tetapan hartanah. Kami menyimpan alamat e-mel dan mesej anda selama yang diperlukan untuk menjawab atau memenuhi kewajipan undang-undang."
+          "storage": "Pelayar menyimpan bahasa, pelan dan pilihan analitik anda dalam localStorage. Mengosongkan data laman boleh memadamkannya. Tempoh simpanan GA4 mengikut tetapan hartanah. Kami menyimpan alamat e-mel dan mesej anda selama yang diperlukan untuk menjawab atau memenuhi kewajipan undang-undang."
         },
         {
           "heading": "Maksud angka statistik",
@@ -892,16 +987,21 @@
           "body": "Hubungi ant79798@gmail.com untuk privasi, bantahan atau hak serantau. Kami meneliti permintaan dan keperluan yang terpakai. Konfigurasi global yang sama tidak mengetepikan kewajipan tempatan, dan notis ini tidak menggantikan sebarang persetujuan berasingan yang diwajibkan."
         }
       ],
-      "stop": "Hentikan penghantaran statistik",
-      "resume": "Sambung statistik tanpa kuki",
-      "stopped": "Penghantaran statistik dihentikan dalam pelayar ini.",
-      "active": "Penghantaran statistik tanpa kuki diaktifkan. Ini tidak memberikan persetujuan untuk kuki.",
+      "stop": "Tolak analitik",
+      "resume": "Benarkan analitik",
+      "stopped": "Anda menolak analitik dalam pelayar ini.",
+      "active": "Anda membenarkan analitik dalam pelayar ini.",
       "updatedLabel": "Kemas kini terakhir",
       "rights": "Ini laman peminat tidak rasmi. Hak terhadap imej permainan dan tanda dagangan milik pemegang hak masing-masing.",
       "corrections": "Untuk pembetulan, berikan URL halaman, versi permainan dan nilai yang dilihat. Sembunyikan butiran akaun dalam tangkap layar.",
       "affiliate": "Iklan dan pembelian melalui pautan ahli gabungan LootBar boleh menjana pendapatan. Kod rujukan mengenal pasti sumber lawatan. Dasar privasi dan syarat bayaran penjual terpakai di laman mereka.",
       "adSettings": "Pusat Iklan Saya",
-      "vendorList": "Pembekal iklan yang diperakui Google"
+      "vendorList": "Pembekal iklan yang diperakui Google",
+      "pending": "Anda belum membuat pilihan. Analitik dimatikan.",
+      "blocked": "Analitik tidak tersedia dalam pelayar ini buat masa ini.",
+      "bannerTitle": "Statistik lawatan",
+      "bannerBody": "Kuki GA4 membantu kami mengukur lawatan dan penggunaan alat. Bagi lawatan melalui carian, kami hanya merekodkan nama enjin carian yang dikenal pasti. Google mungkin memproses data di luar negara. Anda boleh membenarkan atau menolak dan menukar pilihan dalam dasar privasi.",
+      "settings": "Tukar tetapan analitik"
     },
     "nb": {
       "title": "Bruksstatistikk og personvern",
@@ -909,24 +1009,24 @@
       "sections": [
         {
           "heading": "Hva vi måler",
-          "body": "GA4 (G-Z2MJ6TXZHK) måler sidevisninger, språk, omtrentlig land, verktøybruk, kopiering av gavekoder i spillet og klikk på TEN-lenker. Hendelser er begrenset til en uttrykkelig liste over tillatte verdier. Måleparametere inneholder ikke rå URL-spørringer eller fragmenter, inndata fra kalkulatorer eller skjemaer eller fullstendige eksterne URL-er."
+          "body": "GA4 (G-Z2MJ6TXZHK) måler sidevisninger, språk, omtrentlig land, verktøybruk, kopiering av gavekoder i spillet og klikk på TEN-lenker. Hendelser er begrenset til en uttrykkelig liste over tillatte verdier. Måleparametere inneholder ikke rå URL-spørringer eller fragmenter, inndata fra kalkulatorer eller skjemaer eller fullstendige eksterne URL-er. Ved besøk via søk kan vi registrere navnet på en søkemotor vi kjenner igjen. Vi sender ikke søkeord eller spillverdier du oppgir."
         },
         {
-          "heading": "Signaler uten informasjonskapsler",
-          "body": "Samtykkestatus for analyse og annonser er avslått som standard og endres ikke automatisk til godkjent. GA4 kan likevel sende signaler uten informasjonskapsler med teknisk informasjon om forespørsler. Nettstedet oppretter ikke individuelle besøksprofiler eller egne varige analyseidentifikatorer."
+          "heading": "Informasjonskapsler for analyse",
+          "body": "Analyse er som standard slått av i alle land. Hvis du ikke har valgt eller har avslått, laster ikke nettstedet inn GA4-taggen og sender ingen måleforespørsler. Med ditt samtykke kan Google bruke _ga*-informasjonskapsler i opptil 180 dager uten automatisk forlengelse. Google kan behandle data i utlandet. Hvis tilleggskrav for overføring til utlandet er uklare, går vi ikke ut fra at du har samtykket til overføringen."
         },
         {
           "heading": "Behandling av IP-adresser",
-          "body": "Google og vertsinfrastrukturen behandler IP-adresser for å håndtere forespørsler. Google opplyser at IP-adresser fra EU, Sveits og Storbritannia slettes etter at stedet er utledet. Andre steder brukes IP-adresser til grunntjenester; tilknyttede annonsetjenester kan også bruke krypterte IP-data i tråd med innstillingene. Uten informasjonskapsler betyr ikke uten dataoverføring eller behandling."
+          "body": "Google og vertsinfrastrukturen behandler IP-adresser for å håndtere forespørsler. Google opplyser at IP-adresser fra EU, Sveits og Storbritannia slettes etter at stedet er utledet. Andre steder brukes IP-adresser til grunntjenester; tilknyttede annonsetjenester kan også bruke krypterte IP-data i tråd med innstillingene."
         },
         {
-          "heading": "Stopp eller gjenoppta overføring",
-          "body": "Knappene nedenfor stopper eller gjenopptar nettstedets GA4-overføring i denne nettleseren. Valget lagres bare her og arver ikke tidligere samtykker. Gjenopptakelse gir aldri samtykke. Overføringen forblir stoppet mens GPC eller DNT er aktivert. Annonssamtykke og lagrede verktøyplaner endres ikke."
+          "heading": "Besøksstatistikk",
+          "body": "Her kan du endre valget eller trekke tilbake samtykket. Samtykket gjelder i 180 dager i denne nettleseren. Et avslag, også hvis du tidligere slo av overføringen, gjelder til du endrer valget eller sletter nettstedsdata. Analyse er slått av når GPC eller DNT er aktivert. Annonsevalg og lagrede planer påvirkes ikke. Analyse forblir også avslått dersom de gjeldende samtykkeinnstillingene for Google-annonser ikke tillater nødvendig lagring."
         },
         {
           "heading": "Google og andre tjenester",
           "body": "Når Google AdSense viser annonser, kan Google og tredjepartsleverandører bruke informasjonskapsler. Med annonseinformasjonskapsler kan Google og partnere tilpasse annonser basert på tidligere besøk på dette og andre nettsteder. Slå av tilpasning i Mitt annonsesenter eller via YourAdChoices for deltakende leverandører.",
-          "storage": "Språk, planer og statistikkvalg blir liggende i nettleserens localStorage til de endres eller slettes. Hvis du sletter nettstedsdata, kan du miste dem. Lagringstiden i GA4 følger innstillingene for området. Vi beholder e-postadressen og meldingen så lenge det trengs for å svare eller loven krever det."
+          "storage": "Nettleseren lagrer språk, planer og analysevalget ditt i localStorage. Hvis du sletter nettstedsdata, kan du miste dem. Lagringstiden i GA4 følger innstillingene for området. Vi beholder e-postadressen og meldingen så lenge det trengs for å svare eller loven krever det."
         },
         {
           "heading": "Hva tallene betyr",
@@ -937,16 +1037,21 @@
           "body": "Kontakt ant79798@gmail.com om personvern, innsigelser eller regionale rettigheter. Vi vurderer forespørsler og gjeldende krav. En felles global konfigurasjon opphever ikke lokale plikter, og denne informasjonen erstatter ikke særskilt påkrevd samtykke."
         }
       ],
-      "stop": "Stopp sending av statistikk",
-      "resume": "Gjenoppta statistikk uten informasjonskapsler",
-      "stopped": "Sending av statistikk er stoppet i denne nettleseren.",
-      "active": "Statistikk uten informasjonskapsler sendes. Dette gir ikke samtykke til informasjonskapsler.",
+      "stop": "Avslå analyse",
+      "resume": "Tillat analyse",
+      "stopped": "Du har avslått analyse i denne nettleseren.",
+      "active": "Du har tillatt analyse i denne nettleseren.",
       "updatedLabel": "Sist oppdatert",
       "rights": "Dette er et uoffisielt nettsted for fans. Rettighetene til spillbilder og varemerker tilhører de respektive eierne.",
       "corrections": "For rettelser, oppgi nettadressen, spillversjonen og verdien du så. Skjul kontoinformasjon i skjermbilder.",
       "affiliate": "Annonser og kjøp via partnerlenker til LootBar kan gi inntekter. Henvisningskoder viser hvor besøket kom fra. På selgerens nettsted gjelder selgerens personvern- og betalingsvilkår.",
       "adSettings": "Mitt annonsesenter",
-      "vendorList": "Annonseleverandører godkjent av Google"
+      "vendorList": "Annonseleverandører godkjent av Google",
+      "pending": "Du har ikke valgt ennå. Analyse er slått av.",
+      "blocked": "Analyse er ikke tilgjengelig i denne nettleseren nå.",
+      "bannerTitle": "Besøksstatistikk",
+      "bannerBody": "Vi bruker GA4-informasjonskapsler for å måle besøk og bruk av verktøy. Ved søk lagrer vi bare navnet på søkemotoren hvis vi kjenner den igjen. Google kan behandle data i utlandet. Du kan tillate eller avslå og endre valget i personvernerklæringen.",
+      "settings": "Endre analyseinnstillinger"
     }
   }
 }

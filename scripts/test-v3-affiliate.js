@@ -5,15 +5,18 @@ const content = require('./v3-affiliate-content');
 const copy = require('../data/v3-affiliate-copy.json');
 const locales = require('../data/i18n/locales.json').locales.map(x => x.code);
 const source = fs.readFileSync(path.join(__dirname, '../js/v3-affiliate.js'), 'utf8');
-function setup({hostname = 'tilessurvive.net', saved, canonical = '/ko/top-up/', registry = 'ko', storageThrows = false, gaIds, objection=false, navigator={}, search='?email=private@example.com'} = {}) {
+function setup({hostname = 'tilessurvive.net', saved, allowed = true, autoLoad = true, referrer = 'https://www.google.com/search?q=private.email%40example.com', canonical = '/ko/top-up/', registry = 'ko', storageThrows = false, fetch, gaIds, objection=false, navigator={}, search='?email=private@example.com'} = {}) {
   const {document, Event} = parseHTML(`<html data-v3-affiliate data-lang="ko"><head><link rel="canonical" href="https://tilessurvive.net${canonical}"></head><body>${content.renderGuide('ko')}${content.renderResultChoices('ko')}${content.renderPrivacyNotice('ko')}<button data-analytics-stop>stop</button><button data-analytics-resume>resume</button><p data-analytics-status data-active="active" data-stopped="stopped"></p><button data-bookmark-cta>bookmark</button><p data-bookmark-hint hidden>hint</p></body></html>`);
   Object.defineProperty(document, 'hidden', {value: false, writable: true});
-  Object.defineProperty(document, 'referrer', {value: 'https://www.google.com/search?q=private.email%40example.com'});
+  Object.defineProperty(document, 'referrer', {value: referrer});
   const calls = [], handlers = {}, timers = new Map(), observers = [];
   const values = new Map(saved ? [['tiles.v3.analyticsConsent', saved]] : []);
+  if(allowed) values.set('tiles.analytics.choice.v2',JSON.stringify({decision:'granted',at:Date.now()}));
+  const append = document.head.appendChild.bind(document.head);
+  document.head.appendChild = el => {append(el);if(autoLoad && el.onload)el.onload();return el;};
   if(objection)values.set('tiles.analytics.objection.v1','true');values.set('tiles.v4.workbench.1','private-plan');const reads=[];
   let next = 0;
-  const window = {navigator,TS_ANALYTICS_SCHEMA:require('../js/analytics-contract'),TS_LOCALES: {current: () => registry}, gtag: (...args) => calls.push(args),
+  const window = {navigator,fetch,TS_ANALYTICS_SCHEMA:require('../js/analytics-contract'),TS_LOCALES: {current: () => registry}, gtag: (...args) => calls.push(args),
     localStorage: {getItem: key => {reads.push(key);if(storageThrows) throw Error('disabled'); return values.get(key);}, setItem: (key, value) => {if(storageThrows) throw Error('disabled'); values.set(key, value);},removeItem:key=>{if(storageThrows)throw Error('disabled');values.delete(key);}},
     addEventListener: (type, fn) => {handlers[type] = fn;}
   };
@@ -22,11 +25,15 @@ function setup({hostname = 'tilessurvive.net', saved, canonical = '/ko/top-up/',
   const MutationObserver = class {observe() {}};
   window.IntersectionObserver = IntersectionObserver; window.MutationObserver = MutationObserver;
   const location = {hostname, origin: 'https://' + hostname, pathname: canonical, search, hash: '#private-token'};
-  const context = vm.createContext({window, document, location, URL, URLSearchParams, IntersectionObserver, MutationObserver, setTimeout: fn => {timers.set(++next,fn);return next;}, clearTimeout: id => timers.delete(id)});
+  const context = vm.createContext({window, document, location, URL, URLSearchParams, DOMException, IntersectionObserver, MutationObserver, setTimeout: (fn,ms) => {if(ms>1000)return -1;timers.set(++next,fn);return next;}, clearTimeout: id => timers.delete(id)});
   vm.runInContext(source, context);
   return {window, document, calls, handlers, timers, values, reads, rerun: () => vm.runInContext(source, context),
     events: name => calls.filter(x => x[0] === 'event' && (!name || x[1] === name)),
-    click: selector => document.querySelector(selector).dispatchEvent(new Event('click', {bubbles: true})),
+    click: (selector, trusted=true) => {
+      const event = new Event('click', {bubbles:true});
+      Object.defineProperty(event,'isTrusted',{value:trusted});
+      return document.querySelector(selector).dispatchEvent(event);
+    },
     view: (selector, ratio) => observers[0].callback([{target: document.querySelector(selector), intersectionRatio: ratio}]),
     flush: () => {for(const [id, fn] of [...timers]) {timers.delete(id); fn();}},
     visibility: hidden => {document.hidden = hidden;document.dispatchEvent(new Event('visibilitychange'));}
@@ -52,17 +59,53 @@ test('all 21 languages have complete independent guide and choices; retired priv
   }
   assert.throws(() => content.renderGuide('not-a-locale'));
 });
-test('unknown/granted/denied historical states migrate identically without reading the old value',()=>{
- for(const saved of [undefined,'granted','denied']){const a=setup({saved});assert.equal(a.events('page_view').length,1);assert.equal(a.events('topup_guide_view').length,1);assert.equal(a.values.has('tiles.v3.analyticsConsent'),false);assert(!a.reads.includes('tiles.v3.analyticsConsent'));assert.equal(a.values.get('tiles.v4.workbench.1'),'private-plan');assert.equal(a.document.querySelectorAll('script[data-v3-ga-loader]').length,1);assert.equal(a.window.TS_V3_AFFILIATE.setConsent,undefined);assert.equal(a.window.TS_V3_AFFILIATE.hasConsent,undefined);
- const defaults=a.calls.filter(c=>c[0]==='consent');assert.equal(defaults.length,1);assert.deepEqual(Object.values(defaults[0][2]),['denied','denied','denied','denied']);assert(!JSON.stringify(a.calls).includes('granted'));assert.equal(a.calls.find(c=>c[0]==='config')[2].send_page_view,false);}
+test('a fresh choice is required, including after historical settings or a programmatic resume',()=>{
+  for (const saved of [undefined,'granted','denied']) {
+    const a=setup({saved,allowed:false});
+    assert.equal(a.window.TS_ANALYTICS.resume(),false);
+    assert.equal(a.calls.length,0);
+    assert.equal(a.values.get('tiles.v3.analyticsConsent'),saved);
+    assert.equal(a.values.get('tiles.v4.workbench.1'),'private-plan');
+    assert.equal(a.document.querySelectorAll('script[data-v3-ga-loader]').length,0);
+    a.click('[data-analytics-resume]');
+    assert.equal(a.events('page_view').length,1);
+    assert.equal(a.events('topup_guide_view').length,1);
+    assert.equal(a.document.querySelectorAll('script[data-v3-ga-loader]').length,1);
+    assert.equal(a.window.TS_V3_AFFILIATE.setConsent,undefined);
+    const consents=a.calls.filter(c=>c[0]==='consent');
+    assert.deepEqual(Object.values(consents[0][2]),['denied','denied','denied','denied']);
+    assert.deepEqual({...consents[1][2]},{analytics_storage:'granted'});
+    assert.equal(a.calls.find(c=>c[0]==='config')[2].send_page_view,false);
+  }
 });
-
+test('only an exact search host can be sent to GA and never the keyword or query',()=>{
+  for (const [referrer,expected] of [['https://www.google.co.kr/search?q=private','https://www.google.co.kr/'],['https://www.bing.com/?q=private','https://www.bing.com/'],['https://google.com.example.com/private',''],['https://mail.google.com/',''],['https://www.google.com@invalid.test/',''],['','']]) {
+    const a=setup({referrer}), cfg=a.calls.find(x=>x[0]==='config')[2];
+    assert.equal(cfg.ignore_referrer,!expected);
+    assert.equal(cfg.page_referrer,expected);
+    assert.equal(a.events('page_view')[0][2].page_referrer,expected);
+    assert.equal(cfg.cookie_expires,15552000);assert.equal(cfg.cookie_update,false);
+    assert.equal(cfg.allow_google_signals,false);assert.equal(cfg.allow_ad_personalization_signals,false);
+    assert(!JSON.stringify(a.calls).includes('private'));
+  }
+});
+test('withdrawal while loading drops unsent events, storage clearing never grants consent',()=>{
+  const a=setup({autoLoad:false});
+  a.window.TS_ANALYTICS.stop();
+  a.document.querySelector('[data-v3-ga-loader]').onload();
+  assert.equal(a.events().length,0);
+  a.values.clear();a.handlers.storage({key:null});
+  assert(!a.window.TS_ANALYTICS.isEnabled());
+  a.click('[data-analytics-resume]');assert.equal(a.events('page_view').length,1);
+  a.values.set('tiles.analytics.choice.v2', JSON.stringify({decision:'granted',at:Date.now()-181*86400000}));
+  a.handlers.focus();assert(!a.window.TS_ANALYTICS.isEnabled());
+});
 test('GA-only click has one semantic event; safe payload has no query, fragment, raw referrer, form value or destination URL', () => {
   const a = setup({saved:'granted'}); a.click('[data-v3-cta="outbound"]');
   assert.equal(a.events('lootbar_outbound_click').length, 1);
   const p = a.events('lootbar_outbound_click')[0][2];
   assert.equal(p.page, '/ko/top-up/'); assert.equal(p.source_category, 'search'); assert.equal(p.language, 'ko');
-  assert.equal(p.page_location, 'https://tilessurvive.net/ko/top-up/'); assert.equal(p.page_referrer, '');
+  assert.equal(p.page_location, 'https://tilessurvive.net/ko/top-up/'); assert.equal(p.page_referrer, 'https://www.google.com/');
   assert.equal('destination' in p, false);
   assert.ok(!JSON.stringify(a.calls).includes('private')); assert.ok(!JSON.stringify(p).includes('?'));
   a.click('[data-v3-cta="guide"]'); a.click('[data-v3-cta="free"]');
@@ -74,21 +117,21 @@ test('impressions require continuous visible 60% for 1s, cancel on hide/revoke a
   a.view('[data-v3-cta="outbound"]', .6); assert.equal(a.timers.size, 1);
   a.visibility(true); a.flush(); assert.equal(a.events('affiliate_viewable').length, 0);
   a.visibility(false); a.window.TS_ANALYTICS.stop(); a.flush(); assert.equal(a.events('affiliate_viewable').length, 0);
-  a.window.TS_ANALYTICS.resume(); a.flush(); assert.equal(a.events('affiliate_viewable').length, 1);
+  a.click('[data-analytics-resume]'); a.flush(); assert.equal(a.events('affiliate_viewable').length, 1);
   a.view('[data-v3-cta="outbound"]', 1); a.flush(); assert.equal(a.events('affiliate_viewable').length, 1);
   assert.equal(a.events('page_view').length, 1); assert.equal(a.document.querySelectorAll('script[data-v3-ga-loader]').length, 1);
 });
 test('new objection, cross-tab preference and blocked storage are safe without reusing historical states',()=>{
  const a=setup({objection:true});assert.equal(a.calls.length,0);assert.equal(a.window.TS_ANALYTICS.isEnabled(),false);a.click('[data-analytics-resume]');assert.equal(a.events('page_view').length,1);assert(!a.values.has('tiles.analytics.objection.v1'));a.click('[data-analytics-stop]');assert.equal(a.values.get('tiles.analytics.objection.v1'),'true');const count=a.events().length;a.click('[data-v3-cta="outbound"]');assert.equal(a.events().length,count);
  a.handlers.storage({key:'tiles.v3.analyticsConsent',newValue:'granted'});assert.equal(a.window.TS_ANALYTICS.isEnabled(),false);
- a.handlers.storage({key:'tiles.analytics.objection.v1',newValue:null});assert.equal(a.window.TS_ANALYTICS.isEnabled(),true);assert.equal(a.events('page_view').length,1);
- const blocked=setup({storageThrows:true});assert.equal(blocked.calls.length,0);assert.equal(blocked.window.TS_ANALYTICS.resume(),true);assert.equal(blocked.events('page_view').length,1);
+ a.handlers.storage({key:'tiles.analytics.objection.v1',newValue:null});assert.equal(a.window.TS_ANALYTICS.isEnabled(),false);assert.equal(a.events('page_view').length,1);
+ const blocked=setup({storageThrows:true});assert.equal(blocked.calls.length,0);assert.equal(blocked.window.TS_ANALYTICS.resume(),false);assert.equal(blocked.events('page_view').length,0);
  const local=setup({hostname:'localhost'});local.click('[data-v3-cta="outbound"]');assert.equal(local.calls.length,0);
 });
 
 test('objection disables GA before any later event; resume never grants storage or duplicates page views',()=>{
  const a=setup();assert.equal(a.window['ga-disable-'+content.MEASUREMENT_ID],false);for(const id of [content.SECONDARY_MEASUREMENT_ID,content.LEGACY_HOME_MEASUREMENT_ID])assert.equal(a.window['ga-disable-'+id],true);
- const views=a.events('page_view').length;a.window.TS_ANALYTICS.stop();assert.equal(a.window['ga-disable-'+content.MEASUREMENT_ID],true);a.click('[data-v3-cta="outbound"]');assert.equal(a.events('lootbar_outbound_click').length,0);a.window.TS_ANALYTICS.resume();assert.equal(a.window['ga-disable-'+content.MEASUREMENT_ID],false);assert.equal(a.events('page_view').length,views);assert.equal(a.document.querySelectorAll('[data-v3-ga-loader]').length,1);assert(a.calls.filter(c=>c[0]==='consent').every(c=>Object.values(c[2]).every(v=>v==='denied')));
+ const views=a.events('page_view').length;a.window.TS_ANALYTICS.stop();assert.equal(a.window['ga-disable-'+content.MEASUREMENT_ID],true);a.click('[data-v3-cta="outbound"]');assert.equal(a.events('lootbar_outbound_click').length,0);assert.equal(a.window.TS_ANALYTICS.resume(),false);a.click('[data-analytics-resume]');assert.equal(a.window['ga-disable-'+content.MEASUREMENT_ID],false);assert.equal(a.events('page_view').length,views);assert.equal(a.document.querySelectorAll('[data-v3-ga-loader]').length,1);assert.deepEqual(a.calls.filter(c=>c[0]==='consent').map(c=>c[2].analytics_storage),['denied','granted','denied','granted']);
  for(const options of [{navigator:{globalPrivacyControl:true}},{navigator:{doNotTrack:'1'}},{navigator:{doNotTrack:'yes'}},{navigator:{webdriver:true}},{search:'?analytics_test=1'},{gaIds:[content.MEASUREMENT_ID,'G-UNKNOWN123']}]){const b=setup(options);assert.equal(b.calls.length,0);assert.equal(b.window.TS_ANALYTICS.resume(),false);assert.equal(b.window['ga-disable-'+content.MEASUREMENT_ID],true);}
 });
 
@@ -133,7 +176,7 @@ test('all 44 historical secondary-ID pages migrate exactly to the confirmed prim
     assert.equal(a.document.querySelectorAll('script[data-v3-ga-loader]').length,1);
     const views = a.events('page_view'); assert.equal(views.length,1);
     assert.deepEqual(views.map(c=>c[2].send_to),ids);
-    for(const v of views) {assert.equal(v[2].page_location,'https://tilessurvive.net/'+p.locale+'/'+p.route);assert.equal(v[2].page_referrer,'');assert.ok(!JSON.stringify(v).includes('private'));}
+    for(const v of views) {assert.equal(v[2].page_location,'https://tilessurvive.net/'+p.locale+'/'+p.route);assert.equal(v[2].page_referrer,'https://www.google.com/');assert.ok(!JSON.stringify(v).includes('private'));}
     a.click('[data-v3-cta="outbound"]');
     assert.equal(a.events('lootbar_outbound_click').length,1);assert.equal(a.events('lootbar_outbound_click')[0][2].send_to,content.MEASUREMENT_ID);
     a.window.TS_ANALYTICS.stop();a.window.TS_ANALYTICS.resume();a.rerun();assert.equal(a.events('page_view').length,1);
@@ -202,7 +245,7 @@ test('a real back/forward cache restoration gets exactly one view, without repla
     assert.equal(a.document.querySelectorAll('script[data-v3-ga-loader]').length, 1);
     assert.equal(a.calls.filter(c=>c[0]==='config').length,1);
   }
-  assert.equal(a.calls.filter(c=>c[0]==='consent').length,1);
+  assert.equal(a.calls.filter(c=>c[0]==='consent').length,2);
   assert.equal(JSON.stringify(a.events('page_view')).includes('private'),false);
 });
 test('cached pages respect the newest objection before restoration and fail closed if storage is unavailable', () => {
@@ -215,7 +258,7 @@ test('cached pages respect the newest objection before restoration and fail clos
   assert.equal(a.window.TS_ANALYTICS.isEnabled(),false);
   a.handlers.storage({key,newValue:'true'});
   assert.equal(a.events('page_view').length,1);
-  a.window.TS_ANALYTICS.resume();
+  a.click('[data-analytics-resume]');
   assert.equal(a.events('page_view').length,2);
   a.handlers.pagehide({persisted:true});
   a.window.localStorage.getItem=()=>{throw Error('disabled')};
@@ -240,7 +283,7 @@ test('cached pages respect the newest objection before restoration and fail clos
 });
 
 test('failed Google script stops dispatch until explicit resume, without a second config or automatic retry', () => {
-  const a = setup();
+  const a = setup({autoLoad:false});
   const scripts = () => a.document.querySelectorAll('script[data-v3-ga-loader]');
   assert.equal(scripts().length,1);
   scripts()[0].onerror();
@@ -250,16 +293,62 @@ test('failed Google script stops dispatch until explicit resume, without a secon
   assert.equal(scripts().length,0);
   a.window.TS_ANALYTICS.stop();
   assert.equal(scripts().length,0);
+  a.click('[data-analytics-resume]');
   a.window.TS_ANALYTICS.resume();
-  a.window.TS_ANALYTICS.resume();
+  assert.equal(a.events('page_view').length,0);
+  scripts()[0].onload();
   assert.equal(scripts().length,1);
   assert.equal(a.calls.filter(c=>c[0]==='config').length,1);
   assert.equal(a.events('page_view').length,1);
-  assert.equal(a.calls.filter(c=>c[0]==='consent').length,1);
+  assert.equal(a.calls.filter(c=>c[0]==='consent').length,4);
   assert.equal(a.window['ga-disable-'+content.MEASUREMENT_ID],false);
-  const b = setup();
+  const b = setup({autoLoad:false});
   b.document.querySelector('script[data-v3-ga-loader]').onerror();
   b.window.navigator.globalPrivacyControl=true;
   b.window.TS_ANALYTICS.resume();
   assert.equal(b.document.querySelectorAll('script[data-v3-ga-loader]').length,0);
+});
+
+test('storage quota and untrusted activation cannot undo a withdrawal', () => {
+  const a=setup(); a.window.localStorage.setItem=()=>{throw Error('quota');};
+  a.click('[data-analytics-stop]'); a.handlers.focus();
+  assert.equal(a.values.has('tiles.analytics.choice.v2'),false);
+  assert.equal(a.window.TS_ANALYTICS.resume(),false);
+  const b=setup({allowed:false});b.click('[data-analytics-resume]',false);
+  assert.equal(b.events().length,0);
+});
+test('a late CMP veto follows the page and its release cannot grant consent',()=>{
+  const a=setup(); let callback;
+  a.window.__tcfapi=(op,version,cb)=>{callback=cb;};
+  a.window.googlefc.callbackQueue[0].CONSENT_API_READY();
+  assert(!a.window.TS_ANALYTICS.isEnabled());
+  const update=ok=>callback({gdprApplies:true,eventStatus:'useractioncomplete',purpose:{consents:{1:ok}}},true);
+  update(false);
+  assert.equal(a.values.get('tiles.analytics.storageVeto.v1'),'true');
+  assert.equal(a.values.has('tiles.analytics.choice.v2'),false);
+  assert(!a.window.TS_ANALYTICS.resume());
+  update(true);
+  assert(!a.window.TS_ANALYTICS.isEnabled());
+  a.click('[data-analytics-resume]');
+  assert(a.window.TS_ANALYTICS.isEnabled());
+  assert.equal(a.events('page_view').length,1);
+});
+
+test('pending GA batches stop on both hosts while unrelated requests are forwarded untouched', async()=>{
+  const sent=[];
+  const fetch=async request=>{sent.push(request);return 'real-response';};
+  const nav={sendBeacon(url,body){sent.push([url,body]);return true;}};
+  const a=setup({fetch,navigator:nav});
+  const urls=['www.google-analytics.com','www.google.com'].map(host=>'https://'+host+'/g/collect?v=2&tid='+content.MEASUREMENT_ID);
+  for(const url of urls) assert.equal(await a.window.fetch(url),'real-response');
+  a.window.TS_ANALYTICS.stop();
+  for(const url of urls){
+    assert.equal(nav.sendBeacon(url,'body'),false);
+    await assert.rejects(a.window.fetch({url}),{name:'AbortError'});
+  }
+  assert.equal(sent.length,2);
+  assert.equal(nav.sendBeacon('/other','unchanged'),true);
+  assert.equal(await a.window.fetch('/data/example.json'),'real-response');
+  assert.equal(await a.window.fetch('https://www.google.com/g/collect?tid=OTHER'),'real-response');
+  assert.deepEqual(sent.slice(2),[['/other','unchanged'],'/data/example.json','https://www.google.com/g/collect?tid=OTHER']);
 });

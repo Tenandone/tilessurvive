@@ -9,7 +9,17 @@ function validate(data=model()){
  assert.equal(data.contact,'ant79798@gmail.com');
  assert.deepEqual(Object.keys(data.locales).sort(),[...codes].sort());
  assert(/^\d{4}-\d{2}-\d{2}$/.test(data.updatedOn));
- for(const locale of codes){const c=data.locales[locale];for(const key of ['title','intro','stop','resume','stopped','active','updatedLabel','adSettings','vendorList','rights','corrections','affiliate'])assert(typeof c[key]==='string'&&c[key].trim(),locale+' '+key);assert.equal(c.sections.length,7);assert(c.sections[4].body.includes('AdSense')&&c.sections[4].body.includes('YourAdChoices')&&c.sections[4].storage.includes('localStorage'),locale+' privacy choices');for(const section of c.sections)assert(section.heading&&section.body);}
+ for(const locale of codes){
+  const c=data.locales[locale];
+  for(const key of ['title','intro','stop','resume','stopped','active','pending','blocked','bannerTitle','bannerBody','settings','updatedLabel','adSettings','vendorList','rights','corrections','affiliate']){
+   assert(typeof c[key]==='string'&&c[key].trim(),locale+' '+key);
+  }
+  assert.notEqual(c.stop,c.resume,locale+' distinct analytics choices');
+  assert.equal(new Set([c.active,c.stopped,c.pending,c.blocked]).size,4,locale+' distinct analytics states');
+  assert.equal(c.sections.length,7);
+  assert(c.sections[4].body.includes('AdSense')&&c.sections[4].body.includes('YourAdChoices')&&c.sections[4].storage.includes('localStorage'),locale+' privacy choices');
+  for(const section of c.sections)assert(section.heading&&section.body);
+ }
  return {locales:codes.length,sections:7};
 }
 function advertising(c,locale){
@@ -24,7 +34,7 @@ function advertising(c,locale){
 }
 function render(locale,data=model()){
  validate(data);const c=data.locales[locale];assert(c,'Unsupported policy locale');
- return `<article class="analytics-policy" data-analytics-policy="1"><header class="hero-card"><span class="eyebrow">PRIVACY</span><h1>${escape(c.title)}</h1><p>${escape(c.intro)}</p><p>${escape(c.updatedLabel)} <time datetime="${data.updatedOn}">${data.updatedOn}</time></p></header>${c.sections.map((s,i)=>`<section class="section-card"><h2 id="article-section-${i+1}">${escape(s.heading)}</h2><p>${escape(s.body)}</p>${i===4?advertising(c,locale):''}${i===3?`<div class="analytics-controls"><button type="button" data-analytics-stop>${escape(c.stop)}</button><button type="button" data-analytics-resume>${escape(c.resume)}</button></div><p data-analytics-status data-active="${escape(c.active)}" data-stopped="${escape(c.stopped)}" role="status"></p>`:''}${i===6?`<p><a href="mailto:${data.contact}">${data.contact}</a></p>`:''}</section>`).join('')}<nav class="analytics-policy-links" aria-label="Google"><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a><a href="https://support.google.com/analytics/answer/9976101" rel="noopener noreferrer">Google Consent Mode</a></nav></article>`;
+ return `<article class="analytics-policy" data-analytics-policy="1"><header class="hero-card"><span class="eyebrow">PRIVACY</span><h1>${escape(c.title)}</h1><p>${escape(c.intro)}</p><p>${escape(c.updatedLabel)} <time datetime="${data.updatedOn}">${data.updatedOn}</time></p></header>${c.sections.map((s,i)=>`<section class="section-card"><h2 id="article-section-${i+1}">${escape(s.heading)}</h2><p>${escape(s.body)}</p>${i===4?advertising(c,locale):''}${i===3?`<div class="analytics-controls"><button type="button" data-analytics-stop>${escape(c.stop)}</button><button type="button" data-analytics-resume>${escape(c.resume)}</button></div><p data-analytics-status data-active="${escape(c.active)}" data-stopped="${escape(c.stopped)}" data-pending="${escape(c.pending)}" data-blocked="${escape(c.blocked)}" role="status"></p>`:''}${i===6?`<p><a href="mailto:${data.contact}">${data.contact}</a></p>`:''}</section>`).join('')}<nav class="analytics-policy-links" aria-label="Google"><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a><a href="https://support.google.com/analytics/answer/9976101" rel="noopener noreferrer">Google Consent Mode</a></nav></article>`;
 }
 function project(input,locale){
  const data=model();validate(data);const stripped=require('./build-v6-system').strip(input),d=parseHTML(stripped).document,main=d.querySelector('main');assert(main,'Privacy main missing');

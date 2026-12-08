@@ -133,7 +133,13 @@ async function visit({pathname = '/', source, stored = {}, languages = ['en'], l
     removeItem(key) { if (blockedStorage) throw Error('Storage unavailable'); state.delete(key); },
   };
   const fetch = async input => {
-    const url = new URL(input, origin); requests.push(url.href);
+    const url = new URL(input, origin);
+    if (url.pathname === '/data/analytics-privacy-copy.json') {
+      assert.match(url.search, /^\?v=[a-f0-9]{12}$/);
+      assert.equal(url.origin, origin);
+      return new Response(read('data/analytics-privacy-copy.json'));
+    }
+    requests.push(url.href);
     assert.equal(url.origin, origin); assert.match(url.pathname, /^\/data\/root-home\/[a-z-]+\.json$/);
     if (failFetch) throw Error('Payload unavailable');
     const text = alternateBodies.get(url.pathname) ?? read(url.pathname.slice(1));
@@ -142,7 +148,7 @@ async function visit({pathname = '/', source, stored = {}, languages = ['en'], l
   };
   const navigator = {languages, language, ...navigatorExtra};
   const window = {document,navigator,localStorage,fetch,location:trackedLocation,AbortController,TextEncoder,crypto:crypto.webcrypto,addEventListener(){},removeEventListener(){},setTimeout,clearTimeout};
-  const env = {window,document,navigator,localStorage,fetch,location:trackedLocation,URL,URLSearchParams,Promise,AbortController,TextDecoder,TextEncoder,crypto:crypto.webcrypto,setTimeout,clearTimeout,console};
+  const env = {window,document,navigator,localStorage,fetch,location:trackedLocation,URL,URLSearchParams,Promise,AbortController,TextDecoder,TextEncoder,crypto:crypto.webcrypto,setTimeout:(fn,ms)=>setTimeout(fn,ms).unref(),clearTimeout,console};
   const context = vm.createContext(env);
   const execute = file => vm.runInContext(read(file), context, {filename:file});
   const analyticsScripts = new Set(['/js/analytics-contract.js','/js/root-home-analytics.js','/js/v3-affiliate.js']);
@@ -151,6 +157,12 @@ async function visit({pathname = '/', source, stored = {}, languages = ['en'], l
     if (node?.tagName !== 'SCRIPT' || !node.src || seen.has(node)) return;
     seen.add(node);
     const url = new URL(node.src, origin);
+    if (node.hasAttribute('data-v3-ga-loader')) {
+      assert.equal(url.href,'https://www.googletagmanager.com/gtag/js?id=G-Z2MJ6TXZHK');
+      assert(!window.dataLayer.some(x=>x[0]==='config'||x[0]==='event'));
+      node.onload();
+      return;
+    }
     if (url.origin !== origin) return;
     scripts.push(url.pathname);
     queueMicrotask(() => {
@@ -256,7 +268,7 @@ test('network, version, locale and late invalid slot failures retain the complet
 });
 
 test('localized URLs retain their own language, manual links retain browser navigation', async () => {
-  const page=await visit({pathname:'/ar/',source:read('ar/index.html'),stored:{[choiceKey]:'de'},languages:['ko-KR']});
+  const page=await visit({pathname:'/ar/',source:read('ar/index.html'),stored:{[choiceKey]:'de',...grant()},languages:['ko-KR']});
   assert.equal(page.document.documentElement.dataset.lang,'ar');assert.equal(canonical(page.document),origin+'/ar/');
   assert.deepEqual(page.requests,[]);assert.deepEqual(page.navigation,[]);
   page.execute('js/analytics-contract.js');page.execute('js/root-home-analytics.js');page.execute('js/v3-affiliate.js');
@@ -270,8 +282,9 @@ test('localized URLs retain their own language, manual links retain browser navi
   assert.equal(link.getAttribute('href'),'/ko/');assert.deepEqual(top.navigation,[]);
 });
 
+function grant(){return {'tiles.analytics.choice.v2':JSON.stringify({decision:'granted',at:Date.now()})};}
 test('root analytics starts once after locale selection and continues honoring privacy signals', async () => {
-  const page=await visit({languages:['ar-EG']});
+  const page=await visit({languages:['ar-EG'],stored:grant()});
   const before=page.scripts.slice(); page.execute('js/root-language.js'); await page.window.TS_ROOT_HOME_READY;
   assert.deepEqual(page.scripts,before,'Loader ran a second home script sequence');
   const calls=page.calls();
@@ -281,8 +294,16 @@ test('root analytics starts once after locale selection and continues honoring p
     assert.equal(events[0][2].language,'ar');assert.equal(events[0][2].page_type,'home');
   }
   assert.equal(calls.filter(c=>c[0]==='config').length,1);
-  const defaults=calls.filter(c=>c[0]==='consent');assert.equal(defaults.length,1);
+  const defaults=calls.filter(c=>c[0]==='consent');assert.equal(defaults.length,2);
+  assert.equal(defaults[0][1], 'default');
+  assert.equal(defaults[1][1], 'update');
+  assert.deepEqual({...defaults[1][2]}, {analytics_storage:'granted'});
+  for(const stored of [{},{'tiles.v3.analyticsConsent':'granted'},{...grant(),'tiles.analytics.objection.v1':'true'}]){
+    const off=await visit({languages:['ko'],stored});
+    assert.equal(off.document.querySelector('[data-v3-ga-loader]'),null);
+    assert.equal(off.calls().filter(c=>c[0]==='event'||c[0]==='config'||c[1]==='update').length,0);
+  }
   assert(Object.values(defaults[0][2]).every(v=>v==='denied'));
-  const blocked=await visit({languages:['ar'],navigatorExtra:{globalPrivacyControl:true}});
+  const blocked=await visit({languages:['ar'],stored:grant(),navigatorExtra:{globalPrivacyControl:true}});
   assert.equal(blocked.calls().filter(c=>c[0]==='event'||c[0]==='config').length,0);
 });

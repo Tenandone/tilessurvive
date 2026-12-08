@@ -6,6 +6,23 @@ test('all21 policies share one measurement model and the user-confirmed public c
  assert.deepEqual(P.validate(),{locales:21,sections:7});
  for(const locale of codes){const html=P.render(locale),d=parseHTML(html).document;assert.equal(d.querySelectorAll('section').length,7);assert.equal(d.querySelectorAll('[data-analytics-stop]').length,1);assert.equal(d.querySelectorAll('[data-analytics-resume]').length,1);assert.equal(d.querySelector('a[href^="mailto:"]').href,'mailto:ant79798@gmail.com');assert(html.includes('G-Z2MJ6TXZHK'));assert(!/data-v3-consent|data-v3-consent-allow|data-v3-consent-deny/.test(html));}
 });
+test('analytics choices distinguish opt-in, refusal, no selection and blocked storage in all locales',()=>{
+ const data=require('../data/analytics-privacy-copy.json');
+ for(const locale of codes){
+  const copy=data.locales[locale],d=parseHTML(P.render(locale)).document;
+  const section=d.querySelector('#article-section-4').closest('section');
+  assert.equal(section.querySelector('[data-analytics-stop]').textContent,copy.stop);
+  assert.equal(section.querySelector('[data-analytics-resume]').textContent,copy.resume);
+  const status=section.querySelector('[data-analytics-status][role="status"]');
+  for(const state of ['active','stopped','pending','blocked'])assert.equal(status.getAttribute('data-'+state),copy[state],locale+' '+state);
+  for(const term of ['GA4','Google'])assert(copy.bannerBody.includes(term),locale+' '+term);
+  for(const term of ['GA4','_ga*','180'])assert(copy.sections[1].body.includes(term),locale+' cookie terms');
+  for(const term of ['GPC','DNT','180','Google'])assert(copy.sections[3].body.includes(term),locale+' consent terms');
+ }
+ for(const key of ['pending','blocked','bannerTitle','bannerBody','settings']){
+  const broken=structuredClone(data);delete broken.locales.ko[key];assert.throws(()=>P.validate(broken));
+ }
+});
 test('privacy projection preserves SEO, ads, verification, site chrome and is idempotent',()=>{
  for(const locale of codes){const before=fs.readFileSync(path.join(ROOT,locale,'privacy/index.html'),'utf8'),after=P.project(before,locale),a=parseHTML(before).document,b=parseHTML(after).document;
   assert.equal(P.project(after,locale),after);assert(P.validateOwnership(after,locale));

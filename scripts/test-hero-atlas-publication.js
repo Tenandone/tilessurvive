@@ -278,7 +278,7 @@ test('targeted search retains old URLs and aliases, permits reviewed hero/home/h
 });
 function assertGlobalAnalyticsContract(source){
  const fn=name=>source.match(new RegExp('^  function '+name+'\\([^\\n]*\\}\\n','m'))?.[0].trimEnd()||source.match(new RegExp('  function '+name+'\\([^]*?\\n  \\}'))?.[0];
- assert.deepEqual([...source.matchAll(/localStorage\.getItem\(([^)]*)\)/g)].map(m=>m[1]),['OBJECTION_KEY'],'only the new browser objection may be read');
+ assert.deepEqual([...source.matchAll(/(?:localStorage|store)\.getItem\(([^)]*)\)/g)].map(m=>m[1]),['CMP_VETO','OBJECTION_KEY','CHOICE','OLD_KEY','OBJECTION_KEY','CHOICE'],'only analytics decisions may be read');
  assert(!/setConsent|data-v3-consent|analytics_storage:\s*['"]granted/.test(source),'retired consent API/UI must not return');
  assert.match(fn('enabled'),/production\(\) && idsValid && !restricted\(\) && !!pageMetadata\(\)/);
  assert.match(fn('send'),/SCHEMA\.events\.indexOf\(name\) === -1/);assert.match(fn('send'),/SCHEMA\.dimensions\(extra\)/);
@@ -286,19 +286,42 @@ function assertGlobalAnalyticsContract(source){
  const schema=require('../js/analytics-contract'),vm=require('node:vm');
  for(const event of ['page_view','topup_guide_view','affiliate_viewable','v3_feature_use','lootbar_outbound_click','free_progress_open','topup_guide_open'])assert(schema.events.includes(event),event+' base event removed');
  assert(!schema.events.some(e=>['purchase','begin_checkout'].includes(e)),'outbound clicks are never purchases');
- for(const legacy of [undefined,'true','false']){
-  const {document}=parseHTML('<html data-v3-affiliate><head><link rel="canonical" href="https://tilessurvive.net/ko/"></head><body><main data-v5-home data-ui-version="v6.1"></main></body></html>'),values=new Map(legacy===undefined?[]:[['tiles.v3.analyticsConsent',legacy]]),reads=[],calls=[];
+ for(const legacy of [undefined,'true','false','granted','denied']){
+  const {document,Event}=parseHTML('<html data-v3-affiliate><head><link rel="canonical" href="https://tilessurvive.net/ko/"></head><body><button data-analytics-resume></button><main data-v5-home data-ui-version="v6.1"></main></body></html>'),values=new Map(legacy===undefined?[]:[['tiles.v3.analyticsConsent',legacy]]),reads=[],calls=[];
   Object.defineProperty(document,'cookie',{get(){throw new Error('Analytics must not read cookies');}});Object.defineProperty(document,'referrer',{value:'https://example.org/private-referrer?private-token=1'});
-  const window={TS_ANALYTICS_SCHEMA:schema,localStorage:{getItem:key=>{reads.push(key);assert.notEqual(key,'tiles.v3.analyticsConsent');return values.get(key)||null;},setItem:(key,value)=>values.set(key,value),removeItem:key=>values.delete(key)},gtag:(...args)=>calls.push(args),addEventListener(){}},location={hostname:'tilessurvive.net',origin:'https://tilessurvive.net',pathname:'/ko/',search:'?private-query=secret',hash:'#private-hash'};
-  vm.runInNewContext(source,{window,document,location,URL,URLSearchParams,setTimeout,clearTimeout});
-  assert.deepEqual(reads,['tiles.analytics.objection.v1']);assert.equal(values.has('tiles.v3.analyticsConsent'),false);assert.equal(window.TS_V3_AFFILIATE.setConsent,undefined);assert.equal(window.TS_ANALYTICS.isEnabled(),true);
-  const consent=calls.filter(c=>c[0]==='consent');assert.equal(consent.length,1);assert.equal(consent[0][1],'default');assert.deepEqual(JSON.parse(JSON.stringify(consent[0][2])),{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+  const window={TS_ANALYTICS_SCHEMA:schema,localStorage:{getItem:key=>{reads.push(key);return values.get(key)||null;},setItem:(key,value)=>values.set(key,value),removeItem:key=>values.delete(key)},gtag:(...args)=>calls.push(args),addEventListener(){}},location={hostname:'tilessurvive.net',origin:'https://tilessurvive.net',pathname:'/ko/',search:'?private-query=secret',hash:'#private-hash'};
+  vm.runInNewContext(source,{window,document,location,URL,URLSearchParams,setTimeout:(fn,ms)=>setTimeout(fn,ms).unref(),clearTimeout});
+  assert.deepEqual([...new Set(reads)],['tiles.analytics.storageVeto.v1','tiles.analytics.objection.v1','tiles.analytics.choice.v2','tiles.v3.analyticsConsent']);
+  assert.equal(window.TS_V3_AFFILIATE.setConsent,undefined);
+  assert.equal(window.TS_ANALYTICS.isEnabled(),false);
+  assert.equal(window.TS_ANALYTICS.resume(),false);
+  assert.equal(window['ga-disable-G-Z2MJ6TXZHK'],true);
+  assert.deepEqual(calls,[]);assert.equal(document.querySelector('[data-v3-ga-loader]'),null);
+  const choose=trusted=>{
+   const click=new Event('click',{bubbles:true});Object.defineProperty(click,'isTrusted',{value:trusted});
+   document.querySelector('[data-analytics-resume]').dispatchEvent(click);
+  };
+  choose(false);assert.deepEqual(calls,[]);assert.equal(values.has('tiles.analytics.choice.v2'),false);
+  choose(true);assert.equal(window.TS_ANALYTICS.isEnabled(),true);
+  assert.equal(JSON.parse(values.get('tiles.analytics.choice.v2')).decision,'granted');
+  assert(!calls.some(c=>c[0]==='config'||c[0]==='event'));
+  const loader=document.querySelector('[data-v3-ga-loader]');
+  assert.equal(loader.src,'https://www.googletagmanager.com/gtag/js?id=G-Z2MJ6TXZHK');
+  loader.onload();
+  const consent=calls.filter(c=>c[0]==='consent');assert.equal(consent.length,2);assert.equal(consent[0][1],'default');assert.deepEqual(JSON.parse(JSON.stringify(consent[0][2])),{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+  assert.equal(consent[1][1],'update');assert.deepEqual({...consent[1][2]},{analytics_storage:'granted'});
   const config=calls.filter(c=>c[0]==='config');assert.equal(config.length,1);assert.equal(config[0][1],'G-Z2MJ6TXZHK');assert.equal(config[0][2].send_page_view,false);assert.equal(config[0][2].allow_google_signals,false);assert.equal(config[0][2].allow_ad_personalization_signals,false);assert.equal(config[0][2].page_referrer,'');assert.equal(config[0][2].page_location,'https://tilessurvive.net/ko/');
+  assert.equal(config[0][2].cookie_update,false);assert.equal(config[0][2].cookie_expires,180*86400);
   for(const id of ['G-TMGDGSEWW6','G-Z2MJ6TZXHK'])assert.equal(window['ga-disable-'+id],true);
   assert.equal(window.TS_V3_AFFILIATE.trackFeature('private-feature','open'),false);assert.equal(window.TS_ANALYTICS.track('content_action',{feature:'content',action:'open',query:'private-input',external_url:'https://example.org/private-url'}),true);
   const events=calls.filter(c=>c[0]==='event');assert(events.every(c=>c[2].send_to==='G-Z2MJ6TXZHK'&&c[2].measurement_version==='global-1'&&c[2].page_referrer===''&&c[2].page_location==='https://tilessurvive.net/ko/'));assert(!JSON.stringify(calls).includes('private-'));
   window.TS_ANALYTICS.stop();const stopped=calls.length;assert.equal(window['ga-disable-G-Z2MJ6TXZHK'],true);assert.equal(window.TS_V3_AFFILIATE.trackFeature('content','open'),false);assert.equal(calls.length,stopped);assert.equal(values.get('tiles.analytics.objection.v1'),'true');
-  assert.equal(window.TS_ANALYTICS.resume(),true);assert.equal(values.has('tiles.analytics.objection.v1'),false);assert.equal(calls.filter(c=>c[0]==='consent').length,1);assert.equal(calls.filter(c=>c[1]==='page_view').length,1);assert.equal(calls.filter(c=>c[1]==='landing_view').length,1);assert.equal(document.querySelectorAll('[data-v3-ga-loader]').length,1);assert(!JSON.stringify(calls).includes('granted'));
+  assert.equal(window.TS_ANALYTICS.resume(),false);assert.equal(values.get('tiles.analytics.objection.v1'),'true');
+  assert.equal(window.TS_ANALYTICS.isEnabled(),false);choose(true);
+  assert.equal(values.has('tiles.analytics.objection.v1'),false);
+  const consentUpdates=calls.filter(c=>c[0]==='consent'&&c[1]==='update');
+  assert.deepEqual(consentUpdates.map(c=>({...c[2]})),['granted','denied','granted'].map(analytics_storage=>({analytics_storage})));
+  assert.equal(calls.filter(c=>c[1]==='page_view').length,1);assert.equal(calls.filter(c=>c[1]==='landing_view').length,1);assert.equal(document.querySelectorAll('[data-v3-ga-loader]').length,1);
  }
 }
 test('poster binding exception rejects altered numeric projections, outputs and other source hashes',()=>{
@@ -317,7 +340,7 @@ test('analytics migration normalization rejects stale or forged assets and leave
  assert.throws(()=>checked(current.replace('</main>','<script type="application/json">{"unreviewed":999999}</script></main>')));
 });
 
-test('global analytics retires legacy decisions and keeps the exact denied-mode measurement and privacy contract',()=>{
+test('global analytics requires a fresh opt-in and preserves the measurement and privacy contract',()=>{
  assertGlobalAnalyticsContract(read('js/v3-affiliate.js').replace(/\r\n/g,'\n'));
 });
 test('new atlas assets have current content hashes and baseline public tracking files preserve reviewed invariants',()=>{
@@ -329,8 +352,8 @@ test('new atlas assets have current content hashes and baseline public tracking 
   else if(p==='js/v3-affiliate.js'){
    const old=before(p).replace(/\r\n/g,'\n'),now=read(p).replace(/\r\n/g,'\n');
    const ten=s=>s.match(/var TEN = '([^']+)'/)?.[1];assert.equal(ten(now),ten(old),'exact approved TEN destination retained');
-   // The global denied-mode policy intentionally replaces the former opt-in
-   // functions. Verify the executable contract instead of old function bytes.
+   // The current shared policy requires a new explicit analytics decision.
+   // Verify the executable contract instead of old function bytes.
    assertGlobalAnalyticsContract(now);
   }else if(p==='js/platform-affiliate.js'){
    const retired="(function () {\n  'use strict';\n  // Retired compatibility asset. The shared GA4 runtime owns all affiliate events.\n  // Keep this URL inert so cached pages cannot add a second listener or read old choices.\n})();\n";assert.equal(read(p).replaceAll('\r\n','\n'),retired,'Only the exact inert migration is approved');assert(git('show',TASK_BASELINE+':'+p).includes('addEventListener'),'Task-start compatibility asset provenance');
