@@ -280,6 +280,15 @@ test('existing non-search game data preserves the task-start models and the one 
  for(const l of allLocales){const original=retainedBefore(l+'/database/pet-system/index.html');for(const [key,v]of Object.entries(updateMetadata.petLocales[l]))assert(v&&original.includes(v),l+' retained pet metadata '+key);}
  require('./utility-pet').validate(allLocales);
  for(const f of ['data/items-26400.json','data/utility-pet.json','data/game-updates.json','data/game-updates-copy.json','data/game-updates-metadata.json'])newModels.add(f);
+ // These two files were first published with Mitch and Vulcan. Verify them
+ // even in a checkout where new, untracked files are absent from git diff.
+ const firstPublication='9df12f3328a597f4113eab2ed37faf2f1fdd2db9';
+ for(const file of ['data/hero-growth-caps.json','data/xssr-official-copy.json']){
+   assert.equal(git('ls-tree','--name-only',RETAINED_BASELINE,'--',file).trim(),'',file+' must be new at publication');
+   const published=cp.execFileSync('git',['show',firstPublication+':'+file],{cwd:ROOT,encoding:'utf8'});
+   assert.equal(sha(read(file).replaceAll('\r\n','\n')),sha(published),file+' reviewed publication content');
+   newModels.add(file);
+ }
  // Root locale payloads are generated from the reviewed homepage owners.
  // Pin the complete derived output, not a stale payload version or an ignored
  // prefix; every node, text value, model and runtime binding must match.
