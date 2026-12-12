@@ -1,7 +1,7 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),{parseHTML}=require('linkedom');
 const D=require('./xssr-details-data'),R=require('./xssr-detail-content'),Calc=require('../js/xssr-growth-calculator');
-test('All three heroes render all localized data and real image paths without raw source text',()=>{
+test('All numerically documented heroes render localized data and only verified images',()=>{
  assert(R.validate());
  for(const locale of Object.keys(require('../data/xssr-detail-copy.json').locales))for(const h of D.heroes()){
   const html=R.render(h,locale),doc=parseHTML(html).document;
@@ -9,11 +9,11 @@ test('All three heroes render all localized data and real image paths without ra
   assert.equal(doc.querySelectorAll('[data-xssr-skill-level]').length,4);
   assert.equal(doc.querySelectorAll('[data-xssr-table="rank"] tbody tr').length,10);
   assert.equal(doc.querySelectorAll('[data-xssr-table="gear"] tbody tr').length,20);
-  assert.equal(doc.querySelectorAll('[data-hp-pair]').length,h.id==='lava'?4:2);
+  assert.equal(doc.querySelectorAll('[data-hp-pair]').length,require('./hero-guide-pet-cards').groupsForHero(h.id).length);
   assert.equal(doc.querySelectorAll('#hero-pet-connections').length,1);assert(doc.getElementById(h.id+'-pets'));
   assert(doc.querySelector('[data-xssr-universal]'));
   assert(!doc.querySelector('[data-xssr-table="rank"]').textContent.includes('not displayed star'));
-  assert.equal(doc.querySelectorAll('[data-xssr-skill] > img').length,4);
+  assert.equal(doc.querySelectorAll('[data-xssr-skill] > img').length,h.skills.filter(s=>s.icon?.src).length);
   for(const img of doc.querySelectorAll('img'))assert(fs.existsSync(path.join(__dirname,'..',img.getAttribute('src'))));
   assert(!/\{\d+\}|<color|C:\\Users|Documents\\New project|undefined/.test(html));
  }
@@ -54,11 +54,11 @@ test('Native and authored skill texts retain independently verified numeric unit
  assert.match(R.skillText(lava,lava.skills[2],50,'nb'),/11\.175%/);
 });
 
-test('Only authored English skill-name fallbacks are labeled and reveal their Korean originals',()=>{
+test('Captured Alita translations replace the old authored-name fallback without false attribution',()=>{
  const c=require('../data/xssr-detail-copy.json'),alita=D.record('alita');
  for(const locale of Object.keys(c.locales)){
-  const doc=parseHTML(R.render(alita,locale)).document,notes=[...doc.querySelectorAll('[data-xssr-authored-name]')];assert.equal(notes.length,locale==='ko'?0:4);
-  for(const [index,note]of notes.entries()){assert.equal(note.querySelector('summary').textContent,c.locales[locale].ui.englishReferenceName);assert.equal(note.querySelector('[lang="ko"]').textContent,alita.skills[index].names.ko);assert(!note.hasAttribute('open'));}
+  const doc=parseHTML(R.render(alita,locale)).document,notes=[...doc.querySelectorAll('[data-xssr-authored-name]')];assert.equal(notes.length,0);
+  for(const skill of alita.skills)assert.equal(doc.querySelector('[data-xssr-skill="'+skill.clientId+'"] h3').textContent,skill.names[locale]);
   for(const id of ['lava','furiosa'])assert.equal(parseHTML(R.render(id,locale)).document.querySelectorAll('[data-xssr-authored-name]').length,0);
  }
 });

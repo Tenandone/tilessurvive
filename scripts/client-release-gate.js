@@ -26,12 +26,11 @@ function officialAdditions(data,routes,registry=officialRegistry(),locales=json(
  for(const h of registry.heroes){
   assert(/^[a-z][a-z0-9-]*$/.test(h.id)&&!ids.has(h.id),'Invalid or duplicate official hero identity');ids.add(h.id);
   assert.equal(h.rarity,'X-SSR','Unreviewed official rarity');
-  assert(['released','development','upcoming'].includes(h.release?.status),'Unknown official release state');
-  assert(h.release.sources?.length&&h.release.sources.every(u=>{try{const source=new URL(u);return source.protocol==='https:'&&(source.hostname==='tilesurvivegame.com'||['x.com','twitter.com'].includes(source.hostname)&&/^\/TilesSurvive\/status\/\d+\/?$/i.test(source.pathname));}catch{return false;}}),'Official hero lacks official evidence');
-  assert.equal(h.release.universalUnlock,false,'Universal server eligibility is not established');
+  const sources=h.release?.sources||[],captured=require('./xssr-details-data').record(h.id);
+  assert(sources.length?sources.every(u=>{try{const source=new URL(u);return source.protocol==='https:'&&(source.hostname==='tilesurvivegame.com'||['x.com','twitter.com'].includes(source.hostname)&&/^\/TilesSurvive\/status\/\d+\/?$/i.test(source.pathname));}catch{return false;}}):captured?.evidenceRefs?.length&&Number.isSafeInteger(captured.clientId),'Hero lacks verified client or official evidence');
   for(const l of locales){const n=h.names?.[l.code];assert(n&&typeof n.value==='string'&&n.value.trim(),'Missing official/fallback hero name '+h.id+':'+l.code);if(n.status==='english-fallback')assert.equal(n.value,h.names.en.value,'Fallback must preserve English name');}
   if(retained.has(h.id))assert.equal(h.clientId,retained.get(h.id).clientId,'Official registry changed retained client identity');
-  else {const verified=require('./xssr-details-data').record(h.id);assert(verified&&verified.clientId===h.clientId,'Public introduction cannot fabricate a client identity');assert.deepEqual(h.skills.map(s=>s.clientId),verified.skills.map(s=>s.clientId),'Verified hero skill binding changed');}
+  else {const verified=require('./xssr-details-data').record(h.id);if(verified){assert.equal(h.clientId,verified.clientId,'Public introduction cannot fabricate a client identity');assert.deepEqual(h.skills.map(s=>s.clientId),verified.skills.map(s=>s.clientId),'Verified hero skill binding changed');}else{assert.equal(h.clientId,null,'Public introduction cannot fabricate a client identity');assert.deepEqual(h.skills,[],'Official descriptions cannot fabricate client skill bindings');assert(!h.capabilities?.numericSkills&&!h.capabilities?.rankCosts&&!h.capabilities?.gearCosts,'Unknown numeric data cannot authorize calculations');}}
  }
  const additions=registry.heroes.filter(h=>!retained.has(h.id));
  assert.equal(routes.heroes.length,retained.size+additions.length,'Only reviewed identity routes may be published');
@@ -46,21 +45,22 @@ function reviewedSitemap(root=ROOT){
 }
 function validateOfficialIsolation(root=ROOT,overrides={}){
  const data=json(root,'data/hero-atlas-client.json'),routes=json(root,'data/hero-atlas-routes.json'),registry=officialRegistry(root),locales=json(root,'data/i18n/locales.json').locales,additions=officialAdditions(data,routes,registry,locales);
- const details=json(root,'data/xssr-details.json');assert.equal(details.version.game,'2.6.300');assert.equal(details.version.build,1531);require('./xssr-details-data').validate();
- const formation=overrides.formation||json(root,'data/v4-formation.json'),relations=overrides.relations||json(root,'data/hero-pet-relations.json'),retained=new Map(data.heroes.filter(h=>h.variant==='base').map(h=>[h.id,h.clientId]).concat(additions.map(h=>[h.id,details.heroes[h.id]?.clientId])));
+ const details=json(root,'data/xssr-details.json');assert.match(details.version.game,/^\d+\.\d+\.\d+$/);assert(Number.isSafeInteger(details.version.build)&&details.version.build>0);require('./xssr-details-data').validate();
+ const verifiedAdditions=additions.filter(h=>details.heroes[h.id]),formation=overrides.formation||json(root,'data/v4-formation.json'),relations=overrides.relations||json(root,'data/hero-pet-relations.json'),retained=new Map(data.heroes.filter(h=>h.variant==='base').map(h=>[h.id,h.clientId]).concat(verifiedAdditions.map(h=>[h.id,details.heroes[h.id].clientId])));
  assert.deepEqual(formation.heroes.map(h=>h.id).sort(),[...retained.keys()].sort(),'Formation must contain only verified client identities');
  for(const h of formation.heroes)assert.equal(h.clientId,retained.get(h.id),'Formation client identity differs from retained source');
- for(const h of additions){assert(!relations.heroes.some(r=>r.id===h.id),'Supplemental heroes must keep their own reviewed source');assert(!relations.rules.some(r=>r.heroId===h.id),'Unsupported pairing in legacy source');for(const r of formation.rules.filter(r=>r.heroId===h.id)){assert(r.heroSkillIds.every(id=>details.heroes[h.id].skills.some(s=>s.clientId===id)),'Unsupported hero skill in pairing');const pet=formation.pets.find(p=>p.id===r.petId);assert(pet&&r.petSkillIds.every(id=>pet.skills.some(s=>s.clientId===id)),'Unsupported pet skill in pairing');}}
+ for(const h of additions){assert(!relations.heroes.some(r=>r.id===h.id),'Supplemental heroes must keep their own reviewed source');assert(!relations.rules.some(r=>r.heroId===h.id),'Unsupported pairing in legacy source');for(const r of formation.rules.filter(r=>r.heroId===h.id)){assert(details.heroes[h.id]&&r.heroSkillIds.every(id=>details.heroes[h.id].skills.some(s=>s.clientId===id)),'Unsupported hero skill in pairing');const pet=formation.pets.find(p=>p.id===r.petId);assert(pet&&r.petSkillIds.every(id=>pet.skills.some(s=>s.clientId===id)),'Unsupported pet skill in pairing');}}
  const expectedSupplement=require('./sync-xssr-formation').additions(formation).rules;assert.deepEqual(formation.rules.filter(r=>additions.some(h=>h.id===r.heroId)),expectedSupplement,'Only source-derived supplemental pet rules may enter calculations');
  const privatePattern=/(?:[A-Z]:[\\/](?:Users|workspace)|authorized-decryption|decoded-language|normalized-complete-v1|raw-template-and-bindings)/i;
  for(const file of ['data/xssr-heroes.json','data/xssr-copy.json','data/xssr-lava-growth.json','data/xssr-details.json','data/hero-growth-profiles.json'])if(fs.existsSync(path.join(root,file)))assert(!privatePattern.test(read(root,file)),'Private client material in public X-SSR data');
- let pages=0;for(const h of additions)for(const l of locales){const route=routes.heroes.find(r=>r.id===h.id).routes[l.code],html=(overrides.readPage||((file)=>read(root,file)))(route.slice(1)+'index.html'),d=parseHTML(html).document,owner=d.querySelector('[data-hero-atlas-owned="xssr"]');
-  assert(owner&&owner.getAttribute('data-hero-id')===h.id,'Verified hero requires its reviewed X-SSR page owner');
-  assert.equal(Number(owner.getAttribute('data-client-hero-id')),details.heroes[h.id].clientId);
-  assert.deepEqual([...owner.querySelectorAll('[data-xssr-skill]')].map(n=>Number(n.getAttribute('data-xssr-skill'))),details.heroes[h.id].skills.map(s=>s.clientId),'Page must display only verified client skills');
+ let pages=0;if(!overrides.inputsOnly)for(const h of additions)for(const l of locales){const route=routes.heroes.find(r=>r.id===h.id).routes[l.code],html=(overrides.readPage||((file)=>read(root,file)))(route.slice(1)+'index.html'),d=parseHTML(html).document,verified=details.heroes[h.id],owner=d.querySelector('[data-hero-atlas-owned="'+(verified?'xssr':'announcement')+'"]');
+  assert(owner&&owner.getAttribute('data-hero-id')===h.id,'Hero requires its reviewed data-backed page owner');
+  if(verified){assert.equal(Number(owner.getAttribute('data-client-hero-id')),verified.clientId);assert.deepEqual([...owner.querySelectorAll('[data-xssr-skill]')].map(n=>Number(n.getAttribute('data-xssr-skill'))),verified.skills.map(s=>s.clientId),'Page must display only verified client skills');}
+  else {assert(!owner.hasAttribute('data-client-hero-id'),'Official-only page cannot claim a client ID');assert.equal(owner.querySelectorAll('[data-xssr-skill], [data-xssr-calculator]').length,0,'Unknown values must not enter a numeric calculator');}
+  assert.equal(owner.querySelectorAll('[data-hero-release]').length,0,'Release status must not gate hero content');
   assert(!privatePattern.test(html),'Private client filesystem path or raw audit material on an official hero page');pages++;
  }
- return {officialPages:pages,calculationIdentities:formation.heroes.length,officialGameplayRows:additions.length};
+ return {officialPages:pages,calculationIdentities:formation.heroes.length,officialGameplayRows:verifiedAdditions.length};
 }
 function validatePublication(data,publication,routes,registry=officialRegistry()){
  assert.equal(data.heroes.length,35,'A new client row requires an explicit publication review');
@@ -107,9 +107,11 @@ function preservedContent(html){
 function verifyPreserved(before,after,file){
  Analytics.preserved(before,after);
  const answerLocale=file.split('/')[0],answerRoute='/'+file.replace(/index\.html$/,'');
+ const Updates=require('./build-game-updates');after=Updates.validateAndStrip(after,answerLocale,answerRoute);before=Updates.strip(before);
  after=require('./answer-guide-content').validateAndStrip(after,answerLocale,answerRoute);before=require('./answer-guide-content').strip(before);
  const System=require('./build-v6-system');before=Identity.strip(System.strip(before));after=Identity.strip(System.strip(after));
  const locale=file.split('/')[0],route='/'+file.replace(/index\.html$/,'');
+ const Atlas=require('./build-hero-atlas');if(Atlas.isOwnedRoute(route)){Atlas.validateOwnership(after,locale,route);before=Atlas.project(before,locale,route);}
  if(route==='/'+locale+'/eras/nuclear-age/'){const Nuclear=require('./build-nuclear-age');Nuclear.validateOwnership(after,locale,route);before=Nuclear.project(before,locale,route);}
  const Buildings=require('./build-buildings-unified');
  if(Buildings.pages.includes(file)){
@@ -152,6 +154,13 @@ function validateBuildings(root=ROOT,{readPage=file=>read(root,file)}={}){
  for(const file of expected){const [locale,,slug]=file.split('/');assert.equal(owner.validateOwnership(readPage(file),locale,slug),true,file+' unified building ownership');}
  return {locales:codes.length,routes:registry.slugs.length,pages:expected.length,buildingIds:registry.model.buildings.length};
 }
+function validateInputs(root=ROOT){
+ const locales=json(root,'data/i18n/locales.json').locales;assert.equal(locales.length,21,'The published locale set must not shrink');
+ const publication=validatePublication(json(root,'data/hero-atlas-client.json'),json(root,'data/hero-atlas-publication.json'),json(root,'data/hero-atlas-routes.json'),officialRegistry(root));
+ Identity.validateAssets(root);hook(root);const isolation=validateOfficialIsolation(root,{inputsOnly:true});
+ const updates=require('./build-game-updates').validateModel();
+ return {status:'PASS',phase:'source-inputs',publication,isolation,updates};
+}
 function validate(root=ROOT,{before,backup,allowUnprojectedIdentity=false}={}){
  if(!allowUnprojectedIdentity)require('./build-reader-quality').validate(root);
  const identity=Identity.validate(root,{required:!allowUnprojectedIdentity}),reviewedRoutes=Reviewed.validate(root);
@@ -168,9 +177,10 @@ function validate(root=ROOT,{before,backup,allowUnprojectedIdentity=false}={}){
  const index=json(root,'data/search-index.json');assert.equal(index.itemCount,index.items.length);assert.equal(new Set(index.items.map(i=>i.url)).size,index.items.length);const indexed=new Set(index.items.map(i=>i.url));
  for(const l of registry){const raw=json(root,'data/search/'+l.code+'.json'),derived=json(root,'data/v3-search/'+l.code+'.json');assert.equal(raw.items.length,raw.itemCount);assert.equal(derived.items.length,raw.itemCount);assert.deepEqual(derived.items.map(({search,...item})=>item),raw.items,l.code+' search source preservation');for(const item of raw.items){assert(indexed.has(item.url),'Missing aggregate record');assert(item.url.startsWith('/'+l.code+'/'),'Cross-language search record');}}
  const answerGuides=require('./build-answer-guides').validate({root,required:!allowUnprojectedIdentity});
+ const Updates=require('./build-game-updates');for(const file of Updates.pages(root)){const locale=file.split('/')[0],route='/'+file.replace(/index\.html$/,'');Updates.validateOwnership(read(root,file),locale,route,{root,required:true});}
  if(!allowUnprojectedIdentity)require('./build-root-home').validate(root);
  if(before)verifyStableFiles(root,before);
  return {status:'PASS',locales:registry.length,canonicalPages:pages,sitemapURLs:actual.length,routeGroups:groups.length,searchRecords:index.itemCount,...model,...isolation,siteIdentity:identity,reviewedRoutes,buildingsUnified,growthBuildings,answerGuides};
 }
-module.exports={ROOT,BASELINE,officialRegistry,officialAdditions,reviewedSitemap,validateOfficialIsolation,publicFiles,snapshot,validatePublication,validateDocument,preservedContent,verifyPreserved,verifyStableFiles,hook,validateBuildings,validate};
+module.exports={ROOT,BASELINE,officialRegistry,officialAdditions,reviewedSitemap,validateOfficialIsolation,publicFiles,snapshot,validatePublication,validateDocument,preservedContent,verifyPreserved,verifyStableFiles,hook,validateBuildings,validateInputs,validate};
 if(require.main===module)console.log(JSON.stringify(validate()));

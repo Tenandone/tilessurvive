@@ -7,6 +7,7 @@ const path = require('node:path');
 const { execFileSync } = require('node:child_process');
 const { parseHTML } = require('linkedom');
 const G = require('./build-german-50');
+const Updates = require('./build-game-updates'), Ads = require('./install-adsense');
 const ROOT = path.resolve(__dirname, '..');
 const BASE = 'edbac42bb41ba4289c24caa5635e388f1cd80e53';
 const RU = 'ru/guides/reservoir-raid/index.html';
@@ -39,6 +40,13 @@ function* nodes(value) {
 const schemas = d => [...d.querySelectorAll('script[type="application/ld+json"]')].flatMap(s => [...nodes(JSON.parse(s.textContent))]);
 const refresh = d => d.querySelector('meta[http-equiv="refresh"]')?.getAttribute('content');
 const protectedScripts = d => [...d.querySelectorAll('script')].filter(s => /adsbygoogle|googletagmanager|gtag\(|consent|fundingchoices|__tcfapi/i.test(s.outerHTML)).map(s => s.outerHTML);
+// The new announcement owner has its own exact source/copy contract. Validate
+// it before comparing the inherited article; never silently discard unknown
+// additions, missing required notices or changes inside the new owner.
+function inheritedArticle(html, file) {
+  const locale = file.split('/')[0], route = '/' + file.replace(/index\.html$/, '');
+  return Updates.validateAndStrip(html, locale, route, { required: true });
+}
 
 test('German JSON localization handles regional English tags without rewriting other languages or IDs', () => {
   const value = { language: 'en-US', inLanguage: 'en-GB', id: 'en-US', unit: 'en-US', children: [
@@ -98,7 +106,7 @@ test('all three German aliases retain noindex and agree on the existing German d
 });
 
 test('Russian article, navigation and accessible video text are Russian with local schema destinations', () => {
-  const d = doc(read(RU));
+  const d = doc(inheritedArticle(read(RU), RU));
   assert.equal(d.documentElement.lang, 'ru');
   for (const n of d.querySelectorAll('main h1,main h2,main h3,main li,main p,main .note-box,main nav a')) {
     assert.match(text(n), /[А-Яа-яЁё]/, 'Russian text required: ' + text(n));
@@ -115,10 +123,10 @@ test('Russian article, navigation and accessible video text are Russian with loc
 });
 
 test('Russian translation preserves each article block numeric value, structure, anchors and video', () => {
-  // V3 adds separately verified privacy controls outside the original article.
+  // V3 and the reviewed announcement owner add content outside the article.
   // Compare the inherited article, preserving every original structural check.
   const strip=require('./build-v3-platform').strip;
-  const old = doc(strip(prior(RU))), current = doc(strip(read(RU)));
+  const old = doc(strip(prior(RU))), current = doc(strip(inheritedArticle(read(RU), RU)));
   const numericBlocks = d => [...d.querySelectorAll('main article h2,main article h3,main article li,main article p,main article .phase-label')].map(n => text(n).match(/[+−-]?\d+(?:[.,]\d+)?%?/g) || []);
   assert.deepEqual(numericBlocks(current), numericBlocks(old), 'same values in the same semantic blocks, including 30+10/R4/50%/+15%/phase numbers');
   const topology = d => [...d.querySelectorAll('main *')].map(n => [n.tagName, n.id, n.className]);
@@ -130,11 +138,35 @@ test('Russian translation preserves each article block numeric value, structure,
   for (const a of current.querySelectorAll('main a[href*="#"]')) assert(current.getElementById(a.href.split('#')[1]), 'fragment still exists ' + a.href);
 });
 
+test('article comparison rejects modified or missing announcements before stripping their owner', () => {
+  const html = read(RU), changed = doc(html);
+  const paragraph = changed.querySelector('[data-game-updates-owned="content"] p');
+  assert(paragraph, 'reviewed announcement is present');
+  paragraph.textContent += ' 999';
+  assert.throws(() => inheritedArticle(changed.toString(), RU), /Unreviewed update content/);
+  assert.throws(() => inheritedArticle(Updates.strip(html), RU), /Missing game updates/);
+  const linked = doc(html), link = linked.querySelector('[data-game-updates-owned="content"] a');
+  link.setAttribute('href', 'https://example.invalid/unreviewed');
+  assert.throws(() => inheritedArticle(linked.toString(), RU), /Unreviewed update content/);
+});
+
 test('all 26 owned pages preserve existing advertisement/analytics/consent scripts and numeric source tables', () => {
   const strip=require('./build-v3-platform').strip, migrate=require('./v3-affiliate-content').transformAnalytics;
   for (const file of [RU, ...DE_SCHEMA, ...ALIASES.map(a => a[0])]) {
-    const old = doc(migrate(strip(prior(file)))), current = doc(migrate(strip(read(file))));
-    assert.deepEqual(protectedScripts(current), protectedScripts(old), 'protected scripts unchanged except exact known GA consent migration: ' + file);
+    // The later reviewed publisher joins the original numeric profile to its
+    // matching prerequisites. Reconstruct that exact owner on the old fixture;
+    // preserve the current document and every unrelated numeric value as-is.
+    const buildings=require('./build-buildings-unified'),parts=file.split('/');
+    let expected=buildings.pages.includes(file)?buildings.project(prior(file),parts[0],parts[2]):prior(file);
+    if(parts[1]==='codes')expected=require('./build-gift-codes').project(require('./build-v3-platform').project(expected,parts[0],'/'+parts[0]+'/codes/'),parts[0]);
+    // Apply the existing publisher/exclusion contract only to the historical
+    // expectation. The current page must already satisfy it without repairs.
+    expected=Ads.project(expected,file);
+    const published=read(file);
+    assert.equal(Ads.project(published,file),published,'published AdSense policy already satisfied: '+file);
+    const answers=require('./answer-guide-content'),route='/'+file.replace(/index\.html$/,'');
+    const old = doc(migrate(strip(answers.strip(expected)))), current = doc(migrate(strip(answers.validateAndStrip(inheritedArticle(published,file),parts[0],route))));
+    assert.deepEqual(protectedScripts(current), protectedScripts(old), 'protected scripts follow exact existing AdSense policy and known GA consent migration: ' + file);
     const numericTables = d => [...d.querySelectorAll('main table tr')].map(n => text(n).match(/[+−-]?\d+(?:[.,]\d+)?%?/g) || []);
     assert.deepEqual(numericTables(current), numericTables(old), 'existing numeric tables unchanged: ' + file);
     const payloads = d => [...d.querySelectorAll('script[type="application/json"]')].filter(n=>!['ts-global-ui','ts-locale-routes'].includes(n.id)).map(n => n.textContent);

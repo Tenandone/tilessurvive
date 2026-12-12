@@ -5,8 +5,13 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 const {parseHTML}=require('linkedom');
 const L=require('./lib/global-localization'),S=require('../js/v3-search-core');
 const {atlasRoutes}=require('./build-hero-atlas-search');
-const ROOT=path.resolve(__dirname,'..');
+const ROOT=path.resolve(__dirname,'..'),Updates=require('./build-game-updates');
+function updateAliases(locale,route){
+ if(route!=='/'+locale+'/updates/')return [];
+ return Updates.model.sections.flatMap(section=>Updates.copy(locale).sections[section.id]).map(value=>({value,language:locale,source:'site-update'}));
+}
 function collect({root=ROOT}={}){
+  Updates.validateModel();
   const locales=JSON.parse(fs.readFileSync(path.join(root,'data/i18n/locales.json'),'utf8')).locales.map(l=>l.code);
   const groups=L.routeGroups(root),routes=new Map(groups.flatMap(g=>Object.values(g.routes).map(route=>[route,g])));
   const terms=JSON.parse(fs.readFileSync(path.join(root,'data/i18n/client-terms.json'),'utf8'));
@@ -25,6 +30,7 @@ function collect({root=ROOT}={}){
     for(const [route,rows] of pageRows){
       const file=path.resolve(root,'.'+route,'index.html');assert(file.startsWith(path.resolve(root)+path.sep),'Unsafe search route');assert(fs.existsSync(file),'Missing search page '+route);
       const html=fs.readFileSync(file,'utf8'),head=parseHTML((html.match(/<head\b[^>]*>[\s\S]*?<\/head>/i)||[''])[0]).document;
+      if(route==='/'+lang+'/updates/'||route==='/'+lang+'/database/pet-system/')Updates.validateOwnership(html,lang,route,{root,required:true});
       const canonical=head.querySelector('link[rel="canonical"]')?.getAttribute('href');
       const canonicalPath=canonical?new URL(canonical,L.publicOrigin).pathname:route;
       const group=routes.get(route)||routes.get(canonicalPath);assert(group,'Unmapped canonical search route '+route);
@@ -86,8 +92,8 @@ function collect({root=ROOT}={}){
     aliasesByEntity.set(id,[...aliases.values()].sort((a,b)=>a.language.localeCompare(b.language)||a.value.localeCompare(b.value)));
   }
   const shards={};
-  for(const lang of locales){const byUrl=new Map(records.filter(r=>r.lang===lang).map(r=>[r.item.url,r]));const items=inputs[lang].items.map(item=>{const row=byUrl.get(item.url);assert(row);const answerGuide=!item.url.includes('#')?require('./answer-guide-content').guide(lang,new URL(item.url,L.publicOrigin).pathname):null;const questionAliases=answerGuide?answerGuide.answers.map(a=>({value:a.question,language:lang,source:'site-question'})):[];return {...item,search:{entityId:row.entityId,category:S.category(item.type),primaryName:row.primaryName,aliases:[...aliasesByEntity.get(row.entityId),...questionAliases],contextNames:[...new Set([...(row.ownerName?(legacy[row.groupId]?.contextByEntity?.[row.entityId]||legacy[row.groupId]?.contextNames||[]):[]),...entities.get(row.entityId).map(r=>r.ownerName).filter(Boolean)])],clientIds:row.clientIds,...(row.hero?{hero:{identityId:row.hero.identityId,formId:row.hero.id,clientId:row.hero.clientId,nameKey:row.hero.nameKey,nameStatus:row.hero.names[lang]?.status||'unavailable'}}:{})}};});shards[lang]={schemaVersion:3,language:lang,itemCount:items.length,items};assert.deepEqual(items.map(({search,...original})=>original),inputs[lang].items,'All original records and order preserved '+lang);}
+  for(const lang of locales){const byUrl=new Map(records.filter(r=>r.lang===lang).map(r=>[r.item.url,r]));const items=inputs[lang].items.map(item=>{const row=byUrl.get(item.url);assert(row);const answerGuide=!item.url.includes('#')?require('./answer-guide-content').guide(lang,new URL(item.url,L.publicOrigin).pathname):null;const questionAliases=answerGuide?answerGuide.answers.map(a=>({value:a.question,language:lang,source:'site-question'})):[];return {...item,search:{entityId:row.entityId,category:S.category(item.type),primaryName:row.primaryName,aliases:[...aliasesByEntity.get(row.entityId),...questionAliases,...updateAliases(lang,item.url)],contextNames:[...new Set([...(row.ownerName?(legacy[row.groupId]?.contextByEntity?.[row.entityId]||legacy[row.groupId]?.contextNames||[]):[]),...entities.get(row.entityId).map(r=>r.ownerName).filter(Boolean)])],clientIds:row.clientIds,...(row.hero?{hero:{identityId:row.hero.identityId,formId:row.hero.id,clientId:row.hero.clientId,nameKey:row.hero.nameKey,nameStatus:row.hero.names[lang]?.status||'unavailable'}}:{})}};});shards[lang]={schemaVersion:3,language:lang,itemCount:items.length,items};assert.deepEqual(items.map(({search,...original})=>original),inputs[lang].items,'All original records and order preserved '+lang);}
   return {shards,summary:{locales:locales.length,originalRecords:records.length,outputRecords:Object.values(shards).reduce((n,s)=>n+s.items.length,0),entities:entities.size,officialTermAssociations:officialLinks,sourceGameVersion:terms.gameVersion,sourceGameBuild:terms.gameBuild,sourceObservedDate:terms.observedDate,counts:Object.fromEntries(locales.map(l=>[l,shards[l].itemCount]))}};
 }
 function build(options={}){const result=collect(options),root=options.root||ROOT;for(const [lang,shard] of Object.entries(result.shards)){const file=path.join(root,'data/v3-search',lang+'.json'),text=JSON.stringify(shard)+'\n';fs.mkdirSync(path.dirname(file),{recursive:true});if(!fs.existsSync(file)||fs.readFileSync(file,'utf8')!==text)fs.writeFileSync(file,text);}console.log(JSON.stringify(result.summary));return result;}
-module.exports={collect,build};if(require.main===module)build();
+module.exports={collect,build,updateAliases};if(require.main===module)build();

@@ -31,7 +31,7 @@ function skillRange(s,from,to){
 function projectHero(id,data=Data.data){
  const h=data.heroes[id];assert(h,'Unknown hero');
  const rankIds=[...new Set(h.growth.rankRows.map(r=>r.rank))],manual=h.skills.filter(s=>!s.automaticUpgrade);
- return{hero:h,version:data.version,visualStarMappingVerified:false,
+ return{hero:h,version:h.version||data.version,visualStarMappingVerified:false,
   growth:rankIds.map(rank=>({rank,steps:h.growth.rankRows.filter(r=>r.rank===rank).length,incremental:rankRange(h,rank-1,rank),cumulative:rankRange(h,0,rank)})),
   growthExample:rankRange(h,3,rankIds.at(-1)),
   skills:manual.map(s=>({skill:s,total:skillRange(s,s.configuredLevelRange.min,s.configuredLevelRange.max),example:skillRange(s,1,10)})),

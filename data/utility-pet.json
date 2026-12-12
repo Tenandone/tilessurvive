@@ -1,0 +1,1682 @@
+{
+  "version": {
+    "game": "2.6.400",
+    "build": 1546
+  },
+  "provenance": {
+    "indexSHA256": "be9a0a4e51fc7b79456695f571a8a8799af2543891136a019b66a1a4451f09bc",
+    "pet": 173800011,
+    "siteTranslations": [
+      "ar",
+      "vi",
+      "nb"
+    ],
+    "originalStoryLocales": [
+      "en",
+      "ko",
+      "zh-cn"
+    ],
+    "itemIds": [
+      210616,
+      210617,
+      210636,
+      210655,
+      210656,
+      210657,
+      210658,
+      210659,
+      210660,
+      210664,
+      210665,
+      210666,
+      210667,
+      210696,
+      210697,
+      210698,
+      210699,
+      210700,
+      210701,
+      210702,
+      210703,
+      210704,
+      210705,
+      210706,
+      210707
+    ]
+  },
+  "hatchHours": 23,
+  "cooldownHours": 24,
+  "unlockStages": [
+    0,
+    2,
+    4,
+    5
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "exp": 120,
+      "power": 20819
+    },
+    {
+      "level": 2,
+      "exp": 130,
+      "power": 28568
+    },
+    {
+      "level": 3,
+      "exp": 140,
+      "power": 36137
+    },
+    {
+      "level": 4,
+      "exp": 150,
+      "power": 43806
+    },
+    {
+      "level": 5,
+      "exp": 160,
+      "power": 51375
+    },
+    {
+      "level": 6,
+      "exp": 170,
+      "power": 59124
+    },
+    {
+      "level": 7,
+      "exp": 180,
+      "power": 66693
+    },
+    {
+      "level": 8,
+      "exp": 190,
+      "power": 74362
+    },
+    {
+      "level": 9,
+      "exp": 200,
+      "power": 81931
+    },
+    {
+      "level": 10,
+      "exp": 210,
+      "power": 89680
+    },
+    {
+      "level": 11,
+      "exp": 220,
+      "power": 97249
+    },
+    {
+      "level": 12,
+      "exp": 240,
+      "power": 104818
+    },
+    {
+      "level": 13,
+      "exp": 260,
+      "power": 112567
+    },
+    {
+      "level": 14,
+      "exp": 290,
+      "power": 120136
+    },
+    {
+      "level": 15,
+      "exp": 320,
+      "power": 127805
+    },
+    {
+      "level": 16,
+      "exp": 360,
+      "power": 135374
+    },
+    {
+      "level": 17,
+      "exp": 390,
+      "power": 143123
+    },
+    {
+      "level": 18,
+      "exp": 430,
+      "power": 150692
+    },
+    {
+      "level": 19,
+      "exp": 470,
+      "power": 158361
+    },
+    {
+      "level": 20,
+      "exp": 520,
+      "power": 165930
+    },
+    {
+      "level": 21,
+      "exp": 570,
+      "power": 173579
+    },
+    {
+      "level": 22,
+      "exp": 610,
+      "power": 181248
+    },
+    {
+      "level": 23,
+      "exp": 680,
+      "power": 188817
+    },
+    {
+      "level": 24,
+      "exp": 730,
+      "power": 196486
+    },
+    {
+      "level": 25,
+      "exp": 800,
+      "power": 204135
+    },
+    {
+      "level": 26,
+      "exp": 850,
+      "power": 211804
+    },
+    {
+      "level": 27,
+      "exp": 940,
+      "power": 219373
+    },
+    {
+      "level": 28,
+      "exp": 990,
+      "power": 227122
+    },
+    {
+      "level": 29,
+      "exp": 1080,
+      "power": 234691
+    },
+    {
+      "level": 30,
+      "exp": 1140,
+      "power": 242360
+    },
+    {
+      "level": 31,
+      "exp": 1230,
+      "power": 249929
+    },
+    {
+      "level": 32,
+      "exp": 1400,
+      "power": 257578
+    },
+    {
+      "level": 33,
+      "exp": 1400,
+      "power": 265247
+    },
+    {
+      "level": 34,
+      "exp": 1500,
+      "power": 272816
+    },
+    {
+      "level": 35,
+      "exp": 1600,
+      "power": 280485
+    },
+    {
+      "level": 36,
+      "exp": 1700,
+      "power": 288134
+    },
+    {
+      "level": 37,
+      "exp": 1800,
+      "power": 295803
+    },
+    {
+      "level": 38,
+      "exp": 2000,
+      "power": 303372
+    },
+    {
+      "level": 39,
+      "exp": 2000,
+      "power": 311121
+    },
+    {
+      "level": 40,
+      "exp": 2200,
+      "power": 318690
+    },
+    {
+      "level": 41,
+      "exp": 2300,
+      "power": 326259
+    },
+    {
+      "level": 42,
+      "exp": 2400,
+      "power": 333928
+    },
+    {
+      "level": 43,
+      "exp": 2600,
+      "power": 341577
+    },
+    {
+      "level": 44,
+      "exp": 2600,
+      "power": 349246
+    },
+    {
+      "level": 45,
+      "exp": 2800,
+      "power": 356815
+    },
+    {
+      "level": 46,
+      "exp": 2900,
+      "power": 364484
+    },
+    {
+      "level": 47,
+      "exp": 3100,
+      "power": 372133
+    },
+    {
+      "level": 48,
+      "exp": 3200,
+      "power": 379802
+    },
+    {
+      "level": 49,
+      "exp": 3400,
+      "power": 387371
+    },
+    {
+      "level": 50,
+      "exp": 3500,
+      "power": 395120
+    },
+    {
+      "level": 51,
+      "exp": 3700,
+      "power": 402689
+    },
+    {
+      "level": 52,
+      "exp": 3900,
+      "power": 410258
+    },
+    {
+      "level": 53,
+      "exp": 4000,
+      "power": 417927
+    },
+    {
+      "level": 54,
+      "exp": 4200,
+      "power": 425576
+    },
+    {
+      "level": 55,
+      "exp": 4300,
+      "power": 433245
+    },
+    {
+      "level": 56,
+      "exp": 4600,
+      "power": 440814
+    },
+    {
+      "level": 57,
+      "exp": 4700,
+      "power": 448483
+    },
+    {
+      "level": 58,
+      "exp": 4900,
+      "power": 456132
+    },
+    {
+      "level": 59,
+      "exp": 5100,
+      "power": 463801
+    },
+    {
+      "level": 60,
+      "exp": 5300,
+      "power": 471370
+    },
+    {
+      "level": 61,
+      "exp": 5600,
+      "power": 478939
+    },
+    {
+      "level": 62,
+      "exp": 5700,
+      "power": 486688
+    },
+    {
+      "level": 63,
+      "exp": 6000,
+      "power": 494257
+    },
+    {
+      "level": 64,
+      "exp": 6200,
+      "power": 501926
+    },
+    {
+      "level": 65,
+      "exp": 6400,
+      "power": 509575
+    },
+    {
+      "level": 66,
+      "exp": 6500,
+      "power": 517244
+    },
+    {
+      "level": 67,
+      "exp": 6800,
+      "power": 524813
+    },
+    {
+      "level": 68,
+      "exp": 7100,
+      "power": 532482
+    },
+    {
+      "level": 69,
+      "exp": 7300,
+      "power": 540131
+    },
+    {
+      "level": 70,
+      "exp": 7500,
+      "power": 547800
+    },
+    {
+      "level": 71,
+      "exp": 7700,
+      "power": 555369
+    },
+    {
+      "level": 72,
+      "exp": 8100,
+      "power": 562938
+    },
+    {
+      "level": 73,
+      "exp": 8200,
+      "power": 570687
+    },
+    {
+      "level": 74,
+      "exp": 8600,
+      "power": 578256
+    },
+    {
+      "level": 75,
+      "exp": 8800,
+      "power": 585925
+    },
+    {
+      "level": 76,
+      "exp": 9100,
+      "power": 593574
+    },
+    {
+      "level": 77,
+      "exp": 9300,
+      "power": 601243
+    },
+    {
+      "level": 78,
+      "exp": 9700,
+      "power": 608812
+    },
+    {
+      "level": 79,
+      "exp": 9900,
+      "power": 616481
+    },
+    {
+      "level": 80,
+      "exp": 10100,
+      "power": 624130
+    },
+    {
+      "level": 81,
+      "exp": 10500,
+      "power": 631699
+    },
+    {
+      "level": 82,
+      "exp": 10700,
+      "power": 639368
+    },
+    {
+      "level": 83,
+      "exp": 11300,
+      "power": 646937
+    },
+    {
+      "level": 84,
+      "exp": 11300,
+      "power": 654686
+    },
+    {
+      "level": 85,
+      "exp": 11800,
+      "power": 662255
+    },
+    {
+      "level": 86,
+      "exp": 11900,
+      "power": 669924
+    },
+    {
+      "level": 87,
+      "exp": 12500,
+      "power": 677493
+    },
+    {
+      "level": 88,
+      "exp": 12600,
+      "power": 685242
+    },
+    {
+      "level": 89,
+      "exp": 13100,
+      "power": 692811
+    },
+    {
+      "level": 90,
+      "exp": 13400,
+      "power": 700480
+    },
+    {
+      "level": 91,
+      "exp": 13600,
+      "power": 708129
+    },
+    {
+      "level": 92,
+      "exp": 14100,
+      "power": 715698
+    },
+    {
+      "level": 93,
+      "exp": 14300,
+      "power": 723367
+    },
+    {
+      "level": 94,
+      "exp": 15000,
+      "power": 730936
+    },
+    {
+      "level": 95,
+      "exp": 15000,
+      "power": 738685
+    },
+    {
+      "level": 96,
+      "exp": 15600,
+      "power": 746254
+    },
+    {
+      "level": 97,
+      "exp": 15700,
+      "power": 753923
+    },
+    {
+      "level": 98,
+      "exp": 16500,
+      "power": 761492
+    },
+    {
+      "level": 99,
+      "exp": 16500,
+      "power": 769241
+    },
+    {
+      "level": 100,
+      "exp": 0,
+      "power": 776810
+    }
+  ],
+  "training": [
+    {
+      "stage": 0,
+      "skillCaps": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 20,
+      "marksPerStep": 5,
+      "marks": 100
+    },
+    {
+      "stage": 1,
+      "skillCaps": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "steps": 20,
+      "marksPerStep": 10,
+      "marks": 200
+    },
+    {
+      "stage": 2,
+      "skillCaps": [
+        3,
+        1,
+        0,
+        0
+      ],
+      "steps": 20,
+      "marksPerStep": 20,
+      "marks": 400
+    },
+    {
+      "stage": 3,
+      "skillCaps": [
+        4,
+        1,
+        0,
+        0
+      ],
+      "steps": 20,
+      "marksPerStep": 30,
+      "marks": 600
+    },
+    {
+      "stage": 4,
+      "skillCaps": [
+        5,
+        1,
+        1,
+        0
+      ],
+      "steps": 20,
+      "marksPerStep": 35,
+      "marks": 700
+    },
+    {
+      "stage": 5,
+      "skillCaps": [
+        6,
+        1,
+        1,
+        1
+      ],
+      "steps": 0,
+      "marksPerStep": null,
+      "marks": 0
+    }
+  ],
+  "locales": {
+    "en": {
+      "stage": "Training stage",
+      "hatch": "Hatching time",
+      "items": "Items",
+      "name": "Bamboo",
+      "type": "Utility",
+      "description": "Bamboo isn't much of a fighter, but it has unique production skills.",
+      "story": "Bamboo is a panda who's remarkably easy to figure out. Whenever someone shouts, \"Time to eat!\" Bamboo is always the first to sit up. But the moment someone calls, \"Time for training!\" it instantly falls asleep, complete with tiny little snores. Everyone knows exactly what Bamboo is up to, but nobody calls it out. Instead, they simply wave a freshly picked, tender bamboo shoot right under its nose.",
+      "egg": "Pet Egg (Bamboo)",
+      "mark": "Mark (Bamboo)",
+      "skills": [
+        {
+          "name": "Bountiful Bamboo",
+          "effect": "Increases Pet Feeding EXP by 5%. Activate to collect a random amount of Pet Food of random qualities. (CD: 24h)"
+        },
+        {
+          "name": "Bamboo Nourishment",
+          "effect": "Reduces Hatching Time by 10%."
+        },
+        {
+          "name": "Bamboo Treats",
+          "effect": "When hatching, additional Pet Marks +1."
+        },
+        {
+          "name": "Panda's Blessing",
+          "effect": "The Pet Feeding EXP bonus granted by Bountiful Bamboo +5%."
+        }
+      ],
+      "handbook": {
+        "eggName": "Pet Egg (Legendary)",
+        "eggDescription": "Hatches a random Epic or Legendary Pet.",
+        "defenseName": "All Pets' Defense",
+        "stoneName": "Radiant Stone",
+        "transformTitle": "Transform",
+        "extraEffect": "Pet Feeding EXP is additionally increased by 5%.",
+        "trainingRewardsTitle": "Training Rewards",
+        "attackName": "Hero Attack",
+        "defenseStatName": "Hero Defense",
+        "healthName": "Hero Health",
+        "stageTitles": {
+          "1": "Stage 1 Rewards",
+          "3": "Stage 3 Rewards",
+          "5": "Stage 5 Rewards"
+        }
+      }
+    },
+    "ko": {
+      "stage": "훈련 단계",
+      "hatch": "부화 시간",
+      "items": "아이템",
+      "name": "판바오",
+      "type": "기능형",
+      "description": "판바오는 전투에 소질 없지만, 아주 특별한 생산 스킬을 보유하고 있습니다.",
+      "story": "판바오는 속마음을 아주 알기 쉬운 판다입니다. 누군가 \"밥 먹자!\"라고 외치면 언제나 가장 먼저 벌떡 일어나고, \"훈련하자!\"란 소리가 들리는 순간, 코 고는 소리를 작게 내면서 순식간에 잠들어버립니다. 모두가 판바오의 꿍꿍이를 훤히 알고 있지만, 아무도 이런 점을 지적하지 않습니다. 그저 갓 캐낸 싱싱하고 연한 죽순 하나를 녀석 코앞에서 살랑살랑 흔들어 보일 뿐입니다.",
+      "egg": "판바오 펫에그",
+      "mark": "판바오 (각인)",
+      "skills": [
+        {
+          "name": "대나무 풍년",
+          "effect": "펫에게 먹이를 줄 때 경험치가 5% 증가합니다. 직접 사용 시 랜덤 등급의 펫 식량을 랜덤 수량으로 획득할 수 있습니다. (쿨타임: 24시간)"
+        },
+        {
+          "name": "대나무 자양분",
+          "effect": "부화 시간이 10% 단축됩니다."
+        },
+        {
+          "name": "대나무 선물",
+          "effect": "부화 시 획득하는 펫 각인이 추가로 1 증가합니다."
+        },
+        {
+          "name": "팬더 축복",
+          "effect": "대나무 풍년 스킬의 먹이주기 경험치 향상 효과가 5% 증가합니다."
+        }
+      ],
+      "handbook": {
+        "eggName": "진귀 펫에그",
+        "eggDescription": "랜덤으로 에픽 또는 전설 등급의 펫을 부화시킬 수 있습니다.",
+        "defenseName": "모든 펫 방어력",
+        "stoneName": "진화석",
+        "transformTitle": "진화",
+        "extraEffect": "펫 먹이주기 경험치가 5% 추가 증가합니다.",
+        "trainingRewardsTitle": "훈련 포상",
+        "attackName": "영웅 공격",
+        "defenseStatName": "영웅 방어",
+        "healthName": "영웅 체력",
+        "stageTitles": {
+          "1": "1 단계 보상",
+          "3": "3 단계 보상",
+          "5": "5 단계 보상"
+        }
+      }
+    },
+    "ja": {
+      "stage": "訓練段階",
+      "hatch": "孵化時間",
+      "items": "アイテム",
+      "name": "タケマル",
+      "type": "機能型",
+      "description": "タケマルは戦闘こそ苦手ですが、独自の生産スキルを持っています",
+      "story": "ご飯の時間だと真っ先に起きるタケマル。訓練と聞いた途端に寝たふりをするので、みんなは鼻先で新鮮なタケノコを揺らします。",
+      "egg": "ペットのタマゴ（タケマル）",
+      "mark": "タケマルの印",
+      "skills": [
+        {
+          "name": "竹のごちそう",
+          "effect": "ペットへの餌やりで獲得する経験値が5%増加します。使用するとペットフードを獲得でき、品質と数量はランダムに決まります（クールタイム：24時間）"
+        },
+        {
+          "name": "竹の恵み",
+          "effect": "孵化時間が10%短縮されます"
+        },
+        {
+          "name": "竹林の贈り物",
+          "effect": "ペットのタマゴの孵化時に、ペットの印を追加で1個獲得できます"
+        },
+        {
+          "name": "パンダの祝福",
+          "effect": "スキル竹のごちそうによるペットの餌やり経験値ボーナスが、さらに5%増加します"
+        }
+      ],
+      "handbook": {
+        "eggName": "レジェンドタマゴ",
+        "eggDescription": "エピックまたはレジェンド品質のペットがランダムで孵化します",
+        "defenseName": "全ペットの防御力ボーナス",
+        "stoneName": "幻化石",
+        "transformTitle": "幻化",
+        "extraEffect": "ペットへの餌やりで獲得する経験値が、さらに5%増加します",
+        "trainingRewardsTitle": "訓練報酬",
+        "attackName": "英雄攻撃力",
+        "defenseStatName": "英雄防御力",
+        "healthName": "英雄HP",
+        "stageTitles": {
+          "1": "第1段階報酬",
+          "3": "第3段階報酬",
+          "5": "第5段階報酬"
+        }
+      }
+    },
+    "zh-tw": {
+      "stage": "訓練階段",
+      "hatch": "孵化時間",
+      "items": "道具",
+      "name": "筍寶",
+      "type": "功能型",
+      "description": "筍寶不擅長戰鬥，卻擁有獨特的生產技能",
+      "story": "聽到開飯，筍寶總是第一個起身。一聽到要訓練，牠就打起呼來。大家只好拿新鮮的竹筍在牠鼻子前晃一晃。",
+      "egg": "筍寶寵物蛋",
+      "mark": "筍寶（印記）",
+      "skills": [
+        {
+          "name": "竹食豐年",
+          "effect": "寵物餵食經驗提升5%。主動使用可收穫隨機品質和數量的寵物食物。（CD：24小時）"
+        },
+        {
+          "name": "竹香滋養",
+          "effect": "孵化時間縮短10%。"
+        },
+        {
+          "name": "竹林饋贈",
+          "effect": "孵化時，獲得的寵物印記額外+1。"
+        },
+        {
+          "name": "熊貓祝福",
+          "effect": "技能竹食豐年餵食經驗提升效果+5%。"
+        }
+      ],
+      "handbook": {
+        "eggName": "珍稀寵物蛋",
+        "eggDescription": "可孵化出隨機紫色或橘色品質寵物",
+        "defenseName": "所有寵物防禦提升",
+        "stoneName": "幻化石",
+        "transformTitle": "幻化",
+        "extraEffect": "寵物餵食經驗額外提升5%。",
+        "trainingRewardsTitle": "訓練嘉獎",
+        "attackName": "英雄攻擊",
+        "defenseStatName": "英雄防禦",
+        "healthName": "英雄生命",
+        "stageTitles": {
+          "1": "1階段獎勵",
+          "3": "3階段獎勵",
+          "5": "5階段獎勵"
+        }
+      }
+    },
+    "de": {
+      "stage": "Trainingsstufe",
+      "hatch": "Brutzeit",
+      "items": "Gegenstände",
+      "name": "Bambus",
+      "type": "Hilfe",
+      "description": "Bambus ist zwar kein besonders guter Kämpfer, verfügt aber über einzigartige Produktionsfähigkeiten.",
+      "story": "Beim Ruf zum Essen ist Bambus sofort wach. Sobald es ans Training geht, schnarcht der Panda. Die anderen wedeln dann mit einem frischen Bambusspross vor seiner Nase.",
+      "egg": "Haustier-Ei (Bambus)",
+      "mark": "Abzeichen (Bambus)",
+      "skills": [
+        {
+          "name": "Üppiger Bambus",
+          "effect": "Erhöht die Haustierfütterung-EP um 5 %. Aktivieren, um eine zufällige Menge an Haustiernahrung in zufälliger Qualität zu erhalten. (Abklingzeit: 24 Std.)"
+        },
+        {
+          "name": "Bambusnahrung",
+          "effect": "Reduziert die Brützeit um 10%."
+        },
+        {
+          "name": "Bambusleckerli",
+          "effect": "Zusätzliche Haustierabzeichen beim Schlüpfen +1."
+        },
+        {
+          "name": "Panda-Segen",
+          "effect": "Haustierfütterung-EP-Bonus durch Üppiger Bambus +5 %."
+        }
+      ],
+      "handbook": {
+        "eggName": "Haustier-Ei (Legendär)",
+        "eggDescription": "Brütet ein zufälliges episches oder legendäres Haustier aus.",
+        "defenseName": "Haustierverteidigung-Bonus",
+        "stoneName": "Leuchtender Stein",
+        "transformTitle": "Verwandeln",
+        "extraEffect": "Haustierfütterung-EP wird zusätzlich um 5 % erhöht.",
+        "trainingRewardsTitle": "Trainingsbelohnungen",
+        "attackName": "Heldenangriff",
+        "defenseStatName": "Heldenverteidigung",
+        "healthName": "Heldenzustand",
+        "stageTitles": {
+          "1": "Belohnungen für Phase 1",
+          "3": "Belohnungen für Phase 3",
+          "5": "Belohnungen für Phase 5"
+        }
+      }
+    },
+    "ru": {
+      "stage": "Этап тренировки",
+      "hatch": "Время инкубации",
+      "items": "Предметы",
+      "name": "Бамбук",
+      "type": "Функциональн.",
+      "description": "Боец из Бамбука неважный, зато он обладает уникальными производственными навыками.",
+      "story": "На обед Бамбук вскакивает первым. При слове «тренировка» панда начинает храпеть. Тогда друзья подносят к его носу свежий побег бамбука.",
+      "egg": "Яйцо питомцев (Бамбук)",
+      "mark": "Отметка: Бамбук",
+      "skills": [
+        {
+          "name": "Бамбуковое изобилие",
+          "effect": "Увеличивает опыт кормления питомца на 5%. При активации позволяет получить случайное количество корма для питомцев случайного качества. (Перезарядка: 24 ч.)"
+        },
+        {
+          "name": "Бамбуковое питание",
+          "effect": "Время вылупления снижается на 10%."
+        },
+        {
+          "name": "Бамбуковые угощения",
+          "effect": "При вылуплении дает дополнительно +1 к отметкам питомца."
+        },
+        {
+          "name": "Благословение панды",
+          "effect": "Бонус к опыту кормления питомцев от навыка Изобилие бамбука увеличивается на 5%."
+        }
+      ],
+      "handbook": {
+        "eggName": "Яйцо питомцев (Легенд.)",
+        "eggDescription": "Вылупляется случайный питомец эпического или легендарного качества.",
+        "defenseName": "Бонус к обороне питомцев",
+        "stoneName": "Сияющий камень",
+        "transformTitle": "Преобразовать",
+        "extraEffect": "Опыт кормления питомца дополнительно увеличивается на 5%.",
+        "trainingRewardsTitle": "Награды за обучение",
+        "attackName": "Атака героя",
+        "defenseStatName": "Оборона героя",
+        "healthName": "Здоровье героя",
+        "stageTitles": {
+          "1": "Награды этапа 1",
+          "3": "Награды этапа 3",
+          "5": "Награды этапа 5"
+        }
+      }
+    },
+    "zh-cn": {
+      "stage": "训练阶段",
+      "hatch": "孵化时间",
+      "items": "道具",
+      "name": "笋宝",
+      "type": "功能型",
+      "description": "笋宝不擅长战斗，却拥有独特的生产技能",
+      "story": "笋宝是一只很好懂的熊猫。每当有人喊“开饭啦”，笋宝总是第一个坐起来；每当有人喊“训练啦”，它就立刻睡着，还打起了小呼噜。大家都识破了，但谁也不拆穿，只是默默把一根刚采掘的嫩笋放在它鼻子前面晃一晃。",
+      "egg": "笋宝宠物蛋",
+      "mark": "笋宝（印记）",
+      "skills": [
+        {
+          "name": "竹食丰年",
+          "effect": "宠物喂食经验提升5%。主动使用可收获随机品质和数量的宠物食物。（CD:24小时）"
+        },
+        {
+          "name": "竹香滋养",
+          "effect": "孵化时间缩短10%。"
+        },
+        {
+          "name": "竹林馈赠",
+          "effect": "孵化时，获得的宠物印记额外+1。"
+        },
+        {
+          "name": "熊猫祝福",
+          "effect": "技能竹食丰年喂食经验提升效果+5%。"
+        }
+      ],
+      "handbook": {
+        "eggName": "珍稀宠物蛋",
+        "eggDescription": "可孵化出随机紫色或橙色品质宠物",
+        "defenseName": "所有宠物防御",
+        "stoneName": "幻化石",
+        "transformTitle": "幻化",
+        "extraEffect": "宠物喂食经验额外提升5%。",
+        "trainingRewardsTitle": "训练嘉奖",
+        "attackName": "英雄攻击",
+        "defenseStatName": "英雄防御",
+        "healthName": "英雄生命",
+        "stageTitles": {
+          "1": "1阶段奖励",
+          "3": "3阶段奖励",
+          "5": "5阶段奖励"
+        }
+      }
+    },
+    "ar": {
+      "stage": "مرحلة التدريب",
+      "hatch": "مدة الفقس",
+      "items": "العناصر",
+      "name": "Bamboo",
+      "type": "خدمات",
+      "description": "يساعد بامبو في إطعام الحيوانات الأليفة وفقس البيض ولا يشارك في القتال.",
+      "story": "ينهض بامبو أولاً عندما يحين وقت الطعام. وما إن يسمع كلمة «تدريب» حتى يبدأ بالشخير، فيلوّح أصدقاؤه ببرعم خيزران طازج أمام أنفه.",
+      "egg": "بيضة بامبو",
+      "mark": "علامة بامبو",
+      "skills": [
+        {
+          "name": "حصاد الخيزران",
+          "effect": "تزداد خبرة الإطعام بنسبة 5%. تمنح المهارة عند تفعيلها كمية عشوائية من الطعام بجودة عشوائية كل 24 ساعة."
+        },
+        {
+          "name": "غذاء الخيزران",
+          "effect": "تنخفض مدة الفقس بنسبة 10%."
+        },
+        {
+          "name": "هدية الخيزران",
+          "effect": "تحصل على علامة إضافية واحدة عند الفقس."
+        },
+        {
+          "name": "بركة الباندا",
+          "effect": "تزيد مكافأة خبرة الإطعام لمهارة حصاد الخيزران بنسبة 5%."
+        }
+      ],
+      "handbook": {
+        "eggName": "بيضة حيوان أليف (أسطورية)",
+        "eggDescription": "تفقس حيوانًا أليفًا ملحميًا أو أسطوريًا عشوائيًا.",
+        "defenseName": "دفاع جميع الحيوانات الأليفة",
+        "stoneName": "حجر مشع",
+        "transformTitle": "تحوّل",
+        "extraEffect": "تزداد خبرة إطعام الحيوانات الأليفة بنسبة إضافية قدرها 5%.",
+        "trainingRewardsTitle": "مكافآت التدريب",
+        "attackName": "هجوم جميع الأبطال",
+        "defenseStatName": "دفاع جميع الأبطال",
+        "healthName": "صحة جميع الأبطال",
+        "stageTitles": {
+          "1": "مكافآت المرحلة 1",
+          "3": "مكافآت المرحلة 3",
+          "5": "مكافآت المرحلة 5"
+        }
+      }
+    },
+    "nl": {
+      "stage": "Trainingsfase",
+      "hatch": "Uitbroedtijd",
+      "items": "Voorwerpen",
+      "name": "Bamboe",
+      "type": "Nuttig",
+      "description": "Bamboe is geen groot vechter maar heeft unieke productievaardigheden.",
+      "story": "Voor het eten zit Bamboe als eerste klaar. Zodra iemand over training begint, snurkt de panda. Dan zwaaien zijn vrienden met een verse bamboescheut voor zijn neus.",
+      "egg": "Huisdierenei (Bamboe)",
+      "mark": "Markering (Bamboe)",
+      "skills": [
+        {
+          "name": "Overdaad aan bamboe",
+          "effect": "Verhoogt huisdiervoer-XP met 5%. Activeren voor een willekeurige hoeveelheid huisdiervoer van willekeurige kwaliteit. (CD: 24u)"
+        },
+        {
+          "name": "Bamboevoeding",
+          "effect": "Vermindert de uitbroedtijd met 10%."
+        },
+        {
+          "name": "Bamboetraktaties",
+          "effect": "Bij het uitbroeden, extra huisdiermarkeringen +1."
+        },
+        {
+          "name": "Zegen van de panda",
+          "effect": "De huisdiervoer-XP-bonus van Overdaad aan bamboe +5%."
+        }
+      ],
+      "handbook": {
+        "eggName": "Huisdierei (legendarisch)",
+        "eggDescription": "Broedt een willekeurig episch of legendarisch huisdier uit.",
+        "defenseName": "Verdedigingsbonus huisdier",
+        "stoneName": "Stralende steen",
+        "transformTitle": "Transformeren",
+        "extraEffect": "Huisdiervoer-XP wordt met 5% extra verhoogd.",
+        "trainingRewardsTitle": "Trainingsbeloningen",
+        "attackName": "Heldenaanvalskracht",
+        "defenseStatName": "Heldenverdedigingskracht",
+        "healthName": "Heldengezondheid",
+        "stageTitles": {
+          "1": "Fase 1-beloningen",
+          "3": "Fase 3-beloningen",
+          "5": "Fase 5-beloningen"
+        }
+      }
+    },
+    "fr": {
+      "stage": "Étape d’entraînement",
+      "hatch": "Durée d’incubation",
+      "items": "Objets",
+      "name": "Bambou",
+      "type": "Utilitaire",
+      "description": "Bambou n'est pas vraiment un combattant, mais il possède des compétences de production uniques.",
+      "story": "Bambou est le premier à se lever pour manger. Au mot « entraînement », le panda se met à ronfler. Ses amis lui passent alors une pousse de bambou fraîche sous le nez.",
+      "egg": "Œuf de familier (Bambou)",
+      "mark": "Marque (Bambou)",
+      "skills": [
+        {
+          "name": "Bambou abondant",
+          "effect": "Augmente l'EXP de nourrissage des familiers de 5 %. Activez-le pour obtenir une quantité aléatoire de vivres pour familiers de qualités aléatoires. (Recharge : 24 h)"
+        },
+        {
+          "name": "Nourrissage du Bambou",
+          "effect": "Réduit le temps d'éclosion de 10%."
+        },
+        {
+          "name": "Friandises du Bambou",
+          "effect": "À l'éclosion, +1 marques de familier supplémentaires."
+        },
+        {
+          "name": "Bénédiction du panda",
+          "effect": "Le bonus d'EXP de nourrissage des familiers accordé par le bambou abondant +5 %."
+        }
+      ],
+      "handbook": {
+        "eggName": "Œuf de familier (légendaire)",
+        "eggDescription": "Fait éclore un familier aléatoire épique ou légendaire.",
+        "defenseName": "Bonus de défense (familiers)",
+        "stoneName": "Pierre rayonnante",
+        "transformTitle": "Transformer",
+        "extraEffect": "L'EXP de nourrissage des familiers est augmentée de 5 % supplémentaires.",
+        "trainingRewardsTitle": "Récompenses d'entraînement",
+        "attackName": "Attaque du héros",
+        "defenseStatName": "Défense du héros",
+        "healthName": "Santé du héros",
+        "stageTitles": {
+          "1": "Récompenses de phase 1",
+          "3": "Récompenses de phase 3",
+          "5": "Récompenses de phase 5"
+        }
+      }
+    },
+    "id": {
+      "stage": "Tahap latihan",
+      "hatch": "Waktu penetasan",
+      "items": "Item",
+      "name": "Bambu",
+      "type": "Utilitas",
+      "description": "Bambu bukan petarung handal, tetapi punya skill produksi yang unik.",
+      "story": "Bambu selalu bangun paling awal saat dipanggil makan. Begitu mendengar kata latihan, panda ini langsung mendengkur. Teman-temannya pun melambaikan rebung segar di depan hidungnya.",
+      "egg": "Telur Peliharaan (Bambu)",
+      "mark": "Tanda (Bambu)",
+      "skills": [
+        {
+          "name": "Bambu Berlimpah",
+          "effect": "Meningkatkan EXP Pemberian Makan Peliharaan sebesar 5%. Aktifkan untuk mengumpulkan sejumlah Makanan Peliharaan acak berkualitas acak. (CD: 24j)"
+        },
+        {
+          "name": "Nutrisi Bambu",
+          "effect": "Mengurangi Waktu Penetasan sebesar 10%."
+        },
+        {
+          "name": "Camilan Bambu",
+          "effect": "Saat menetas, Tanda Peliharaan tambahan +1."
+        },
+        {
+          "name": "Berkah Panda",
+          "effect": "Bonus EXP Pemberian Makan Peliharaan dari Bambu Berlimpah +5%."
+        }
+      ],
+      "handbook": {
+        "eggName": "Telur Peliharaan (Legendaris)",
+        "eggDescription": "Menetaskan Peliharaan Epik atau Legendaris acak.",
+        "defenseName": "Bonus Pertahanan Peliharaan",
+        "stoneName": "Batu Bercahaya",
+        "transformTitle": "Ubah Bentuk",
+        "extraEffect": "EXP Pemberian Makan Peliharaan meningkat lagi sebesar 5%.",
+        "trainingRewardsTitle": "Hadiah Pelatihan",
+        "attackName": "Serangan Pahlawan",
+        "defenseStatName": "Pertahanan Pahlawan",
+        "healthName": "Kesehatan Pahlawan",
+        "stageTitles": {
+          "1": "Hadiah Tahap 1",
+          "3": "Hadiah Tahap 3",
+          "5": "Hadiah Tahap 5"
+        }
+      }
+    },
+    "it": {
+      "stage": "Fase di addestramento",
+      "hatch": "Tempo di schiusa",
+      "items": "Oggetti",
+      "name": "Bambù",
+      "type": "Utilità",
+      "description": "Bambù non è un granché nel combattimento, ma possiede abilità produttive uniche.",
+      "story": "Bambù è il primo ad alzarsi per mangiare. Alla parola «addestramento» il panda inizia a russare. Gli amici gli agitano allora un germoglio di bambù fresco sotto il naso.",
+      "egg": "Uovo animale (Bambù)",
+      "mark": "Marchio (Bambù)",
+      "skills": [
+        {
+          "name": "Bambù abbondante",
+          "effect": "Aumenta l'ESP ottenuto nutrendo gli animali di un 5%. Attiva per ottenere una quantità casuale di cibo per animali di qualità variabile. (Tempo di ricarica: 24 h)"
+        },
+        {
+          "name": "Nutrimento bambù",
+          "effect": "Riduce il tempo di schiusa di 10%."
+        },
+        {
+          "name": "Spuntino di bambù",
+          "effect": "Al momento della schiusa, si ottengono ulteriori marchi animale +1."
+        },
+        {
+          "name": "Benedizione del panda",
+          "effect": "Il bonus ESP per il nutrimento animali conferito da Bambù abbondante aumenta di un ulteriore 5%."
+        }
+      ],
+      "handbook": {
+        "eggName": "Uovo animale (Leggendario)",
+        "eggDescription": "Fa schiudere un animale domestico epico o leggendario casuale.",
+        "defenseName": "Bonus di difesa animale",
+        "stoneName": "Pietra radiosa",
+        "transformTitle": "Trasforma",
+        "extraEffect": "L'ESP ottenuta nutrendo l'animale viene ulteriormente aumentata di un 5%.",
+        "trainingRewardsTitle": "Ricompense addestramento",
+        "attackName": "Attacco dell'Eroe",
+        "defenseStatName": "Difesa dell'Eroe",
+        "healthName": "Salute dell'Eroe",
+        "stageTitles": {
+          "1": "Ricompense fase 1",
+          "3": "Ricompense fase 3",
+          "5": "Ricompense fase 5"
+        }
+      }
+    },
+    "pl": {
+      "stage": "Etap treningu",
+      "hatch": "Czas wykluwania",
+      "items": "Przedmioty",
+      "name": "Bambusek",
+      "type": "Funkcyjny",
+      "description": "Bambus nie jest zbyt dobry w walce, ale ma wyjątkowe umiejętności produkcyjne.",
+      "story": "Na posiłek Bambusek zrywa się pierwszy. Na słowo „trening” panda zaczyna chrapać. Wtedy przyjaciele machają jej przed nosem świeżym pędem bambusa.",
+      "egg": "Jajko zwierzątka (Bambus)",
+      "mark": "Oznaczenie (Bambus)",
+      "skills": [
+        {
+          "name": "Obfitość bambusa",
+          "effect": "Zwiększa punkty doświadczenia z karmienia zwierzątka o 5%. Aktywuj, aby zebrać losową ilość żywności dla zwierzątek o losowej jakości. (Odnowienie: 24 h)"
+        },
+        {
+          "name": "Odżywianie bambusem",
+          "effect": "Skraca czas wyklucia o 10%."
+        },
+        {
+          "name": "Przysmaki bambusowe",
+          "effect": "Podczas wyklucia, dodatkowe oznaczenia zwierzątek +1."
+        },
+        {
+          "name": "Dar pandy",
+          "effect": "Premia do PD z karmienia zwierzątka nadawana przez umiejętność Obfity bambus +5%."
+        }
+      ],
+      "handbook": {
+        "eggName": "Jajko zwierzątka (legendarne)",
+        "eggDescription": "Wykluwa się z niego losowe niesamowite lub legendarne zwierzątko.",
+        "defenseName": "Premia do obrony zwierzątek",
+        "stoneName": "Świetlisty kamień",
+        "transformTitle": "Przemiana",
+        "extraEffect": "Punkty doświadczenia zwierzątka z karmienia są dodatkowo zwiększone o 5%.",
+        "trainingRewardsTitle": "Nagrody za szkolenie",
+        "attackName": "Atak bohatera",
+        "defenseStatName": "Obrona bohatera",
+        "healthName": "PZ bohatera",
+        "stageTitles": {
+          "1": "Nagrody etapu 1",
+          "3": "Nagrody etapu 3",
+          "5": "Nagrody etapu 5"
+        }
+      }
+    },
+    "pt": {
+      "stage": "Etapa de treino",
+      "hatch": "Tempo de incubação",
+      "items": "Itens",
+      "name": "Bambu",
+      "type": "Suporte",
+      "description": "O Bambu não é muito de brigar, mas tem habilidades de produção únicas.",
+      "story": "Bambu é o primeiro a se levantar para comer. Ao ouvir a palavra “treino”, o panda começa a roncar. Os amigos então balançam um broto de bambu fresco diante do seu nariz.",
+      "egg": "Ovo de Mascote (Bambu)",
+      "mark": "Marca (Bambu)",
+      "skills": [
+        {
+          "name": "Bambu da Fartura",
+          "effect": "Aumenta em 5% o EXP de Alimentação do Mascote. Ative para coletar uma quantidade aleatória de Ração para Mascote de qualidades aleatórias. (T. Recarga: 24h)"
+        },
+        {
+          "name": "Nutrição de Bambu",
+          "effect": "Reduz em 10% o Tempo de Incubação."
+        },
+        {
+          "name": "Guloseimas de Bambu",
+          "effect": "Adiciona +1Marcas de Mascote ao incubar."
+        },
+        {
+          "name": "Benção do Panda",
+          "effect": "Bônus de EXP de Alimentação do Mascote concedido pelo Bambu da Fartura +5%."
+        }
+      ],
+      "handbook": {
+        "eggName": "Ovo de Mascote (Lendário)",
+        "eggDescription": "Incuba um Mascote Épico ou Lendário aleatório.",
+        "defenseName": "Bônus de Defesa de Mascote",
+        "stoneName": "Pedra Radiante",
+        "transformTitle": "Transformar",
+        "extraEffect": "O EXP de Alimentação do Mascote tem um aumento adicional de 5%.",
+        "trainingRewardsTitle": "Recompensas de Treinamento",
+        "attackName": "Ataque do Herói",
+        "defenseStatName": "Defesa do Herói",
+        "healthName": "Vida do Herói",
+        "stageTitles": {
+          "1": "Recompensas de Fase 1",
+          "3": "Recompensas de Fase 3",
+          "5": "Recompensas de Fase 5"
+        }
+      }
+    },
+    "es": {
+      "stage": "Etapa de entrenamiento",
+      "hatch": "Tiempo de incubación",
+      "items": "Objetos",
+      "name": "Bambú",
+      "type": "Utilidad",
+      "description": "Bambú no es muy bueno peleando, pero tiene habilidades de producción únicas.",
+      "story": "Bambú es el primero en levantarse para comer. Al oír «entrenamiento», el panda empieza a roncar. Sus amigos le pasan entonces un brote de bambú fresco por delante de la nariz.",
+      "egg": "Huevo de mascota (Bambú)",
+      "mark": "Marca (Bambú)",
+      "skills": [
+        {
+          "name": "Bambú abundante",
+          "effect": "Aumenta la EXP de alimentación de mascota un 5%. Activa para recolectar una cantidad aleatoria de comida de mascota de calidades aleatorias. (ENF: 24 h)"
+        },
+        {
+          "name": "Bambú nutritivo",
+          "effect": "Reduce el tiempo de eclosión en 10%."
+        },
+        {
+          "name": "Delicias de bambú",
+          "effect": "Al eclosionar, obtienes +1 marcas de mascota adicionales."
+        },
+        {
+          "name": "Bendición del panda",
+          "effect": "La bonificación de EXP de alimentación de mascota de Bambú abundante aumenta +5%."
+        }
+      ],
+      "handbook": {
+        "eggName": "Huevo de mascota (legendario)",
+        "eggDescription": "Al eclosionar, obtienes una mascota épica o legendaria al azar.",
+        "defenseName": "Bonificación de defensa de mascota",
+        "stoneName": "Piedra radiante",
+        "transformTitle": "Transformar",
+        "extraEffect": "La EXP de alimentación de mascota aumenta un 5% adicional.",
+        "trainingRewardsTitle": "Recompensas de entrenamiento",
+        "attackName": "Ataque de héroe",
+        "defenseStatName": "Defensa de héroe",
+        "healthName": "Salud de héroe",
+        "stageTitles": {
+          "1": "Recompensas de etapa 1",
+          "3": "Recompensas de etapa 3",
+          "5": "Recompensas de etapa 5"
+        }
+      }
+    },
+    "sv": {
+      "stage": "Träningssteg",
+      "hatch": "Kläckningstid",
+      "items": "Föremål",
+      "name": "Bambu",
+      "type": "Funktionell",
+      "description": "Bambu är ingen stridsmaskin, men besitter unika produktionsfärdigheter.",
+      "story": "Bambu är först på plats när det är mat. Så fort någon nämner träning börjar pandan snarka. Då viftar vännerna med ett färskt bambuskott framför nosen.",
+      "egg": "Husdjursägg (Bambu)",
+      "mark": "Märke: (Bambu)",
+      "skills": [
+        {
+          "name": "Generösa Bambu",
+          "effect": "Ökar husdjurs-EXP efter utfodring med 5%. Aktivera för att få en slumpmässig mängd husdjursmat av slumpmässig kvalitet. (Uppladdning: 24 tim)"
+        },
+        {
+          "name": "Bambunäring",
+          "effect": "Minskar kläckningstiden med 10%."
+        },
+        {
+          "name": "Bambugodis",
+          "effect": "Vid kläckning, extra husdjursmärken +1."
+        },
+        {
+          "name": "Pandans välsignelse",
+          "effect": "EXP-bonusen för husdjursutfodring från Generösa Bambu +5%."
+        }
+      ],
+      "handbook": {
+        "eggName": "Husdjursägg (Legendariskt)",
+        "eggDescription": "Ger ett slumpmässigt episkt eller legendariskt husdjur.",
+        "defenseName": "Husdjursförsvarsbonus",
+        "stoneName": "Strålande sten",
+        "transformTitle": "Förvandla",
+        "extraEffect": "Husdjurs-EXP från utfodring ökas dessutom med 5%.",
+        "trainingRewardsTitle": "Träningsbelöningar",
+        "attackName": "Hjälteanfall",
+        "defenseStatName": "Hjälteförsvar",
+        "healthName": "Hjältehälsa",
+        "stageTitles": {
+          "1": "Etapp 1-belöningar",
+          "3": "Etapp 3-belöningar",
+          "5": "Etapp 5-belöningar"
+        }
+      }
+    },
+    "th": {
+      "stage": "ขั้นการฝึก",
+      "hatch": "เวลาฟักไข่",
+      "items": "ไอเทม",
+      "name": "แบมบู",
+      "type": "ยูทิลิตี้",
+      "description": "แบมบูไม่ถนัดการต่อสู้ แต่มีสกิลการผลิตที่เป็นเอกลักษณ์",
+      "story": "พอได้ยินเสียงเรียกกินข้าว แบมบูก็ลุกขึ้นก่อนใคร แต่พอพูดถึงการฝึก แพนด้าตัวนี้ก็เริ่มกรน เพื่อน ๆ จึงแกว่งหน่อไม้สดใต้จมูกของมัน",
+      "egg": "ไข่สัตว์เลี้ยง (แบมบู)",
+      "mark": "ตราประทับ (แบมบู)",
+      "skills": [
+        {
+          "name": "ไม้ไผ่อุดมสมบูรณ์",
+          "effect": "เพิ่มค่าประสบการณ์การให้อาหารสัตว์เลี้ยง 5% ใช้งานเพื่อรับอาหารสัตว์เลี้ยงแบบสุ่มทั้งปริมาณและคุณภาพ (คูลดาวน์: 24 ชม.)"
+        },
+        {
+          "name": "ไม้ไผ่บำรุงกาย",
+          "effect": "ลดเวลาฟักไข่ลง 10%"
+        },
+        {
+          "name": "ของขวัญไม้ไผ่",
+          "effect": "เมื่อฟักไข่ จะได้รับตราประทับสัตว์เลี้ยงเพิ่มเติม +1"
+        },
+        {
+          "name": "พรแห่งแพนด้า",
+          "effect": "โบนัสค่าประสบการณ์การให้อาหารสัตว์เลี้ยงจาก ไม้ไผ่อุดมสมบูรณ์ +5%"
+        }
+      ],
+      "handbook": {
+        "eggName": "ไข่สัตว์เลี้ยง (ตำนาน)",
+        "eggDescription": "ฟักไข่เพื่อรับสัตว์เลี้ยงระดับยิ่งใหญ่หรือตำนานแบบสุ่ม",
+        "defenseName": "โบนัสการป้องกันสัตว์เลี้ยง",
+        "stoneName": "ก้อนหินเปล่งปลั่ง",
+        "transformTitle": "แปลงร่าง",
+        "extraEffect": "ค่าประสบการณ์การให้อาหารสัตว์เลี้ยงเพิ่มขึ้นอีก 5%",
+        "trainingRewardsTitle": "รางวัลการฝึก",
+        "attackName": "การโจมตีของฮีโร่",
+        "defenseStatName": "ป้องกันฮีโร่",
+        "healthName": "สุขภาพของฮีโร่",
+        "stageTitles": {
+          "1": "รางวัลด่านที่ 1",
+          "3": "รางวัลด่านที่ 3",
+          "5": "รางวัลด่านที่ 5"
+        }
+      }
+    },
+    "tr": {
+      "stage": "Eğitim aşaması",
+      "hatch": "Kuluçka süresi",
+      "items": "Eşyalar",
+      "name": "Bambu",
+      "type": "İşlevsel",
+      "description": "Bamboo pek de iyi bir savaşçı değildir ama eşsiz üretim becerilerine sahiptir.",
+      "story": "Yemek dendiğinde ilk kalkan Bambu olur. Eğitim sözünü duyunca panda horlamaya başlar. Arkadaşları da burnunun önünde taze bir bambu filizi sallar.",
+      "egg": "Evcil Hayvan Yumurtası (Bambu)",
+      "mark": "İşaret (Bambu)",
+      "skills": [
+        {
+          "name": "Cömert Bambu",
+          "effect": "Evcil Hayvan Besleme TP'sini %5 artırır. Çeşitli kalitelerden rastgele miktarda Evcil Hayvan Yemi toplamak için etkinleştir. (Bekleme Süresi: 24 sa.)"
+        },
+        {
+          "name": "Bambu Besini",
+          "effect": "Yumurtadan Çıkma Süresini %10 azaltır."
+        },
+        {
+          "name": "Bambu İkramları",
+          "effect": "Yumurtadan çıkarken ek Evcil Hayvan İşareti +1."
+        },
+        {
+          "name": "Panda Lütfu",
+          "effect": "Cömert Bambu'nun sağladığı Evcil Hayvan Besleme TP'si bonusu +%5."
+        }
+      ],
+      "handbook": {
+        "eggName": "Evcil Hayvan Yumurtası (Efsanevi)",
+        "eggDescription": "Yumurtadan rastgele Destansı veya Efsanevi bir Evcil Hayvan çıkarır.",
+        "defenseName": "Evcil Hayvan Savunması Bonusu",
+        "stoneName": "Parlak Taş",
+        "transformTitle": "Dönüştür",
+        "extraEffect": "Evcil Hayvan Besleme TP'si ek olarak %5 artırılır.",
+        "trainingRewardsTitle": "Eğitim Ödülleri",
+        "attackName": "Kahraman Saldırısı",
+        "defenseStatName": "Kahraman Savunması",
+        "healthName": "Kahraman Sağlığı",
+        "stageTitles": {
+          "1": "1. Aşama Ödülleri",
+          "3": "3. Aşama Ödülleri",
+          "5": "5. Aşama Ödülleri"
+        }
+      }
+    },
+    "vi": {
+      "stage": "Giai đoạn huấn luyện",
+      "hatch": "Thời gian ấp",
+      "items": "Vật phẩm",
+      "name": "Bamboo",
+      "type": "Hỗ trợ sản xuất",
+      "description": "Bamboo giúp nuôi thú cưng và ấp trứng, không tham chiến.",
+      "story": "Bamboo luôn bật dậy đầu tiên khi nghe gọi ăn. Vừa nghe đến giờ huấn luyện, chú gấu trúc đã ngáy khò khò. Mọi người bèn đung đưa một búp măng tươi trước mũi chú.",
+      "egg": "Trứng Bamboo",
+      "mark": "Dấu ấn Bamboo",
+      "skills": [
+        {
+          "name": "Mùa tre bội thu",
+          "effect": "Tăng 5% EXP khi cho ăn. Kích hoạt để nhận thức ăn có số lượng và phẩm chất ngẫu nhiên. Hồi chiêu 24 giờ."
+        },
+        {
+          "name": "Dưỡng chất từ tre",
+          "effect": "Giảm 10% thời gian ấp."
+        },
+        {
+          "name": "Quà từ tre",
+          "effect": "Nhận thêm 1 dấu ấn thú cưng khi trứng nở."
+        },
+        {
+          "name": "Phúc lành gấu trúc",
+          "effect": "Tăng 5% hiệu ứng thưởng EXP khi cho ăn của Mùa tre bội thu."
+        }
+      ],
+      "handbook": {
+        "eggName": "Trứng Thú Cưng (Huyền Thoại)",
+        "eggDescription": "Nở ra một thú cưng Sử Thi hoặc Huyền Thoại ngẫu nhiên.",
+        "defenseName": "Phòng Thủ của mọi Thú Cưng",
+        "stoneName": "Đá Rực Rỡ",
+        "transformTitle": "Biến đổi",
+        "extraEffect": "EXP cho Thú Cưng ăn tăng thêm 5%.",
+        "trainingRewardsTitle": "Phần thưởng Huấn Luyện",
+        "attackName": "Tấn Công của mọi Anh Hùng",
+        "defenseStatName": "Phòng Thủ của mọi Anh Hùng",
+        "healthName": "Máu của mọi Anh Hùng",
+        "stageTitles": {
+          "1": "Phần thưởng Giai đoạn 1",
+          "3": "Phần thưởng Giai đoạn 3",
+          "5": "Phần thưởng Giai đoạn 5"
+        }
+      }
+    },
+    "ms": {
+      "stage": "Peringkat latihan",
+      "hatch": "Masa penetasan",
+      "items": "Item",
+      "name": "Bamboo",
+      "type": "Utiliti",
+      "description": "Bamboo tak pandai berlawan, tetapi ia mempunyai kemahiran pengeluaran yang unik.",
+      "story": "Bamboo yang pertama bangun apabila dipanggil makan. Sebaik sahaja mendengar perkataan latihan, panda itu mula berdengkur. Rakan-rakannya pun mengayunkan rebung segar di hadapan hidungnya.",
+      "egg": "Telur Haiwan Peliharaan (Bamboo)",
+      "mark": "Tanda (Bamboo)",
+      "skills": [
+        {
+          "name": "Buluh Lumayan",
+          "effect": "Meningkatkan EXP Beri Makan Haiwan Peliharaan sebanyak 5%. Aktifkan untuk mengumpul sejumlah Makanan Haiwan Peliharaan secara rawak dengan kualiti rawak. (CD: 24h)"
+        },
+        {
+          "name": "Khasiat Buluh",
+          "effect": "Mengurangkan Masa Penetasan sebanyak 10%."
+        },
+        {
+          "name": "Jajan Buluh",
+          "effect": "Semasa menetas, Tanda Haiwan Peliharaan tambahan +1."
+        },
+        {
+          "name": "Rahmat Panda",
+          "effect": "Bonus EXP Beri Makan Haiwan Peliharaan yang diberikan oleh Buluh Berlimpah +5%."
+        }
+      ],
+      "handbook": {
+        "eggName": "Telur Haiwan Peliharaan (Legenda)",
+        "eggDescription": "Menetaskan seekor Haiwan Peliharaan Epik atau Legenda secara rawak.",
+        "defenseName": "Bonus Pertahanan Haiwan Peliharaan",
+        "stoneName": "Batu Bersinar",
+        "transformTitle": "Bertukar",
+        "extraEffect": "EXP Beri Makan Haiwan Peliharaan meningkat tambahan sebanyak 5%.",
+        "trainingRewardsTitle": "Ganjaran Latihan",
+        "attackName": "Serangan Wira",
+        "defenseStatName": "Pertahanan Hero",
+        "healthName": "Kesihatan Wira",
+        "stageTitles": {
+          "1": "Ganjaran Peringkat 1",
+          "3": "Ganjaran Peringkat 3",
+          "5": "Ganjaran Peringkat 5"
+        }
+      }
+    },
+    "nb": {
+      "stage": "Treningstrinn",
+      "hatch": "Klekketid",
+      "items": "Gjenstander",
+      "name": "Bamboo",
+      "type": "Nytte",
+      "description": "Bamboo hjelper med fôring og klekking og deltar ikke i kamp.",
+      "story": "Bamboo er først oppe når det er mat. Straks noen nevner trening, begynner pandaen å snorke. Da vifter vennene med et friskt bambusskudd foran snuten.",
+      "egg": "Bamboo-egg",
+      "mark": "Bamboo-merke",
+      "skills": [
+        {
+          "name": "Bambushøst",
+          "effect": "Gir 5 % mer erfaring ved fôring. Aktiver for å få en tilfeldig mengde fôr av tilfeldig kvalitet. Nedkjøling på 24 timer."
+        },
+        {
+          "name": "Næring fra bambus",
+          "effect": "Forkorter klekketiden med 10 %."
+        },
+        {
+          "name": "Bambusgave",
+          "effect": "Gir ett ekstra kjæledyrmerke ved klekking."
+        },
+        {
+          "name": "Pandaens velsignelse",
+          "effect": "Øker erfaringsbonusen ved fôring fra Bambushøst med 5 %."
+        }
+      ],
+      "handbook": {
+        "eggName": "Kjæledyregg (Legendarisk)",
+        "eggDescription": "Klekker et tilfeldig episk eller legendarisk kjæledyr.",
+        "defenseName": "Alle kjæledyrs forsvar",
+        "stoneName": "Strålende stein",
+        "transformTitle": "Forvandle",
+        "extraEffect": "EXP fra mating av kjæledyr øker med ytterligere 5%.",
+        "trainingRewardsTitle": "Treningsbelønninger",
+        "attackName": "Alle helters angrep",
+        "defenseStatName": "Alle helters forsvar",
+        "healthName": "Alle helters helse",
+        "stageTitles": {
+          "1": "Belønninger for trinn 1",
+          "3": "Belønninger for trinn 3",
+          "5": "Belønninger for trinn 5"
+        }
+      }
+    }
+  },
+  "directory": {
+    "en": "Pet directory",
+    "ko": "펫 도감",
+    "ja": "ペット図鑑",
+    "zh-tw": "寵物圖鑑",
+    "zh-cn": "宠物图鉴",
+    "de": "Pet-Verzeichnis",
+    "ru": "Каталог питомцев",
+    "es": "Directorio de mascotas",
+    "pt": "Catálogo de pets",
+    "it": "Elenco animali",
+    "nl": "Huisdierenoverzicht",
+    "pl": "Katalog zwierzaków",
+    "sv": "Husdjursregister",
+    "nb": "Kjæledyroversikt",
+    "tr": "Evcil hayvan dizini",
+    "id": "Direktori peliharaan",
+    "ms": "Direktori haiwan peliharaan",
+    "vi": "Danh mục thú cưng",
+    "th": "รายชื่อสัตว์เลี้ยง",
+    "ar": "دليل الحيوانات الأليفة",
+    "fr": "Répertoire des familiers"
+  },
+  "icons": {
+    "210636": {
+      "width": 240,
+      "height": 240,
+      "src": "/img/game-26400/items/210636.png",
+      "sha256": "157f7a6efa67ae74f13be99e01fcb803a35e62cec84d90813a19327a807b046e"
+    },
+    "210655": {
+      "width": 128,
+      "height": 128,
+      "src": "/img/game-26400/heroes/mitch-icon.png",
+      "sha256": "aa0cfc8f247e630ecd3bd2bea1168d479effae86d342ca53e623793ce8382bad"
+    },
+    "210656": {
+      "width": 256,
+      "height": 256,
+      "src": "/img/game-26400/items/210656.png",
+      "sha256": "c046cfe0709068dea719d47a7de317257df1a00201319d6f130c96d9e0adbd0c"
+    },
+    "210658": {
+      "width": 128,
+      "height": 128,
+      "src": "/img/game-26400/items/210658.png",
+      "sha256": "86bc8b591ef732578c59837d650ea8c7a7bcf63b24f8274e77bbdc69c57a5300"
+    },
+    "210659": {
+      "width": 128,
+      "height": 128,
+      "src": "/img/game-26400/items/210659.png",
+      "sha256": "4e022f7295db3c8ae44ca0b3473c8f728ae4bb9b2b1b43559d3474059c307ed5"
+    },
+    "210660": {
+      "width": 128,
+      "height": 128,
+      "src": "/img/game-26400/items/210660.png",
+      "sha256": "0ce4600672285e1096614f0ae3a2627914184a253b0d88009b1ab115e32ea177"
+    }
+  },
+  "rewards": [
+    {
+      "stage": 1,
+      "defense": 0.004
+    },
+    {
+      "stage": 3,
+      "egg": 1
+    },
+    {
+      "stage": 5,
+      "defense": 0.006
+    }
+  ],
+  "transform": {
+    "power": 10000,
+    "stone": 1,
+    "attack": 450,
+    "defense": 90,
+    "hp": 30000,
+    "feeding": 0.05
+  }
+}

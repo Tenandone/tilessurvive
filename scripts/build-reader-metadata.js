@@ -10,7 +10,6 @@ const labels = {
   '/nl/heroes/':'Helden en hun vaardigheden',
   '/de/seasons/season-1/':'Saison I – Turbulente Gezeiten und Schiffswahl',
   '/de/seasons/season-3/':'Planungsleitfaden für Saison III',
-  '/de/updates/':'Änderungen an den Spieldaten',
   '/it/privacy/':'Privacy e statistiche di utilizzo',
   '/nl/privacy/':'Privacy en gebruiksstatistieken',
   '/ms/contact/':'Hubungi pasukan editorial',
@@ -18,7 +17,6 @@ const labels = {
   '/ms/privacy/':'Dasar privasi dan analitik',
   '/ms/search/':'Carian panduan dan data permainan',
   '/sv/about/':'Om webbplatsen och dess innehåll',
-  '/zh-tw/updates/':'Tiles Survive 資料更新紀錄'
 };
 for(const slug of ['aegis-monument','artifact-workshop','blessed-healing-stele','comms-outpost','kitchen','lookout-tower','smelter']){
   labels['/ms/buildings/'+slug+'/']=null;

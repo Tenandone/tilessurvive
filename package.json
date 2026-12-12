@@ -32,7 +32,7 @@
     "test:characters": "node scripts/test-characters-30.js",
     "test:data-workbench": "node scripts/test-data-30.js",
     "test:ux": "node scripts/test-ux-301.js",
-    "test:affiliate": "node scripts/test-affiliate-301.js",
+    "test:affiliate": "node scripts/test-affiliate-301.js && node --test scripts/test-v3-affiliate.js scripts/test-analytics-privacy.js",
     "test:foundation": "node scripts/test-explorer-math-40.js && node scripts/test-explorer-content-40.js && node scripts/test-daily-missions-40.js && node scripts/test-hero-skill-levels-40.js && node scripts/test-dave-40.js && node scripts/test-pet-growth-40.js && node scripts/test-publication-assets-40.js && node scripts/test-foundation-40.js",
     "test:pipeline": "node --test scripts/game-data/test.cjs",
     "test:authorized-data": "node scripts/test-official-locales-40.js && node scripts/test-pet-exp-profiles-40.js && node scripts/test-sea-hero-growth-40.js",

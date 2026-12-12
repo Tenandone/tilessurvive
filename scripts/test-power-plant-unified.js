@@ -230,7 +230,21 @@ test('every other building page matches its exact approved unified projection an
       // Recompose only the validated sheet/effect owners from frozen A/D values.
       // The publisher independently refuses numeric drift, reordered prerequisites,
       // missing localized names and unreviewed effect columns before projecting.
-      const expected=unifiedPublisher.project(baseline,locale.code,slug);
+      let expected=unifiedPublisher.project(baseline,locale.code,slug);
+      // The retained release serializes the HTML5 doctype and refreshes these
+      // three reviewed runtime fingerprints. Project those exact differences onto
+      // the old expectation; do not normalize or weaken the actual-page check.
+      expected=expected.replace(/^<!doctype html>/,'<!DOCTYPE html>');
+      for(const runtime of ['site-locales','data-workbench-30','database-22']){
+        const fingerprint=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'js',runtime+'.js'))).digest('hex').slice(0,12);
+        expected=expected.replace(new RegExp('(/js/'+runtime+'\\.js)\\?v=[a-f0-9]+','g'),'$1?v='+fingerprint);
+      }
+      let databaseRuntimeSeen=false;
+      expected=expected.replace(/<script defer src="\/js\/database-22\.js\?v=[a-f0-9]+"><\/script>/g,tag=>{
+        if(databaseRuntimeSeen)return '';
+        databaseRuntimeSeen=true;return tag;
+      });
+      expected=require('./build-reader-metadata').project(expected,locale.code,'/'+file.replace(/index\.html$/,''));
       assert(unifiedPublisher.validateOwnership(current,locale.code,slug));
       assert.deepEqual(payload(current),payload(expected),file+' exact approved public A/D projection');
       assert.equal(hash(current),hash(expected),file+' original content outside exact sheet/effect owners remains unchanged');checked++;

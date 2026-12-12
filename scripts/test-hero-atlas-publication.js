@@ -4,6 +4,10 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const {parseHTML}=require('linkedom');
 const Quality=require('./build-reader-quality');
 const TASK_BASELINE='c24bf28940a8e2322b71764140e3c687377e12a1';
+// This patch starts from the fetched, clean deployed main. Earlier atlas
+// baselines predate the reviewed answer guides, poster accessibility metadata
+// and ads.txt publication; retain their exact deployed bytes below.
+const RETAINED_BASELINE='e17a3bc21b02fb5612f4a1de3ca1f57fce773585';
 const ROOT=path.resolve(__dirname,'..'),BASELINE='c0cd3a3aea12e5e16550c36e0f77b63846d13948';
 const GUIDE=require('../data/hero-guide-copy.json'),X=require('./lib/xssr-catalog'),catalogById=new Map(X.heroes().map(h=>[h.id,h]));
 const DETAILS=require('../data/xssr-details.json'),MEDIA=require('../data/xssr-presentation.json'),verifiedImages=new Set(Object.values(MEDIA.byNativeKey).map(x=>x.src));
@@ -50,6 +54,7 @@ function normalizeAnalyticsMigration(html,sourceFile,historical=false){
 const normalizeSharedHash=(html,sourceFile,historical=false)=>{
  const input=html,found=normalizationCache.find(x=>x.input===input&&x.sourceFile===sourceFile&&x.historical===historical);if(found)return found.output;
  const Identity=require('./site-identity');if(Identity.validateOwnership(html,{root:ROOT}))html=Identity.strip(html);
+ if(/TS_GAME_UPDATES_|data-game-updates-owned|TS_ANSWER_|data-answer-/.test(html)){const canonical=new URL(doc(html).querySelector('link[rel="canonical"]').href);assert.equal(canonical.origin,'https://tilessurvive.net');const route=sourceFile?'/'+sourceFile.replace(/index\.html$/,''):canonical.pathname,locale=route.split('/')[1];html=require('./build-game-updates').validateAndStrip(html,locale,route);html=require('./answer-guide-content').validateAndStrip(html,locale,route);}
  if(/data-v6-system|TS_V6_SYSTEM_BEGIN/.test(html)){const d=doc(html),canonical=new URL(d.querySelector('link[rel="canonical"]').href);assert.equal(canonical.origin,'https://tilessurvive.net');const route=sourceFile?'/'+sourceFile.replace(/index\.html$/,''):canonical.pathname,locale=route.split('/')[1];html=require('./v4-release-gate').stripReviewedPresentation(html,locale,route,ROOT);}
  const output=normalizeAnalyticsMigration(html,sourceFile,historical);normalizationCache.unshift({input,sourceFile,historical,output});if(normalizationCache.length>8)normalizationCache.pop();return output;
 };
@@ -69,6 +74,15 @@ function loadTaskBaseline(files){
  for(const f of needed){const end=bytes.indexOf(10,at),match=bytes.subarray(at,end).toString('utf8').match(/^\w+ blob (\d+)$/);assert(match,'Missing task-start blob '+f);const length=Number(match[1]);at=end+1;taskBaseline.set(f,bytes.subarray(at,at+length).toString('utf8'));at+=length+1;}
 }
 function taskBefore(file){loadTaskBaseline([file]);return taskBaseline.get(file);}
+const retainedBaseline=new Map();
+function loadRetainedBaseline(files){
+ const needed=[...new Set(files)].filter(f=>!retainedBaseline.has(f));if(!needed.length)return;
+ const bytes=cp.execFileSync('git',['cat-file','--batch'],{cwd:ROOT,input:needed.map(f=>RETAINED_BASELINE+':'+f+'\n').join(''),maxBuffer:256*1024*1024});let at=0;
+ for(const file of needed){const end=bytes.indexOf(10,at),match=bytes.subarray(at,end).toString('utf8').match(/^\w+ blob (\d+)$/);assert(match,'Missing retained task-start blob '+file);const length=Number(match[1]);at=end+1;retainedBaseline.set(file,bytes.subarray(at,at+length).toString('utf8'));at+=length+1;}
+}
+function retainedBefore(file){loadRetainedBaseline([file]);return retainedBaseline.get(file);}
+let derivedRoot;
+function rootProjection(){if(!derivedRoot){for(const locale of allLocales)assert(require('./build-v5-landing').validateOwnership(read(locale+'/index.html'),locale));derivedRoot=require('./build-root-home').compile(ROOT,allLocales);}return derivedRoot;}
 
 function flat(o,p=''){return Object.fromEntries(Object.entries(o).flatMap(([k,v])=>v&&typeof v==='object'?Object.entries(flat(v,p+k+'.')):[[p+k,v]]));}
 function numbers(s){return String(s).match(/\d+(?:[.,]\d+)*(?:%|[KMB])?/g)||[];}
@@ -115,8 +129,8 @@ test('35 pinned client forms represent 29 identities and six exact bidirectional
 });
 test('historical publication and current client rows remain separate from live release decisions',()=>{
  assert.deepEqual(P.newPublished.map(x=>x.id),['lava']);assert.equal(P.newPublished[0].clientId,25300242);assert.equal(P.newPublished[0].rarity,'X-SSR');assert.deepEqual([...P.heldForms].sort(),Object.keys(promotionIds).map(x=>x+'-promoted').sort());
- assert(P.newPublished[0].releaseEvidence.includes('https://tilesurvivegame.com/en/blog/1198'));assert(P.pending.find(x=>x.id==='alita').status.includes('upcoming-as-of-2026-11-03'));assert(!P.pending.find(x=>x.id==='furiosa').status.includes('numeric-client-record-pending'));assert(!P.pending.find(x=>x.id==='alita').status.includes('core-record-pending'));assert.equal(X.record('alita').release.status,'upcoming');assert.equal(X.record('furiosa').release.status,'released');
- assert.deepEqual(X.counts(),{total:31,released:30,development:1,xssr:3});assert.equal(DETAILS.version.game,'2.6.300');assert.equal(DETAILS.version.build,1531);for(const h of Object.values(DETAILS.heroes))assert.equal(h.clientAvailability.provesLiveRelease,false);
+ assert(P.newPublished[0].releaseEvidence.includes('https://tilesurvivegame.com/en/blog/1198'));assert.equal(P.publicationPolicy.requiresLaunch,false);assert.equal(P.publicationPolicy.requiresServerUnlock,false);assert(!P.pending.find(x=>x.id==='furiosa').status.includes('numeric-client-record-pending'));assert(!P.pending.find(x=>x.id==='alita').status.includes('core-record-pending'));assert.equal(X.record('alita').release.status,'upcoming');assert.equal(X.record('furiosa').release.status,'released');
+ assert.equal(X.counts().total,R.heroes.length);assert.equal(X.counts().xssr,require('../data/xssr-heroes.json').heroes.length);assert.equal(DETAILS.version.game,'2.6.400');assert.equal(DETAILS.version.build,1546);for(const h of Object.values(DETAILS.heroes))assert.equal(h.clientAvailability.provesLiveRelease,false);
  for(const h of D.heroes)assert(!Object.hasOwn(h,'releaseEvidence'),'Web release facts must not masquerade as client values');
  for(const url of [...P.newPublished.flatMap(x=>x.releaseEvidence),...P.pending.flatMap(x=>x.sources)]){const source=new URL(url);assert(source.hostname==='tilesurvivegame.com'||source.hostname==='x.com'&&/^\/TilesSurvive\/status\/\d+/.test(source.pathname));}
  assert.equal(D.version.game,'2.6.200');assert.equal(D.version.build,1512);assert.equal(D.localePolicy.fallbackIsOfficialTranslation,false);
@@ -126,19 +140,19 @@ test('all 21 locales have full names with 18 retained official translations and 
  for(const h of D.heroes)for(const l of allLocales){const n=h.names[l];assert(n?.value,h.id+':'+l);assert.equal(n.status,['ar','vi','nb'].includes(l)?'english-fallback':'client-official');if(n.status==='english-fallback')assert.equal(n.value,h.names.en.value);}
  const english=flat(C.locales.en);for(const l of locales){assert(C.locales[l],'Missing UI '+l);const own=flat(C.locales[l]);assert.deepEqual(Object.keys(own).sort(),Object.keys(english).sort(),l+' copy keys');for(const k of Object.keys(english)){assert(typeof own[k]==='string'&&own[k].trim(),l+'.'+k);assert.deepEqual((own[k].match(/\{\w+\}/g)||[]).sort(),(english[k].match(/\{\w+\}/g)||[]).sort(),l+'.'+k+' placeholders');}}
 });
-test('published hubs contain 35 retained forms plus two current client supplements and consistent release labels',()=>{
- let first;for(const {locale:l,file}of hubs){const d=doc(read(file)),cards=[...d.querySelectorAll('.hero-atlas-card')];assert.equal(cards.length,37,l);const signature=[];
-  for(const n of cards){const h=catalogById.get(n.dataset.atlasId);assert(h,l+' unexpected form');assert.equal(n.dataset.identity,h.identityId);assert.equal(n.dataset.clientHeroId,h.clientId===null?undefined:String(h.clientId));assert.equal(n.dataset.faction,String(h.factionRaw));assert.equal(n.dataset.rarity,B.rarity(h));assert.equal(n.dataset.role,({1:'melee',2:'ranged',3:'mid'}[h.typeRaw]||'unknown'));assert.equal(n.dataset.form,h.variant);assert.equal(n.dataset.publication,h.variant==='promoted'?'held':'published');assert.equal(n.querySelector('[data-atlas-field="name"]').textContent,h.names[l].value);const nameFallback=h.names[l].status==='english-fallback';assert.equal(n.textContent.includes(GUIDE.locales[l].ui.originalName),nameFallback,l+':'+h.id+' fallback label');assert.equal(n.querySelector('[data-atlas-field="status"]').textContent,X.record(h.id)?X.copy(l)[X.record(h.id).release.status]:h.variant==='promoted'?C.locales[l].held:C.locales[l].published);assert.equal(n.querySelector('[data-atlas-detail]').getAttribute('href'),routeFor(h.identityId,l)+(h.variant==='promoted'?'#atlas-form-'+h.id:''));signature.push([h.id,n.dataset.clientHeroId,n.dataset.identity,n.dataset.faction,n.dataset.rarity,n.dataset.role,n.dataset.form,n.dataset.publication]);}
+test('published hubs contain all retained forms and documented additions without release labels',()=>{
+ let first;for(const {locale:l,file}of hubs){const d=doc(read(file)),cards=[...d.querySelectorAll('.hero-atlas-card')];assert.equal(cards.length,X.heroes().length,l);const signature=[];
+  for(const n of cards){const h=catalogById.get(n.dataset.atlasId);assert(h,l+' unexpected form');assert.equal(n.dataset.identity,h.identityId);assert.equal(n.dataset.clientHeroId,h.clientId===null?undefined:String(h.clientId));assert.equal(n.dataset.faction,String(h.factionRaw));assert.equal(n.dataset.rarity,B.rarity(h));assert.equal(n.dataset.role,B.roleKey(h));assert.equal(n.dataset.form,h.variant);assert.equal(n.dataset.publication,h.variant==='promoted'?'held':'published');assert.equal(n.querySelector('[data-atlas-field="name"]').textContent,h.names[l].value);const nameFallback=h.names[l].status==='english-fallback';assert.equal(n.textContent.includes(GUIDE.locales[l].ui.originalName),nameFallback,l+':'+h.id+' fallback label');assert.equal(n.querySelector('[data-atlas-field="status"]'),null);assert.equal(n.getAttribute('data-release'),null);assert.equal(n.querySelector('[data-atlas-detail]').getAttribute('href'),routeFor(h.identityId,l)+(h.variant==='promoted'?'#atlas-form-'+h.id:''));signature.push([h.id,n.dataset.clientHeroId,n.dataset.identity,n.dataset.faction,n.dataset.rarity,n.dataset.role,n.dataset.form,n.dataset.publication]);}
   signature.sort((a,b)=>a[0].localeCompare(b[0]));if(first)assert.deepEqual(signature,first,l+' typed facts differ');else first=signature;
-  assert.equal(cards.filter(n=>n.dataset.publication==='published').length,31);assert.equal(cards.filter(n=>n.dataset.publication==='held').length,6);assert(!d.querySelector('[data-atlas-include-held]').hasAttribute('checked'));assert.equal(d.querySelectorAll('[data-atlas-held-group] .hero-atlas-card').length,6);
+  assert.equal(cards.filter(n=>n.dataset.publication==='published').length,X.counts().total);assert.equal(cards.filter(n=>n.dataset.publication==='held').length,6);assert(!d.querySelector('[data-atlas-include-held]').hasAttribute('checked'));assert.equal(d.querySelectorAll('[data-atlas-held-group] .hero-atlas-card').length,6);
  }
 });
-test('actual published runtime defaults to 31 catalog identities and explicitly reveals 37 forms without double counting',()=>{
- const source=read('js/hero-atlas.js');for(const {locale:l,file}of hubs){const {document,Event}=parseHTML(read(file)),host=document.querySelector('[data-hero-atlas]');for(const n of host.querySelectorAll('select'))Object.defineProperty(n,'value',{value:n.querySelector('option').getAttribute('value'),writable:true,configurable:true});host.querySelector('[data-atlas-query]').value='';const deny=()=>{throw Error('Unexpected side effect');};vm.runInNewContext(source,{document,window:{location:new URL('https://tilessurvive.net/'+l+'/heroes/')},URL,Intl,Map,Set,console,fetch:deny,localStorage:{getItem:deny,setItem:deny}});assert(host.hasAttribute('data-atlas-ready'),l+' runtime did not initialize');let visible=()=>[...host.querySelectorAll('.hero-atlas-card')].filter(n=>!n.hidden);assert.equal(visible().length,31);assert.equal(new Set(visible().map(n=>n.dataset.identity)).size,31);assert(host.querySelector('[data-atlas-held-group]').hidden);const toggle=host.querySelector('[data-atlas-include-held]');toggle.checked=true;toggle.dispatchEvent(new Event('change'));assert.equal(visible().length,37);assert.equal(new Set(visible().map(n=>n.dataset.identity)).size,31);}
+test('published runtime defaults to all base identities and exposes promoted forms without double counting',()=>{
+ const source=read('js/hero-atlas.js');for(const {locale:l,file}of hubs){const {document,Event}=parseHTML(read(file)),host=document.querySelector('[data-hero-atlas]');for(const n of host.querySelectorAll('select'))Object.defineProperty(n,'value',{value:n.querySelector('option').getAttribute('value'),writable:true,configurable:true});host.querySelector('[data-atlas-query]').value='';const deny=()=>{throw Error('Unexpected side effect');};vm.runInNewContext(source,{document,window:{location:new URL('https://tilessurvive.net/'+l+'/heroes/')},URL,Intl,Map,Set,console,fetch:deny,localStorage:{getItem:deny,setItem:deny}});assert(host.hasAttribute('data-atlas-ready'),l+' runtime did not initialize');let visible=()=>[...host.querySelectorAll('.hero-atlas-card')].filter(n=>!n.hidden);assert.equal(visible().length,X.counts().total);assert.equal(new Set(visible().map(n=>n.dataset.identity)).size,X.counts().total);assert(host.querySelector('[data-atlas-held-group]').hidden);const toggle=host.querySelector('[data-atlas-include-held]');toggle.checked=true;toggle.dispatchEvent(new Event('change'));assert.equal(visible().length,X.heroes().length);assert.equal(new Set(visible().map(n=>n.dataset.identity)).size,X.counts().total);}
 });
 test('Lava routes have one canonical, complete 21-language alternatives, correct language and current-page switch mapping',()=>{
- assert.equal(R.heroes.length,31);const lava=R.heroes.find(h=>h.id==='lava');assert.equal(Object.keys(lava.routes).length,21);
- if(complete){const added=git('diff','--diff-filter=A','--name-only',BASELINE,'--','*.html').trim().split(/\r?\n/).filter(Boolean),untracked=git('ls-files','--others','--exclude-standard').trim().split(/\r?\n/).filter(f=>f.endsWith('.html'));assert.deepEqual([...new Set([...added,...untracked])].sort(),[...allLocales.flatMap(l=>['lava','furiosa','alita'].map(id=>fileFor(routeFor(id,l)))),...require('./reviewed-routes').routes().map(r=>fileFor(r.route))].sort(),'Unexpected new HTML routes');}
+ assert.equal(R.heroes.length,new Set(X.heroes().map(h=>h.identityId)).size);const lava=R.heroes.find(h=>h.id==='lava');assert.equal(Object.keys(lava.routes).length,21);
+ if(complete){const added=git('diff','--diff-filter=A','--name-only',BASELINE,'--','*.html').trim().split(/\r?\n/).filter(Boolean),untracked=git('ls-files','--others','--exclude-standard').trim().split(/\r?\n/).filter(f=>f.endsWith('.html'));assert.deepEqual([...new Set([...added,...untracked])].sort(),[...allLocales.flatMap(l=>require('../data/xssr-heroes.json').heroes.map(h=>h.id).map(id=>fileFor(routeFor(id,l)))),...require('./reviewed-routes').routes().map(r=>fileFor(r.route))].sort(),'Unexpected new HTML routes');}
  for(const l of locales){const route=routeFor('lava',l),d=doc(read(fileFor(route))),info=registry.find(x=>x.code===l);assert.equal(d.documentElement.lang,info.htmlLang);assert.equal(d.querySelectorAll('link[rel="canonical"]').length,1);assert.equal(d.querySelector('link[rel="canonical"]').getAttribute('href'),'https://tilessurvive.net'+route);const alts=[...d.querySelectorAll('link[rel="alternate"][hreflang]')];assert.equal(alts.length,22);for(const other of registry)assert.equal(alts.find(n=>n.getAttribute('hreflang').toLowerCase()===other.hreflang.toLowerCase())?.getAttribute('href'),'https://tilessurvive.net'+routeFor('lava',other.code));assert.equal(alts.find(n=>n.getAttribute('hreflang')==='x-default')?.getAttribute('href'),'https://tilessurvive.net'+routeFor('lava','en'));assert.deepEqual(JSON.parse(d.getElementById('ts-locale-routes').textContent),Object.fromEntries(allLocales.map(x=>[x,routeFor('lava',x)])));assert.equal(d.querySelectorAll('h1').length,1);assert.equal(d.querySelector('h1').textContent,byId.get('lava').names[l].value);assert.equal(d.querySelectorAll('[data-hero-atlas-owned="xssr"] .hero-atlas-portrait').length,1);assert(d.querySelector('[data-xssr-detail="lava"] [data-xssr-table="rank"]'));assert(d.querySelector('[data-xssr-detail="lava"] [data-xssr-table="gear"]'));for(const n of d.querySelectorAll('.ts3-language a[href]')){const code=n.getAttribute('href').split('/')[1];if(allLocales.includes(code))assert.equal(n.getAttribute('href'),routeFor('lava',code));}}
 });
 test('retained portraits and source-bound current native media preserve exact image identity',()=>{
@@ -147,22 +161,22 @@ test('retained portraits and source-bound current native media preserve exact im
  assert.equal(lava.heroId,25300242);assert.equal(lava.resourceName,'sp_avatar_survivor_full_lava');assert.equal(lava.sourceField,'Survivor.CharacterImage');
  assert.equal(lava.pixelSHA256,'a0b176d74deb87af2ad65ff1cc7f3abef3f5c82bc4c9ee40ef2271722fb1336f');assert.equal(lava.spritePathId,'-1185611860183176785');
  const bytes=fs.readFileSync(path.join(ROOT,lava.src.slice(1)));assert.equal(sha(bytes),lava.sha256);assert.equal(bytes.readUInt32BE(16),840);assert.equal(bytes.readUInt32BE(20),712);
- for(const r of R.heroes)for(const l of locales){const image=r.images[l];assert(image?.src,r.id+':'+l);const p=image.src.replace(/^\//,'').split('?')[0];if(r.id==='lava')assert.equal(image.src,lava.src);else assert(originalImages.has(p)||verifiedImages.has('/'+p),p+' was not a retained or verified native image');assert(fs.existsSync(path.join(ROOT,p)),p+' missing');}
+ for(const r of R.heroes)for(const l of locales){const image=r.images[l];if(!image){assert.equal(X.record(r.id)?.portrait,null,'Missing artwork must be explicit');assert(X.officialHeroes().some(h=>h.id===r.id));continue;}assert(image.src,r.id+':'+l);const p=image.src.replace(/^\//,'').split('?')[0];if(r.id==='lava')assert.equal(image.src,lava.src);else assert(originalImages.has(p)||verifiedImages.has('/'+p),p+' was not a retained or verified native image');assert(fs.existsSync(path.join(ROOT,p)),p+' missing');}
  for(const {file}of hubs){const d=doc(normalizeSharedHash(read(file),file));for(const n of d.querySelectorAll('.hero-atlas-card img')){const p=n.getAttribute('src').replace(/^\//,'').split('?')[0];assert(originalImages.has(p)||'/'+p===lava.src||verifiedImages.has('/'+p));assert(fs.existsSync(path.join(ROOT,p)));}assert.equal(d.querySelector('[data-atlas-id="lava"] img').getAttribute('src'),lava.src);}
 });
-test('three native portraits, twelve skill icons and three gear icons are bound to verified client keys',()=>{
+test('every published portrait, thumbnail, skill and gear icon is bound to its verified client key',()=>{
  assert.deepEqual(MEDIA.version,{game:'2.6.300',build:1531,assetManifest:'2.6.300.1547'});
- const assets=Object.values(MEDIA.byNativeKey);assert.equal(assets.length,21);assert.equal(new Set(assets.map(x=>x.src)).size,21);assert.equal(assets.filter(x=>x.retainedExisting).length,5);
+ const assets=Object.values(MEDIA.byNativeKey),bound=new Set(),visit=value=>{if(!value||typeof value!=='object')return;if(value.nativeKey){bound.add(value.nativeKey);return;}Object.values(value).forEach(visit);};visit(MEDIA.heroes);assert.deepEqual(Object.keys(MEDIA.byNativeKey).sort(),[...bound].sort(),'No missing or unbound media');assert.equal(new Set(assets.map(x=>x.src)).size,assets.length);assert.equal(assets.filter(x=>x.retainedExisting).length,5);
  for(const [key,a] of Object.entries(MEDIA.byNativeKey)){
-  assert.equal(a.nativeKey,key);assert.match(a.src,/^\/img\/(?:game-41|game-26300)\/(?:heroes|hero-skills)\/[a-z0-9-]+\.png$/);assert.match(a.extractedSourceSHA256,/^[a-f0-9]{64}$/);
+  assert.equal(a.nativeKey,key);assert.match(a.src,/^\/img\/(?:game-41|game-26300|game-26400)\/(?:heroes|hero-skills)\/[a-z0-9-]+\.png$/);assert.match(a.extractedSourceSHA256,/^[a-f0-9]{64}$/);
   const bytes=fs.readFileSync(path.join(ROOT,a.src.slice(1)));assert.equal(sha(bytes),a.sha256,key+' public image hash');assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a');assert.equal(bytes.readUInt32BE(16),a.width);assert.equal(bytes.readUInt32BE(20),a.height);
   if(!a.retainedExisting)assert.equal(a.sha256,a.extractedSourceSHA256,key+' extracted PNG changed');else assert(key.endsWith('_lava')||/_lava_[1-4]$/.test(key));
  }
  for(const h of Object.values(DETAILS.heroes)){
-  const media=MEDIA.heroes[h.id],portrait=MEDIA.byNativeKey[h.imageKeys.full];assert.deepEqual(media.portrait,portrait);assert.deepEqual(media.squadPortrait,MEDIA.byNativeKey[h.imageKeys.portrait]);assert.equal(X.record(h.id).portrait.src,portrait.src);assert.equal(h.skills.length,4);
-  for(const skill of h.skills){assert.deepEqual(skill.icon,MEDIA.byNativeKey[skill.iconKey]);assert.deepEqual(media.skills[skill.clientId],skill.icon);}
-  assert.deepEqual(media.gearSkillIcon,h.exclusiveGear.skillIcon);assert.deepEqual(h.exclusiveGear.skillIcon,MEDIA.byNativeKey[h.exclusiveGear.skillIcon.nativeKey]);
-  for(const l of locales){assert.equal(R.heroes.find(r=>r.id===h.id).images[l].src,portrait.src);const file=fileFor(routeFor(h.id,l)),d=doc(normalizeSharedHash(read(file),file));assert.equal(d.querySelector('[data-hero-atlas-owned="xssr"] .hero-atlas-portrait')?.getAttribute('src'),portrait.src);for(const skill of h.skills)assert.equal(d.querySelector('[data-xssr-skill="'+skill.clientId+'"] img')?.getAttribute('src'),skill.icon.src);assert.equal(d.querySelector('#'+h.id+'-gear img')?.getAttribute('src'),h.exclusiveGear.skillIcon.src);}
+  const media=MEDIA.heroes[h.id],portrait=MEDIA.byNativeKey[h.imageKeys.full]||MEDIA.byNativeKey[h.imageKeys.portrait];assert.deepEqual(media.portrait,portrait);assert.deepEqual(media.squadPortrait,MEDIA.byNativeKey[h.imageKeys.portrait]);assert.equal(X.record(h.id).portrait.src,portrait.src);assert.equal(h.skills.length,4);
+  for(const skill of h.skills){assert.deepEqual(skill.icon,MEDIA.byNativeKey[skill.iconKey]||null);assert.deepEqual(media.skills[skill.clientId]||null,skill.icon);}
+  assert.deepEqual(media.gearSkillIcon,h.exclusiveGear.skillIcon);if(h.exclusiveGear.skillIcon)assert.deepEqual(h.exclusiveGear.skillIcon,MEDIA.byNativeKey[h.exclusiveGear.skillIcon.nativeKey]);
+  for(const l of locales){assert.equal(R.heroes.find(r=>r.id===h.id).images[l].src,portrait.src);const file=fileFor(routeFor(h.id,l)),d=doc(normalizeSharedHash(read(file),file));assert.equal(d.querySelector('[data-hero-atlas-owned="xssr"] .hero-atlas-portrait')?.getAttribute('src'),portrait.src);for(const skill of h.skills)assert.equal(d.querySelector('[data-xssr-skill="'+skill.clientId+'"] img')?.getAttribute('src'),skill.icon?.src);assert.equal(d.querySelector('#'+h.id+'-gear img')?.getAttribute('src'),h.exclusiveGear.skillIcon?.src);}
  }
 });
 test('every Lava skip link and breadcrumb target the current hero page',()=>{
@@ -178,7 +192,7 @@ test('Lucky and Sarge explicitly scope their preserved legacy skill and stat tab
  for(const l of locales){const note=GUIDE.locales[l].ui.promotionStats;assert(typeof note==='string'&&note.includes('SSR'),l+' promoted-table notice missing');for(const id of ['lucky','sarge']){const d=doc(read(fileFor(routeFor(id,l)))),profile=d.getElementById('hero-atlas-profile');assert(profile.textContent.includes(note),l+':'+id+' retained SSR table scope absent');assert.equal(profile.textContent.split(note).length-1,1,l+':'+id+' duplicated notice');}const chef=doc(read(fileFor(routeFor('chef-ken',l))));assert(!chef.getElementById('hero-atlas-profile').textContent.includes(note),l+' notice incorrectly applied to base SR tables');}
 });
 test('representative projector calls are pure, idempotent and reject forged managed content',()=>{
- const V4=require('./v4-workbench-content'),V6=require('./build-v6-system'),project=(html,l,r)=>V6.project(V4.project(B.project(html,l,r),l,r),l,r);
+ const V4=require('./v4-workbench-content'),V6=require('./build-v6-system'),Updates=require('./build-game-updates'),project=(html,l,r)=>V6.project(Updates.project(require('./answer-guide-content').project(V4.project(B.project(html,l,r),l,r),l,r),l,r),l,r);
  for(const l of locales){for(const r of [`/${l}/heroes/`,routeFor('lucky',l),routeFor('kiron',l),routeFor('lava',l)]){const original=read(fileFor(r));V4.validateOwnership(original,l,r);const projected=project(original,l,r);assert.equal(sha(projected),sha(original),r+' generated output stale');assert.equal(sha(project(projected,l,r)),sha(projected),r+' not idempotent');assert.doesNotThrow(()=>B.validateOwnership(projected,l,r));assert.doesNotThrow(()=>V4.validateOwnership(projected,l,r));assert.equal(doc(projected).querySelectorAll('[data-v4-owned="navigation"]').length,r===`/${l}/heroes/`?1:0);}}
  const l=locales[0],r=`/${l}/heroes/`,original=read(fileFor(r)),bad=original.replace('data-client-hero-id="25300242"','data-client-hero-id="99999999"');assert.notEqual(bad,original);assert.throws(()=>B.validateOwnership(bad,l,r));assert.equal(B.project('<html>unrelated</html>',l,`/${l}/buildings/`),'<html>unrelated</html>');
 });
@@ -186,32 +200,49 @@ test('unrelated tracked HTML remains unchanged across the atlas and relation upd
  const permitted=new Set(allLocales.flatMap(l=>[`${l}/index.html`,`${l}/heroes/index.html`,...R.heroes.map(h=>fileFor(h.routes[l])),`${l}/database/pet-system/index.html`,...require('../data/hero-pet-relations.json').pets.map(p=>`${l}/database/pet-system/${p.id}/index.html`)]));
  for(const locale of allLocales)for(const route of Object.keys(require('./v4-workbench-content').routes))permitted.add(locale+'/'+route+'index.html');
  const Era=require('./build-nuclear-age'),addedRoutes=new Set(require('./reviewed-routes').routes().map(r=>fileFor(r.route)));require('./reviewed-routes').validate();
- const changedHtml=git('diff','--name-only',BASELINE,'--','*.html').trim().split(/\r?\n/).filter(Boolean),sharedRefresh=changedHtml.filter(f=>!permitted.has(f)&&!addedRoutes.has(f)),V3=require('./build-v3-platform');loadBaseline(sharedRefresh);loadTaskBaseline(sharedRefresh.filter(f=>require('./build-buildings-unified').pages.includes(f)||/^[a-z-]+\/privacy\/index\.html$/.test(f)));
+ const changedHtml=git('diff','--name-only',BASELINE,'--','*.html').trim().split(/\r?\n/).filter(Boolean),sharedRefresh=changedHtml.filter(f=>!permitted.has(f)&&!addedRoutes.has(f)),V3=require('./build-v3-platform');loadRetainedBaseline(sharedRefresh);
  const affiliateHash=sha(fs.readFileSync(path.join(ROOT,'js/v3-affiliate.js'))).slice(0,12);
  for(const file of sharedRefresh){const html=read(file),locale=file.split('/')[0],route='/'+file.replace(/index\.html$/,'');
-  if(!allLocales.includes(locale)){assert.equal(normalizeSharedHash(html,file),normalizeSharedHash(before(file),file,true),file+' only reviewed identity head may change');continue;}
-  if(route===`/${locale}/privacy/`){const Policy=require('./build-analytics-privacy'),source=taskBefore(file);Policy.validateOwnership(html,locale);const expected=Quality.project(Policy.project(V3.project(source,locale,route),locale),locale,route);assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' exact reviewed privacy projection');require('./analytics-invariants').preserved(source,html);assert.deepEqual(require('./client-release-gate').preservedContent(html).ads,require('./client-release-gate').preservedContent(expected).ads);continue;}
+  if(!allLocales.includes(locale)){
+   if(file==='index.html'){assert.equal(html.replaceAll('\r\n','\n'),rootProjection().html,'Exact root projection from reviewed localized homes');continue;}
+   // The deployed 404 already removed its ad loader, retaining its original
+   // two-space indentation. Pin that approved document instead of trimming
+   // arbitrary whitespace or weakening the remaining HTML comparison.
+   const expected=retainedBefore(file);
+   assert.equal(normalizeSharedHash(html,file),normalizeSharedHash(expected,file,file!=='404.html'),file+' exact retained document and reviewed identity head');continue;
+  }
+  if(route===`/${locale}/privacy/`){const Policy=require('./build-analytics-privacy'),source=retainedBefore(file);Policy.validateOwnership(html,locale);const expected=Quality.project(Policy.project(V3.project(source,locale,route),locale),locale,route);assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' exact reviewed privacy projection');require('./analytics-invariants').preserved(source,html);assert.deepEqual(require('./client-release-gate').preservedContent(html).ads,require('./client-release-gate').preservedContent(expected).ads);continue;}
   const Privacy=require('./build-analytics-privacy'),slug=route.split('/')[2];
   if(Privacy.infoPages.includes(slug)){
-   const source=taskBefore(file),expected=Quality.project(Privacy.projectInfo(V3.project(source,locale,route),locale,slug),locale,route);
+   const source=retainedBefore(file),expected=Quality.project(Privacy.projectInfo(V3.project(source,locale,route),locale,slug),locale,route);
    assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' exact informational copy');
    require('./analytics-invariants').preserved(source,html);continue;
   }
   const Buildings=require('./build-buildings-unified');
-  if(Buildings.pages.includes(file)){const source=taskBefore(file);Buildings.validateOwnership(html,locale,file.split('/')[2]);let expected=Quality.project(V3.project(source,locale,route),locale,route);if(Era.linkRoutes(locale).includes(route))expected=Era.projectLinks(expected,locale,route);assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' pinned unified building plus exact analytics migration');require('./client-release-gate').verifyPreserved(source,html,file);continue;}
-  if(Era.linkRoutes(locale).includes(route)){assert.equal(Era.validateLinks(html,locale,route),true);const expected=Quality.project(Era.projectLinks(V3.project(before(file),locale,route),locale,route),locale,route);assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' exact reviewed era navigation only');require('./client-release-gate').verifyPreserved(before(file),html,file);continue;}
+  if(Buildings.pages.includes(file)){const source=retainedBefore(file);Buildings.validateOwnership(html,locale,file.split('/')[2]);let expected=Quality.project(V3.project(source,locale,route),locale,route);if(Era.linkRoutes(locale).includes(route))expected=Era.projectLinks(expected,locale,route);assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' pinned unified building plus exact analytics migration');require('./client-release-gate').verifyPreserved(source,html,file);continue;}
+  if(Era.linkRoutes(locale).includes(route)){assert.equal(Era.validateLinks(html,locale,route),true);const expected=Quality.project(Era.projectLinks(V3.project(retainedBefore(file),locale,route),locale,route),locale,route);assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' exact reviewed era navigation only');require('./client-release-gate').verifyPreserved(retainedBefore(file),html,file);continue;}
   if(route===`/${locale}/codes/`||route===`/${locale}/top-up/`){
-   const Gift=require('./build-gift-codes');let expected=V3.project(before(file),locale,route);if(route===`/${locale}/codes/`){expected=Gift.project(expected,locale);Gift.validateOwnership(html,locale);}else V3.validateOwnership(html,locale,route);
-   expected=Quality.project(expected,locale,route);require('./client-release-gate').verifyPreserved(Quality.project(before(file),locale,route),html,file);
+   const Gift=require('./build-gift-codes');let expected=V3.project(retainedBefore(file),locale,route);if(route===`/${locale}/codes/`){expected=Gift.project(expected,locale);Gift.validateOwnership(html,locale);}else V3.validateOwnership(html,locale,route);
+   expected=Quality.project(expected,locale,route);require('./client-release-gate').verifyPreserved(Quality.project(retainedBefore(file),locale,route),html,file);
    assert.equal(doc(normalizeSharedHash(html,file)).documentElement.outerHTML,doc(normalizeSharedHash(expected,file)).documentElement.outerHTML,file+' exact reviewed gift/TEN projection');continue;
   }
   // Most global refreshes change only this one hash. Byte equality after that
   // exact substitution is stronger and much faster than reparsing every page.
-  if(normalizeSharedHash(html,file)===normalizeSharedHash(before(file),file,true)){for(const m of html.matchAll(/\/js\/v3-affiliate\.js\?v=([a-f0-9]{12})/g))assert.equal(m[1],affiliateHash,file+' stale affiliate hash');continue;}
-  V3.validateOwnership(normalizeSharedHash(html,file),locale,route);assert.equal(doc(normalizeSharedHash(V3.strip(html),file)).documentElement.outerHTML,doc(normalizeSharedHash(V3.strip(normalizeAnalyticsMigration(before(file),file,true)),file)).documentElement.outerHTML,file+' unowned HTML changed');for(const n of doc(html).querySelectorAll('[data-v3-owned="assets"]')){const url=new URL(n.getAttribute('src')||n.getAttribute('href'),'https://tilessurvive.net');assert.equal(url.searchParams.get('v'),sha(fs.readFileSync(path.join(ROOT,url.pathname.slice(1)))).slice(0,12),file+' stale shared asset');}}
+  if(normalizeSharedHash(html,file)===normalizeSharedHash(retainedBefore(file),file,true)){for(const m of html.matchAll(/\/js\/v3-affiliate\.js\?v=([a-f0-9]{12})/g))assert.equal(m[1],affiliateHash,file+' stale affiliate hash');continue;}
+  V3.validateOwnership(normalizeSharedHash(html,file),locale,route);assert.equal(doc(normalizeSharedHash(V3.strip(html),file)).documentElement.outerHTML,doc(normalizeSharedHash(V3.strip(normalizeAnalyticsMigration(retainedBefore(file),file,true)),file)).documentElement.outerHTML,file+' unowned HTML changed');for(const n of doc(html).querySelectorAll('[data-v3-owned="assets"]')){const url=new URL(n.getAttribute('src')||n.getAttribute('href'),'https://tilessurvive.net');assert.equal(url.searchParams.get('v'),sha(fs.readFileSync(path.join(ROOT,url.pathname.slice(1)))).slice(0,12),file+' stale shared asset');}}
 });
 
-function assertPosterManifestTransition(prior,current){const expected=structuredClone(prior);assert(Object.hasOwn(expected.sources,'js/nuclear-age.js'));expected.sources['js/nuclear-age.js']=sha(fs.readFileSync(path.join(ROOT,'js/nuclear-age.js')));assert.deepEqual(current,expected,'Only the instrumented runtime source binding may change');}
+function assertPosterManifestTransition(prior,current){
+ const expected=JSON.parse(retainedBefore('data/nuclear-fuel-poster-manifest.json'));
+ // The already-deployed poster revision added accessibility metadata. It did
+ // not change any numeric projection, source data or original image bytes.
+ assert.deepEqual(expected.projectionSHA256,prior.projectionSHA256,'Retained poster numbers must match the original projection');
+ assert.deepEqual(expected.images,prior.images,'Retained poster image sources must remain exact');
+ for(const [file,hash]of Object.entries(prior.sources))if(!['js/nuclear-age.js','scripts/build-nuclear-fuel-poster.js'].includes(file))assert.equal(expected.sources[file],hash,'Retained poster source changed '+file);
+ expected.sources['js/nuclear-age.js']=sha(fs.readFileSync(path.join(ROOT,'js/nuclear-age.js')));
+ assert.deepEqual(current,expected,'Only the exact retained poster revision and instrumented runtime binding are approved');
+ for(const [file,entry]of Object.entries(current.outputs)){const bytes=fs.readFileSync(path.join(ROOT,file));assert.equal(sha(bytes),entry.sha256,file+' exact retained poster output');assert.equal(bytes.length,entry.bytes,file+' exact retained poster length');}
+}
 
 test('existing non-search game data preserves the task-start models and the one derived poster runtime binding',()=>{
  const newModels=new Set(['data/hero-growth-profiles.json','data/v5-landing-copy.json','data/xssr-detail-copy.json','data/xssr-details.json','data/xssr-presentation.json','data/xssr-skill-values.json','data/xssr-heroes.json','data/xssr-copy.json','data/xssr-lava-growth.json','data/hero-guide-copy.json','data/hero-guide-presentation.json','data/hero-atlas-client.json','data/hero-atlas-copy.json','data/hero-atlas-publication.json','data/hero-atlas-routes.json','data/hero-atlas-search-legacy.json','data/client-image-evidence.json','data/hero-pet-relations.json','data/hero-pet-copy.json','data/v4-formation.json','data/v4-formation-copy.json','data/v4-economy.json','data/v4-economy-copy.json','data/v4-workbench-copy.json','data/v4-provenance.json']);
@@ -243,39 +274,59 @@ test('existing non-search game data preserves the task-start models and the one 
  require('./site-identity').validate();require('./reviewed-routes').validate();
  for(const f of ['data/site-identity.json','data/favicon-assets.json','data/reviewed-routes.json','data/nuclear-age.json','data/nuclear-age-copy.json']){assert.equal(git('ls-tree','-r','--name-only',BASELINE,'--',f).trim(),'','Era/identity owner must be new: '+f);newModels.add(f);}
  require('./build-analytics-privacy').validate();newModels.add('data/analytics-privacy-copy.json');
+ require('./build-game-updates').validateModel();
+ const updateMetadata=JSON.parse(read('data/game-updates-metadata.json'));assert.equal(updateMetadata.retainedCommit,RETAINED_BASELINE);assert.deepEqual(Object.keys(updateMetadata.locales).sort(),allLocales.slice().sort());
+ for(const l of allLocales){const original=retainedBefore(l+'/updates/index.html');for(const [key,value]of Object.entries(updateMetadata.locales[l])){const pattern=key==='title'?/<title\b[^>]*>[\s\S]*?<\/title>/i:new RegExp('<meta\\b(?=[^>]*(?:name|property)="'+key+'")[^>]*>','i');assert.equal(value,original.match(pattern)?.[0]||'',l+' exact original update metadata '+key);}}
+ for(const l of allLocales){const original=retainedBefore(l+'/database/pet-system/index.html');for(const [key,v]of Object.entries(updateMetadata.petLocales[l]))assert(v&&original.includes(v),l+' retained pet metadata '+key);}
+ require('./utility-pet').validate(allLocales);
+ for(const f of ['data/items-26400.json','data/utility-pet.json','data/game-updates.json','data/game-updates-copy.json','data/game-updates-metadata.json'])newModels.add(f);
+ // Root locale payloads are generated from the reviewed homepage owners.
+ // Pin the complete derived output, not a stale payload version or an ignored
+ // prefix; every node, text value, model and runtime binding must match.
+ const root=rootProjection();assert.equal(root.files.size,allLocales.length-1);for(const [file,expected]of root.files){assert.equal(read(file),expected,file+' exact derived root payload');newModels.add(file);}
  const changedData=git('diff','--name-only',BASELINE,'--','data').trim().split(/\r?\n/).filter(Boolean);
- // Historical fuel/unified-building models were already published at task-start.
- // Preserve those exact c24 bytes; only the separately validated policy model is new here.
- for(const file of changedData.filter(f=>!newModels.has(f)&&!/^data\/(?:search\/[a-z-]+\.json|v3-search\/[a-z-]+\.json|search-index\.json)$/.test(f))){if(file==='data/nuclear-fuel-poster-manifest.json')assertPosterManifestTransition(JSON.parse(taskBefore(file)),JSON.parse(read(file)));else assert.equal(read(file).replaceAll('\r\n','\n'),taskBefore(file).replaceAll('\r\n','\n'),file+' task-start game data changed');newModels.add(file);}
+ // Only the reviewed skill-manual scope sentences may change. Keep the
+ // automatic slot in each locale and compare all other copy with main.
+ const guideFile='data/answer-guide-hero-copy.json',priorGuide=JSON.parse(retainedBefore(guideFile)),updatedGuide=JSON.parse(read(guideFile));
+ const scopes=Object.entries(updatedGuide.locales).map(([l,c])=>[l,c.skillScope]);
+ assert.equal(sha(JSON.stringify(scopes)),'4bcb76a67150555f4cc6d6ff5b77cfa5f038660228454fe8d87d76995e6abeb9','Reviewed localized skill requirements');
+ for(const [l,scope] of scopes){assert.equal(scope.split('{slot}').length,2);priorGuide.locales[l].skillScope=scope;}
+ assert.deepEqual(updatedGuide,priorGuide,'Keep all remaining answers and numerics exact');newModels.add(guideFile);
+ // All other source models, including remaining answer-guide copy,
+ // retain the exact fetched main snapshot at the start of this patch.
+ for(const file of changedData.filter(f=>!newModels.has(f)&&!/^data\/(?:search\/[a-z-]+\.json|v3-search\/[a-z-]+\.json|search-index\.json)$/.test(f))){if(file==='data/nuclear-fuel-poster-manifest.json')assertPosterManifestTransition(JSON.parse(taskBefore(file)),JSON.parse(read(file)));else assert.equal(read(file).replaceAll('\r\n','\n'),retainedBefore(file).replaceAll('\r\n','\n'),file+' retained task-start game data changed');newModels.add(file);}
  assert.deepEqual(changedData.filter(f=>!newModels.has(f)&&!/^data\/(?:search\/[a-z-]+\.json|v3-search\/[a-z-]+\.json|search-index\.json)$/.test(f)),[],'Existing source/game data changed');
  const newFiles=git('ls-files','--others','--exclude-standard').trim().split(/\r?\n/).filter(Boolean);assert.deepEqual(newFiles.filter(f=>/normalized-complete-v1|authorized-decryption|decoded-language|ingame-apk-|full-client-evidence|\.(?:apk|aab|bundle|bytes|jsonl)$/i.test(f)),[],'Full retained client material entered public worktree');
  for(const file of newModels){const model=read(file);assert(!/(?:[A-Z]:[\\/]|\\\\Users\\|\/Users\/)/.test(model),file+' private absolute path leaked');}
 });
 test('sitemap retains editorial routes plus reviewed additions and omits only translated search utilities',{skip:!complete?'Diagnostic subset; final 21-locale run required':false},()=>{
- const extract=s=>[...s.matchAll(/<loc>([^<]+)<\/loc>/g)].map(x=>x[1]),old=extract(before('sitemap.xml')),now=extract(read('sitemap.xml')),oldSet=new Set(old),nowSet=new Set(now);assert.equal(now.length,nowSet.size);assert.deepEqual(old.filter(u=>!nowSet.has(u)).sort(),allLocales.map(l=>'https://tilessurvive.net/'+l+'/search/').sort());assert.deepEqual(now.filter(u=>!oldSet.has(u)).sort(),[...allLocales.flatMap(l=>['lava','furiosa','alita'].map(id=>'https://tilessurvive.net'+routeFor(id,l))),...require('./reviewed-routes').routes().map(r=>'https://tilessurvive.net'+r.route)].sort());
+ const extract=s=>[...s.matchAll(/<loc>([^<]+)<\/loc>/g)].map(x=>x[1]),old=extract(before('sitemap.xml')),now=extract(read('sitemap.xml')),oldSet=new Set(old),nowSet=new Set(now);assert.equal(now.length,nowSet.size);assert.deepEqual(old.filter(u=>!nowSet.has(u)).sort(),allLocales.map(l=>'https://tilessurvive.net/'+l+'/search/').sort());assert.deepEqual(now.filter(u=>!oldSet.has(u)).sort(),[...allLocales.flatMap(l=>require('../data/xssr-heroes.json').heroes.map(h=>h.id).map(id=>'https://tilessurvive.net'+routeFor(id,l))),...require('./reviewed-routes').routes().map(r=>'https://tilessurvive.net'+r.route)].sort());
 });
-test('targeted search retains old URLs and aliases, permits reviewed hero/home/hub metadata, and adds only reviewed anchors',{skip:!complete?'Diagnostic subset; final 21-locale run required':false},()=>{
- const permittedMainUrls=new Set(R.heroes.filter(h=>h.id!=='lava').flatMap(h=>Object.values(h.routes)));
- const files=[...allLocales.flatMap(l=>[`data/search/${l}.json`,`data/v3-search/${l}.json`]),'data/search-index.json'];loadBaseline(files);const projectedV3=require('./build-v3-search').collect().shards;
- for(const f of files){const old=JSON.parse(before(f)),now=JSON.parse(read(f)),isV3=f.startsWith('data/v3-search/');assert.equal(now.itemCount,now.items.length,f);const oldMap=new Map(old.items.map(x=>[x.url,x])),nowMap=new Map(now.items.map(x=>[x.url,x]));assert.equal(nowMap.size,now.items.length,f+' duplicate URL');
-  for(const [url,item]of oldMap){assert(nowMap.has(url),f+' removed '+url);const updated=nowMap.get(url);
-   if(isV3){const aliases=new Set(updated.search.aliases.map(x=>x.value)),contexts=new Set(updated.search.contextNames);if(!allLocales.some(l=>url===`/${l}/`||url===`/${l}/codes/`||url===`/${l}/privacy/`))for(const alias of item.search.aliases)assert(aliases.has(alias.value),f+' lost search alias '+alias.value+' at '+url);for(const name of item.search.contextNames)assert(contexts.has(name),f+' lost context '+name+' at '+url);}
-   if(permittedMainUrls.has(url))continue;
-   // Approved exception: the 21 hub H1s changed to the local atlas title. Their
-   // V3 primary name and alias expansion may follow it; no other field changes.
-   const homeLocale=allLocales.find(l=>url===`/${l}/`);
-   if(homeLocale){const a=structuredClone(item),b=structuredClone(updated);for(const k of ['title','description']){delete a[k];delete b[k];}if(isV3){delete a.search.primaryName;delete b.search.primaryName;delete a.search.aliases;delete b.search.aliases;assert.deepEqual(updated,projectedV3[homeLocale].items.find(x=>x.url===url),f+' homepage must match current canonical H1 alias projection');}assert.deepEqual(b,a,f+' homepage changed beyond reviewed SEO metadata');const page=doc(read(homeLocale+'/index.html'));assert(page.querySelector('[data-v5-home]'),f+' homepage lacks reviewed V5 owner');assert.equal(updated.title,page.querySelector('title').textContent.trim());assert.equal(updated.description,page.querySelector('meta[name="description"]').getAttribute('content').trim());continue;}
-   const ownerLocale=allLocales.find(l=>url===`/${l}/codes/`||url===`/${l}/top-up/`);
-   if(ownerLocale){const a=structuredClone(item),b=structuredClone(updated);if(isV3){delete a.search;delete b.search;assert.deepEqual(updated,projectedV3[ownerLocale].items.find(x=>x.url===url),f+' gift/TEN search must match canonical derived aliases');}assert.deepEqual(b,require('./v4-release-gate').projectOriginalSearchRow(a,ownerLocale),f+' gift/TEN changed beyond exact shared metadata');continue;}
-   const privacyLocale=isV3&&allLocales.find(l=>url===`/${l}/privacy/`);
-   if(privacyLocale){const a=structuredClone(item),b=structuredClone(updated);for(const key of ['primaryName','aliases']){delete a.search[key];delete b.search[key];}assert.deepEqual(b,a,f+' privacy changed beyond exact policy H1 aliases');assert.deepEqual(updated,projectedV3[privacyLocale].items.find(x=>x.url===url),f+' exact derived privacy aliases');assert.equal(updated.search.primaryName,require('../data/analytics-privacy-copy.json').locales[privacyLocale].title);continue;}
-   const hubLocale=isV3&&allLocales.find(l=>url===`/${l}/heroes/`);
-   if(hubLocale){const a=structuredClone(item),b=structuredClone(updated);delete a.search.primaryName;delete b.search.primaryName;delete a.search.aliases;delete b.search.aliases;assert.deepEqual(b,a,f+' hub changed beyond name/aliases');assert.equal(updated.search.primaryName,C.locales[hubLocale].title);}
-   else assert.deepEqual(updated,item,f+' unchanged-scope record changed '+url);
+test('targeted search retains fetched-main URLs and aliases with exact reviewed metadata projections',{skip:!complete?'Diagnostic subset; final 21-locale run required':false},()=>{
+ const atlas=require('./build-hero-atlas-search').atlasRoutes(ROOT),Gate=require('./v4-release-gate');
+ const files=[...allLocales.flatMap(l=>[`data/search/${l}.json`,`data/v3-search/${l}.json`]),'data/search-index.json'];
+ const projectedV3=require('./build-v3-search').collect().shards;
+ // The old atlas fixture predates reviewed site-question aliases. Preserve the
+ // exact deployed task-start rows and retain the old fixture's URLs as well.
+ for(const f of files){const old=JSON.parse(retainedBefore(f)),historic=JSON.parse(before(f)),now=JSON.parse(read(f)),isV3=f.startsWith('data/v3-search/');assert.equal(now.itemCount,now.items.length,f);const oldMap=new Map(old.items.map(x=>[x.url,x])),nowMap=new Map(now.items.map(x=>[x.url,x]));assert.equal(nowMap.size,now.items.length,f+' duplicate URL');
+  for(const row of historic.items)assert(oldMap.has(row.url),f+' historical URL missing from pinned deployed main '+row.url);
+  assert.deepEqual(now.items.filter(x=>oldMap.has(x.url)).map(x=>x.url),old.items.map(x=>x.url),f+' retained relative URL order');
+  for(const [url,item]of oldMap){assert(nowMap.has(url),f+' removed '+url);const updated=nowMap.get(url),locale=item.language||url.split('/')[1];
+   const expected=Gate.projectOriginalSearchRow(item,locale,{root:ROOT,atlas});
+   if(!isV3){assert.deepEqual(updated,expected,f+' exact reviewed source row '+url);continue;}
+   const a=structuredClone(expected),b=structuredClone(updated);delete a.search;delete b.search;assert.deepEqual(b,a,f+' changed beyond exact reviewed metadata '+url);
+   const projected=projectedV3[locale].items.find(x=>x.url===url);assert(projected,f+' missing canonical V3 projection '+url);assert.deepEqual(updated,projected,f+' exact canonical V3 aliases '+url);
+   const U=require('./build-game-updates'),updateAliases=url==='/'+locale+'/updates/'?U.model.sections.flatMap(section=>U.copy(locale).sections[section.id]).map(value=>({value,language:locale,source:'site-update'})):[];
+   assert.deepEqual(updated.search.aliases.filter(alias=>alias.source==='site-update'),updateAliases,f+' exact locale-owned update aliases '+url);
+   if(updateAliases.length)assert.deepEqual(updated.search.aliases.filter(alias=>alias.source!=='site-update'),item.search.aliases,f+' original update aliases preserved');
+   const mutableSearch=atlas.has(url)||['/','/heroes/','/codes/','/privacy/','/updates/','/database/pet-system/'].some(t=>url==='/'+locale+t)||url.startsWith('/'+locale+'/heroes/lava/#');
+   if(!mutableSearch)assert.deepEqual(updated.search,item.search,f+' retained aliases and context '+url);
+   else {const contexts=new Set(updated.search.contextNames);for(const name of item.search.contextNames)assert(contexts.has(name),f+' lost context '+name+' at '+url);}
   }
-  const langs=f==='data/search-index.json'?allLocales:[path.basename(f,'.json')],expected=langs.flatMap(l=>[routeFor('furiosa',l),routeFor('alita',l),routeFor('lava',l),routeFor('lava',l)+'#lava-skills',routeFor('lava',l)+'#lava-growth',...require('./build-v4-search').records(l).map(r=>r.url),...require('./reviewed-routes').searchRecords(l).map(r=>r.url)]);assert.deepEqual([...nowMap.keys()].filter(u=>!oldMap.has(u)).sort(),expected.sort(),f+' unexpected added URLs');
+  const langs=f==='data/search-index.json'?allLocales:[path.basename(f,'.json')],candidates=langs.flatMap(l=>[...require('../data/xssr-heroes.json').heroes.map(h=>routeFor(h.id,l)),routeFor('lava',l)+'#lava-skills',routeFor('lava',l)+'#lava-growth',...require('./build-v4-search').records(l).map(r=>r.url),...require('./reviewed-routes').searchRecords(l).map(r=>r.url)]),expected=[...new Set(candidates)].filter(u=>!oldMap.has(u));assert.deepEqual([...nowMap.keys()].filter(u=>!oldMap.has(u)).sort(),expected.sort(),f+' unexpected added URLs');
  }
 });
+
 function assertGlobalAnalyticsContract(source){
  const fn=name=>source.match(new RegExp('^  function '+name+'\\([^\\n]*\\}\\n','m'))?.[0].trimEnd()||source.match(new RegExp('  function '+name+'\\([^]*?\\n  \\}'))?.[0];
  assert.deepEqual([...source.matchAll(/(?:localStorage|store)\.getItem\(([^)]*)\)/g)].map(m=>m[1]),['CMP_VETO','OBJECTION_KEY','CHOICE','OLD_KEY','OBJECTION_KEY','CHOICE'],'only analytics decisions may be read');
@@ -358,5 +409,10 @@ test('new atlas assets have current content hashes and baseline public tracking 
   }else if(p==='js/platform-affiliate.js'){
    const retired="(function () {\n  'use strict';\n  // Retired compatibility asset. The shared GA4 runtime owns all affiliate events.\n  // Keep this URL inert so cached pages cannot add a second listener or read old choices.\n})();\n";assert.equal(read(p).replaceAll('\r\n','\n'),retired,'Only the exact inert migration is approved');assert(git('show',TASK_BASELINE+':'+p).includes('addEventListener'),'Task-start compatibility asset provenance');
   }else if(p==='data/ten-benefits-policy.json')require('./ten-benefits-test-contract').assertPolicyTransition(JSON.parse(before(p)),JSON.parse(read(p)));else assert.equal(read(p),before(p),p+' changed');
+ }else if(p==='ads.txt'){
+  // Published in ad1985286 before this task. Check both the pinned file and
+  // the publisher account; no alternate seller line is admitted.
+  assert.equal(read(p).replaceAll('\r\n','\n'),retainedBefore(p).replaceAll('\r\n','\n'),'Retained ads.txt changed');
+  assert.equal(read(p).trim(),'google.com, pub-9189957764761115, DIRECT, f08c47fec0942fa0');
  }else assert(!fs.existsSync(path.join(ROOT,p)),p+' was absent in the baseline');}
 });

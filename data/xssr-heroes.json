@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedOn": "2026-11-05",
+  "reviewedOn": "2026-12-12",
   "heroes": [
     {
       "id": "lava",
@@ -149,7 +149,7 @@
         "extractedSourceSHA256": "bee07232e2d8419294186d535633e6dc0ca493fb7b04988ddfc836b386b63ee2",
         "kind": "client-portrait"
       },
-      "clientVersion": "2.6.300"
+      "clientVersion": "2.6.400"
     },
     {
       "id": "furiosa",
@@ -298,7 +298,7 @@
         "Ride Together",
         "Wasteland Heart"
       ],
-      "clientVersion": "2.6.300"
+      "clientVersion": "2.6.400"
     },
     {
       "id": "alita",
@@ -310,88 +310,108 @@
       "names": {
         "en": {
           "value": "Alita",
-          "status": "official-announcement"
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "ko": {
           "value": "알리타",
           "status": "client-official",
-          "cohort": "ingame-cache-ko"
+          "cohort": "retained-client-2.6.400"
         },
         "ja": {
-          "value": "Alita",
-          "status": "english-fallback"
+          "value": "アリータ",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "zh-tw": {
-          "value": "Alita",
-          "status": "english-fallback"
+          "value": "阿麗塔",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "de": {
           "value": "Alita",
-          "status": "english-fallback"
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "ru": {
-          "value": "Alita",
-          "status": "english-fallback"
+          "value": "Алита",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "zh-cn": {
-          "value": "Alita",
-          "status": "english-fallback"
+          "value": "阿丽塔",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "ar": {
           "value": "Alita",
-          "status": "english-fallback"
+          "status": "english-fallback",
+          "cohort": "retained-client-2.6.400"
         },
         "nl": {
           "value": "Alita",
-          "status": "english-fallback"
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "fr": {
           "value": "Alita",
-          "status": "english-fallback"
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "id": {
           "value": "Alita",
-          "status": "english-fallback"
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "it": {
           "value": "Alita",
-          "status": "english-fallback"
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "pl": {
           "value": "Alita",
-          "status": "english-fallback"
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "pt": {
           "value": "Alita",
-          "status": "english-fallback"
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "es": {
           "value": "Alita",
-          "status": "english-fallback"
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "sv": {
           "value": "Alita",
-          "status": "english-fallback"
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "th": {
-          "value": "Alita",
-          "status": "english-fallback"
+          "value": "อลิตา",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "tr": {
           "value": "Alita",
-          "status": "english-fallback"
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "vi": {
           "value": "Alita",
-          "status": "english-fallback"
+          "status": "english-fallback",
+          "cohort": "retained-client-2.6.400"
         },
         "ms": {
           "value": "Alita",
-          "status": "english-fallback"
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
         },
         "nb": {
           "value": "Alita",
-          "status": "english-fallback"
+          "status": "english-fallback",
+          "cohort": "retained-client-2.6.400"
         }
       },
       "release": {
@@ -444,7 +464,322 @@
         "extractedSourceSHA256": "79ba9f9bdb3f502a2a59860bb60f64390ddb98c19809fc4be11edd9c464df476",
         "kind": "client-portrait"
       },
-      "clientVersion": "2.6.300"
+      "clientVersion": "2.6.400"
+    },
+    {
+      "id": "mitch",
+      "clientId": 25300245,
+      "rarity": "X-SSR",
+      "factionRaw": 4,
+      "typeRaw": 1,
+      "professionRaw": "zealots",
+      "names": {
+        "en": {
+          "value": "Mitch",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "ko": {
+          "value": "미치",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "ja": {
+          "value": "ミッチ",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "zh-tw": {
+          "value": "米奇",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "de": {
+          "value": "Mitch",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "ru": {
+          "value": "Митч",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "zh-cn": {
+          "value": "米奇",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "ar": {
+          "value": "Mitch",
+          "status": "english-fallback",
+          "cohort": "retained-client-2.6.400"
+        },
+        "nl": {
+          "value": "Mitch",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "fr": {
+          "value": "Mitch",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "id": {
+          "value": "Mitch",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "it": {
+          "value": "Mitch",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "pl": {
+          "value": "Mitch",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "pt": {
+          "value": "Mitch",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "es": {
+          "value": "Mitch",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "sv": {
+          "value": "Mitch",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "th": {
+          "value": "มิตช์",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "tr": {
+          "value": "Mitch",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "vi": {
+          "value": "Mitch",
+          "status": "english-fallback",
+          "cohort": "retained-client-2.6.400"
+        },
+        "ms": {
+          "value": "Mitch",
+          "status": "client-official",
+          "cohort": "retained-client-2.6.400"
+        },
+        "nb": {
+          "value": "Mitch",
+          "status": "english-fallback",
+          "cohort": "retained-client-2.6.400"
+        }
+      },
+      "evidence": {
+        "kind": "verified-client",
+        "reviewedOn": "2026-12-12",
+        "sources": [
+          "https://tilesurvivegame.com/en/blog/1253",
+          "https://tilesurvivegame.com/ko/blog/1258"
+        ]
+      },
+      "release": {
+        "status": "documented",
+        "sources": [
+          "https://tilesurvivegame.com/en/blog/1253"
+        ],
+        "asOf": "2026-12-12"
+      },
+      "skills": [
+        {
+          "clientId": 25401414
+        },
+        {
+          "clientId": 25401415
+        },
+        {
+          "clientId": 25401416
+        },
+        {
+          "clientId": 25401417
+        }
+      ],
+      "portrait": {
+        "src": "/img/game-26400/heroes/mitch-squad.png",
+        "width": 360,
+        "height": 492,
+        "sha256": "3392aa895daa0c0afd593bec16770a53f892edd9ad606b8e51794d1deca7aeac",
+        "nativeKey": "sp_avatar_survivor_squad_mitch",
+        "retainedExisting": false,
+        "extractedSourceSHA256": "3392aa895daa0c0afd593bec16770a53f892edd9ad606b8e51794d1deca7aeac",
+        "version": {
+          "game": "2.6.400",
+          "build": 1546,
+          "reviewedOn": "2026-12-12"
+        },
+        "kind": "client-portrait"
+      },
+      "clientVersion": "2.6.400"
+    },
+    {
+      "id": "vulcan",
+      "clientId": null,
+      "rarity": "X-SSR",
+      "factionRaw": 1,
+      "typeRaw": null,
+      "professionRaw": null,
+      "combatRole": "ranged",
+      "combatRoleEvidence": "https://tilesurvivegame.com/en/blog/1283",
+      "names": {
+        "en": {
+          "value": "Vulcan",
+          "status": "official-announcement",
+          "source": "https://tilesurvivegame.com/en/blog/1283"
+        },
+        "ko": {
+          "value": "불칸",
+          "status": "official-announcement",
+          "source": "https://tilesurvivegame.com/ko/blog/1288"
+        },
+        "ja": {
+          "value": "ヴァルカン",
+          "status": "official-announcement",
+          "source": "https://tilesurvivegame.com/ja/blog/1287"
+        },
+        "zh-tw": {
+          "value": "炎岳",
+          "status": "official-announcement",
+          "source": "https://tilesurvivegame.com/zh-TW/blog/1284"
+        },
+        "de": {
+          "value": "Vulcan",
+          "status": "official-announcement",
+          "source": "https://tilesurvivegame.com/de/blog/1285"
+        },
+        "ru": {
+          "value": "Вулкан",
+          "status": "official-announcement",
+          "source": "https://tilesurvivegame.com/ru/blog/1289"
+        },
+        "zh-cn": {
+          "value": "炎岳",
+          "status": "authored-localization"
+        },
+        "ar": {
+          "value": "فولكان",
+          "status": "authored-localization"
+        },
+        "nl": {
+          "value": "Vulcan",
+          "status": "authored-localization"
+        },
+        "fr": {
+          "value": "Vulcan",
+          "status": "official-announcement",
+          "source": "https://tilesurvivegame.com/fr/blog/1286"
+        },
+        "id": {
+          "value": "Vulcan",
+          "status": "authored-localization"
+        },
+        "it": {
+          "value": "Vulcan",
+          "status": "authored-localization"
+        },
+        "pl": {
+          "value": "Vulcan",
+          "status": "authored-localization"
+        },
+        "pt": {
+          "value": "Vulcan",
+          "status": "authored-localization"
+        },
+        "es": {
+          "value": "Vulcan",
+          "status": "authored-localization"
+        },
+        "sv": {
+          "value": "Vulcan",
+          "status": "authored-localization"
+        },
+        "th": {
+          "value": "วัลแคน",
+          "status": "authored-localization"
+        },
+        "tr": {
+          "value": "Vulcan",
+          "status": "authored-localization"
+        },
+        "vi": {
+          "value": "Vulcan",
+          "status": "authored-localization"
+        },
+        "ms": {
+          "value": "Vulcan",
+          "status": "authored-localization"
+        },
+        "nb": {
+          "value": "Vulcan",
+          "status": "authored-localization"
+        }
+      },
+      "evidence": {
+        "kind": "official-announcement",
+        "reviewedOn": "2026-12-12",
+        "sources": [
+          "https://tilesurvivegame.com/en/blog/1283",
+          "https://tilesurvivegame.com/ko/blog/1288"
+        ]
+      },
+      "release": {
+        "status": "documented",
+        "sources": [
+          "https://tilesurvivegame.com/en/blog/1283"
+        ],
+        "asOf": "2026-12-12"
+      },
+      "skills": [],
+      "portrait": null,
+      "clientVersion": null,
+      "effects": [
+        "vulcanAttack",
+        "vulcanActive",
+        "vulcanPassive"
+      ],
+      "capabilities": {
+        "identity": true,
+        "faction": true,
+        "skills": false,
+        "growth": false,
+        "exclusiveGear": false
+      },
+      "mount": {
+        "name": "Lava Bow",
+        "exclusiveGear": false,
+        "names": {
+          "en": "Lava Bow",
+          "ko": "볼케이노활",
+          "ja": "溶岩の弓",
+          "zh-tw": "熔岩弓",
+          "de": "Lavabogen",
+          "fr": "arc de lave",
+          "ru": "Лавовый лук"
+        }
+      },
+      "officialSkillNames": {
+        "en": "Blazing Burst Arrow",
+        "ko": "작열의 버닝버스트",
+        "ja": "爆焔の矢",
+        "zh-tw": "蓄焰爆裂箭",
+        "de": "Glühender Stoßpfeil",
+        "fr": "Flèche de rafale foudroyante",
+        "ru": "Горящая взрывная стрела"
+      }
     }
   ]
 }

@@ -11,7 +11,7 @@ main:has([data-hero-atlas]){transform:none!important;animation:none!important}
 [data-hero-atlas] .hero-atlas-note,[data-hero-atlas-owned="profile"] .hero-atlas-note,[data-hero-atlas-owned="lava"] .hero-atlas-note{font-size:13px;line-height:1.7;color:#50665a}
 [data-hero-atlas] .hero-atlas-group{margin-block:30px}
 [data-hero-atlas] .hero-atlas-no-image{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;height:200px;padding:16px;box-sizing:border-box;background:linear-gradient(160deg,#e8f0e9,#f8fbf7);color:#3d6450;text-align:center}
-[data-hero-atlas] .hero-atlas-no-image>span{font-size:42px;font-weight:750}
+[data-hero-atlas] .hero-atlas-no-image>span{font-size:1.15rem;font-weight:750}
 [data-hero-atlas] .hero-atlas-no-image>small{max-width:200px;font-size:12px;line-height:1.5}
 [data-hero-atlas] .hero-atlas-new,[data-hero-atlas-owned="lava"] .hero-atlas-new{font-size:12px;font-weight:650;color:#246044;line-height:1.6}
 [data-hero-atlas] .hero-atlas-card-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-block-start:12px}
@@ -162,6 +162,14 @@ html.ts-platform.ts3-characters main:has(.hero-guide) .ts3-character-actions a{c
 .hero-atlas-release{display:block;margin:.5rem 0;color:#50665a;font-size:.85rem;font-weight:600}
 [data-release="upcoming"] .hero-atlas-release,[data-hero-release="upcoming"]{color:#865611}
 .hero-guide-announcement .hero-guide-art{margin:0}
+.hero-guide-announcement .hero-guide-hero:has(.hero-guide-tactics){grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.hero-guide-announcement .hero-guide-tactics{min-width:0;padding:clamp(20px,2vw,32px);border:1px solid #60817b;border-radius:16px;background:#ffffff0d;text-align:start;overflow-wrap:anywhere}
+.hero-guide-announcement .hero-guide-tactics h2{font-size:1.25rem;margin:0}
+.hero-guide-announcement .hero-guide-tactics p{line-height:1.75;margin-block:14px}
+html[data-v6-system].ts-platform.ts3-characters main .hero-guide-tactics a{color:#f6cf85;text-decoration:underline;text-underline-offset:4px}
+@media(min-width:960px){.hero-guide-announcement .hero-guide-skill-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:820px){.hero-guide-announcement .hero-guide-hero:has(.hero-guide-tactics){grid-template-columns:minmax(0,1fr);gap:18px}}
+.hero-guide-announcement .hero-guide-heading:only-child{grid-column:1 / -1}
 .hero-guide-announcement .hero-guide-art img{width:100%;height:auto;max-height:540px;object-fit:contain;border-radius:18px}
 .hero-guide-art figcaption{font-size:.75rem;text-align:center;color:#50665a;margin-top:.5rem}
 .xssr-table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0;border:1px solid #ccded2;border-radius:12px}
@@ -172,3 +180,7 @@ html.ts-platform.ts3-characters main:has(.hero-guide) .ts3-character-actions a{c
 .xssr-growth-details{margin:.8rem 0;padding:.75rem 1rem;border:1px solid #ccded2;border-radius:12px}
 .xssr-growth-details summary{cursor:pointer;font-weight:600}
 @media(max-width:480px){.xssr-growth-table th,.xssr-growth-table td{padding:.6rem}.xssr-growth-table{font-size:.8rem}.hero-guide-art figcaption{margin-bottom:1rem}}
+
+[data-hero-atlas] .hero-atlas-card>.hero-atlas-no-image{overflow:hidden;width:100%;height:auto;aspect-ratio:var(--v61-ratio-hero,3/4);background:linear-gradient(145deg,#142d29,#285947);color:#fff9e9;overflow-wrap:anywhere;gap:1rem}
+[data-hero-atlas] .hero-atlas-card>.hero-atlas-no-image>small{color:#f6cf85;letter-spacing:.06em;border-block:1px solid #c9b276;padding:.45rem .2rem}
+[data-hero-atlas] .hero-atlas-card>.hero-atlas-no-image>span{font-size:clamp(.95rem,1.6vw,1.25rem);line-height:1.3;text-wrap:balance;word-break:keep-all}

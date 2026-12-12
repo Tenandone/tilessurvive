@@ -117,16 +117,16 @@ test('all 21 locale home pages keep code-copy controls without altering numeric 
     assert.equal(b.document.querySelector('[data-number]').textContent, '123,456.78');
   }
 });
-test('affiliate analytics classify new-locale routes without changing affiliate destinations', () => {
+test('retired affiliate asset stays inert while the current analytics contract classifies new-locale routes', () => {
   const b = browser('fr','<a href="https://www.lootbar.com/ko/shop/ten/top-up/tiles-survive" data-affiliate-placement="test">Offre</a>');
   const events = [];
   b.document.addEventListener('ts-affiliate-event',(event) => events.push(event.detail));
   b.run('platform-affiliate.js');
   b.document.querySelector('a').dispatchEvent(new b.window.Event('click',{bubbles:true}));
-  assert.equal(events.length,1);
-  assert.equal(events[0].page_type,'hero_detail');
-  assert.equal(events[0].language,'fr');
-  assert.equal(events[0].destination,'https://www.lootbar.com/ko/shop/ten/top-up/tiles-survive');
+  assert.equal(events.length,0,'Compatibility asset must not duplicate the consent-gated analytics owner');
+  const current=require('../js/analytics-contract').classify(b.location.pathname);
+  assert.equal(current.page_type,'hero_detail');assert.equal(current.language,'fr');
+  assert.equal(b.document.querySelector('a').href,'https://www.lootbar.com/ko/shop/ten/top-up/tiles-survive');
 });
 test('existing published six-locale home pages retain all usable alternate routes', () => {
   for (const code of ['ko','en','ja','ru','zh-tw','de']) {
@@ -152,14 +152,15 @@ test('both search runtimes select the current-language shard and discard other-l
     assert.equal(b.document.getElementById('siteSearchCount').textContent,'1 fr:results');
   }
 });
-test('legacy affiliate tracking preserves distinct Chinese site codes under script-based HTML lang tags', () => {
+test('retired Chinese affiliate assets stay inert and the shared analytics contract preserves distinct site codes', () => {
   for (const [code,tag] of [['zh-tw','zh-Hant'],['zh-cn','zh-Hans']]) {
     const b=browser(code,'<a href="https://www.lootbar.com/ko/shop/ten/top-up/tiles-survive" data-affiliate-placement="test">Offer</a>');
     b.document.documentElement.lang=tag;
     const events=[];b.window.gtag=(...args)=>events.push(args);
     b.run('affiliate-tracking.js');
     b.document.querySelector('a').dispatchEvent(new b.window.Event('click',{bubbles:true}));
-    assert.ok(events.length>0);
-    assert.equal(events[0][2].language,code);
+    assert.equal(events.length,0,'Retired runtime cannot emit without the current consent owner');
+    assert.equal(locales.normalize(tag),code);
+    assert.equal(require('../js/analytics-contract').classify(b.location.pathname).language,code);
   }
 });

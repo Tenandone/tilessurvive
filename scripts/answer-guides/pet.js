@@ -43,7 +43,7 @@ function guides(locale){
   const rules=selectedRules(pet);
   for(const r of rules){const result=MathPet.analyze(ruleInput(r,pet),M);assert(result.valid);const ground=result.candidates.find(g=>g.heroId===r.heroId&&g.petId===pet.id)?.grounds.find(g=>g.id===r.id);assert(ground&&ground.blockers.length===0,'Recommendation does not meet its own configured gates');}
   const growth=MathPet.petGrowth(pet.id,1,2,0,2,M),materialNames=growth.materials.map(m=>`${name(M.items.find(i=>i.clientId===m.itemId),locale)} × ${fmt(BigInt(m.quantity))}`).join(' · ');
-  const heroLabel=r=>{const hero=M.heroes.find(x=>x.id===r.heroId),release=X.record(r.heroId)?.release.status;return name(hero,locale)+(release&&release!=='released'?' ('+X.copy(locale)[release]+')':'');};
+  const heroLabel=r=>name(M.heroes.find(x=>x.id===r.heroId),locale);
   const reason=r=>{
    // Chompy's deployed-hero Attack rule has no fixed-row requirement. Do not
    // reuse the generic front/back-row sentence for that all-squad effect.

@@ -10,7 +10,7 @@
     let config;
     try { config = JSON.parse(host.querySelector('script[data-atlas-config]')?.textContent || 'null'); } catch (_) { return; }
     const copy = config?.copy;
-    const displayFields = copy?.fields?.status ? [...fields, 'status'] : fields;
+    const displayFields = fields;
     if (!config || typeof config.locale !== 'string' || !copy ||
         ['results', 'empty', 'compareLimit', 'selected', 'remove', 'compare'].some(key => typeof copy[key] !== 'string' || !copy[key].trim()) ||
         fields.some(key => typeof copy.fields?.[key] !== 'string' || !copy.fields[key].trim())) return;
@@ -72,7 +72,7 @@
     }
     function render() {
       const terms = normalize(query.value).split(' ').filter(Boolean);
-      for (const card of cards) card.node.hidden = (!includeHeld.checked && card.publication === 'held') || !terms.every(term => card.search.includes(term)) ||
+      for (const card of cards) card.node.hidden = (!includeHeld.checked && card.node.dataset.form === 'promoted') || !terms.every(term => card.search.includes(term)) ||
         filters.some(key => selects.get(key).value && card.node.dataset[key] !== selects.get(key).value);
       for (const [parent, list] of parents) {
         const ordered = sort.value === 'name' ? [...list].sort((a, b) => collator.compare(a.values.name, b.values.name) || a.index - b.index) : list;

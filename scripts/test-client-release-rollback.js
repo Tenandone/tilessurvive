@@ -11,7 +11,8 @@ test('release pipeline projects every unified building before Nuclear links and 
  assert(building<plan.indexOf('scripts/build-site-identity.js'));
  assert.equal(plan.at(-1),'scripts/build-root-home.js','The root inherits the finished localized homes');
  assert.equal(new Set(plan).size,plan.length,'Each release owner runs once');
- assert.deepEqual([...plan].sort(),['build-v3-platform','build-analytics-privacy','build-hero-atlas','build-hero-pet-pages','v4-workbench-content','build-gift-codes','build-buildings-unified','build-nuclear-age','build-v5-landing','build-hero-atlas-search','build-v4-search','build-answer-guides','build-v3-search','build-reader-quality','build-v6-system','build-site-identity','build-root-home'].map(name=>'scripts/'+name+'.js').sort());
+ assert.deepEqual([...plan].sort(),['build-v3-platform','build-analytics-privacy','build-hero-atlas','build-hero-pet-pages','v4-workbench-content','build-gift-codes','build-buildings-unified','build-nuclear-age','build-v5-landing','build-hero-atlas-search','build-v4-search','build-answer-guides','build-game-updates','build-v3-search','build-reader-quality','build-v6-system','build-site-identity','build-root-home'].map(name=>'scripts/'+name+'.js').sort());
+ assert(plan.indexOf('scripts/build-game-updates.js')<plan.indexOf('scripts/build-v3-search.js'),'Updated content must be indexed in the same build');
  assert(!plan.some(file=>/build-(?:global-locales|german-50|simplified-chinese|building-system)\.js$/.test(file)),'Legacy regeneration must not run in release publication');
 });
 
@@ -20,14 +21,24 @@ function fixture(t){
  const files={'sitemap.xml':'<urlset/>','data/i18n/locales.json':JSON.stringify({locales:[{code:'en'}]}),'en/a/index.html':'first original','en/b/index.html':'second original','en/c/index.html':'third original'};
  for(const [file,content]of Object.entries(files)){const target=path.join(root,file);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,content);}
  const ownerPath=path.join(root,'scripts/build-v3-platform.js');fs.mkdirSync(path.dirname(ownerPath),{recursive:true});fs.writeFileSync(ownerPath,'exports.build=()=>{};\n');const owner=require(ownerPath);
- t.after(()=>{delete require.cache[ownerPath];fs.rmSync(base,{recursive:true,force:true});});
+ t.after(()=>{delete require.cache[ownerPath];assert.equal(path.dirname(path.resolve(base)),path.resolve(os.tmpdir()));assert(path.basename(base).startsWith('tilessurvive-release-rollback-'));fs.rmSync(base,{recursive:true,force:true});});
  // Full-repository policy is covered by the existing gate tests. This fixture
  // exercises the real snapshot, backup, owner invocation, filesystem and catch.
- const validate=t.mock.method(G,'validate',()=>({status:'PASS'}));
+ const validate=t.mock.method(G,'validateInputs',()=>({status:'PASS'}));
  const original=Object.assign(new Error('Original fixture owner failure'),{code:'EOWNER_FIXTURE'});
  owner.build=()=>{for(const file of Object.keys(files))fs.writeFileSync(path.join(root,file),'changed');fs.writeFileSync(path.join(root,'unrelated.txt'),'keep');throw original;};
  return {root,artifacts,files,owner,original,validate};
 }
+
+test('invalid source inputs stop before backup or writes; check mode still validates emitted pages',t=>{
+ const f=fixture(t),invalid=new Error('Invalid source fixture');f.validate.mock.mockImplementation(()=>{throw invalid;});
+ const snapshot=t.mock.method(G,'snapshot',()=>assert.fail('Invalid inputs must not start a snapshot'));
+ const final=t.mock.method(G,'validate',()=>({status:'PASS'}));
+ assert.throws(()=>B.build({root:f.root,artifactRoot:f.artifacts,apply:true}),error=>error===invalid);
+ assert.equal(snapshot.mock.callCount(),0);assert.equal(final.mock.callCount(),0);assert(!fs.existsSync(f.artifacts));
+ for(const [file,content]of Object.entries(f.files))assert.equal(fs.readFileSync(path.join(f.root,file),'utf8'),content);
+ assert.equal(B.build({root:f.root,apply:false}).validated,true);assert.equal(final.mock.callCount(),1);assert.equal(f.validate.mock.callCount(),1);
+});
 
 test('a real rollback copy failure is recorded while later captured files are restored and the original error is rethrown',t=>{
  const f=fixture(t),build=f.owner.build;

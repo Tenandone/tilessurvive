@@ -24,7 +24,7 @@ test('recommendations remain editorial and every selected rule reacts to ownersh
   if(rule.requiredRow){const wrong=structuredClone(input),from=rule.requiredRow,to=from==='front'?'back':'front';wrong[from][0]=null;wrong[to][0]=rule.heroId;assert(ground(wrong).blockers.includes('wrong-row'));}
  }
  for(const g of Pet.guides('en')){const a=g.answers[1];assert.equal(a.model.status,'partial');assert.equal(a.model.scope.editorial,true);assert.equal(a.model.scope.ranked,false);assert.equal(a.model.scope.serverAvailabilityVerified,false);}
- const chompy=Pet.guides('en').find(g=>g.targetId==='chompy').answers[1],X=require('./lib/xssr-catalog');assert.deepEqual(chompy.model.scope.rows,[null]);assert(!chompy.paragraphs[0].includes('in this row'));assert.equal(X.record('alita').release.status,'upcoming');assert(chompy.paragraphs[0].includes(X.copy('en').upcoming),'Alita must retain the upcoming distinction');
+ const chompy=Pet.guides('en').find(g=>g.targetId==='chompy').answers[1],X=require('./lib/xssr-catalog');assert.deepEqual(chompy.model.scope.rows,[null]);assert(!chompy.paragraphs[0].includes('in this row'));assert(chompy.paragraphs[0].includes(X.record('alita').names.en.value),'Confirmed hero data stays discoverable without release labels');assert(!chompy.paragraphs[0].includes('upcoming'));
 });
 test('pet examples use the existing growth calculator and keep EXP separate from complete training-stage materials',()=>{
  assert.deepEqual(Pet.guides('ko')[0].answers[2].table.columns,['성장 구간','필요 경험치·재료']);
@@ -49,6 +49,6 @@ test('all answer links resolve to existing locale pages and real static anchors,
 });
 test('answer generation is deterministic and leaves all retained pet, event and arithmetic sources unchanged',()=>{
  const sources=['data/v4-formation.json','data/v4-economy.json','data/pet-skill-levels.json','data/content-60/pets-phase2/model.json','data/event-calendar.json','js/v4-formation-math.js','js/v4-economy-math.js'];
- for(const file of sources){const before=cp.execFileSync('git',['show','90c3be09:'+file],{cwd:ROOT,maxBuffer:20e6});assert.equal(fs.readFileSync(path.join(ROOT,file),'utf8').replaceAll('\r\n','\n'),before.toString('utf8').replaceAll('\r\n','\n'),file);}
+ for(const file of sources){const before=cp.execFileSync('git',['show','90c3be09:'+file],{cwd:ROOT,maxBuffer:20e6});if(file==='data/v4-formation.json'){const old=JSON.parse(before),current=JSON.parse(fs.readFileSync(path.join(ROOT,file),'utf8')),supplement=require('./sync-xssr-formation').additions(current),ids=new Set(supplement.heroes.map(h=>h.id));for(const h of old.heroes.filter(h=>!ids.has(h.id)))assert.deepEqual(current.heroes.find(x=>x.id===h.id),h);assert.deepEqual(current.heroes.filter(h=>ids.has(h.id)),supplement.heroes);assert.deepEqual(current.rules,old.rules);const {heroes:a,supplementalSources:b,...oldRest}=old,{heroes:c,supplementalSources:d,...currentRest}=current;assert.deepEqual(currentRest,oldRest);}else assert.equal(fs.readFileSync(path.join(ROOT,file),'utf8').replaceAll('\r\n','\n'),before.toString('utf8').replaceAll('\r\n','\n'),file);}
  const before=snapshot([PM,EM]),first=snapshot(all('ko'));assert.equal(snapshot(all('ko')),first);assert.equal(snapshot([PM,EM]),before);
 });

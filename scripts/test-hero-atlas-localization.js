@@ -7,16 +7,16 @@ const routeIds=['heroes/','heroes/lava/','heroes/sarge/','heroes/undine/'];
 const groupFor=id=>{const g=groups.find(x=>x.id===id);assert(g,id+' route');return g;};
 // The approved lifecycle reapplies V4 after atlas content and V6 presentation
 // last. Exact reviewed owners are validated before projection; no data is ignored.
-const projectComplete=(html,locale,route)=>V6.project(V4.project(A.project(html,locale,route),locale,route),locale,route);
+const projectComplete=(html,locale,route)=>V6.project(require('./answer-guide-content').project(V4.project(A.project(html,locale,route),locale,route),locale,route),locale,route);
 const readSource=(id,locale='en')=>{const g=groupFor(id),route=g.routes[locale],file=path.join(ROOT,route.slice(1),'index.html');assert(fs.existsSync(file),'Missing reviewed source '+route);const source=fs.readFileSync(file,'utf8');V4.validateOwnership(source,locale,route);V6.validateOwnership(source,locale,route);return projectComplete(source,locale,route);};
-const ownerSnapshot=document=>[...document.querySelectorAll('[data-hero-atlas-owned]')].filter(n=>!n.parentElement?.closest('[data-hero-atlas-owned]')).map(n=>n.outerHTML);
+const ownerSnapshot=document=>{const route=new URL(document.querySelector('link[rel="canonical"]').href).pathname,locale=route.split('/')[1];const exact=require('./answer-guide-content').validateAndStrip(document.toString(),locale,route);document=parseHTML(exact).document;return [...document.querySelectorAll('[data-hero-atlas-owned]')].filter(n=>!n.parentElement?.closest('[data-hero-atlas-owned]')).map(n=>n.outerHTML);};
 // CN preview keeps a lowercase doctype and appends its exact noindex directive
 // after the data owners. Reprojection can move that one tag before the owners.
 // Preserve its value and multiplicity, and every other byte, while comparing.
 const canonicalPreviewMarkup=html=>{const declaration='<meta content="noindex,nofollow" name="robots">';let out=html.replace(/^<!doctype html>/i,'<!DOCTYPE html>');if(out.includes(declaration)){assert.equal(out.split(declaration).length-1,1);assert(out.indexOf(declaration)<out.indexOf('</head>'));out=out.replace(declaration,'').replace('</head>',declaration+'</head>');}return out;};
 function originalNumbers(document){const out={};for(const n of document.querySelectorAll('script[type="application/json"]')){if(n.closest('[data-hero-atlas-owned],[data-v3-owned]')||['ts-global-ui','ts-locale-routes'].includes(n.id))continue;const values=[];const visit=(v,p)=>{if(typeof v==='number'||v===null||typeof v==='boolean'||typeof v==='string'&&/^-?\d+(?:\.\d+)?$/.test(v))values.push([p,v]);else if(Array.isArray(v))v.forEach((x,i)=>visit(x,p+'.'+i));else if(v&&typeof v==='object')for(const k of Object.keys(v).sort())visit(v[k],p+'.'+k);};visit(JSON.parse(n.textContent),'$');if(values.length)out[n.id||n.outerHTML.match(/data-[\w-]+/)?.[0]]=values;}return out;}
 function checkOutput(html,locale,id){const g=groupFor(id),d=parseHTML(html).document;A.validateOwnership(html,locale,g.routes[locale]);V4.validateOwnership(html,locale,g.routes[locale]);assert.equal(canonicalPreviewMarkup(projectComplete(html,locale,g.routes[locale])),canonicalPreviewMarkup(html),'Atlas + exact V4/V6 lifecycle idempotence '+locale+' '+id);assert.equal(d.querySelectorAll('[data-v4-owned="navigation"]').length,id==='heroes/'?1:0);if(id==='heroes/')assert.equal(d.querySelector('[data-v4-owned="navigation"] a').getAttribute('href'),'/'+locale+'/tools/#v4-formation');assert(d.querySelector('[data-hero-atlas-owned]'));assert.equal(d.querySelector('link[rel="canonical"]').href,L.publicOrigin+g.routes[locale]);
- if(id==='heroes/'){const cfg=JSON.parse(d.querySelector('[data-atlas-config]').textContent);assert.equal(cfg.locale,locale);assert.equal(d.querySelectorAll('.hero-atlas-card').length,37);assert.equal(d.querySelectorAll('.hero-atlas-card[data-publication="published"]').length,31);assert.equal(d.querySelectorAll('.hero-atlas-card[data-publication="held"]').length,6);assert.equal(d.querySelectorAll('.hero-item').length,0);assert.equal(d.querySelectorAll('[data-character-empty]').length,0);}
+ if(id==='heroes/'){const cfg=JSON.parse(d.querySelector('[data-atlas-config]').textContent);assert.equal(cfg.locale,locale);assert.equal(d.querySelectorAll('.hero-atlas-card').length,require('./lib/xssr-catalog').heroes().length);assert.equal(d.querySelectorAll('.hero-atlas-card[data-publication="published"]').length,require('./lib/xssr-catalog').counts().total);assert.equal(d.querySelectorAll('.hero-atlas-card[data-publication="held"]').length,6);assert.equal(d.querySelectorAll('.hero-item').length,0);assert.equal(d.querySelectorAll('[data-character-empty]').length,0);}
  for(const n of d.querySelectorAll('script[type="application/ld+json"][data-hero-atlas-owned]')){const x=JSON.parse(n.textContent);if(x['@type']==='WebPage'){assert.equal(x.url,L.publicOrigin+g.routes[locale]);assert.equal(x.inLanguage,L.byCode.get(locale).htmlLang);}if(x['@type']==='BreadcrumbList')for(const row of x.itemListElement||[]){const value=typeof row.item==='string'?row.item:row.item?.['@id'];if(value){const url=new URL(value,L.publicOrigin);assert(url.pathname==='/'||url.pathname.startsWith('/'+locale+'/'),'Localized breadcrumb '+locale+' '+id+' '+value);}}}
  V6.validateOwnership(html,locale,g.routes[locale]);return d;
 }
@@ -53,7 +53,7 @@ test('Traditional-to-Simplified Chinese uses the reviewed atlas owner and preser
 });
 
 test('all three localization entry points reject changed reviewed owner text and substituted atlas assets',()=>{
- for(const mutate of [d=>{d.querySelector('[data-atlas-field="status"]').textContent='Guaranteed released today';},d=>{d.querySelector('script[data-hero-atlas-owned="assets"]').src='https://unreviewed.invalid/atlas.js';},d=>{d.querySelector('title[data-hero-atlas-owned]').textContent='Unreviewed title';}]){
+ for(const mutate of [d=>{d.querySelector('[data-atlas-field="rarity"]').textContent='Invented rarity';},d=>{d.querySelector('script[data-hero-atlas-owned="assets"]').src='https://unreviewed.invalid/atlas.js';},d=>{d.querySelector('title[data-hero-atlas-owned]').textContent='Unreviewed title';}]){
   const en=parseHTML(readSource('heroes/')).document;mutate(en);const changed=en.toString(),g=groupFor('heroes/');
   assert.throws(()=>G.localizePage(changed,'fr',g,groups,L.createTranslator('fr',G.catalogFor('fr'))),/atlas|Atlas/);
   assert.throws(()=>DE.render(changed,x=>x,'heroes/index.html'),/atlas|Atlas/);
@@ -68,11 +68,11 @@ test('the V3 build lifecycle reapplies the atlas without a recursive npm hook',(
  assert(!/npm\s+run\s+build:v3/.test(scripts['build:hero-atlas']));
 });
 
-test('in-memory V3 regeneration preserves all 672 reviewed atlas outputs and every original numeric model',()=>{
+test('in-memory V3 regeneration preserves all reviewed atlas outputs and every original numeric model',()=>{
  const P=require('./build-v3-platform');let count=0;
  const digest=value=>crypto.createHash('sha256').update(value).digest('hex');
  const comparable=html=>{const blocks=html.match(/<!-- TS_V3_ASSETS_BEGIN -->[\s\S]*?<!-- TS_V3_ASSETS_END -->/g);assert.equal(blocks?.length,1,'exactly one reviewed V3 asset block');return parseHTML(html.replace(blocks[0],'').replace('</head>',blocks[0]+'</head>')).document.toString();};
- const owned=groups.filter(g=>A.isOwnedRoute(g.routes.en));assert.equal(owned.length,32);
+ const owned=groups.filter(g=>A.isOwnedRoute(g.routes.en));assert.equal(owned.length,require('../data/hero-atlas-routes.json').heroes.length+1);
  for(const group of owned)for(const locale of codes){
   const route=group.routes[locale],source=fs.readFileSync(path.join(ROOT,route.slice(1),'index.html'),'utf8');
   A.validateOwnership(source,locale,route);V4.validateOwnership(source,locale,route);V6.validateOwnership(source,locale,route);
@@ -88,8 +88,21 @@ test('in-memory V3 regeneration preserves all 672 reviewed atlas outputs and eve
   assert.equal(digest(comparable(final)),digest(comparable(source)),locale+' '+group.id+' full content after the approved lifecycle');
   assert.equal(digest(projectComplete(P.project(final,locale,route),locale,route)),digest(final),locale+' '+group.id+' subsequent complete lifecycle byte-idempotence');count++;
  }
- assert.equal(count,672);
+ assert.equal(count,owned.length*codes.length);
 });
 test('all localization entry points reject forged V4 navigation while preserving exact atlas and numeric owners',()=>{
  for(const sourceLocale of ['en','zh-tw']){const g=groupFor('heroes/'),d=parseHTML(readSource('heroes/',sourceLocale)).document,link=d.querySelector('[data-v4-owned="navigation"] a');assert(link);link.setAttribute('href','https://unreviewed.invalid/');const bad=d.toString();if(sourceLocale==='en'){assert.throws(()=>G.localizePage(bad,'fr',g,groups,L.createTranslator('fr',G.catalogFor('fr'))),/V4/);assert.throws(()=>DE.render(bad,x=>x,'heroes/index.html'),/V4/);}else assert.throws(()=>CN.localizePage(bad,g,groups),/V4/);}
+});
+
+test('atlas regeneration retains and independently validates the official update notice',()=>{
+ const Updates=require('./build-game-updates');
+ for(const locale of ['en','ko','ar']){
+  const route='/'+locale+'/heroes/',input=fs.readFileSync(path.join(ROOT,route.slice(1),'index.html'),'utf8');
+  const projected=A.project(input,locale,route),enriched=Updates.project(projected,locale,route),next=A.project(enriched,locale,route);
+  assert.equal(next,A.project(next,locale,route));A.validateOwnership(next,locale,route);Updates.validateOwnership(next,locale,route,{required:true});
+  const d=parseHTML(next).document,notice=d.querySelector('[data-game-updates-owned="content"]');
+  assert.equal(notice.parentElement.localName,'main','The notice is outside the atlas-owned subtree');
+  notice.querySelector('h2').textContent='Unverified official update';
+  assert.throws(()=>A.validateOwnership(d.toString(),locale,route),/Unreviewed update content/);
+ }
 });

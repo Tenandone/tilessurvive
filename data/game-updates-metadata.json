@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "retainedCommit": "e17a3bc21b02fb5612f4a1de3ca1f57fce773585",
+  "purpose": "Exact public metadata restored before generic translation or preservation comparison; current metadata is projected from game-updates-copy.json.",
+  "locales": {
+    "en": {
+      "title": "<title>Tiles Survive Updates | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Track official Tiles Survive patch notes and developer feedback without copying full announcements.\">",
+      "og:title": "<meta property=\"og:title\" content=\"Tiles Survive Updates\">",
+      "og:description": "<meta property=\"og:description\" content=\"Track official Tiles Survive patch notes and developer feedback without copying full announcements.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "ko": {
+      "title": "<title>타일서바이벌 업데이트 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"공식 타일서바이벌 패치노트와 개발자 피드백의 핵심 변경사항을 확인하세요.\">",
+      "og:title": "<meta property=\"og:title\" content=\"타일서바이벌 업데이트\">",
+      "og:description": "<meta property=\"og:description\" content=\"공식 타일서바이벌 패치노트와 개발자 피드백의 핵심 변경사항을 확인하세요.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "ja": {
+      "title": "<title>Tiles Survive アップデート | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"公式パッチノートと開発者フィードバックの重要な変更を確認できます。\">",
+      "og:title": "<meta property=\"og:title\" content=\"Tiles Survive アップデート\">",
+      "og:description": "<meta property=\"og:description\" content=\"公式パッチノートと開発者フィードバックの重要な変更を確認できます。\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "zh-tw": {
+      "title": "<title>Tiles Survive 資料更新紀錄 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"追蹤官方更新公告與開發者回饋的重要變更。\">",
+      "og:title": "<meta property=\"og:title\" content=\"Tiles Survive 資料更新紀錄 | TilesSurvive.net\">",
+      "og:description": "<meta property=\"og:description\" content=\"追蹤官方更新公告與開發者回饋的重要變更。\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "de": {
+      "title": "<title>Änderungen an den Spieldaten | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Verfolgen Sie offizielle Tiles Survive-Patchnotizen und Entwickler-Feedback, ohne vollständige Ankündigungen zu kopieren.\">",
+      "og:title": "<meta property=\"og:title\" content=\"Änderungen an den Spieldaten | TilesSurvive.net\">",
+      "og:description": "<meta property=\"og:description\" content=\"Verfolgen Sie offizielle Tiles Survive-Patchnotizen und Entwickler-Feedback, ohne vollständige Ankündigungen zu kopieren.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "ru": {
+      "title": "<title>Обновления Tiles Survive | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Основные изменения из официальных патчноутов и ответов разработчиков.\">",
+      "og:title": "<meta property=\"og:title\" content=\"Обновления Tiles Survive\">",
+      "og:description": "<meta property=\"og:description\" content=\"Основные изменения из официальных патчноутов и ответов разработчиков.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "zh-cn": {
+      "title": "<title>Tiles Survive 更新 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"追踪官方更新公告与开发者回馈的重要变更。\">",
+      "og:title": "<meta property=\"og:title\" content=\"Tiles Survive 更新\">",
+      "og:description": "<meta property=\"og:description\" content=\"追踪官方更新公告与开发者回馈的重要变更。\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "ar": {
+      "title": "<title>تحديثات Tiles Survive | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"تابع ملاحظات تحديث Tiles Survive الرسمية وردود المطورين دون نسخ الإعلانات كاملةً.\">",
+      "og:title": "<meta property=\"og:title\" content=\"تحديثات Tiles Survive\">",
+      "og:description": "<meta property=\"og:description\" content=\"تابع ملاحظات تحديث Tiles Survive الرسمية وردود المطورين دون نسخ الإعلانات كاملةً.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "nl": {
+      "title": "<title>Tiles Survive-updates | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Volg officiële Tiles Survive-patchnotities en ontwikkelaarsfeedback zonder volledige aankondigingen te kopiëren.\">",
+      "og:title": "<meta property=\"og:title\" content=\"Tiles Survive-updates\">",
+      "og:description": "<meta property=\"og:description\" content=\"Volg officiële Tiles Survive-patchnotities en ontwikkelaarsfeedback zonder volledige aankondigingen te kopiëren.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "fr": {
+      "title": "<title>Mises à jour de Tiles Survive | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Suivez les notes de mise à jour officielles et les réponses des développeurs de Tiles Survive sans reproduire les annonces complètes.\">",
+      "og:title": "<meta property=\"og:title\" content=\"Mises à jour de Tiles Survive\">",
+      "og:description": "<meta property=\"og:description\" content=\"Suivez les notes de mise à jour officielles et les réponses des développeurs de Tiles Survive sans reproduire les annonces complètes.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "id": {
+      "title": "<title>Pembaruan Tiles Survive | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Ikuti catatan pembaruan resmi dan tanggapan pengembang Tiles Survive tanpa menyalin pengumuman lengkap.\">",
+      "og:title": "<meta property=\"og:title\" content=\"Pembaruan Tiles Survive\">",
+      "og:description": "<meta property=\"og:description\" content=\"Ikuti catatan pembaruan resmi dan tanggapan pengembang Tiles Survive tanpa menyalin pengumuman lengkap.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "it": {
+      "title": "<title>Aggiornamenti Tiles Survive | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Segui le note ufficiali delle patch e le risposte degli sviluppatori di Tiles Survive senza copiare gli annunci integrali.\">",
+      "og:title": "<meta property=\"og:title\" content=\"Aggiornamenti Tiles Survive\">",
+      "og:description": "<meta property=\"og:description\" content=\"Segui le note ufficiali delle patch e le risposte degli sviluppatori di Tiles Survive senza copiare gli annunci integrali.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "pl": {
+      "title": "<title>Aktualizacje Tiles Survive | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Śledź oficjalne informacje o aktualizacjach Tiles Survive i odpowiedzi twórców bez kopiowania pełnych ogłoszeń.\">",
+      "og:title": "<meta property=\"og:title\" content=\"Aktualizacje Tiles Survive\">",
+      "og:description": "<meta property=\"og:description\" content=\"Śledź oficjalne informacje o aktualizacjach Tiles Survive i odpowiedzi twórców bez kopiowania pełnych ogłoszeń.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "pt": {
+      "title": "<title>Atualizações de Tiles Survive | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Acompanhe notas oficiais de atualizações e comentários dos desenvolvedores de Tiles Survive sem copiar anúncios completos.\">",
+      "og:title": "<meta property=\"og:title\" content=\"Atualizações de Tiles Survive\">",
+      "og:description": "<meta property=\"og:description\" content=\"Acompanhe notas oficiais de atualizações e comentários dos desenvolvedores de Tiles Survive sem copiar anúncios completos.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "es": {
+      "title": "<title>Actualizaciones de Tiles Survive | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Sigue las notas oficiales de actualización y las respuestas de los desarrolladores de Tiles Survive sin copiar anuncios completos.\">",
+      "og:title": "<meta property=\"og:title\" content=\"Actualizaciones de Tiles Survive\">",
+      "og:description": "<meta property=\"og:description\" content=\"Sigue las notas oficiales de actualización y las respuestas de los desarrolladores de Tiles Survive sin copiar anuncios completos.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "sv": {
+      "title": "<title>Tiles Survive-uppdateringar | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Följ officiella uppdateringsanteckningar och utvecklaråterkoppling för Tiles Survive utan att kopiera hela meddelanden.\">",
+      "og:title": "<meta property=\"og:title\" content=\"Tiles Survive-uppdateringar\">",
+      "og:description": "<meta property=\"og:description\" content=\"Följ officiella uppdateringsanteckningar och utvecklaråterkoppling för Tiles Survive utan att kopiera hela meddelanden.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "th": {
+      "title": "<title>อัปเดต Tiles Survive | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"ติดตามบันทึกแพตช์ทางการและคำตอบนักพัฒนา Tiles Survive โดยไม่คัดลอกประกาศทั้งหมด\">",
+      "og:title": "<meta property=\"og:title\" content=\"อัปเดต Tiles Survive\">",
+      "og:description": "<meta property=\"og:description\" content=\"ติดตามบันทึกแพตช์ทางการและคำตอบนักพัฒนา Tiles Survive โดยไม่คัดลอกประกาศทั้งหมด\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "tr": {
+      "title": "<title>Tiles Survive Güncellemeleri | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Duyuruların tamamını kopyalamadan resmî Tiles Survive yama notlarını ve geliştirici geri bildirimlerini takip edin.\">",
+      "og:title": "<meta property=\"og:title\" content=\"Tiles Survive Güncellemeleri\">",
+      "og:description": "<meta property=\"og:description\" content=\"Duyuruların tamamını kopyalamadan resmî Tiles Survive yama notlarını ve geliştirici geri bildirimlerini takip edin.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "vi": {
+      "title": "<title>Cập nhật Tiles Survive | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Theo dõi ghi chú cập nhật và phản hồi nhà phát triển Tiles Survive chính thức mà không sao chép toàn bộ thông báo.\">",
+      "og:title": "<meta property=\"og:title\" content=\"Cập nhật Tiles Survive\">",
+      "og:description": "<meta property=\"og:description\" content=\"Theo dõi ghi chú cập nhật và phản hồi nhà phát triển Tiles Survive chính thức mà không sao chép toàn bộ thông báo.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "ms": {
+      "title": "<title>Kemas Kini Tiles Survive | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Ikuti nota kemas kini rasmi Tiles Survive dan maklum balas pembangun tanpa menyalin pengumuman penuh.\">",
+      "og:title": "<meta property=\"og:title\" content=\"Kemas Kini Tiles Survive\">",
+      "og:description": "<meta property=\"og:description\" content=\"Ikuti nota kemas kini rasmi Tiles Survive dan maklum balas pembangun tanpa menyalin pengumuman penuh.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    },
+    "nb": {
+      "title": "<title>Tiles Survive-oppdateringer | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Følg offisielle Tiles Survive-oppdateringsnotater og utviklertilbakemeldinger uten at hele kunngjøringene kopieres.\">",
+      "og:title": "<meta property=\"og:title\" content=\"Tiles Survive-oppdateringer\">",
+      "og:description": "<meta property=\"og:description\" content=\"Følg offisielle Tiles Survive-oppdateringsnotater og utviklertilbakemeldinger uten at hele kunngjøringene kopieres.\">",
+      "twitter:title": "",
+      "twitter:description": ""
+    }
+  },
+  "petLocales": {
+    "en": {
+      "title": "<title>Pet directory · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Compare roles, then explore the available growth evidence. Eggs → Hatching → Feeding & training → Hero bonuses\">",
+      "og:title": "<meta property=\"og:title\" content=\"Pet directory\">",
+      "og:description": "<meta property=\"og:description\" content=\"Compare roles, then explore the available growth evidence. Eggs → Hatching → Feeding & training → Hero bonuses\">"
+    },
+    "ko": {
+      "title": "<title>펫 도감 · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"역할을 비교하고, 확인된 성장 자료까지 이어서 살펴보세요. 알 획득 → 부화 → 먹이·훈련 → 영웅 지원\">",
+      "og:title": "<meta property=\"og:title\" content=\"펫 도감\">",
+      "og:description": "<meta property=\"og:description\" content=\"역할을 비교하고, 확인된 성장 자료까지 이어서 살펴보세요. 알 획득 → 부화 → 먹이·훈련 → 영웅 지원\">"
+    },
+    "ja": {
+      "title": "<title>ペット図鑑 · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"役割を比較し、確認できた育成資料を調べられます。 卵の獲得 → 孵化 → 給餌・訓練 → 英雄への支援\">",
+      "og:title": "<meta property=\"og:title\" content=\"ペット図鑑\">",
+      "og:description": "<meta property=\"og:description\" content=\"役割を比較し、確認できた育成資料を調べられます。 卵の獲得 → 孵化 → 給餌・訓練 → 英雄への支援\">"
+    },
+    "zh-tw": {
+      "title": "<title>寵物圖鑑 · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"比較角色定位，並查閱已確認的成長資料。 取得蛋 → 孵化 → 餵食與訓練 → 英雄加成\">",
+      "og:title": "<meta property=\"og:title\" content=\"寵物圖鑑\">",
+      "og:description": "<meta property=\"og:description\" content=\"比較角色定位，並查閱已確認的成長資料。 取得蛋 → 孵化 → 餵食與訓練 → 英雄加成\">"
+    },
+    "zh-cn": {
+      "title": "<title>宠物图鉴 · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"比较角色定位，并查阅已确认的成长数据。 取得蛋 → 孵化 → 喂食与训练 → 英雄加成\">",
+      "og:title": "<meta property=\"og:title\" content=\"宠物图鉴\">",
+      "og:description": "<meta property=\"og:description\" content=\"比较角色定位，并查阅已确认的成长数据。 取得蛋 → 孵化 → 喂食与训练 → 英雄加成\">"
+    },
+    "de": {
+      "title": "<title>Pet-Verzeichnis · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Vergleichen Sie die Rollen und erkunden Sie dann die verfügbaren Wachstumsnachweise. Eier → Schlüpfen → Fütterung & Training → Heldenboni\">",
+      "og:title": "<meta property=\"og:title\" content=\"Haustierübersicht\">",
+      "og:description": "<meta property=\"og:description\" content=\"Vergleichen Sie die Rollen und erkunden Sie dann die verfügbaren Wachstumsnachweise. Eier → Schlüpfen → Fütterung & Training → Heldenboni\">"
+    },
+    "ru": {
+      "title": "<title>Каталог питомцев · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Сравните роли и изучите доступные данные о развитии. Яйца → Вылупление → Кормление и тренировка → Бонусы героям\">",
+      "og:title": "<meta property=\"og:title\" content=\"Каталог питомцев\">",
+      "og:description": "<meta property=\"og:description\" content=\"Сравните роли и изучите доступные данные о развитии. Яйца → Вылупление → Кормление и тренировка → Бонусы героям\">"
+    },
+    "es": {
+      "title": "<title>Directorio de mascotas · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Compara las funciones y después explora las pruebas disponibles sobre el progreso. Huevos → Eclosión → Alimentación y entrenamiento → Bonificaciones para héroes\">",
+      "og:title": "<meta property=\"og:title\" content=\"Directorio de mascotas\">",
+      "og:description": "<meta property=\"og:description\" content=\"Compara las funciones y después explora las pruebas disponibles sobre el progreso. Huevos → Eclosión → Alimentación y entrenamiento → Bonificaciones para héroes\">"
+    },
+    "pt": {
+      "title": "<title>Catálogo de pets · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Compare as funções e consulte as evidências de evolução disponíveis. Ovos → Eclosão → Alimentação e treinamento → Bônus para heróis\">",
+      "og:title": "<meta property=\"og:title\" content=\"Diretório de pets\">",
+      "og:description": "<meta property=\"og:description\" content=\"Compare as funções e consulte as evidências de evolução disponíveis. Ovos → Eclosão → Alimentação e treinamento → Bônus para heróis\">"
+    },
+    "it": {
+      "title": "<title>Elenco animali · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Confronta i ruoli, poi esplora i dati di crescita disponibili. Uova → Schiusa → Alimentazione e addestramento → Bonus eroi\">",
+      "og:title": "<meta property=\"og:title\" content=\"Elenco degli animali\">",
+      "og:description": "<meta property=\"og:description\" content=\"Confronta i ruoli, poi esplora i dati di crescita disponibili. Uova → Schiusa → Alimentazione e addestramento → Bonus eroi\">"
+    },
+    "nl": {
+      "title": "<title>Huisdierenoverzicht · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Vergelijk rollen en bekijk daarna de beschikbare ontwikkelingsgegevens. Eieren → Uitkomen → Voeren en training → Heldenbonussen\">",
+      "og:title": "<meta property=\"og:title\" content=\"Huisdierenoverzicht\">",
+      "og:description": "<meta property=\"og:description\" content=\"Vergelijk rollen en bekijk daarna de beschikbare ontwikkelingsgegevens. Eieren → Uitkomen → Voeren en training → Heldenbonussen\">"
+    },
+    "pl": {
+      "title": "<title>Katalog zwierzaków · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Porównaj role, a następnie sprawdź dostępne dane rozwoju. Jaja → Wykluwanie → Karmienie i szkolenie → Premie bohaterów\">",
+      "og:title": "<meta property=\"og:title\" content=\"Katalog zwierzaków\">",
+      "og:description": "<meta property=\"og:description\" content=\"Porównaj role, a następnie sprawdź dostępne dane rozwoju. Jaja → Wykluwanie → Karmienie i szkolenie → Premie bohaterów\">"
+    },
+    "sv": {
+      "title": "<title>Husdjursregister · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Jämför roller och utforska sedan tillgängliga utvecklingsbelägg. Ägg → Kläckning → Utfodring och träning → Hjältebonusar\">",
+      "og:title": "<meta property=\"og:title\" content=\"Husdjursregister\">",
+      "og:description": "<meta property=\"og:description\" content=\"Jämför roller och utforska sedan tillgängliga utvecklingsbelägg. Ägg → Kläckning → Utfodring och träning → Hjältebonusar\">"
+    },
+    "nb": {
+      "title": "<title>Kjæledyroversikt · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Sammenlign roller og utforsk tilgjengelig dokumentasjon om vekst. Egg → Klekking → Fôring og trening → Heltebonuser\">",
+      "og:title": "<meta property=\"og:title\" content=\"Kjæledyroversikt\">",
+      "og:description": "<meta property=\"og:description\" content=\"Sammenlign roller og utforsk tilgjengelig dokumentasjon om vekst. Egg → Klekking → Fôring og trening → Heltebonuser\">"
+    },
+    "tr": {
+      "title": "<title>Evcil hayvan dizini · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Rolleri karşılaştırın, ardından mevcut gelişim kanıtlarını inceleyin. Yumurtalar → Kuluçka → Besleme ve eğitim → Kahraman bonusları\">",
+      "og:title": "<meta property=\"og:title\" content=\"Evcil hayvan dizini\">",
+      "og:description": "<meta property=\"og:description\" content=\"Rolleri karşılaştırın, ardından mevcut gelişim kanıtlarını inceleyin. Yumurtalar → Kuluçka → Besleme ve eğitim → Kahraman bonusları\">"
+    },
+    "id": {
+      "title": "<title>Direktori peliharaan · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Bandingkan peran, lalu jelajahi bukti pengembangan yang tersedia. Telur → Penetasan → Pakan dan pelatihan → Bonus pahlawan\">",
+      "og:title": "<meta property=\"og:title\" content=\"Direktori peliharaan\">",
+      "og:description": "<meta property=\"og:description\" content=\"Bandingkan peran, lalu jelajahi bukti pengembangan yang tersedia. Telur → Penetasan → Pakan dan pelatihan → Bonus pahlawan\">"
+    },
+    "ms": {
+      "title": "<title>Direktori haiwan peliharaan · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Bandingkan peranan, kemudian terokai bukti pertumbuhan tersedia. Telur → Penetasan → Pemberian makanan dan latihan → Bonus wira\">",
+      "og:title": "<meta property=\"og:title\" content=\"Direktori haiwan peliharaan\">",
+      "og:description": "<meta property=\"og:description\" content=\"Bandingkan peranan, kemudian terokai bukti pertumbuhan tersedia. Telur → Penetasan → Pemberian makanan dan latihan → Bonus wira\">"
+    },
+    "vi": {
+      "title": "<title>Danh mục thú cưng · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"So sánh vai trò rồi khám phá bằng chứng phát triển có sẵn. Trứng → Ấp → Cho ăn & huấn luyện → Phần cộng thêm Anh hùng\">",
+      "og:title": "<meta property=\"og:title\" content=\"Danh mục thú cưng\">",
+      "og:description": "<meta property=\"og:description\" content=\"So sánh vai trò rồi khám phá bằng chứng phát triển có sẵn. Trứng → Ấp → Cho ăn & huấn luyện → Phần cộng thêm Anh hùng\">"
+    },
+    "th": {
+      "title": "<title>รายชื่อสัตว์เลี้ยง · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"เปรียบเทียบบทบาทแล้วดูหลักฐานการพัฒนาที่มี ไข่ → ฟัก → ให้อาหารและฝึก → โบนัสวีรชน\">",
+      "og:title": "<meta property=\"og:title\" content=\"รายชื่อสัตว์เลี้ยง\">",
+      "og:description": "<meta property=\"og:description\" content=\"เปรียบเทียบบทบาทแล้วดูหลักฐานการพัฒนาที่มี ไข่ → ฟัก → ให้อาหารและฝึก → โบนัสวีรชน\">"
+    },
+    "ar": {
+      "title": "<title>دليل الحيوانات الأليفة · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"قارن الأدوار، ثم استكشف أدلة التطور المتاحة. البيض → الفقس → التغذية والتدريب → مكافآت الأبطال\">",
+      "og:title": "<meta property=\"og:title\" content=\"دليل الحيوانات الأليفة\">",
+      "og:description": "<meta property=\"og:description\" content=\"قارن الأدوار، ثم استكشف أدلة التطور المتاحة. البيض → الفقس → التغذية والتدريب → مكافآت الأبطال\">"
+    },
+    "fr": {
+      "title": "<title>Répertoire des familiers · 7 | TilesSurvive.net</title>",
+      "description": "<meta name=\"description\" content=\"Comparez les rôles, puis explorez les données de progression disponibles. Œufs → Éclosion → Alimentation et entraînement → Bonus aux héros\">",
+      "og:title": "<meta property=\"og:title\" content=\"Répertoire des familiers\">",
+      "og:description": "<meta property=\"og:description\" content=\"Comparez les rôles, puis explorez les données de progression disponibles. Œufs → Éclosion → Alimentation et entraînement → Bonus aux héros\">"
+    }
+  }
+}

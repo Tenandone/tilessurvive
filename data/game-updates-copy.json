@@ -1,0 +1,905 @@
+{
+  "en": {
+    "title": "Game updates: heroes, gear and progression",
+    "intro": "Verified changes through version 2.6.600, with links to the affected guides. Numeric tables remain tied to their recorded client versions.",
+    "source": "Official notice",
+    "related": "Related guide",
+    "readMore": "All game updates",
+    "legacyGear": "This table retains the earlier level-based client snapshot. Version 2.6.600 uses stars; level numbers are not star numbers. Exact star costs and revised skill values have not yet been obtained.",
+    "sections": {
+      "gear": [
+        "Signature Gear now uses stars",
+        "Version 2.6.600 converts gear according to fragments already spent, preserving progress, stats and unlocked skills. Total fragments for skill unlocks and maximum growth stay unchanged. All gear skills are enhanced; X-SSR gear gains an extra effect at 10 stars. Individual star costs are not published here.\nFrom Hero Attributes, open each piece’s unique illustration and upgrade screen to check the next star’s stat changes, materials and skill requirements."
+      ],
+      "faction": [
+        "Mariner Faction Enhancement",
+        "The Mariner branch awards Talent Points from owned Mariner Heroes’ star ratings. Existing eligible stars count. Spend these points on branch nodes; their bonuses appear in the stat overview."
+      ],
+      "exploration": [
+        "1,100 Exploration stages and Frostlight Sovereign",
+        "Clear all 1,100 stages to obtain Frostlight Sovereign for free. This exclusive Behemoth combines ice area damage, enemy debuffs and allied Frost Shields, and can join only one team at a time."
+      ],
+      "pets": [
+        "Pet collection, training and Quick Feed",
+        "The collection shows skills, stories and acquisition routes. Unlock and training rewards include bonuses for all Pets. Each completed major training stage gives 1 Growth Point regardless of quality, type, form, level or deployment. Utility Pets cannot join battle teams. Quick Feed raises one level per tap when food is sufficient.\nGrowth nodes activate automatically when their point requirements are met. Quick Feed consumes nothing if the selected food cannot raise the pet by one level.\nThe 2026-10-30 developer note describes plans to retain Honor Expedition pet assignments between cycles and confirm moving a pet from another team. One pet still belongs to only one team. The note does not confirm that this improvement has been applied."
+      ],
+      "events": [
+        "Revised event scoring objectives",
+        "Turbo Turtle removes research from stage 1 and Hero Gear from stage 2; spending Signature Gear Fragments counts in stages 1, 5 and 7. Alliance Duel adds training/fragments on Monday, Nuclear Fuel on Tuesday, gear/collections/fragments on Friday, and Behemoth/hero/research/fuel objectives on Saturday. Exact point rates remain unverified.\nVersion 2.6.500 adds exclusive Rising Legend Season 3 rewards, including the Ultimate Crown frame and Thunderwing Reaper skin, with stat bonuses and cosmetic effects."
+      ],
+      "nuclear": [
+        "Nuclear Age progression",
+        "After Power Plant level 30, Nuclear Levels 1–3 each have 5 stages. Nuclear upgrades extend to buildings such as Barracks and Hospital; the Nuclear Fuel Factory produces fuel. Use the existing verified Nuclear Age tables for costs.\nVersion 2.6.600 improves the Nuclear Fuel Weekly Pass Trial icon; the notice does not specify changes to its price, duration, or rewards."
+      ],
+      "other": [
+        "More battle, season and event changes",
+        "Lost Frontier supports 3 simultaneous monsters and manual reward collection. Pawsome Toyland and its toy collection add a pixel puzzle; Pearl Clash uses adjacent tiles and Force Points. Reservoir Raid tests capture time from 180 to 5 seconds; this beta rule may change. Blizzard Era raises its Commander cap and mastery effects; Gravekeeper HP increases. Relocation gains a manual Alliance/Advanced choice.\nIn 2.6.400, unclaimed Lost Frontier chest rewards are sent by mail when the event ends. In Dragon Isle Clash, Clash of Light and Night, and Clash of Frost and Fire, friendly bombing zones are blue when relocation is blocked and green when it is allowed.\nDeveloper notes describe planned improvements to World Map march-status and building-durability updates (2026-10-30), an upper-right Reservoir Raid shortcut during its Battle Phase (2026-11-13), and high-damage displays in reports and rankings (2026-11-27). These plans are distinct from confirmed patch changes."
+      ]
+    },
+    "legacyEvent": "The calculator below retains the earlier scoring table. It is not a current 2.6.500 event score estimate: removed objectives and new fragment or fuel rates are not recalculated. Unknown rates are not zero.",
+    "heroExp": [
+      "Hero level cap and EXP table coverage",
+      "The maximum hero level verified in client version 2.6.400 is 165. The retained EXP table covers levels 1–150 only. EXP requirements and totals for levels 151–165 remain unverified and are not included in the total."
+    ]
+  },
+  "ko": {
+    "title": "최신 게임 업데이트: 영웅·전용 장비·성장",
+    "intro": "2.6.600까지 공식 공지에서 확인한 변경사항과 관련 공략입니다. 수치표는 각 표에 기록된 클라이언트 버전을 기준으로 제공합니다.",
+    "source": "공식 공지",
+    "related": "관련 공략",
+    "readMore": "전체 게임 업데이트",
+    "legacyGear": "이 표는 이전 클라이언트의 레벨형 전용 장비 자료입니다. 2.6.600은 성급 방식이며 기존 레벨 숫자는 성급이 아닙니다. 정확한 성급별 비용과 개편된 스킬 수치는 아직 확보하지 못했습니다.",
+    "sections": {
+      "gear": [
+        "전용 장비 성급 개편",
+        "2.6.600은 이미 소모한 조각 누적량을 기준으로 성급을 전환하며 기존 성장 진행도·속성·해금 스킬을 유지합니다. 스킬 해금과 최대 성장에 필요한 총 조각량은 그대로입니다. 모든 영웅의 장비 스킬이 강화되며 X-SSR은 10성에 추가 효과를 얻습니다. 성급별 비용은 확인 전까지 제시하지 않습니다.\n영웅 속성에서 각 장비의 고유 일러스트와 육성 화면을 열어 다음 성급의 속성 변화, 필요 재료, 스킬 해금 조건을 확인할 수 있습니다."
+      ],
+      "faction": [
+        "바다 진영 강화 트리",
+        "바다 진영 강화에 보유 영웅의 성급을 기준으로 재능 포인트를 얻는 계통이 추가됩니다. 조건에 맞는 기존 성급도 포함되며 포인트로 노드를 활성화합니다. 강화 효과는 속성 개요에서 확인할 수 있습니다."
+      ],
+      "exploration": [
+        "탐색 1,100관문과 서릿빛 군주",
+        "탐색 1,100관문을 모두 클리어하면 전용 베헤모스 서릿빛 군주를 무료로 얻습니다. 얼음 광역 피해·적 디버프·아군 서리 실드를 제공하며 동시에 한 팀에만 편성할 수 있습니다."
+      ],
+      "pets": [
+        "펫 도감·성장 수첩·빠른 먹이주기",
+        "도감에 스킬·배경·획득 경로가 추가되고 해금 및 훈련 포상의 속성 효과는 모든 펫에 적용됩니다. 주요 훈련 단계 완료마다 등급·유형·형태·레벨·출전과 관계없이 성장 포인트 1을 얻습니다. 기능형 펫은 전투에 편성할 수 없습니다. 빠른 먹이주기는 먹이가 충분하면 한 번에 1레벨을 올립니다.\n성장 포인트가 조건을 충족하면 노드가 자동으로 활성화됩니다. 빠른 먹이주기에서 선택한 먹이가 1레벨 분량보다 적으면 소모되지 않습니다.\n2026-10-30 개발자 일지는 영광의 원정 펫 편성을 다음 회차에 유지하고, 다른 팀의 펫을 옮길 때 확인 안내를 제공하는 개선 계획을 설명합니다. 같은 펫은 한 팀에만 배정합니다. 이 글만으로 개선 적용 완료를 확인할 수는 없습니다."
+      ],
+      "events": [
+        "이벤트 점수 조건 변경",
+        "거북이 경주 1단계 연구 점수와 2단계 영웅 장비 점수가 삭제되고 1·5·7단계에 전용 장비 조각 소모가 추가됩니다. 동맹 대결은 월요일 병사 훈련·조각, 화요일 핵연료, 금요일 영웅 장비·영주 소장품·조각, 토요일 베헤모스·영웅·연구·핵연료 미션이 추가됩니다. 정확한 배점은 미확보입니다.\n2.6.500에서는 제3회 전설적인 전투의 서막 보상에 최후의 왕관 프레임과 뇌광의 사신 스킨이 추가됩니다. 대회 전용 외형과 속성 보너스를 제공하는 보상입니다."
+      ],
+      "nuclear": [
+        "원자력 시대 성장",
+        "발전소 30레벨 이후 원자력 1~3레벨은 각각 5단계로 성장합니다. 병영·병원 등의 성장도 확장되며 핵연료 공장에서 연료를 생산합니다. 비용은 기존에 검증한 원자력 시대 표를 참고하세요.\n2.6.600에서는 핵연료 주간권 체험권의 아이콘이 개선됩니다. 이 공지에는 가격·기간·보상 변경이 명시되지 않았습니다."
+      ],
+      "other": [
+        "전투·시즌·이벤트 추가 변경",
+        "잊혀진 전쟁터는 몬스터 3마리를 동시에 소환하고 보상을 수동 수령합니다. 멍멍 토이랜드는 픽셀 퍼즐과 장난감 수집, 바다섬 진주 쟁탈은 인접 타일 점령과 세력 포인트를 다룹니다. 저수지 레이드 점령 180초→5초는 변경 가능한 베타 규칙입니다. 폭설 시대 통솔관 상한·마스터리 및 묘지기 HP가 늘어나고 동맹 위치 이전·고급 이전을 직접 선택할 수 있습니다.\n2.6.400부터 잊혀진 전쟁터에서 받지 않은 상자 보상은 이벤트 종료 후 우편으로 지급됩니다. 드래곤 섬 쟁탈·빛과 어둠의 격돌·서리불꽃 쟁탈전의 아군 폭격 구역은 이전이 불가능하면 파랑, 가능하면 초록으로 표시됩니다.\n개발자 일지에는 월드맵 행군 상태·건물 내구도 표시 갱신 개선(2026-10-30), 저수지 레이드 전투 단계의 우측 상단 빠른 입장(2026-11-13), 전투 보고서·랭킹의 높은 대미지 표시 개선(2026-11-27)이 계획으로 소개됩니다. 적용이 확인된 패치 변경과 구분해 참고하세요."
+      ]
+    },
+    "legacyEvent": "아래 계산기는 이전 배점표를 보존한 자료입니다. 삭제된 항목과 새 조각·핵연료 배점이 반영되지 않아 2.6.500 이후 현재 이벤트 예상 점수로 사용할 수 없습니다. 미확인 배점은 0점이 아닙니다.",
+    "heroExp": [
+      "영웅 최고 레벨과 EXP 표의 범위",
+      "클라이언트 2.6.400에서 검증된 영웅 최고 레벨은 165입니다. 기존 EXP 표는 1–150레벨 범위만 다룹니다. 151–165레벨의 필요 EXP와 총량은 확인되지 않아 합산하지 않습니다."
+    ]
+  },
+  "ja": {
+    "title": "最新更新：英雄・専用装備・育成",
+    "intro": "2.6.600までの公式情報と関連ガイド。数値表には取得元のクライアント版が適用されます。",
+    "source": "公式告知",
+    "related": "関連ガイド",
+    "readMore": "すべての更新",
+    "legacyGear": "この表は旧クライアントのレベル式装備データです。2.6.600は星ランク式のため、レベルをそのまま星数に置き換えることはできません。星別コストと改定後のスキル数値は未取得です。",
+    "sections": {
+      "gear": [
+        "専用装備が星ランク式に",
+        "2.6.600では消費済み欠片の累計から星ランクへ換算し、育成状況・能力値・解放済みスキルを維持します。スキル解放と最大育成までの欠片総数は変わりません。全英雄の装備スキルが強化され、X-SSRは10星で追加効果を獲得。星別コストは未確定です。\n英雄の属性画面から各装備の専用イラストと育成画面を開き、次の星で変わる能力値、必要素材、スキル解放条件を確認できます。"
+      ],
+      "faction": [
+        "海洋陣営の強化ルート",
+        "所有する海洋英雄の星ランクに応じて才能ポイントを獲得します。条件を満たす既存の星も集計対象です。ポイントでノードを解放し、効果はステータス一覧で確認できます。"
+      ],
+      "exploration": [
+        "探索1,100ステージと新ベヒーモス",
+        "全1,100ステージを突破すると氷曜の帝王を無料で獲得。氷の範囲攻撃、敵への弱体化、味方への霜のシールドを備えた専用ベヒーモスで、同時に編成できるのは1部隊です。"
+      ],
+      "pets": [
+        "ペット図鑑・成長・クイック飼育",
+        "図鑑でスキル・物語・入手方法を確認。解放・訓練報酬の能力補正は全ペットに適用されます。主要訓練段階の完了ごとに品質・種類・姿・レベル・出陣に関係なく成長ポイント1を獲得。機能型ペットは戦闘編成不可。クイック飼育は餌が足りれば1タップで1レベル上昇します。\n成長ポイントが条件に達するとノードは自動で有効になります。クイック給餌では、選んだ餌が1レベル分に足りない場合は消費されません。\n2026-10-30の開発者報告では、「栄光の遠征」のペット編成を次回に引き継ぎ、別部隊のペットを移す際に確認を表示する計画が紹介されています。同じペットを編成できるのは1部隊のみです。この報告だけでは改善の適用完了を確認できません。"
+      ],
+      "events": [
+        "イベント得点条件の変更",
+        "カメレースは段階1の研究、段階2の英雄装備を得点対象から除外し、段階1・5・7に専用装備欠片消費を追加。同盟対決は月曜に訓練・欠片、火曜に核燃料、金曜に装備・コレクション・欠片、土曜にベヒーモス・英雄・研究・燃料を追加。正確な配点は未取得です。\n2.6.500では、第3回「伝説の幕開け」の限定報酬にフレーム「至高の宝冠」とスキン「雷翼の死神」が追加されます。外観に加え、ステータスボーナスも得られます。"
+      ],
+      "nuclear": [
+        "原子力時代の育成",
+        "発電所レベル30後の原子力レベル1～3は各5段階。兵舎・病院も育成が拡張され、核燃料工場で燃料を生産します。コストは検証済みの原子力時代の表を参照してください。\n2.6.600では「核燃料週間パス体験券」のアイコンが改善されます。価格・期間・報酬の変更は、この告知には記載されていません。"
+      ],
+      "other": [
+        "戦闘・シーズンの変更",
+        "失われた戦場は敵3体の同時召喚と報酬の手動受領に対応。わんこトイランドはピクセルパズルと玩具収集、真珠争奪戦は隣接マスと勢力ポイントを使用します。水源争奪戦の占領180秒→5秒は変更可能なベータ仕様です。氷雪紀元の司令官上限・熟達効果と墓所の守護者のHPが増加。同盟・上級移転を手動選択できます。\n2.6.400では、「失われた戦場」で受け取っていない宝箱報酬はイベント終了後にメールで届きます。「竜島戦記」「光と闇の激突」「霜火決戦」の味方の爆撃エリアは、移転できない場合は青、移転できる場合は緑で示されます。\n開発者報告では、ワールドマップの行軍状態・建築耐久値の更新改善（2026-10-30）、水源争奪戦の戦闘段階で右上に表示する入口（2026-11-13）、戦闘報告・ランキングの高ダメージ表示改善（2026-11-27）が計画として説明されています。適用が確認されたパッチ内容とは区別してください。"
+      ]
+    },
+    "legacyEvent": "以下の計算機は以前の配点表を保持しています。削除対象や新しい欠片・燃料の配点を再計算していないため、2.6.500以降の現在の得点予測には使えません。不明な配点は0点ではありません。",
+    "heroExp": [
+      "英雄の上限レベルと経験値表の範囲",
+      "クライアント2.6.400で確認できた英雄の上限レベルは165です。既存の経験値表はレベル1–150のみを対象としています。レベル151–165の必要経験値と合計は未確認のため、総量に含めていません。"
+    ]
+  },
+  "zh-tw": {
+    "title": "最新更新：英雄、專屬裝備與成長",
+    "intro": "截至2.6.600的官方更新與相關攻略。數值表仍以各自記錄的客戶端版本為準。",
+    "source": "官方公告",
+    "related": "相關攻略",
+    "readMore": "所有遊戲更新",
+    "legacyGear": "此表保留舊客戶端的等級制裝備資料。2.6.600採星級制，舊等級不等於星數。尚未取得每星消耗與調整後的技能數值。",
+    "sections": {
+      "gear": [
+        "專屬裝備改為星級制",
+        "2.6.600依已消耗碎片總數換算星級，保留培養進度、屬性與已解鎖技能。解鎖技能及升至上限的碎片總量不變。全英雄裝備技能增強，X-SSR裝備10星新增效果。每星消耗尚未確認。\n從英雄屬性頁可開啟每件裝備的專屬插畫與培養介面，查看下一星的屬性變化、所需材料及技能解鎖條件。"
+      ],
+      "faction": [
+        "海洋陣營強化分支",
+        "按已擁有海洋英雄的星級獲得天賦點，符合條件的既有星級也計入。使用點數逐步開啟分支節點，效果可在屬性總覽查看。"
+      ],
+      "exploration": [
+        "探索1,100關與專屬巨獸",
+        "通關全部1,100關可免費獲得冰曜君王。這隻專屬巨獸提供冰霜範圍傷害、敵方減益與友軍冰霜護盾，同時只能編入一支隊伍。"
+      ],
+      "pets": [
+        "寵物圖鑑、成長與快速餵養",
+        "圖鑑列出技能、故事與取得方式。解鎖及訓練獎勵的屬性加成適用所有寵物。每完成一個主要訓練階段得1成長點，不受品質、種類、形態、等級或出戰影響。功能型寵物不可出戰；食物足夠時快速餵養每次升1級。\n成長點數達標後，節點會自動啟用。快速餵食時，若所選食物不足以升一級，就不會消耗。\n2026-10-30開發者日誌說明，計畫讓榮耀遠征保留跨期寵物編成，並在移用其他隊伍的寵物時顯示確認提示。同一隻寵物仍限一支隊伍使用；該文未確認改善已實施。"
+      ],
+      "events": [
+        "活動積分條件更新",
+        "烏龜賽跑移除第1階段研究與第2階段英雄裝備積分，第1、5、7階段新增專屬裝備碎片消耗。同盟對決週一新增訓練及碎片，週二核燃料，週五裝備、收藏品及碎片，週六巨獸、英雄、研究及燃料。實際分值尚未取得。\n2.6.500為第三屆崛起傳奇之戰加入賽事專屬獎勵，包括「終極冠冕」頭像框與「雷翼死神」外觀，兼具造型與屬性加成。"
+      ],
+      "nuclear": [
+        "核能時代成長",
+        "發電廠30級後核能1～3級各有5個階段，兵營與醫院等亦擴展成長。核燃料工廠供應燃料，消耗請參考已驗證的核能時代表格。\n2.6.600改善核燃料週卡體驗券的圖示。公告未說明價格、期限或獎勵有變更。"
+      ],
+      "other": [
+        "戰鬥、賽季與活動變更",
+        "遺落戰境可同時召喚3隻怪物並手動領獎。汪汪玩具城新增像素消除及玩具收藏；海島奪珠以相鄰地塊及勢力積分展開爭奪。水源之戰佔領180秒改5秒是可調整的測試規則。暴雪紀元提高統帥上限與專精效果，守墓人HP增加；可手動選擇聯盟或高級遷城。\n2.6.400中，遺落戰境未領取的寶箱獎勵會在活動結束後以郵件補發。龍島爭霸、光夜爭霸與霜火爭霸的己方轟炸區，無法遷城時顯示藍色，可以遷城時顯示綠色。\n開發者日誌提出大地圖行軍狀態與建築耐久度顯示更新（2026-10-30）、水源之戰戰鬥階段右上方快捷入口（2026-11-13），以及戰報和排行榜的高傷害顯示改善（2026-11-27）。這些計畫應與已確認的版本變更分開理解。"
+      ]
+    },
+    "legacyEvent": "下方計算器保留舊積分表，尚未重算已移除項目及新增碎片、燃料積分，不能當作2.6.500之後的現行活動預估。未知分值不等於0。",
+    "heroExp": [
+      "英雄等級上限與經驗值表範圍",
+      "在2.6.400客戶端中確認的英雄等級上限為165。保留的經驗值表僅涵蓋1–150級。151–165級所需經驗值及總量尚未確認，因此未計入總量。"
+    ]
+  },
+  "zh-cn": {
+    "title": "最新更新：英雄、专属装备与成长",
+    "intro": "截至2.6.600的官方更新与相关攻略。数值表仍以各自记录的客户端版本为准。",
+    "source": "官方公告",
+    "related": "相关攻略",
+    "readMore": "所有游戏更新",
+    "legacyGear": "此表保留旧客户端的等级制装备资料。2.6.600采用星级制，旧等级不等于星数。尚未取得每星消耗与调整后的技能数值。",
+    "sections": {
+      "gear": [
+        "专属装备改为星级制",
+        "2.6.600按已消耗碎片总数换算星级，保留培养进度、属性与已解锁技能。解锁技能及升至上限的碎片总量不变。所有英雄的装备技能增强，X-SSR装备10星新增效果。每星消耗尚未确认。\n从英雄属性页可打开每件装备的专属插画和培养界面，查看下一星的属性变化、所需材料及技能解锁条件。"
+      ],
+      "faction": [
+        "海洋阵营强化分支",
+        "按已拥有海洋英雄的星级获得天赋点，符合条件的已有星级也计入。使用点数逐步开启分支节点，效果可在属性总览查看。"
+      ],
+      "exploration": [
+        "探索1,100关与专属巨兽",
+        "通关全部1,100关可免费获得冰曜君王。这只专属巨兽提供冰霜范围伤害、敌方减益与友军冰霜护盾，同时只能编入一支队伍。"
+      ],
+      "pets": [
+        "宠物图鉴、成长与快速喂养",
+        "图鉴列出技能、故事与获取方式。解锁及训练奖励的属性加成适用所有宠物。每完成一个主要训练阶段得1成长点，不受品质、种类、形态、等级或出战影响。功能型宠物不可出战；食物足够时快速喂养每次升1级。\n成长点数达标后，节点会自动激活。快速喂食时，若所选食物不足以升一级，就不会消耗。\n2026-10-30开发者日志说明，计划让荣耀远征保留跨期宠物编成，并在移用其他队伍的宠物时显示确认提示。同一只宠物仍限一支队伍使用；该文未确认改善已实施。"
+      ],
+      "events": [
+        "活动积分条件更新",
+        "乌龟赛跑移除第1阶段研究与第2阶段英雄装备积分，第1、5、7阶段新增专属装备碎片消耗。同盟对决周一新增训练及碎片，周二核燃料，周五装备、收藏品及碎片，周六巨兽、英雄、研究及燃料。实际分值尚未取得。\n2.6.500为第三届崛起传奇之战加入赛事专属奖励，包括“终极冠冕”头像框与“雷翼死神”外观，兼具造型与属性加成。"
+      ],
+      "nuclear": [
+        "核能时代成长",
+        "发电厂30级后核能1～3级各有5个阶段，兵营与医院等也扩展成长。核燃料工厂供应燃料，消耗请参考已验证的核能时代表格。\n2.6.600改善核燃料周卡体验券的图标。公告未说明价格、期限或奖励有变更。"
+      ],
+      "other": [
+        "战斗、赛季与活动变更",
+        "失落战场可同时召唤3只怪物并手动领奖。汪汪玩具城新增像素消除及玩具收藏；Pearl Clash以相邻地块及势力积分展开争夺。水库战占领180秒改5秒是可调整的测试规则。暴雪赛季提高统领上限与专精效果，墓守HP增加；可手动选择同盟或高级迁城。\n2.6.400中，遗落战境未领取的宝箱奖励会在活动结束后通过邮件补发。龙岛争霸、光夜争霸与霜火争霸的己方轰炸区，无法迁城时显示蓝色，可以迁城时显示绿色。\n开发者日志提出大地图行军状态与建筑耐久度显示更新（2026-10-30）、水源之战战斗阶段右上方快捷入口（2026-11-13），以及战报和排行榜的高伤害显示改善（2026-11-27）。这些计划应与已确认的版本变更分开理解。"
+      ]
+    },
+    "legacyEvent": "下方计算器保留旧积分表，尚未重算已移除项目及新增碎片、燃料积分，不能当作2.6.500之后的现行活动预估。未知分值不等于0。",
+    "heroExp": [
+      "英雄等级上限与经验值表范围",
+      "在2.6.400客户端中确认的英雄等级上限为165。保留的经验值表仅涵盖1–150级。151–165级所需经验值及总量尚未确认，因此未计入总量。"
+    ]
+  },
+  "de": {
+    "title": "Spielupdates: Helden, Ausrüstung und Fortschritt",
+    "intro": "Bestätigte Änderungen bis 2.6.600 und passende Anleitungen. Zahlentabellen gelten weiterhin für ihre dokumentierte Clientversion.",
+    "source": "Offizielle Mitteilung",
+    "related": "Passender Leitfaden",
+    "readMore": "Alle Spielupdates",
+    "legacyGear": "Diese Tabelle zeigt das frühere Stufensystem des Clients. 2.6.600 verwendet Sterne; Stufen sind keine Sternränge. Genaue Sternkosten und überarbeitete Fähigkeitswerte liegen noch nicht vor.",
+    "sections": {
+      "gear": [
+        "Signaturausrüstung mit Sternen",
+        "2.6.600 rechnet anhand bereits verbrauchter Fragmente um und bewahrt Fortschritt, Werte und freigeschaltete Fähigkeiten. Die Gesamtmenge für Freischaltungen und maximale Entwicklung bleibt gleich. Alle Ausrüstungsfähigkeiten werden verstärkt; X-SSR erhält bei 10 Sternen einen Zusatzeffekt. Einzelne Sternkosten sind noch unbekannt.\nUnter den Heldenattributen zeigt jedes Ausrüstungsteil eine eigene Illustration und eine Ansicht mit Attributänderungen, Materialbedarf und Freischaltbedingungen für den nächsten Stern."
+      ],
+      "faction": [
+        "Verbesserungszweig der Seefahrthelden",
+        "Sternränge eigener Seefahrthelden gewähren Talentpunkte; vorhandene berechtigte Sterne zählen mit. Punkte schalten Zweigknoten frei, deren Boni in der Werteübersicht erscheinen."
+      ],
+      "exploration": [
+        "1.100 Erkundungsstufen",
+        "Nach allen 1.100 Stufen gibt es Frostlichtgebieter kostenlos. Dieser exklusive Behemoth bietet Eis-Flächenschaden, gegnerische Schwächungen und Frostschilde für Verbündete. Er kann gleichzeitig nur einem Team angehören."
+      ],
+      "pets": [
+        "Haustiersammlung und Schnellfütterung",
+        "Die Sammlung zeigt Fähigkeiten, Geschichten und Fundorte. Freischaltungs- und Trainingsboni gelten für alle Haustiere. Jede große Trainingsetappe bringt 1 Wachstumspunkt, unabhängig von Qualität, Typ, Form, Stufe und Einsatz. Nützliche Haustiere kämpfen nicht mit. Schnellfütterung erhöht bei genügend Futter pro Tippen eine Stufe.\nWachstumsknoten werden bei genügend Punkten automatisch aktiv. Reicht das gewählte Futter nicht für eine Stufe, verbraucht die Schnellfütterung nichts.\nDer Entwicklerbericht vom 2026-10-30 beschreibt Pläne, Haustierzuweisungen in der Ehren-Expedition zwischen Zyklen zu speichern und einen Teamwechsel zu bestätigen. Ein Haustier bleibt auf ein Team beschränkt. Der Bericht bestätigt noch keine Umsetzung dieser Verbesserung."
+      ],
+      "events": [
+        "Neue Aufgaben für Eventpunkte",
+        "Turbo Turtle entfernt Forschung aus Phase 1 und Heldenausrüstung aus Phase 2; Ausrüstungsfragmente zählen in 1, 5 und 7. Allianzduell ergänzt montags Training/Fragmente, dienstags Kernbrennstoff, freitags Ausrüstung/Sammlungen/Fragmente und samstags Behemoths/Helden/Forschung/Brennstoff. Genaue Punktwerte sind noch unbestätigt.\nVersion 2.6.500 ergänzt exklusive Belohnungen für Legendenaufstieg Saison 3: den Rahmen „Ultimative Krone“ und den Skin „Donnerflügel-Schlächter“ mit Werteboni und besonderen Designs."
+      ],
+      "nuclear": [
+        "Fortschritt im Nuklearzeitalter",
+        "Ab Kraftwerkstufe 30 haben Nuklearstufen 1–3 jeweils 5 Schritte. Auch Kasernen und Krankenhaus wachsen weiter; die Kernbrennstofffabrik liefert Brennstoff. Kosten stehen in den bereits geprüften Nukleartabellen.\nVersion 2.6.600 verbessert das Symbol der Kernbrennstoff-Wochenpass-Probe. Die Mitteilung nennt keine Änderungen an Preis, Laufzeit oder Belohnungen."
+      ],
+      "other": [
+        "Weitere Kampf- und Saisonänderungen",
+        "Verlorene Grenze erlaubt 3 Monster gleichzeitig und manuelle Belohnungsabholung. Pfotastisches Spielzeugland ergänzt Pixelrätsel und Spielzeugsammlung; Perlenkampf nutzt benachbarte Felder und Fraktionspunkte. Reservoirraid testet 5 statt 180 Sekunden Eroberungszeit; die Betaregel kann sich ändern. Blizzard Era erhöht Kommandantenlimit und Meisterschaften, der Gravekeeper erhält mehr HP. Allianz- und fortgeschrittene Versetzung sind manuell wählbar.\nSeit 2.6.400 werden nicht abgeholte Truhenbelohnungen aus „Verlorene Grenze“ nach dem Event per Post zugestellt. Eigene Bombardierungszonen in „Dracheninselkampf“, „Kampf von Licht und Nacht“ und „Kampf von Frost und Feuer“ sind blau, wenn eine Verlegung gesperrt ist, und grün, wenn sie möglich ist.\nEntwicklerberichte nennen geplante Verbesserungen an Marschstatus und Gebäudehaltbarkeit auf der Weltkarte (2026-10-30), einen Schnellzugriff oben rechts während der Kampfphase des Reservoirraids (2026-11-13) sowie die Anzeige hoher Schadenswerte in Berichten und Ranglisten (2026-11-27). Diese Pläne sind von bestätigten Patchänderungen zu unterscheiden."
+      ]
+    },
+    "legacyEvent": "Der Rechner bewahrt die frühere Punktetabelle. Entfernte Ziele sowie neue Fragment- und Brennstoffwerte sind nicht neu berechnet: Dies ist keine aktuelle Schätzung für 2.6.500. Unbekannte Werte sind nicht null.",
+    "heroExp": [
+      "Helden-Levelgrenze und Umfang der EP-Tabelle",
+      "Die in Client-Version 2.6.400 bestätigte maximale Heldenstufe beträgt 165. Die beibehaltene EP-Tabelle umfasst nur die Stufen 1–150. Der EP-Bedarf und die Gesamtkosten für die Stufen 151–165 sind nicht bestätigt und werden nicht zur Summe addiert."
+    ]
+  },
+  "ru": {
+    "title": "Обновления: герои, снаряжение и развитие",
+    "intro": "Подтверждённые изменения до 2.6.600 и связанные руководства. Числовые таблицы относятся к указанным версиям клиента.",
+    "source": "Официальная новость",
+    "related": "Руководство",
+    "readMore": "Все обновления",
+    "legacyGear": "Здесь сохранена старая уровневая система клиента. В 2.6.600 используются звёзды: номера уровней не равны звёздам. Точные затраты на звёзды и новые значения навыков пока не получены.",
+    "sections": {
+      "gear": [
+        "Звёзды эксклюзивного снаряжения",
+        "В 2.6.600 звёзды рассчитываются по уже потраченным фрагментам; прогресс, характеристики и открытые навыки сохраняются. Общая стоимость открытия навыков и максимального развития не меняется. Все навыки снаряжения усилены, а X-SSR получает новый эффект на 10 звёздах. Стоимость отдельных звёзд пока неизвестна.\nВ атрибутах героя откройте вкладку с уникальной иллюстрацией снаряжения. Там указаны изменения характеристик на следующей звезде, материалы и условия открытия навыков."
+      ],
+      "faction": [
+        "Усиление мореплавателей",
+        "Звёзды имеющихся героев-мореплавателей дают очки талантов, включая уже полученные подходящие звёзды. Очки открывают узлы ветки; бонусы видны в обзоре характеристик."
+      ],
+      "exploration": [
+        "1 100 этапов исследования",
+        "За прохождение всех 1 100 этапов бесплатно выдаётся Ледяной владыка. Этот эксклюзивный бегемот наносит ледяной урон по области, ослабляет врагов и защищает союзников морозными щитами. Одновременно доступен только одной команде."
+      ],
+      "pets": [
+        "Коллекция питомцев и быстрое кормление",
+        "Коллекция показывает навыки, истории и способы получения. Награды открытия и тренировки усиливают всех питомцев. Каждый основной этап тренировки даёт 1 очко роста независимо от качества, типа, формы, уровня и участия в бою. Служебные питомцы не входят в боевые команды. При достаточном корме быстрое кормление повышает уровень на 1.\nУзлы активируются автоматически при накоплении нужных очков. Быстрое кормление не расходует выбранный корм, если его не хватает на один уровень.\nВ дневнике разработчиков от 2026-10-30 описаны планы сохранять назначения питомцев между циклами экспедиции славы и подтверждать перенос питомца из другой команды. Один питомец по-прежнему доступен только одной команде. В дневнике нет подтверждения, что улучшение уже применено."
+      ],
+      "events": [
+        "Изменения заданий на очки",
+        "Turbo Turtle убирает исследования из этапа 1 и снаряжение героев из этапа 2; фрагменты снаряжения учитываются в 1, 5 и 7. Дуэль альянсов добавляет обучение/фрагменты в понедельник, ядерное топливо во вторник, снаряжение/коллекции/фрагменты в пятницу и бегемотов/героев/исследования/топливо в субботу. Точные очки не подтверждены.\nВ 2.6.500 добавлены особые награды 3-го сезона «Рождения легенды»: рамка «Величайшая корона» и облик «Грозокрылый жнец». Помимо оформления, они дают бонусы к характеристикам."
+      ],
+      "nuclear": [
+        "Ядерная эпоха",
+        "После 30-го уровня электростанции ядерные уровни 1–3 состоят из 5 этапов каждый. Развиваются также казармы и больница; завод ядерного топлива производит ресурс. Стоимость приведена в проверенных таблицах эпохи.\nВ 2.6.600 улучшена иконка пробного купона еженедельного пропуска ядерного топлива. Изменения цены, срока действия или наград в объявлении не указаны."
+      ],
+      "other": [
+        "Другие изменения боёв и сезонов",
+        "«Затерянный рубеж» позволяет призвать 3 монстров и вручную забрать награды. «Лапотрясающая Страна игрушек» добавляет пиксельную головоломку и игрушки; «Схватка за жемчуг» использует соседние клетки и очки силы. «Рейд на резервуар» тестирует захват за 5 вместо 180 секунд; правило может измениться. Растут предел командира и мастерства сезона «Эра метели», а также HP Могильщика. Доступен ручной выбор перемещения альянса или продвинутого перемещения.\nВ 2.6.400 неполученные награды из сундуков «Затерянного рубежа» приходят по почте после завершения события. В «Схватке на драконьем острове», «Схватке света и ночи» и «Битве льда и пламени» зоны дружественных бомбардировок синие, если перемещение запрещено, и зелёные, если оно разрешено.\nВ дневниках описаны планы улучшить обновление статуса марша и прочности зданий на карте мира (2026-10-30), добавить вход в «Рейд на резервуар» справа вверху во время боя (2026-11-13) и отображение высокого урона в отчётах и рейтингах (2026-11-27). Эти планы следует отличать от подтверждённых изменений патча."
+      ]
+    },
+    "legacyEvent": "Калькулятор сохраняет прежнюю таблицу очков. Удалённые цели и новые ставки фрагментов и топлива не пересчитаны: это не прогноз текущих событий 2.6.500. Неизвестные очки не равны нулю.",
+    "heroExp": [
+      "Максимальный уровень героя и диапазон таблицы опыта",
+      "В клиенте версии 2.6.400 подтверждён максимальный уровень героя 165. Сохранённая таблица опыта охватывает только уровни 1–150. Требования и общая сумма опыта для уровней 151–165 не подтверждены и не включены в итог."
+    ]
+  },
+  "es": {
+    "title": "Actualizaciones: héroes, equipo y progreso",
+    "intro": "Cambios confirmados hasta 2.6.600 y guías relacionadas. Las tablas numéricas conservan la versión del cliente indicada.",
+    "source": "Anuncio oficial",
+    "related": "Guía relacionada",
+    "readMore": "Todas las actualizaciones",
+    "legacyGear": "Esta tabla conserva el antiguo sistema de niveles. La versión 2.6.600 usa estrellas; los niveles no equivalen a estrellas. Aún faltan los costes por estrella y los nuevos valores de habilidades.",
+    "sections": {
+      "gear": [
+        "Equipo exclusivo por estrellas",
+        "2.6.600 convierte los fragmentos ya gastados en estrellas y mantiene progreso, atributos y habilidades desbloqueadas. Los fragmentos totales para habilidades y desarrollo máximo no cambian. Todas las habilidades de equipo mejoran; X-SSR obtiene un efecto a 10 estrellas. Los costes intermedios siguen sin confirmar.\nDesde los atributos del héroe, abre la ilustración y la pantalla de mejora de cada pieza para ver los cambios de la siguiente estrella, los materiales y las condiciones de desbloqueo de habilidades."
+      ],
+      "faction": [
+        "Mejora de la facción Marinero",
+        "Las estrellas de héroes Marineros propios otorgan puntos de talento, incluidas las estrellas anteriores válidas. Los puntos activan nodos y sus bonificaciones aparecen en el resumen de atributos."
+      ],
+      "exploration": [
+        "1.100 etapas de exploración",
+        "Completar las 1.100 etapas concede gratis Frostlight Sovereign. Este behemot exclusivo ofrece daño de hielo en área, perjuicios enemigos y escudos de escarcha aliados. Solo puede estar en un equipo a la vez."
+      ],
+      "pets": [
+        "Colección y alimentación rápida",
+        "La colección muestra habilidades, historias y obtención. Las recompensas de desbloqueo y entrenamiento mejoran todas las mascotas. Cada etapa principal completada da 1 punto de crecimiento sin importar calidad, tipo, forma, nivel o despliegue. Las mascotas utilitarias no combaten. La alimentación rápida sube un nivel si hay comida suficiente.\nLos nodos se activan al reunir los puntos necesarios. La alimentación rápida no consume nada si la comida elegida no basta para subir un nivel.\nEl diario del 2026-10-30 describe planes para conservar la asignación de mascotas entre ciclos de Honor Expedition y confirmar su traslado desde otro equipo. Cada mascota sigue limitada a un equipo. El diario no confirma que esta mejora ya se haya aplicado."
+      ],
+      "events": [
+        "Objetivos de puntuación revisados",
+        "Turbo Turtle elimina investigación en etapa 1 y equipo de héroe en etapa 2; los fragmentos exclusivos puntúan en 1, 5 y 7. Duelo de alianzas añade entrenamiento/fragmentos el lunes, combustible nuclear el martes, equipo/colecciones/fragmentos el viernes y behemots/héroes/investigación/combustible el sábado. Faltan las tasas exactas.\nLa versión 2.6.500 añade recompensas exclusivas de la temporada 3 de Rising Legend, como el marco Ultimate Crown y el aspecto Thunderwing Reaper, con bonificaciones de atributos y una apariencia propia."
+      ],
+      "nuclear": [
+        "Progreso de la era nuclear",
+        "Tras central nivel 30, los niveles nucleares 1–3 tienen 5 etapas cada uno. También crecen cuarteles y hospital; la fábrica produce combustible nuclear. Consulta los costes en las tablas nucleares verificadas.\nLa versión 2.6.600 mejora el icono del cupón de prueba del pase semanal de combustible nuclear. El anuncio no indica cambios de precio, duración ni recompensas."
+      ],
+      "other": [
+        "Más cambios de combate y temporada",
+        "Lost Frontier permite 3 monstruos simultáneos y recompensas manuales. Pawsome Toyland añade puzles de píxeles y juguetes; Pearl Clash usa casillas adyacentes y puntos de fuerza. Reservoir Raid prueba capturas de 5 en vez de 180 segundos, una regla beta modificable. Blizzard Era aumenta el límite y maestrías del comandante; suben los PV de Gravekeeper. Se puede elegir el tipo de traslado.\nEn la 2.6.400, las recompensas de cofres de Lost Frontier sin reclamar se envían por correo al finalizar el evento. En Dragon Isle Clash, Clash of Light and Night y Clash of Frost and Fire, las zonas bombardeadas por aliados son azules cuando no se permite el traslado y verdes cuando sí se permite.\nLos diarios describen mejoras previstas en el estado de las marchas y la durabilidad de edificios del mapa mundial (2026-10-30), un acceso arriba a la derecha durante la fase de batalla de Reservoir Raid (2026-11-13) y la visualización de daño elevado en informes y clasificaciones (2026-11-27). Estos planes deben distinguirse de los cambios de parche confirmados."
+      ]
+    },
+    "legacyEvent": "La calculadora conserva la tabla anterior. Los objetivos retirados y las nuevas tasas de fragmentos o combustible no se recalculan: no es una estimación actual de 2.6.500. Un valor desconocido no es cero.",
+    "heroExp": [
+      "Nivel máximo de héroes y alcance de la tabla de EXP",
+      "El nivel máximo de héroes verificado en el cliente 2.6.400 es 165. La tabla de EXP conservada solo abarca los niveles 1–150. Los requisitos y el total de EXP de los niveles 151–165 no están verificados y no se suman al total."
+    ]
+  },
+  "pt": {
+    "title": "Atualizações: heróis, equipamento e evolução",
+    "intro": "Mudanças confirmadas até 2.6.600 e guias relacionados. As tabelas numéricas mantêm a versão do cliente indicada.",
+    "source": "Aviso oficial",
+    "related": "Guia relacionado",
+    "readMore": "Todas as atualizações",
+    "legacyGear": "Esta tabela mantém o antigo sistema de níveis. A versão 2.6.600 usa estrelas; níveis não correspondem a estrelas. Ainda faltam os custos por estrela e os novos valores das habilidades.",
+    "sections": {
+      "gear": [
+        "Equipamento exclusivo por estrelas",
+        "2.6.600 converte os fragmentos já gastos em estrelas, preservando evolução, atributos e habilidades desbloqueadas. O total de fragmentos para habilidades e evolução máxima não muda. Todas as habilidades de equipamento melhoram; X-SSR ganha um efeito com 10 estrelas. Custos intermediários não estão confirmados.\nNos atributos do herói, abra a tela ilustrada de cada equipamento para consultar as mudanças na próxima estrela, os materiais e os requisitos para liberar habilidades."
+      ],
+      "faction": [
+        "Aprimoramento dos Marinheiros",
+        "As estrelas dos heróis Marinheiros possuídos geram pontos de talento, incluindo estrelas anteriores válidas. Os pontos ativam nós; os bônus aparecem no resumo de atributos."
+      ],
+      "exploration": [
+        "1.100 fases de exploração",
+        "Concluir as 1.100 fases concede Frostlight Sovereign gratuitamente. Este behemoth exclusivo causa dano de gelo em área, enfraquece inimigos e concede escudos de gelo aos aliados. Só pode integrar uma equipe por vez."
+      ],
+      "pets": [
+        "Coleção e alimentação rápida",
+        "A coleção mostra habilidades, histórias e obtenção. Recompensas de desbloqueio e treino beneficiam todos os pets. Cada etapa principal concluída dá 1 ponto de crescimento, sem depender de qualidade, tipo, forma, nível ou envio. Pets utilitários não combatem. Alimentação rápida aumenta um nível se houver comida suficiente.\nOs nós são ativados automaticamente ao atingir os pontos necessários. A alimentação rápida não consome nada se a comida escolhida não bastar para subir um nível.\nO diário de 2026-10-30 descreve planos para manter os pets nas equipes entre os ciclos de Honor Expedition e confirmar a transferência de um pet de outra equipe. Cada pet continua limitado a uma equipe. O diário não confirma a aplicação dessa melhoria."
+      ],
+      "events": [
+        "Objetivos de pontuação atualizados",
+        "Turbo Turtle remove pesquisa da etapa 1 e equipamento de herói da 2; fragmentos exclusivos pontuam em 1, 5 e 7. Duelo de alianças acrescenta treino/fragmentos na segunda, combustível nuclear na terça, equipamento/coleções/fragmentos na sexta e behemoths/heróis/pesquisa/combustível no sábado. Pontuações exatas ainda não foram confirmadas.\nA versão 2.6.500 adiciona recompensas exclusivas da temporada 3 de Rising Legend, incluindo a moldura Ultimate Crown e a skin Thunderwing Reaper, com bônus de atributos e visual próprio."
+      ],
+      "nuclear": [
+        "Evolução na era nuclear",
+        "Depois da usina nível 30, os níveis nucleares 1–3 têm 5 etapas cada. Quartéis e hospital também evoluem; a fábrica produz combustível nuclear. Consulte os custos nas tabelas nucleares verificadas.\nA versão 2.6.600 melhora o ícone do cupom de teste do passe semanal de combustível nuclear. O anúncio não informa mudanças de preço, duração ou recompensas."
+      ],
+      "other": [
+        "Outras mudanças de combate e temporada",
+        "Lost Frontier permite 3 monstros simultâneos e recompensas manuais. Pawsome Toyland traz quebra-cabeças de pixels e brinquedos; Pearl Clash usa casas vizinhas e pontos de força. Reservoir Raid testa captura em 5 em vez de 180 segundos, regra beta sujeita a ajustes. Blizzard Era aumenta o limite e maestrias do comandante; Gravekeeper ganha PV. O tipo de realocação pode ser escolhido.\nNa 2.6.400, as recompensas de baús de Lost Frontier não resgatadas são enviadas por correio após o evento. Em Dragon Isle Clash, Clash of Light and Night e Clash of Frost and Fire, as zonas bombardeadas por aliados ficam azuis quando a realocação é bloqueada e verdes quando é permitida.\nOs diários descrevem melhorias planejadas na atualização das marchas e da durabilidade de edifícios no mapa mundial (2026-10-30), um atalho no canto superior direito durante a fase de batalha de Reservoir Raid (2026-11-13) e a exibição de dano elevado em relatórios e rankings (2026-11-27). Esses planos são distintos das mudanças confirmadas nas atualizações."
+      ]
+    },
+    "legacyEvent": "A calculadora mantém a tabela anterior. Objetivos removidos e novas taxas de fragmentos ou combustível não foram recalculados: não é uma previsão atual de 2.6.500. Valor desconhecido não é zero.",
+    "heroExp": [
+      "Nível máximo dos heróis e alcance da tabela de EXP",
+      "O nível máximo dos heróis verificado no cliente 2.6.400 é 165. A tabela de EXP preservada abrange apenas os níveis 1–150. Os requisitos e o total de EXP dos níveis 151–165 não foram verificados e não são incluídos na soma."
+    ]
+  },
+  "it": {
+    "title": "Aggiornamenti: eroi, equipaggiamento e crescita",
+    "intro": "Modifiche confermate fino alla 2.6.600 e guide collegate. Le tabelle numeriche restano associate alla versione client indicata.",
+    "source": "Annuncio ufficiale",
+    "related": "Guida collegata",
+    "readMore": "Tutti gli aggiornamenti",
+    "legacyGear": "La tabella conserva il precedente sistema a livelli. La 2.6.600 usa stelle: i livelli non equivalgono a stelle. Costi per stella e nuovi valori delle abilità non sono ancora disponibili.",
+    "sections": {
+      "gear": [
+        "Equipaggiamento esclusivo a stelle",
+        "La 2.6.600 converte i frammenti già spesi in stelle mantenendo progresso, statistiche e abilità sbloccate. Il totale per abilità e crescita massima resta invariato. Tutte le abilità dell’equipaggiamento migliorano; X-SSR ottiene un effetto a 10 stelle. I costi intermedi non sono confermati.\nNegli attributi dell’eroe, apri la schermata illustrata di ogni equipaggiamento per vedere le modifiche alla prossima stella, i materiali e i requisiti per sbloccare le abilità."
+      ],
+      "faction": [
+        "Potenziamento dei Marinai",
+        "Le stelle degli eroi Marinai posseduti assegnano punti talento, comprese quelle già valide. I punti attivano nodi e i bonus compaiono nel riepilogo delle statistiche."
+      ],
+      "exploration": [
+        "1.100 fasi di esplorazione",
+        "Completare tutte le 1.100 fasi concede gratis Frostlight Sovereign. Questo behemoth esclusivo infligge danni da ghiaccio ad area, indebolisce i nemici e protegge gli alleati con scudi gelidi. Può appartenere a una sola squadra alla volta."
+      ],
+      "pets": [
+        "Collezione e nutrimento rapido",
+        "La collezione mostra abilità, storie e acquisizione. I premi di sblocco e addestramento potenziano tutti gli animali. Ogni fase principale completata dà 1 punto crescita indipendentemente da qualità, tipo, forma, livello o schieramento. Gli animali utilitari non combattono. Il nutrimento rapido aumenta un livello se il cibo basta.\nI nodi si attivano automaticamente al raggiungimento dei punti richiesti. Il nutrimento rapido non consuma nulla se il cibo scelto non basta per salire di un livello.\nIl diario del 2026-10-30 descrive il piano di conservare le assegnazioni dei pet tra i cicli di Honor Expedition e confermarne il trasferimento da un’altra squadra. Ogni pet resta limitato a una squadra. Il diario non conferma che il miglioramento sia già stato applicato."
+      ],
+      "events": [
+        "Nuovi obiettivi per i punti",
+        "Turbo Turtle rimuove ricerca dalla fase 1 ed equipaggiamento eroi dalla 2; i frammenti esclusivi contano in 1, 5 e 7. Il duello alleanze aggiunge addestramento/frammenti lunedì, combustibile nucleare martedì, equipaggiamento/collezioni/frammenti venerdì e behemoth/eroi/ricerca/combustibile sabato. I punteggi esatti non sono verificati.\nLa versione 2.6.500 aggiunge ricompense esclusive per la stagione 3 di Rising Legend, tra cui la cornice Ultimate Crown e la skin Thunderwing Reaper, con bonus alle statistiche e un aspetto dedicato."
+      ],
+      "nuclear": [
+        "Progressione nucleare",
+        "Dopo la centrale livello 30, i livelli nucleari 1–3 hanno 5 fasi ciascuno. Crescono anche caserme e ospedale; la fabbrica produce combustibile nucleare. I costi sono nelle tabelle nucleari verificate.\nLa versione 2.6.600 migliora l’icona del buono di prova del pass settimanale per il combustibile nucleare. L’annuncio non indica modifiche a prezzo, durata o ricompense."
+      ],
+      "other": [
+        "Altre modifiche a battaglie e stagioni",
+        "Lost Frontier consente 3 mostri simultanei e ricompense manuali. Pawsome Toyland aggiunge puzzle di pixel e giocattoli; Pearl Clash usa caselle adiacenti e punti forza. Reservoir Raid prova catture da 5 invece di 180 secondi, regola beta modificabile. Blizzard Era alza limite e maestrie del comandante; aumentano i PS di Gravekeeper. Si può scegliere il tipo di trasferimento.\nNella 2.6.400, le ricompense dei forzieri di Lost Frontier non ritirate vengono inviate per posta al termine dell’evento. In Dragon Isle Clash, Clash of Light and Night e Clash of Frost and Fire, le zone bombardate dagli alleati sono blu quando il trasferimento non è possibile e verdi quando è consentito.\nI diari descrivono miglioramenti previsti per stato delle marce e resistenza degli edifici sulla mappa mondiale (2026-10-30), una scorciatoia in alto a destra durante la fase di battaglia di Reservoir Raid (2026-11-13) e la visualizzazione dei danni elevati in rapporti e classifiche (2026-11-27). Questi progetti sono distinti dalle modifiche confermate delle patch."
+      ]
+    },
+    "legacyEvent": "Il calcolatore conserva la vecchia tabella. Obiettivi rimossi e nuovi valori di frammenti o combustibile non sono ricalcolati: non è una stima attuale della 2.6.500. Un valore ignoto non è zero.",
+    "heroExp": [
+      "Livello massimo degli eroi e ambito della tabella EXP",
+      "Il livello massimo degli eroi verificato nel client 2.6.400 è 165. La tabella EXP conservata copre solo i livelli 1–150. I requisiti e il totale di EXP per i livelli 151–165 non sono verificati e non vengono aggiunti al totale."
+    ]
+  },
+  "nl": {
+    "title": "Spelupdates: helden, uitrusting en groei",
+    "intro": "Bevestigde wijzigingen tot 2.6.600 en bijbehorende gidsen. Getallentabellen horen bij hun vermelde clientversie.",
+    "source": "Officieel bericht",
+    "related": "Bijbehorende gids",
+    "readMore": "Alle spelupdates",
+    "legacyGear": "Deze tabel bewaart het eerdere niveausysteem. 2.6.600 gebruikt sterren; niveaus zijn geen sterrangen. Kosten per ster en aangepaste vaardigheidswaarden zijn nog niet verkregen.",
+    "sections": {
+      "gear": [
+        "Exclusieve uitrusting met sterren",
+        "2.6.600 rekent reeds bestede fragmenten om naar sterren en behoudt groei, eigenschappen en vrijgespeelde vaardigheden. Het totaal voor vaardigheden en maximale groei blijft gelijk. Alle uitrustingsvaardigheden worden versterkt; X-SSR krijgt bij 10 sterren een extra effect. Tussenkosten zijn onbekend.\nOpen via de heldenattributen het upgradescherm met de eigen illustratie van elk voorwerp. Bekijk de veranderingen bij de volgende ster, de materialen en de vereisten voor vaardigheden."
+      ],
+      "faction": [
+        "Versterking voor zeehelden",
+        "Sterren van eigen zeehelden leveren talentpunten op, ook bestaande geldige sterren. Punten ontgrendelen takknopen; bonussen staan in het eigenschappenoverzicht."
+      ],
+      "exploration": [
+        "1.100 verkenningsfasen",
+        "Voltooi alle 1.100 fasen voor gratis Frostlight Sovereign. Deze exclusieve behemoth biedt ijsgebiedsschade, verzwakkingen voor vijanden en vorstschilden voor bondgenoten. Hij kan maar in één team tegelijk staan."
+      ],
+      "pets": [
+        "Verzameling en snel voeren",
+        "De verzameling toont vaardigheden, verhalen en verkrijging. Ontgrendel- en trainingsbeloningen versterken alle huisdieren. Elke grote trainingsfase geeft 1 groeipunt ongeacht kwaliteit, type, vorm, niveau of inzet. Nutshuisdieren vechten niet. Snel voeren verhoogt één niveau bij voldoende voer.\nGroeipunten activeren knooppunten automatisch zodra de drempel is bereikt. Snel voeren verbruikt niets als het gekozen voer niet genoeg is voor één niveau.\nHet ontwikkelaarsbericht van 2026-10-30 beschrijft plannen om pettoewijzingen in Honor Expedition tussen rondes te bewaren en verplaatsing uit een ander team te bevestigen. Elke pet blijft beperkt tot één team. Het bericht bevestigt niet dat deze verbetering al is toegepast."
+      ],
+      "events": [
+        "Aangepaste puntendoelen",
+        "Turbo Turtle verwijdert onderzoek uit fase 1 en heldenuitrusting uit fase 2; exclusieve fragmenten tellen in 1, 5 en 7. Alliantieduel voegt maandag training/fragmenten, dinsdag kernbrandstof, vrijdag uitrusting/collecties/fragmenten en zaterdag behemoths/helden/onderzoek/brandstof toe. Exacte punten zijn onbevestigd.\nVersie 2.6.500 voegt exclusieve beloningen toe voor Rising Legend seizoen 3, waaronder het Ultimate Crown-frame en de Thunderwing Reaper-skin, met statbonussen en een eigen uiterlijk."
+      ],
+      "nuclear": [
+        "Groei in het nucleaire tijdperk",
+        "Na energiecentrale niveau 30 hebben nucleaire niveaus 1–3 elk 5 stappen. Ook kazernes en ziekenhuis groeien verder; de kernbrandstoffabriek levert brandstof. Kosten staan in de gecontroleerde nucleaire tabellen.\nVersie 2.6.600 verbetert het pictogram van de proefbon voor de wekelijkse kernbrandstofpas. De aankondiging vermeldt geen wijziging van prijs, looptijd of beloningen."
+      ],
+      "other": [
+        "Meer gevechts- en seizoenswijzigingen",
+        "Lost Frontier laat 3 gelijktijdige monsters en handmatig beloningen ophalen toe. Pawsome Toyland voegt pixelpuzzels en speelgoed toe; Pearl Clash gebruikt aangrenzende tegels en machtspunten. Reservoir Raid test 5 in plaats van 180 seconden veroveringstijd; deze bèta kan veranderen. Blizzard Era verhoogt commandantenlimiet en meesterschappen, Gravekeeper krijgt meer HP. Verplaatsingstype is handmatig te kiezen.\nIn 2.6.400 worden niet opgehaalde kistbeloningen uit Lost Frontier na afloop van het evenement per post verstuurd. In Dragon Isle Clash, Clash of Light and Night en Clash of Frost and Fire zijn bevriende bombardementszones blauw als verplaatsen niet kan en groen als het wel kan.\nOntwikkelaarsberichten beschrijven geplande verbeteringen aan marsstatus en gebouwduurzaamheid op de wereldkaart (2026-10-30), een snelkoppeling rechtsboven tijdens de gevechtsfase van Reservoir Raid (2026-11-13) en de weergave van hoge schade in verslagen en ranglijsten (2026-11-27). Maak onderscheid tussen deze plannen en bevestigde patchwijzigingen."
+      ]
+    },
+    "legacyEvent": "De calculator bewaart de oude puntentabel. Verwijderde doelen en nieuwe fragment- of brandstofwaarden zijn niet herberekend: dit is geen actuele 2.6.500-schatting. Onbekende waarden zijn niet nul.",
+    "heroExp": [
+      "Maximaal heldenniveau en bereik van de EXP-tabel",
+      "Het maximale heldenniveau dat in clientversie 2.6.400 is bevestigd, is 165. De behouden EXP-tabel omvat alleen niveaus 1–150. De EXP-vereisten en totalen voor niveaus 151–165 zijn niet bevestigd en worden niet bij het totaal opgeteld."
+    ]
+  },
+  "pl": {
+    "title": "Aktualizacje: bohaterowie, sprzęt i rozwój",
+    "intro": "Potwierdzone zmiany do wersji 2.6.600 i powiązane poradniki. Tabele liczbowe dotyczą zapisanych wersji klienta.",
+    "source": "Oficjalny komunikat",
+    "related": "Powiązany poradnik",
+    "readMore": "Wszystkie aktualizacje",
+    "legacyGear": "Tabela zachowuje dawny system poziomów. Wersja 2.6.600 używa gwiazdek; poziomy nie są gwiazdkami. Dokładne koszty gwiazdek i nowe wartości umiejętności pozostają nieznane.",
+    "sections": {
+      "gear": [
+        "Wyjątkowy sprzęt z gwiazdkami",
+        "Wersja 2.6.600 przelicza wydane fragmenty na gwiazdki, zachowując postęp, statystyki i odblokowane umiejętności. Łączny koszt odblokowania i maksimum pozostaje taki sam. Wszystkie umiejętności sprzętu są wzmocnione; X-SSR otrzymuje efekt przy 10 gwiazdkach. Koszty pośrednie nie są potwierdzone.\nW atrybutach bohatera otwórz ekran rozwoju z osobną ilustracją każdego przedmiotu. Sprawdź zmiany przy następnej gwiazdce, potrzebne materiały i warunki odblokowania umiejętności."
+      ],
+      "faction": [
+        "Wzmocnienie frakcji morskiej",
+        "Gwiazdki posiadanych bohaterów morskich zapewniają punkty talentów, także zdobyte wcześniej i spełniające warunki. Punkty otwierają węzły, a premie pojawiają się w zestawieniu statystyk."
+      ],
+      "exploration": [
+        "1 100 etapów eksploracji",
+        "Ukończenie wszystkich 1 100 etapów daje bezpłatnie Frostlight Sovereign. Ten wyjątkowy behemot zadaje lodowe obrażenia obszarowe, osłabia wrogów i zapewnia sojusznikom mroźne tarcze. Może należeć tylko do jednej drużyny naraz."
+      ],
+      "pets": [
+        "Kolekcja i szybkie karmienie",
+        "Kolekcja pokazuje umiejętności, historie i zdobywanie. Nagrody odblokowania i treningu wzmacniają wszystkie zwierzaki. Każdy główny etap treningu daje 1 punkt wzrostu niezależnie od jakości, typu, formy, poziomu i udziału w walce. Zwierzaki użytkowe nie walczą. Szybkie karmienie podnosi poziom o 1 przy wystarczającej karmie.\nWęzły aktywują się automatycznie po zdobyciu wymaganych punktów. Szybkie karmienie niczego nie zużywa, jeśli wybrana karma nie wystarcza na jeden poziom.\nDziennik twórców z 2026-10-30 opisuje plan zapisywania przydziałów zwierzaków między cyklami Honor Expedition oraz potwierdzania przeniesienia zwierzaka z innej drużyny. Jeden zwierzak nadal może należeć tylko do jednej drużyny. Dziennik nie potwierdza wdrożenia tej poprawki."
+      ],
+      "events": [
+        "Nowe zadania punktowe",
+        "Turbo Turtle usuwa badania z etapu 1 i sprzęt bohaterów z etapu 2; fragmenty wyjątkowego sprzętu liczą się w 1, 5 i 7. Pojedynek sojuszy dodaje trening/fragmenty w poniedziałek, paliwo jądrowe we wtorek, sprzęt/kolekcje/fragmenty w piątek oraz behemoty/bohaterów/badania/paliwo w sobotę. Dokładna punktacja nie jest potwierdzona.\nWersja 2.6.500 dodaje wyjątkowe nagrody 3. sezonu Rising Legend, w tym ramkę Ultimate Crown i skórkę Thunderwing Reaper, zapewniające premie do statystyk i specjalny wygląd."
+      ],
+      "nuclear": [
+        "Rozwój ery jądrowej",
+        "Po poziomie 30 elektrowni poziomy jądrowe 1–3 mają po 5 etapów. Rozwijają się też koszary i szpital; fabryka paliwa jądrowego dostarcza zasób. Koszty podają zweryfikowane tabele ery.\nWersja 2.6.600 poprawia ikonę kuponu próbnego tygodniowej przepustki paliwa jądrowego. Ogłoszenie nie podaje zmian ceny, czasu trwania ani nagród."
+      ],
+      "other": [
+        "Dalsze zmiany walk i sezonów",
+        "Lost Frontier pozwala na 3 potwory jednocześnie i ręczny odbiór nagród. Pawsome Toyland dodaje pikselowe łamigłówki i zabawki; Pearl Clash używa sąsiednich pól i punktów siły. Reservoir Raid testuje przejęcie w 5 zamiast 180 sekund; reguła beta może się zmienić. Blizzard Era zwiększa limit i mistrzostwa dowódcy, Gravekeeper zyskuje HP. Typ relokacji można wybrać ręcznie.\nW 2.6.400 nieodebrane nagrody ze skrzyń Lost Frontier trafiają pocztą po zakończeniu wydarzenia. W Dragon Isle Clash, Clash of Light and Night oraz Clash of Frost and Fire strefy bombardowań sojuszników są niebieskie, gdy przeniesienie jest niemożliwe, i zielone, gdy jest dozwolone.\nDzienniki opisują planowane usprawnienia aktualizacji stanu marszu i wytrzymałości budynków na mapie świata (2026-10-30), skrót w prawym górnym rogu podczas fazy walki Reservoir Raid (2026-11-13) oraz wyświetlanie wysokich obrażeń w raportach i rankingach (2026-11-27). Należy je odróżniać od potwierdzonych zmian aktualizacji."
+      ]
+    },
+    "legacyEvent": "Kalkulator zachowuje poprzednią tabelę. Usunięte cele i nowe stawki fragmentów lub paliwa nie są przeliczone: to nie jest prognoza obecnych wydarzeń 2.6.500. Nieznana wartość nie oznacza zera.",
+    "heroExp": [
+      "Maksymalny poziom bohatera i zakres tabeli EXP",
+      "Maksymalny poziom bohatera zweryfikowany w kliencie 2.6.400 wynosi 165. Zachowana tabela EXP obejmuje tylko poziomy 1–150. Wymagania i łączna ilość EXP dla poziomów 151–165 nie zostały zweryfikowane i nie są doliczane do sumy."
+    ]
+  },
+  "sv": {
+    "title": "Speluppdateringar: hjältar, utrustning och utveckling",
+    "intro": "Bekräftade ändringar till 2.6.600 och relaterade guider. Siffertabeller gäller sina dokumenterade klientversioner.",
+    "source": "Officiellt meddelande",
+    "related": "Relaterad guide",
+    "readMore": "Alla uppdateringar",
+    "legacyGear": "Tabellen behåller det äldre nivåsystemet. 2.6.600 använder stjärnor; nivåer är inte stjärnor. Exakta stjärnkostnader och ändrade färdighetsvärden saknas ännu.",
+    "sections": {
+      "gear": [
+        "Signaturutrustning får stjärnor",
+        "2.6.600 räknar om redan använda fragment och behåller utveckling, egenskaper och upplåsta färdigheter. Totalt antal fragment för färdigheter och maximal utveckling är oförändrat. Alla utrustningsfärdigheter förbättras; X-SSR får extra effekt vid 10 stjärnor. Mellankostnader är inte verifierade.\nÖppna varje föremåls unika illustration och uppgraderingsvy under hjältens egenskaper för att se ändringar vid nästa stjärna, material och villkor för att låsa upp färdigheter."
+      ],
+      "faction": [
+        "Förstärkning för sjöhjältar",
+        "Ägda sjöhjältars stjärnor ger talangpoäng, även befintliga godkända stjärnor. Poängen låser upp grenens noder; bonusarna visas i egenskapsöversikten."
+      ],
+      "exploration": [
+        "1 100 utforskningsbanor",
+        "Klara alla 1 100 banor för att få Frostlight Sovereign gratis. Denna exklusiva behemoth ger isområdesskada, försvagar fiender och skyddar allierade med frostsköldar. Den kan bara tillhöra ett lag åt gången."
+      ],
+      "pets": [
+        "Samling och snabbmatning",
+        "Samlingen visar färdigheter, berättelser och anskaffning. Upplåsnings- och träningsbelöningar stärker alla husdjur. Varje större träningssteg ger 1 tillväxtpoäng oavsett kvalitet, typ, form, nivå eller insats. Nyttodjur deltar inte i strid. Snabbmatning höjer en nivå när maten räcker.\nNoder aktiveras automatiskt när poängkravet nås. Snabbmatning förbrukar inget om det valda fodret inte räcker till en nivå.\nUtvecklaranteckningen från 2026-10-30 beskriver planer på att spara husdjurens lag i Honor Expedition mellan omgångar och bekräfta flytt från ett annat lag. Ett husdjur är fortfarande begränsat till ett lag. Anteckningen bekräftar inte att förbättringen har införts."
+      ],
+      "events": [
+        "Ändrade poängmål",
+        "Turbo Turtle tar bort forskning i fas 1 och hjälteutrustning i fas 2; signaturfragment räknas i 1, 5 och 7. Alliansduell lägger till träning/fragment måndag, kärnbränsle tisdag, utrustning/samlingar/fragment fredag och behemother/hjältar/forskning/bränsle lördag. Exakta poäng är obekräftade.\nVersion 2.6.500 lägger till exklusiva belöningar för Rising Legend säsong 3, bland annat ramen Ultimate Crown och utseendet Thunderwing Reaper, med attributbonusar och särskild formgivning."
+      ],
+      "nuclear": [
+        "Utveckling under kärnkraftseran",
+        "Efter kraftverksnivå 30 har kärnkraftsnivåerna 1–3 vardera 5 steg. Även kaserner och sjukhus utvecklas; kärnbränslefabriken producerar bränsle. Kostnader finns i verifierade tabeller.\nVersion 2.6.600 förbättrar ikonen för provkupongen till veckopasset för kärnbränsle. Meddelandet anger inga ändringar av pris, giltighetstid eller belöningar."
+      ],
+      "other": [
+        "Fler strids- och säsongsändringar",
+        "Lost Frontier tillåter 3 samtidiga monster och manuell belöningshämtning. Pawsome Toyland ger pixelpussel och leksaker; Pearl Clash använder angränsande rutor och styrkepoäng. Reservoir Raid testar 5 i stället för 180 sekunders erövringstid; betaregeln kan ändras. Blizzard Era höjer befälhavargräns och mästerskap, Gravekeeper får mer HP. Förflyttningstyp kan väljas manuellt.\nI 2.6.400 skickas outtagna kistbelöningar från Lost Frontier med post när evenemanget slutar. I Dragon Isle Clash, Clash of Light and Night och Clash of Frost and Fire är allierades bombzoner blå när förflyttning är spärrad och gröna när den är tillåten.\nUtvecklaranteckningar beskriver planerade förbättringar av marschstatus och byggnaders hållbarhet på världskartan (2026-10-30), en genväg uppe till höger under stridsfasen i Reservoir Raid (2026-11-13) och visning av hög skada i rapporter och rankningar (2026-11-27). Skilj dessa planer från bekräftade patchändringar."
+      ]
+    },
+    "legacyEvent": "Kalkylatorn behåller den tidigare poängtabellen. Borttagna mål och nya fragment- eller bränslevärden är inte omräknade: detta är ingen aktuell prognos för 2.6.500. Okända värden är inte noll.",
+    "heroExp": [
+      "Hjältarnas maxnivå och EXP-tabellens omfattning",
+      "Den högsta hjältenivån som har verifierats i klientversion 2.6.400 är 165. Den bevarade EXP-tabellen omfattar endast nivåerna 1–150. EXP-kraven och totalsumman för nivåerna 151–165 är inte verifierade och räknas inte in i totalen."
+    ]
+  },
+  "nb": {
+    "title": "Spilloppdateringer: helter, utstyr og utvikling",
+    "intro": "Bekreftede endringer til 2.6.600 og tilhørende veiledninger. Talltabeller gjelder de dokumenterte klientversjonene.",
+    "source": "Offisiell kunngjøring",
+    "related": "Tilhørende veiledning",
+    "readMore": "Alle oppdateringer",
+    "legacyGear": "Tabellen beholder det tidligere nivåsystemet. 2.6.600 bruker stjerner; nivåer er ikke stjerner. Nøyaktige stjernekostnader og endrede ferdighetsverdier er ennå ikke hentet inn.",
+    "sections": {
+      "gear": [
+        "Signaturutstyr bruker stjerner",
+        "2.6.600 omregner brukte fragmenter og beholder fremgang, egenskaper og opplåste ferdigheter. Totalt antall fragmenter for ferdigheter og maksimal utvikling er uendret. Alle utstyrsferdigheter forbedres; X-SSR får ekstra effekt ved 10 stjerner. Mellomkostnader er ikke bekreftet.\nFra heltens egenskaper kan du åpne utstyrets egen illustrasjon og oppgraderingsside for å se endringer ved neste stjerne, materialbehov og krav for å låse opp ferdigheter."
+      ],
+      "faction": [
+        "Forsterkning for sjøhelter",
+        "Stjerner fra eide sjøhelter gir talentpoeng, også eksisterende kvalifiserte stjerner. Poengene åpner noder i grenen; bonusene vises i egenskapsoversikten."
+      ],
+      "exploration": [
+        "1 100 utforskningsnivåer",
+        "Fullfør alle 1 100 nivåene for å få Frostlight Sovereign gratis. Denne eksklusive behemothen gir isområdeskade, svekker fiender og beskytter allierte med frostskjold. Den kan bare være på ett lag om gangen."
+      ],
+      "pets": [
+        "Samling og hurtigmating",
+        "Samlingen viser ferdigheter, historier og anskaffelse. Opplåsings- og treningsbelønninger styrker alle kjæledyr. Hvert hovedtrinn i trening gir 1 vekstpoeng uansett kvalitet, type, form, nivå eller utplassering. Nyttedyr deltar ikke i kamp. Hurtigmating øker ett nivå når fôret er tilstrekkelig.\nNoder aktiveres automatisk når poengkravet er oppfylt. Hurtigmating bruker ingenting hvis det valgte fôret ikke er nok til ett nivå.\nUtviklernotatet fra 2026-10-30 beskriver planer om å lagre kjæledyrfordelingen mellom runder i Honor Expedition og bekrefte flytting fra et annet lag. Ett kjæledyr er fortsatt begrenset til ett lag. Notatet bekrefter ikke at forbedringen er innført."
+      ],
+      "events": [
+        "Endrede poengmål",
+        "Turbo Turtle fjerner forskning fra fase 1 og helteutstyr fra fase 2; signaturfragmenter teller i 1, 5 og 7. Allianseduell legger til trening/fragmenter mandag, kjernebrensel tirsdag, utstyr/samlinger/fragmenter fredag og behemother/helter/forskning/brensel lørdag. Nøyaktige poeng er ubekreftet.\nVersjon 2.6.500 legger til eksklusive belønninger i Rising Legend sesong 3, blant annet Ultimate Crown-rammen og Thunderwing Reaper-utseendet, med egenskapsbonuser og egen utforming."
+      ],
+      "nuclear": [
+        "Utvikling i atomalderen",
+        "Etter kraftverknivå 30 har atomnivåene 1–3 hver 5 trinn. Kaserner og sykehus utvikles også; kjernebrenselfabrikken produserer brensel. Kostnader finnes i de verifiserte tabellene.\nVersjon 2.6.600 forbedrer ikonet for prøvekupongen til ukespasset for kjernebrensel. Kunngjøringen oppgir ingen endringer i pris, varighet eller belønninger."
+      ],
+      "other": [
+        "Flere kamp- og sesongendringer",
+        "Lost Frontier tillater 3 samtidige monstre og manuell belønningshenting. Pawsome Toyland legger til pikselpuslespill og leker; Pearl Clash bruker nabofelt og styrkepoeng. Reservoir Raid tester 5 i stedet for 180 sekunders erobring; betaregelen kan endres. Blizzard Era hever kommandantgrensen og mestringer, Gravekeeper får mer HP. Flyttetype kan velges manuelt.\nI 2.6.400 sendes uhentede kistebelønninger fra Lost Frontier i posten når arrangementet slutter. I Dragon Isle Clash, Clash of Light and Night og Clash of Frost and Fire er allierte bombesoner blå når flytting er sperret og grønne når den er tillatt.\nUtviklernotater beskriver planlagte forbedringer av marsjstatus og bygningers holdbarhet på verdenskartet (2026-10-30), en snarvei øverst til høyre i kampfasen av Reservoir Raid (2026-11-13) og visning av høy skade i rapporter og rangeringer (2026-11-27). Skill disse planene fra bekreftede endringer i oppdateringer."
+      ]
+    },
+    "legacyEvent": "Kalkulatoren beholder den tidligere poengtabellen. Fjernede mål og nye fragment- eller brenselverdier er ikke omregnet: dette er ingen aktuell 2.6.500-prognose. Ukjente verdier er ikke null.",
+    "heroExp": [
+      "Heltenes maksnivå og EXP-tabellens omfang",
+      "Det høyeste heltenivået som er bekreftet i klientversjon 2.6.400, er 165. Den bevarte EXP-tabellen dekker bare nivåene 1–150. EXP-kravene og totalsummen for nivåene 151–165 er ikke bekreftet og legges ikke til totalen."
+    ]
+  },
+  "tr": {
+    "title": "Oyun güncellemeleri: kahramanlar, ekipman ve gelişim",
+    "intro": "2.6.600 sürümüne kadar doğrulanmış değişiklikler ve ilgili rehberler. Sayısal tablolar belirtilen istemci sürümüne aittir.",
+    "source": "Resmî duyuru",
+    "related": "İlgili rehber",
+    "readMore": "Tüm güncellemeler",
+    "legacyGear": "Bu tablo önceki seviye sistemini korur. 2.6.600 yıldız kullanır; seviyeler yıldız sayısı değildir. Yıldız başına maliyetler ve güncellenmiş beceri değerleri henüz elde edilmedi.",
+    "sections": {
+      "gear": [
+        "Özel ekipmanda yıldız sistemi",
+        "2.6.600 harcanmış parçaları yıldızlara dönüştürür; gelişim, nitelikler ve açılmış beceriler korunur. Becerileri açmak ve en yüksek gelişim için toplam parça sayısı değişmez. Tüm ekipman becerileri güçlenir; X-SSR 10 yıldızda ek etki kazanır. Ara yıldız maliyetleri doğrulanmadı.\nKahraman özelliklerinden her ekipmanın özel görselini ve geliştirme ekranını açarak sonraki yıldızın özellik değişimlerini, gerekli malzemeleri ve beceri açma koşullarını görebilirsin."
+      ],
+      "faction": [
+        "Denizci fraksiyonu güçlendirmesi",
+        "Sahip olunan Denizci kahramanların yıldızları yetenek puanı sağlar; uygun mevcut yıldızlar da sayılır. Puanlarla dal düğümleri açılır, bonuslar nitelik özetinde görünür."
+      ],
+      "exploration": [
+        "1.100 keşif aşaması",
+        "1.100 aşamanın tamamını bitirerek Frostlight Sovereign ücretsiz alınır. Bu özel behemot buz alan hasarı, düşman zayıflatmaları ve müttefiklere buz kalkanı sunar. Aynı anda yalnızca bir takımda bulunabilir."
+      ],
+      "pets": [
+        "Koleksiyon ve hızlı besleme",
+        "Koleksiyon becerileri, öyküleri ve edinme yollarını gösterir. Açılış ve eğitim ödülleri tüm evcil hayvanları güçlendirir. Her ana eğitim aşaması kalite, tür, biçim, seviye veya konuşlandırmadan bağımsız 1 büyüme puanı verir. Yardımcı hayvanlar savaşamaz. Yeterli yemle hızlı besleme tek dokunuşta bir seviye artırır.\nGerekli puana ulaşınca düğümler otomatik etkinleşir. Seçilen yem bir seviye için yetersizse hızlı besleme hiçbir şey harcamaz.\n2026-10-30 tarihli geliştirici notu, Honor Expedition evreleri arasında evcil hayvan atamalarını koruma ve başka takımdan aktarımı onaylama planını anlatır. Her evcil hayvan yine yalnızca bir takıma atanabilir. Not, iyileştirmenin uygulandığını doğrulamaz."
+      ],
+      "events": [
+        "Etkinlik puan hedefleri değişti",
+        "Turbo Turtle aşama 1’den araştırmayı, aşama 2’den kahraman ekipmanını kaldırır; özel ekipman parçaları 1, 5 ve 7’de sayılır. İttifak düellosuna pazartesi eğitim/parça, salı nükleer yakıt, cuma ekipman/koleksiyon/parça ve cumartesi behemot/kahraman/araştırma/yakıt eklenir. Kesin puan oranları doğrulanmadı.\n2.6.500 sürümü, Rising Legend 3. Sezon’a Ultimate Crown çerçevesi ve Thunderwing Reaper görünümü gibi özel ödüller ekler. Bu ödüller özel görsellerin yanında nitelik bonusları sağlar."
+      ],
+      "nuclear": [
+        "Nükleer Çağ gelişimi",
+        "Santral seviyesi 30’dan sonra nükleer seviyeler 1–3, her biri 5 aşama içerir. Kışla ve hastane de gelişir; nükleer yakıt fabrikası yakıt üretir. Maliyetler doğrulanmış nükleer tablolardadır.\n2.6.600 sürümü, haftalık nükleer yakıt geçişi deneme kuponunun simgesini iyileştirir. Duyuruda fiyat, süre veya ödül değişikliği belirtilmemiştir."
+      ],
+      "other": [
+        "Diğer savaş ve sezon değişiklikleri",
+        "Lost Frontier aynı anda 3 canavar ve elle ödül almayı destekler. Pawsome Toyland piksel bulmacası ve oyuncaklar ekler; Pearl Clash bitişik kareler ve güç puanlarını kullanır. Reservoir Raid 180 yerine 5 saniyelik ele geçirmeyi dener; beta kuralı değişebilir. Blizzard Era komutan sınırını ve ustalıkları, Gravekeeper ise HP’sini artırır. Yer değiştirme türü elle seçilebilir.\n2.6.400’de Lost Frontier etkinliğinde alınmayan sandık ödülleri etkinlik bitince postayla gönderilir. Dragon Isle Clash, Clash of Light and Night ve Clash of Frost and Fire’da müttefik bombardıman bölgeleri, taşınma engelliyse mavi, mümkünse yeşil görünür.\nGeliştirici notlarında dünya haritasında yürüyüş durumu ve bina dayanıklılığı güncellemeleri (2026-10-30), Reservoir Raid savaş aşamasında sağ üstte hızlı erişim (2026-11-13), rapor ve sıralamalarda yüksek hasar gösterimi (2026-11-27) planlanır. Bu planları doğrulanmış yama değişikliklerinden ayrı değerlendirin."
+      ]
+    },
+    "legacyEvent": "Hesaplayıcı eski puan tablosunu korur. Kaldırılan hedefler ve yeni parça veya yakıt oranları yeniden hesaplanmadığından güncel 2.6.500 tahmini değildir. Bilinmeyen değer sıfır değildir.",
+    "heroExp": [
+      "Kahraman seviye sınırı ve EXP tablosunun kapsamı",
+      "2.6.400 istemci sürümünde doğrulanan en yüksek kahraman seviyesi 165’tir. Korunan EXP tablosu yalnızca 1–150 seviyelerini kapsar. 151–165 seviyelerinin EXP gereksinimleri ve toplamı doğrulanmadığından toplama eklenmez."
+    ]
+  },
+  "id": {
+    "title": "Pembaruan: hero, perlengkapan, dan perkembangan",
+    "intro": "Perubahan terverifikasi hingga 2.6.600 beserta panduan terkait. Tabel angka tetap mengikuti versi klien yang tercatat.",
+    "source": "Pengumuman resmi",
+    "related": "Panduan terkait",
+    "readMore": "Semua pembaruan",
+    "legacyGear": "Tabel ini mempertahankan sistem level klien lama. Versi 2.6.600 memakai bintang; angka level bukan jumlah bintang. Biaya setiap bintang dan nilai skill terbaru belum diperoleh.",
+    "sections": {
+      "gear": [
+        "Perlengkapan khas memakai bintang",
+        "2.6.600 mengonversi fragmen yang sudah dipakai menjadi bintang tanpa menghapus perkembangan, atribut, atau skill terbuka. Total fragmen untuk skill dan perkembangan maksimum tetap sama. Semua skill perlengkapan diperkuat; X-SSR memperoleh efek tambahan pada 10 bintang. Biaya tiap tahap belum terverifikasi.\nDari atribut hero, buka ilustrasi khusus dan layar peningkatan tiap perlengkapan untuk melihat perubahan atribut bintang berikutnya, kebutuhan bahan, dan syarat membuka skill."
+      ],
+      "faction": [
+        "Penguatan faksi Pelaut",
+        "Bintang hero Pelaut yang dimiliki memberi poin talenta, termasuk bintang lama yang memenuhi syarat. Poin membuka simpul cabang; bonus terlihat dalam ringkasan atribut."
+      ],
+      "exploration": [
+        "1.100 tahap eksplorasi",
+        "Selesaikan seluruh 1.100 tahap untuk mendapatkan Frostlight Sovereign gratis. Behemoth eksklusif ini memberi kerusakan es area, debuff musuh, dan perisai es sekutu. Hanya dapat bergabung dengan satu tim pada suatu waktu."
+      ],
+      "pets": [
+        "Koleksi dan pemberian makan cepat",
+        "Koleksi menampilkan skill, cerita, dan cara memperoleh pet. Hadiah pembukaan dan latihan memperkuat semua pet. Setiap tahap latihan utama memberi 1 poin pertumbuhan tanpa dipengaruhi kualitas, jenis, bentuk, level, atau penempatan. Pet utilitas tidak bertempur. Makan cepat menaikkan satu level jika makanan cukup.\nSimpul aktif otomatis saat poin mencukupi. Pemberian makan cepat tidak memakai makanan jika jenis yang dipilih tidak cukup untuk naik satu level.\nCatatan pengembang 2026-10-30 menjelaskan rencana menyimpan penempatan pet Honor Expedition antarperiode dan meminta konfirmasi saat memindahkan pet dari tim lain. Satu pet tetap hanya untuk satu tim. Catatan ini belum memastikan perbaikan tersebut telah diterapkan."
+      ],
+      "events": [
+        "Perubahan sasaran poin acara",
+        "Turbo Turtle menghapus riset di tahap 1 dan perlengkapan hero di tahap 2; fragmen khas dihitung di 1, 5, dan 7. Duel aliansi menambah latihan/fragmen Senin, bahan bakar nuklir Selasa, perlengkapan/koleksi/fragmen Jumat, serta behemoth/hero/riset/bahan bakar Sabtu. Nilai poin tepat belum terverifikasi.\nVersi 2.6.500 menambahkan hadiah eksklusif Rising Legend Musim 3, termasuk bingkai Ultimate Crown dan skin Thunderwing Reaper, dengan bonus atribut dan tampilan khusus."
+      ],
+      "nuclear": [
+        "Perkembangan Zaman Nuklir",
+        "Setelah pembangkit level 30, level nuklir 1–3 memiliki masing-masing 5 tahap. Barak dan rumah sakit juga berkembang; pabrik bahan bakar nuklir menghasilkan bahan bakar. Gunakan tabel nuklir terverifikasi untuk biayanya.\nVersi 2.6.600 memperbaiki ikon voucher uji coba pas mingguan bahan bakar nuklir. Pengumuman tidak menyebut perubahan harga, durasi, atau hadiah."
+      ],
+      "other": [
+        "Perubahan pertempuran dan musim lain",
+        "Lost Frontier mendukung 3 monster sekaligus dan pengambilan hadiah manual. Pawsome Toyland menambah puzzle piksel dan mainan; Pearl Clash memakai petak bersebelahan dan poin kekuatan. Reservoir Raid menguji waktu penguasaan 5 alih-alih 180 detik; aturan beta dapat berubah. Blizzard Era menaikkan batas komandan dan mastery; HP Gravekeeper bertambah. Jenis relokasi bisa dipilih manual.\nPada 2.6.400, hadiah peti Lost Frontier yang belum diklaim dikirim lewat surat setelah acara berakhir. Di Dragon Isle Clash, Clash of Light and Night, dan Clash of Frost and Fire, zona pengeboman sekutu berwarna biru jika relokasi tidak tersedia dan hijau jika tersedia.\nCatatan pengembang memuat rencana pembaruan status perjalanan dan ketahanan bangunan di Peta Dunia (2026-10-30), pintasan kanan atas saat Fase Pertempuran Reservoir Raid (2026-11-13), serta tampilan damage tinggi dalam laporan dan peringkat (2026-11-27). Bedakan rencana ini dari perubahan patch yang telah dikonfirmasi."
+      ]
+    },
+    "legacyEvent": "Kalkulator mempertahankan tabel poin lama. Sasaran yang dihapus serta nilai fragmen atau bahan bakar baru belum dihitung ulang, sehingga bukan perkiraan acara 2.6.500 saat ini. Nilai belum diketahui bukan nol.",
+    "heroExp": [
+      "Level maksimum hero dan cakupan tabel EXP",
+      "Level maksimum hero yang terverifikasi pada klien versi 2.6.400 adalah 165. Tabel EXP lama hanya mencakup level 1–150. Kebutuhan dan total EXP untuk level 151–165 belum terverifikasi sehingga tidak dimasukkan ke total."
+    ]
+  },
+  "ms": {
+    "title": "Kemas kini: wira, kelengkapan dan perkembangan",
+    "intro": "Perubahan disahkan hingga 2.6.600 serta panduan berkaitan. Jadual angka kekal mengikut versi klien yang direkodkan.",
+    "source": "Pengumuman rasmi",
+    "related": "Panduan berkaitan",
+    "readMore": "Semua kemas kini",
+    "legacyGear": "Jadual ini mengekalkan sistem tahap klien terdahulu. Versi 2.6.600 menggunakan bintang; nombor tahap bukan bilangan bintang. Kos setiap bintang dan nilai kemahiran baharu belum diperoleh.",
+    "sections": {
+      "gear": [
+        "Kelengkapan khas menggunakan bintang",
+        "2.6.600 menukar serpihan yang telah digunakan kepada bintang, sambil mengekalkan perkembangan, atribut dan kemahiran terbuka. Jumlah serpihan untuk kemahiran dan perkembangan maksimum tidak berubah. Semua kemahiran kelengkapan dipertingkat; X-SSR mendapat kesan tambahan pada 10 bintang. Kos pertengahan belum disahkan.\nDaripada atribut hero, buka ilustrasi khas dan skrin naik taraf setiap peralatan untuk melihat perubahan atribut bintang seterusnya, bahan dan syarat membuka kemahiran."
+      ],
+      "faction": [
+        "Pengukuhan puak Pelaut",
+        "Bintang wira Pelaut yang dimiliki memberi mata bakat, termasuk bintang sedia ada yang layak. Mata membuka nod cabang dan bonus dipaparkan dalam ringkasan atribut."
+      ],
+      "exploration": [
+        "1,100 peringkat penerokaan",
+        "Selesaikan semua 1,100 peringkat untuk mendapatkan Frostlight Sovereign percuma. Behemoth eksklusif ini memberikan kerosakan ais kawasan, melemahkan musuh dan memberi perisai fros kepada sekutu. Ia hanya boleh menyertai satu pasukan pada satu masa."
+      ],
+      "pets": [
+        "Koleksi dan pemberian makanan pantas",
+        "Koleksi menunjukkan kemahiran, kisah dan cara mendapatkan haiwan. Ganjaran pembukaan dan latihan meningkatkan semua haiwan. Setiap peringkat latihan utama memberi 1 mata pertumbuhan tanpa mengira kualiti, jenis, bentuk, tahap atau penempatan. Haiwan utiliti tidak bertempur. Makanan pantas menaikkan satu tahap jika makanan mencukupi.\nNod diaktifkan secara automatik apabila mata mencukupi. Pemberian makanan pantas tidak menggunakan apa-apa jika makanan yang dipilih tidak cukup untuk naik satu tahap.\nCatatan pembangun 2026-10-30 menerangkan rancangan menyimpan penempatan haiwan peliharaan Honor Expedition antara pusingan dan mengesahkan pemindahan dari pasukan lain. Setiap haiwan masih terhad kepada satu pasukan. Catatan itu belum mengesahkan pelaksanaan penambahbaikan ini."
+      ],
+      "events": [
+        "Sasaran mata acara berubah",
+        "Turbo Turtle membuang penyelidikan pada peringkat 1 dan kelengkapan wira pada peringkat 2; serpihan khas dikira pada 1, 5 dan 7. Duel pakatan menambah latihan/serpihan Isnin, bahan api nuklear Selasa, kelengkapan/koleksi/serpihan Jumaat serta behemoth/wira/penyelidikan/bahan api Sabtu. Kadar mata tepat belum disahkan.\nVersi 2.6.500 menambah ganjaran eksklusif Rising Legend Musim 3, termasuk bingkai Ultimate Crown dan penampilan Thunderwing Reaper, dengan bonus atribut serta rupa khas."
+      ],
+      "nuclear": [
+        "Perkembangan Zaman Nuklear",
+        "Selepas loji kuasa tahap 30, tahap nuklear 1–3 masing-masing mempunyai 5 langkah. Berek dan hospital turut berkembang; kilang bahan api nuklear menghasilkan bahan api. Kos terdapat dalam jadual nuklear yang disahkan.\nVersi 2.6.600 menambah baik ikon baucar percubaan pas mingguan bahan api nuklear. Pengumuman tidak menyatakan perubahan harga, tempoh atau ganjaran."
+      ],
+      "other": [
+        "Perubahan pertempuran dan musim lain",
+        "Lost Frontier membenarkan 3 raksasa serentak dan tuntutan ganjaran manual. Pawsome Toyland menambah teka-teki piksel dan mainan; Pearl Clash menggunakan petak bersebelahan serta mata kuasa. Reservoir Raid menguji penawanan 5 berbanding 180 saat; peraturan beta boleh berubah. Blizzard Era menaikkan had komander dan penguasaan; HP Gravekeeper meningkat. Jenis perpindahan boleh dipilih secara manual.\nDalam 2.6.400, ganjaran peti Lost Frontier yang belum dituntut dihantar melalui mel selepas acara tamat. Di Dragon Isle Clash, Clash of Light and Night dan Clash of Frost and Fire, zon pengeboman sekutu berwarna biru jika perpindahan disekat dan hijau jika dibenarkan.\nCatatan pembangun menerangkan rancangan kemas kini status perarakan dan ketahanan bangunan pada Peta Dunia (2026-10-30), pintasan kanan atas ketika Fasa Pertempuran Reservoir Raid (2026-11-13), serta paparan kerosakan tinggi dalam laporan dan kedudukan (2026-11-27). Bezakan rancangan ini daripada perubahan tampalan yang disahkan."
+      ]
+    },
+    "legacyEvent": "Kalkulator mengekalkan jadual mata lama. Sasaran dibuang serta kadar serpihan atau bahan api baharu belum dikira semula, jadi ini bukan anggaran acara 2.6.500 semasa. Nilai tidak diketahui bukan sifar.",
+    "heroExp": [
+      "Tahap maksimum wira dan skop jadual EXP",
+      "Tahap maksimum wira yang disahkan dalam klien versi 2.6.400 ialah 165. Jadual EXP terdahulu hanya merangkumi tahap 1–150. Keperluan dan jumlah EXP bagi tahap 151–165 belum disahkan dan tidak ditambah kepada jumlah keseluruhan."
+    ]
+  },
+  "vi": {
+    "title": "Cập nhật: anh hùng, trang bị và phát triển",
+    "intro": "Các thay đổi được xác nhận đến 2.6.600 và hướng dẫn liên quan. Bảng số liệu vẫn áp dụng cho phiên bản máy khách đã ghi.",
+    "source": "Thông báo chính thức",
+    "related": "Hướng dẫn liên quan",
+    "readMore": "Tất cả cập nhật",
+    "legacyGear": "Bảng này giữ hệ thống cấp độ của máy khách cũ. Bản 2.6.600 dùng sao; số cấp không phải số sao. Chưa có chi phí từng sao và giá trị kỹ năng sau điều chỉnh.",
+    "sections": {
+      "gear": [
+        "Trang bị riêng chuyển sang sao",
+        "2.6.600 đổi theo tổng mảnh đã dùng và giữ tiến độ, thuộc tính, kỹ năng đã mở. Tổng mảnh để mở kỹ năng và đạt mức tối đa không đổi. Tất cả kỹ năng trang bị được tăng cường; X-SSR có hiệu ứng thêm ở 10 sao. Chi phí từng mốc chưa được xác nhận.\nTừ thuộc tính anh hùng, mở hình minh họa riêng và màn hình nâng cấp của từng trang bị để xem thay đổi ở sao tiếp theo, nguyên liệu và điều kiện mở kỹ năng."
+      ],
+      "faction": [
+        "Nhánh tăng cường phe biển",
+        "Sao của anh hùng phe biển đang sở hữu cho điểm thiên phú, tính cả sao cũ đủ điều kiện. Dùng điểm mở các nút nhánh; hiệu ứng hiện trong tổng quan thuộc tính."
+      ],
+      "exploration": [
+        "1.100 màn thám hiểm",
+        "Vượt cả 1.100 màn để nhận miễn phí Frostlight Sovereign. Cự thú riêng này gây sát thương băng diện rộng, giảm sức mạnh kẻ địch và tạo khiên băng cho đồng minh. Chỉ có thể vào một đội tại một thời điểm."
+      ],
+      "pets": [
+        "Bộ sưu tập và cho ăn nhanh",
+        "Bộ sưu tập hiển thị kỹ năng, cốt truyện và cách nhận. Thưởng mở khóa và huấn luyện tăng thuộc tính cho mọi thú cưng. Mỗi giai đoạn huấn luyện chính hoàn tất cho 1 điểm tăng trưởng, bất kể phẩm chất, loại, dạng, cấp hay xuất trận. Thú hỗ trợ không vào đội chiến đấu. Cho ăn nhanh tăng một cấp khi đủ thức ăn.\nCác nút tự kích hoạt khi đủ điểm. Cho ăn nhanh không tiêu hao gì nếu thức ăn đã chọn không đủ tăng một cấp.\nNhật ký 2026-10-30 nêu kế hoạch giữ cách xếp thú cưng giữa các đợt Honor Expedition và xác nhận khi chuyển thú từ đội khác. Mỗi thú vẫn chỉ thuộc một đội. Nhật ký chưa xác nhận cải tiến đã được áp dụng."
+      ],
+      "events": [
+        "Thay đổi mục tiêu tính điểm",
+        "Turbo Turtle bỏ nghiên cứu ở giai đoạn 1 và trang bị anh hùng ở giai đoạn 2; dùng mảnh trang bị riêng được tính ở 1, 5, 7. Đấu liên minh thêm huấn luyện/mảnh vào thứ Hai, nhiên liệu hạt nhân thứ Ba, trang bị/bộ sưu tập/mảnh thứ Sáu và cự thú/anh hùng/nghiên cứu/nhiên liệu thứ Bảy. Chưa xác nhận điểm chính xác.\nBản 2.6.500 bổ sung phần thưởng riêng cho Rising Legend Mùa 3, gồm khung Ultimate Crown và ngoại hình Thunderwing Reaper, kèm hiệu ứng hình ảnh và thưởng chỉ số."
+      ],
+      "nuclear": [
+        "Phát triển thời đại hạt nhân",
+        "Sau nhà máy điện cấp 30, cấp hạt nhân 1–3 có 5 bước mỗi cấp. Doanh trại và bệnh viện cũng được phát triển; nhà máy nhiên liệu hạt nhân sản xuất tài nguyên. Chi phí nằm trong bảng hạt nhân đã xác minh.\nBản 2.6.600 cải thiện biểu tượng phiếu dùng thử thẻ tuần nhiên liệu hạt nhân. Thông báo không nêu thay đổi về giá, thời hạn hay phần thưởng."
+      ],
+      "other": [
+        "Các thay đổi chiến đấu và mùa khác",
+        "Lost Frontier hỗ trợ 3 quái cùng lúc và nhận thưởng thủ công. Pawsome Toyland thêm giải đố điểm ảnh và đồ chơi; Pearl Clash dùng ô kề nhau cùng điểm phe. Reservoir Raid thử thời gian chiếm 5 thay vì 180 giây; quy tắc thử nghiệm có thể đổi. Blizzard Era tăng giới hạn chỉ huy và thông thạo, HP Gravekeeper tăng. Có thể tự chọn loại di dời.\nTrong 2.6.400, thưởng rương Lost Frontier chưa nhận sẽ được gửi qua thư khi sự kiện kết thúc. Tại Dragon Isle Clash, Clash of Light and Night và Clash of Frost and Fire, vùng đồng minh ném bom có màu xanh dương khi không thể di dời vào và màu xanh lá khi được phép.\nNhật ký nêu kế hoạch cải thiện cập nhật trạng thái hành quân và độ bền công trình trên bản đồ thế giới (2026-10-30), lối vào nhanh góc trên bên phải trong giai đoạn chiến đấu Reservoir Raid (2026-11-13), cùng hiển thị sát thương cao ở báo cáo và bảng xếp hạng (2026-11-27). Cần phân biệt các kế hoạch này với thay đổi bản vá đã được xác nhận."
+      ]
+    },
+    "legacyEvent": "Máy tính giữ bảng điểm cũ. Mục tiêu đã bỏ cùng mức điểm mảnh hoặc nhiên liệu mới chưa được tính lại nên đây không phải dự báo sự kiện hiện tại 2.6.500. Chưa biết không có nghĩa là 0.",
+    "heroExp": [
+      "Cấp tối đa của anh hùng và phạm vi bảng EXP",
+      "Cấp tối đa của anh hùng đã được xác minh trong phiên bản máy khách 2.6.400 là 165. Bảng EXP cũ chỉ bao gồm các cấp 1–150. Yêu cầu và tổng EXP cho các cấp 151–165 chưa được xác minh nên không được cộng vào tổng."
+    ]
+  },
+  "th": {
+    "title": "อัปเดตเกม: ฮีโร่ อุปกรณ์ และการเติบโต",
+    "intro": "การเปลี่ยนแปลงที่ยืนยันถึงเวอร์ชัน 2.6.600 พร้อมคู่มือที่เกี่ยวข้อง ตารางตัวเลขยังอิงเวอร์ชันไคลเอนต์ที่ระบุ",
+    "source": "ประกาศทางการ",
+    "related": "คู่มือที่เกี่ยวข้อง",
+    "readMore": "อัปเดตทั้งหมด",
+    "legacyGear": "ตารางนี้เก็บระบบเลเวลของไคลเอนต์เดิม เวอร์ชัน 2.6.600 ใช้ดาว เลเวลเดิมจึงไม่ใช่จำนวนดาว ยังไม่มีข้อมูลค่าใช้จ่ายแต่ละดาวและค่าสกิลหลังปรับปรุง",
+    "sections": {
+      "gear": [
+        "อุปกรณ์เฉพาะเปลี่ยนเป็นระบบดาว",
+        "2.6.600 แปลงตามชิ้นส่วนสะสมที่ใช้แล้ว โดยคงความคืบหน้า ค่าสถานะ และสกิลที่ปลดล็อก จำนวนชิ้นส่วนรวมเพื่อปลดสกิลและเติบโตสูงสุดเท่าเดิม สกิลอุปกรณ์ทุกฮีโร่แข็งแกร่งขึ้น และ X-SSR ได้ผลเพิ่มเติมที่ 10 ดาว ค่าใช้จ่ายแต่ละขั้นยังไม่ยืนยัน\nเปิดหน้าคุณสมบัติฮีโร่เพื่อดูภาพเฉพาะและหน้าพัฒนาอุปกรณ์แต่ละชิ้น ตรวจสอบค่าสถานะของดาวถัดไป วัสดุที่ต้องใช้ และเงื่อนไขปลดล็อกสกิลได้ที่นี่"
+      ],
+      "faction": [
+        "เสริมแกร่งฝ่ายทะเล",
+        "ดาวของฮีโร่ฝ่ายทะเลที่มีให้แต้มพรสวรรค์ โดยนับดาวเดิมที่ตรงเงื่อนไขด้วย ใช้แต้มปลดโหนดในสาย และดูโบนัสได้ในภาพรวมค่าสถานะ"
+      ],
+      "exploration": [
+        "สำรวจ 1,100 ด่าน",
+        "ผ่านครบ 1,100 ด่านเพื่อรับ Frostlight Sovereign ฟรี เบฮีมอธเฉพาะนี้สร้างความเสียหายน้ำแข็งวงกว้าง ลดพลังศัตรู และให้โล่น้ำแข็งแก่พันธมิตร เข้าร่วมได้เพียงหนึ่งทีมในเวลาเดียวกัน"
+      ],
+      "pets": [
+        "สมุดสัตว์เลี้ยงและให้อาหารด่วน",
+        "สมุดแสดงสกิล เรื่องราว และวิธีรับ รางวัลปลดล็อกและฝึกมีโบนัสให้สัตว์เลี้ยงทุกตัว จบขั้นฝึกหลักแต่ละครั้งได้แต้มเติบโต 1 โดยไม่ขึ้นกับคุณภาพ ชนิด รูปร่าง เลเวล หรือการออกรบ สัตว์เลี้ยงอรรถประโยชน์เข้าทีมต่อสู้ไม่ได้ ให้อาหารด่วนเพิ่มหนึ่งเลเวลเมื่ออาหารเพียงพอ\nโหนดจะทำงานอัตโนมัติเมื่อมีแต้มครบ หากอาหารที่เลือกไม่พอสำหรับเพิ่มหนึ่งเลเวล การให้อาหารด่วนจะไม่ใช้ไอเทมใด ๆ\nบันทึกผู้พัฒนา 2026-10-30 อธิบายแผนบันทึกการจัดสัตว์เลี้ยงใน Honor Expedition ข้ามรอบ และให้ยืนยันเมื่อย้ายสัตว์เลี้ยงจากทีมอื่น สัตว์เลี้ยงหนึ่งตัวอยู่ได้เพียงทีมเดียวตามเดิม บันทึกนี้ยังไม่ยืนยันว่าใช้การปรับปรุงแล้ว"
+      ],
+      "events": [
+        "เงื่อนไขคะแนนกิจกรรมใหม่",
+        "Turbo Turtle ตัดวิจัยจากขั้น 1 และอุปกรณ์ฮีโร่จากขั้น 2 พร้อมเพิ่มใช้ชิ้นส่วนอุปกรณ์เฉพาะในขั้น 1, 5, 7 ศึกพันธมิตรเพิ่มฝึก/ชิ้นส่วนวันจันทร์ เชื้อเพลิงนิวเคลียร์วันอังคาร อุปกรณ์/ของสะสม/ชิ้นส่วนวันศุกร์ และเบฮีมอธ/ฮีโร่/วิจัย/เชื้อเพลิงวันเสาร์ อัตราคะแนนแน่นอนยังไม่ยืนยัน\nเวอร์ชัน 2.6.500 เพิ่มรางวัลเฉพาะ Rising Legend ซีซัน 3 เช่น กรอบ Ultimate Crown และสกิน Thunderwing Reaper ซึ่งมีทั้งรูปลักษณ์พิเศษและโบนัสค่าสถานะ"
+      ],
+      "nuclear": [
+        "การเติบโตยุคนิวเคลียร์",
+        "หลังโรงไฟฟ้าเลเวล 30 ระดับนิวเคลียร์ 1–3 มีระดับละ 5 ขั้น ค่ายทหารและโรงพยาบาลเติบโตเพิ่มได้ โรงงานเชื้อเพลิงนิวเคลียร์ผลิตเชื้อเพลิง ดูค่าใช้จ่ายจากตารางนิวเคลียร์ที่ตรวจสอบแล้ว\nเวอร์ชัน 2.6.600 ปรับปรุงไอคอนคูปองทดลองบัตรรายสัปดาห์เชื้อเพลิงนิวเคลียร์ ประกาศไม่ได้ระบุการเปลี่ยนแปลงราคา ระยะเวลา หรือรางวัล"
+      ],
+      "other": [
+        "การเปลี่ยนแปลงการต่อสู้และฤดูกาลอื่น",
+        "Lost Frontier เรียกมอนสเตอร์พร้อมกันได้ 3 ตัวและรับรางวัลด้วยตนเอง Pawsome Toyland เพิ่มปริศนาพิกเซลและของเล่น ส่วน Pearl Clash ใช้ช่องติดกันและคะแนนฝ่าย Reservoir Raid ทดสอบยึด 5 แทน 180 วินาที กฎเบตานี้อาจเปลี่ยนได้ Blizzard Era เพิ่มเพดานและความเชี่ยวชาญผู้บัญชาการ พร้อมเพิ่ม HP ของ Gravekeeper เลือกชนิดย้ายเมืองเองได้\nใน 2.6.400 รางวัลหีบ Lost Frontier ที่ยังไม่ได้รับจะส่งทางจดหมายเมื่อกิจกรรมสิ้นสุด ใน Dragon Isle Clash, Clash of Light and Night และ Clash of Frost and Fire เขตทิ้งระเบิดของฝ่ายเราจะแสดงเป็นสีน้ำเงินเมื่อย้ายเข้าไม่ได้ และสีเขียวเมื่อย้ายเข้าได้\nบันทึกผู้พัฒนาระบุแผนปรับการอัปเดตสถานะเดินทัพและความทนทานอาคารบนแผนที่โลก (2026-10-30) ทางเข้ามุมขวาบนระหว่างช่วงต่อสู้ของ Reservoir Raid (2026-11-13) และการแสดงความเสียหายสูงในรายงานกับอันดับ (2026-11-27) ควรแยกแผนเหล่านี้จากการเปลี่ยนแปลงแพตช์ที่ยืนยันแล้ว"
+      ]
+    },
+    "legacyEvent": "เครื่องคำนวณเก็บตารางคะแนนเดิม ยังไม่คำนวณรายการที่ถูกตัดและอัตราชิ้นส่วนหรือเชื้อเพลิงใหม่ จึงไม่ใช่คะแนนคาดการณ์กิจกรรมปัจจุบัน 2.6.500 ค่าที่ยังไม่ทราบไม่เท่ากับศูนย์",
+    "heroExp": [
+      "เลเวลสูงสุดของฮีโร่และขอบเขตตาราง EXP",
+      "เลเวลสูงสุดของฮีโร่ที่ตรวจสอบได้ในไคลเอนต์เวอร์ชัน 2.6.400 คือ 165 ตาราง EXP เดิมครอบคลุมเฉพาะเลเวล 1–150 ยังไม่ยืนยัน EXP ที่ต้องใช้และยอดรวมสำหรับเลเวล 151–165 จึงไม่นำมารวมในยอดรวม"
+    ]
+  },
+  "ar": {
+    "title": "تحديثات اللعبة: الأبطال والمعدات والتقدم",
+    "intro": "تغييرات مؤكدة حتى الإصدار 2.6.600 مع الأدلة المرتبطة. تظل الجداول الرقمية مرتبطة بإصدارات العميل المسجلة.",
+    "source": "الإعلان الرسمي",
+    "related": "دليل مرتبط",
+    "readMore": "جميع التحديثات",
+    "legacyGear": "يحتفظ هذا الجدول بنظام المستويات القديم. يستخدم الإصدار 2.6.600 النجوم، وأرقام المستويات ليست أعداد النجوم. لم نحصل بعد على تكلفة كل نجمة وقيم المهارات المعدلة.",
+    "sections": {
+      "gear": [
+        "المعدات الخاصة بنظام النجوم",
+        "يحوّل 2.6.600 الشظايا المستهلكة إلى نجوم مع حفظ التقدم والسمات والمهارات المفتوحة. إجمالي الشظايا لفتح المهارات وبلوغ الحد الأقصى لا يتغير. تتحسن مهارات معدات جميع الأبطال، وتحصل معدات X-SSR على أثر إضافي عند 10 نجوم. تكاليف المراحل لم تتأكد بعد.\nمن صفحة سمات البطل، افتح شاشة تطوير كل قطعة لمشاهدة رسمها الخاص وتغييرات السمات عند النجمة التالية والمواد المطلوبة وشروط فتح المهارات."
+      ],
+      "faction": [
+        "تعزيز فصيل البحارة",
+        "تمنح نجوم أبطال البحارة المملوكين نقاط مواهب، بما فيها النجوم السابقة المستوفية للشروط. تفتح النقاط عقد الفرع وتظهر المكافآت في ملخص السمات."
+      ],
+      "exploration": [
+        "1,100 مرحلة استكشاف",
+        "أكمل جميع المراحل البالغ عددها 1,100 لتحصل مجانًا على Frostlight Sovereign. يسبب هذا الوحش الحصري ضرر جليد جماعيًا ويضعف الأعداء ويوفر دروع صقيع للحلفاء. يمكنه الانضمام إلى فريق واحد فقط في الوقت نفسه."
+      ],
+      "pets": [
+        "المجموعة والتغذية السريعة",
+        "تعرض المجموعة المهارات والقصص وطرق الحصول. تمنح مكافآت الفتح والتدريب تحسينات لجميع الحيوانات. كل مرحلة تدريب رئيسية مكتملة تمنح نقطة نمو واحدة بغض النظر عن الجودة والنوع والشكل والمستوى والنشر. الحيوانات المساعدة لا تدخل فرق القتال. ترفع التغذية السريعة مستوى واحدًا عند كفاية الطعام.\nتُفعّل نقاط التطوير في الشجرة تلقائيًا عند جمع النقاط المطلوبة. لا تستهلك التغذية السريعة أي طعام إذا لم يكفِ النوع المختار لرفع مستوى واحد.\nتصف مذكرة المطورين بتاريخ 2026-10-30 خططًا لحفظ توزيع الحيوانات في Honor Expedition بين الدورات، وتأكيد نقل حيوان من فريق آخر. يظل كل حيوان مخصصًا لفريق واحد فقط. ولا تؤكد المذكرة تطبيق هذا التحسين."
+      ],
+      "events": [
+        "تعديل أهداف نقاط الأحداث",
+        "يزيل Turbo Turtle البحث من المرحلة 1 ومعدات الأبطال من المرحلة 2، ويحتسب شظايا المعدات الخاصة في 1 و5 و7. يضيف مبارزة التحالف التدريب والشظايا يوم الاثنين، والوقود النووي الثلاثاء، والمعدات والمجموعات والشظايا الجمعة، والوحوش والأبطال والبحث والوقود السبت. معدلات النقاط الدقيقة غير مؤكدة.\nيضيف الإصدار 2.6.500 مكافآت حصرية للموسم الثالث من Rising Legend، منها إطار Ultimate Crown ومظهر Thunderwing Reaper، مع مكافآت للخصائص وتأثيرات شكلية."
+      ],
+      "nuclear": [
+        "تقدم العصر النووي",
+        "بعد محطة الطاقة بالمستوى 30، تتكون المستويات النووية 1–3 من 5 مراحل لكل مستوى. تتطور الثكنات والمستشفى أيضًا، وينتج مصنع الوقود النووي الوقود. راجع جداول العصر النووي المتحقق منها للتكاليف.\nيحسّن الإصدار 2.6.600 أيقونة قسيمة تجربة التصريح الأسبوعي للوقود النووي. ولا يذكر الإعلان تغييرًا في السعر أو المدة أو المكافآت."
+      ],
+      "other": [
+        "تغييرات أخرى للمعارك والمواسم",
+        "يدعم Lost Frontier ثلاثة وحوش معًا واستلام المكافآت يدويًا. يضيف Pawsome Toyland ألغاز البكسل والألعاب، ويستخدم Pearl Clash الخانات المجاورة ونقاط القوة. يختبر Reservoir Raid احتلالًا خلال 5 بدل 180 ثانية؛ وقد تتغير قاعدة الاختبار. يرفع Blizzard Era سقف القائد وإتقان المهارات، وتزيد صحة Gravekeeper. يمكن اختيار نوع الانتقال يدويًا.\nفي 2.6.400 تُرسل مكافآت صناديق Lost Frontier غير المستلمة بالبريد بعد انتهاء الحدث. في Dragon Isle Clash وClash of Light and Night وClash of Frost and Fire، تظهر مناطق قصف الحلفاء بالأزرق عندما يتعذر الانتقال، وبالأخضر عندما يكون ممكنًا.\nتتناول خطط المطورين تحسين تحديث حالة المسير ومتانة المباني على خريطة العالم (2026-10-30)، واختصار Reservoir Raid أعلى اليمين أثناء مرحلة القتال (2026-11-13)، وعرض الضرر المرتفع في التقارير والترتيب (2026-11-27). يجب تمييز هذه الخطط عن تغييرات التحديث المؤكدة."
+      ]
+    },
+    "legacyEvent": "تحتفظ الحاسبة بجدول النقاط السابق. لم تُعد حسابات الأهداف المحذوفة ومعدلات الشظايا والوقود الجديدة، لذا ليست تقديرًا لأحداث 2.6.500 الحالية. القيمة غير المعروفة لا تساوي صفرًا.",
+    "heroExp": [
+      "الحد الأقصى لمستوى البطل ونطاق جدول الخبرة",
+      "الحد الأقصى لمستوى البطل الذي تم التحقق منه في إصدار العميل 2.6.400 هو 165. يغطي جدول الخبرة المحفوظ المستويات 1–150 فقط. لم يتم التحقق من متطلبات الخبرة وإجماليها للمستويات 151–165، ولذلك لا تُضاف إلى المجموع."
+    ]
+  },
+  "fr": {
+    "title": "Mises à jour : héros, équipement et progression",
+    "intro": "Changements confirmés jusqu’à la version 2.6.600 et guides associés. Les tableaux restent rattachés à leur version client documentée.",
+    "source": "Annonce officielle",
+    "related": "Guide associé",
+    "readMore": "Toutes les mises à jour",
+    "legacyGear": "Ce tableau conserve l’ancien système de niveaux du client. La version 2.6.600 utilise des étoiles : les niveaux ne sont pas des étoiles. Les coûts par étoile et les nouvelles valeurs des compétences restent inconnus.",
+    "sections": {
+      "gear": [
+        "L’équipement signature passe aux étoiles",
+        "La version 2.6.600 convertit les fragments déjà dépensés en étoiles, en conservant progression, statistiques et compétences débloquées. Le total nécessaire aux compétences et au maximum reste identique. Toutes les compétences d’équipement sont renforcées ; les X-SSR gagnent un effet à 10 étoiles. Les coûts intermédiaires ne sont pas encore connus.\nDepuis les attributs du héros, ouvrez la fiche illustrée de chaque équipement pour voir les bonus de la prochaine étoile, les matériaux et les conditions de déblocage des compétences."
+      ],
+      "faction": [
+        "Branche d’optimisation Marin",
+        "Les étoiles des héros Marins possédés donnent des points de talent, y compris les étoiles existantes admissibles. Les points activent les nœuds de la branche, dont les bonus apparaissent dans l’aperçu des statistiques."
+      ],
+      "exploration": [
+        "1 100 niveaux d’exploration",
+        "Terminer les 1 100 niveaux offre gratuitement Souverain de Givréclat. Ce béhémoth exclusif combine dégâts de glace de zone, affaiblissements ennemis et boucliers de givre alliés. Il ne peut rejoindre qu’une équipe à la fois."
+      ],
+      "pets": [
+        "Collection et nourrissage rapide",
+        "La collection présente compétences, histoires et obtention. Les récompenses de déblocage et d’entraînement améliorent tous les familiers. Chaque étape majeure achevée donne 1 point de croissance, indépendamment de la qualité, du type, de la forme, du niveau ou du déploiement. Les familiers utilitaires ne combattent pas. Le nourrissage rapide gagne un niveau si la nourriture suffit.\nLes nœuds s’activent automatiquement au seuil de points requis. Le nourrissage rapide ne consomme rien si la nourriture choisie ne suffit pas à gagner un niveau.\nLe journal du 2026-10-30 prévoit de conserver les affectations des familiers entre les cycles d’Expédition d’honneur et de confirmer leur transfert depuis une autre équipe. Un familier reste limité à une seule équipe. Ce journal ne confirme pas la mise en œuvre de cette amélioration."
+      ],
+      "events": [
+        "Nouveaux objectifs de points",
+        "Turbo Turtle retire la recherche à l’étape 1 et l’équipement de héros à l’étape 2 ; les fragments signature comptent aux étapes 1, 5 et 7. Le duel d’alliances ajoute entraînement/fragments lundi, combustible nucléaire mardi, équipement/collections/fragments vendredi et béhémoths/héros/recherche/combustible samedi. Les barèmes exacts ne sont pas confirmés.\nLa version 2.6.500 ajoute des récompenses exclusives à la saison 3 de la Légende montante, dont le cadre d’avatar « Couronne suprême » et l’apparence « Moissonneur Aile-du-tonnerre », avec des bonus de stats et un habillage distinctif."
+      ],
+      "nuclear": [
+        "Progression de l’ère nucléaire",
+        "Après la centrale niveau 30, les niveaux nucléaires 1–3 comportent chacun 5 étapes. Casernes et hôpital progressent aussi ; l’usine de combustible nucléaire fournit la ressource. Consultez les tableaux nucléaires vérifiés pour les coûts.\nLa version 2.6.600 améliore l’icône de l’essai du Pass hebdo de combustible nucléaire. L’annonce ne précise aucun changement de prix, de durée ou de récompenses."
+      ],
+      "other": [
+        "Autres changements de combats et saisons",
+        "Frontière perdue autorise 3 monstres simultanés et la collecte manuelle des récompenses. Pays des jouets chienpathiques ajoute puzzle de pixels et jouets ; Clash perlé repose sur les cases adjacentes et points de force. Assaut du réservoir teste une capture de 5 au lieu de 180 secondes, règle bêta modifiable. L’Ère du blizzard relève le plafond du commandant et ses maîtrises ; les PV du Fossoyeur augmentent. Le type de repositionnement devient sélectionnable.\nEn 2.6.400, les récompenses de coffres non récupérées dans Frontière perdue sont envoyées par courrier à la fin de l’événement. Dans Conquête de l’Île du Dragon, Clash de la lumière et de la nuit et Clash du givre et du feu, les zones bombardées par les alliés sont bleues si le déplacement est impossible et vertes s’il est autorisé.\nLes journaux présentent des améliorations prévues : actualisation des marches et de la durabilité des bâtiments sur la carte du monde (2026-10-30), raccourci en haut à droite pendant la phase de combat de l’Assaut du réservoir (2026-11-13), et affichage des dégâts élevés dans les rapports et classements (2026-11-27). Ces projets sont distincts des changements de patch confirmés."
+      ]
+    },
+    "legacyEvent": "Le calculateur conserve l’ancien barème. Les objectifs retirés et nouveaux taux de fragments ou combustible ne sont pas recalculés : ce n’est pas une estimation actuelle pour 2.6.500. Une valeur inconnue ne vaut pas zéro.",
+    "heroExp": [
+      "Niveau maximal des héros et portée du tableau d’EXP",
+      "Le niveau maximal des héros vérifié dans le client 2.6.400 est 165. Le tableau d’EXP conservé couvre uniquement les niveaux 1–150. Les besoins et le total d’EXP des niveaux 151–165 ne sont pas vérifiés et ne sont pas ajoutés au total."
+    ]
+  }
+}

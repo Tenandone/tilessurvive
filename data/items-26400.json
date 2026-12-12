@@ -1,0 +1,2144 @@
+{
+  "en": [
+    {
+      "name": "Mark (Bamboo)",
+      "description": "Used to train the Bamboo."
+    },
+    {
+      "name": "Pet Egg (Bamboo)",
+      "description": "Hatches the designated Pet: Bamboo."
+    },
+    {
+      "name": "Celestial Wings (Permanent)",
+      "description": "Born on a night when the stars sang as one, these wings are a tribute bestowed upon the world by the vast heavens."
+    },
+    {
+      "name": "Mitch",
+      "description": "Used to recruit and upgrade the Hero, Mitch"
+    },
+    {
+      "name": "Mitch (Fragment)",
+      "description": "Used to recruit and upgrade the Hero, Mitch"
+    },
+    {
+      "name": "Wavebreaker (Fragment)",
+      "description": "Used to enhance Mitch's Signature Gear, Wavebreaker."
+    },
+    {
+      "name": "Nuclear Fuel",
+      "description": "Packed with energy, this fuel can provide a steady supply of electricity when used wisely."
+    },
+    {
+      "name": "Glory Golden Egg",
+      "description": "A special Golden Egg exclusive to top-ranked Arena Chiefs at season's end. It is automatically shared in the Alliance channel when obtained."
+    },
+    {
+      "name": "Nuclear Fuel Weekly Pass Trial",
+      "description": "Trial item for the Nuclear Fuel Weekly Pass. Its duration and rewards are not specified in the retained description."
+    },
+    {
+      "name": "Certification EXP",
+      "description": "Gain Certification EXP to improve the Certification Level."
+    },
+    {
+      "name": "Certification EXP",
+      "description": "Gain Certification EXP to improve the Certification Level."
+    },
+    {
+      "name": "Certification EXP",
+      "description": "Gain Certification EXP to improve the Certification Level."
+    },
+    {
+      "name": "Certification EXP",
+      "description": "Gain Certification EXP to improve the Certification Level."
+    },
+    {
+      "name": "Surprise Theater (Permanent)",
+      "description": "Use to obtain the Surprise Theater (Permanent) Power Plant skin."
+    },
+    {
+      "name": "Surprise Theater (30 days)",
+      "description": "Use to obtain the Surprise Theater (30 days) Power Plant skin."
+    },
+    {
+      "name": "Surprise Theater (14 days)",
+      "description": "Use to obtain the Surprise Theater (14 days) Power Plant skin."
+    },
+    {
+      "name": "Surprise Theater (7 days)",
+      "description": "Use to obtain the Surprise Theater (7 days) Power Plant skin."
+    },
+    {
+      "name": "Surprise Theater (3 days)",
+      "description": "Use to obtain the Surprise Theater (3 days) Power Plant skin."
+    },
+    {
+      "name": "Surprise Theater (1 day)",
+      "description": "Use to obtain the Surprise Theater (1 day) Power Plant skin."
+    },
+    {
+      "name": "Hopping Tour (Permanent)",
+      "description": "Use to obtain the Hopping Tour (Permanent) march skin."
+    },
+    {
+      "name": "Hopping Tour (30 days)",
+      "description": "Use to obtain the Hopping Tour (30 days) march skin."
+    },
+    {
+      "name": "Hopping Tour (14 days)",
+      "description": "Use to obtain the Hopping Tour (14 days) march skin."
+    },
+    {
+      "name": "Hopping Tour (7 days)",
+      "description": "Use to obtain the Hopping Tour (7 days) march skin."
+    },
+    {
+      "name": "Hopping Tour (3 days)",
+      "description": "Use to obtain the Hopping Tour (3 days) march skin."
+    },
+    {
+      "name": "Hopping Tour (1 day)",
+      "description": "Use to obtain the Hopping Tour (1 day) march skin."
+    }
+  ],
+  "ko": [
+    {
+      "name": "판바오 (각인)",
+      "description": "판바오 훈련에 사용되는 재료입니다."
+    },
+    {
+      "name": "판바오 펫에그",
+      "description": "지정된 펫 '판바오'를 부화시킬 수 있습니다."
+    },
+    {
+      "name": "거룩한 날개 (영구)",
+      "description": "별의 무리가 일제히 찬송하던 밤에 태어난 날개는 거대한 하늘이 세상에 내려준 선물입니다."
+    },
+    {
+      "name": "미치",
+      "description": "영웅 모집 및 진급에 사용: 미치"
+    },
+    {
+      "name": "미치 (조각)",
+      "description": "영웅 모집 및 진급에 사용: 미치"
+    },
+    {
+      "name": "파도의 서퍼 (조각)",
+      "description": "미치의 전용 장비인 파도의 서퍼를 강화할 수 있습니다."
+    },
+    {
+      "name": "핵연료",
+      "description": "막대한 에너지가 깃들어 있으며, 적절하게 사용하면 전력을 안정적으로 공급할 수 있습니다."
+    },
+    {
+      "name": "명예 골드 에그",
+      "description": "아레나에서 시즌 결산 시 랭킹 상위 안에 들어야 획득할 수 있는 특수 골드 에그. 골드 에그 획득 시 골드 에그가 동맹 채널로 자동 발송됩니다."
+    },
+    {
+      "name": "핵연료 주간권 체험권",
+      "description": "핵연료 주간권의 체험용 아이템입니다. 보관된 설명에는 기간과 보상이 명시되어 있지 않습니다."
+    },
+    {
+      "name": "인증 레벨 경험치",
+      "description": "지정된 경험치 획득 시 인증 레벨업 가능"
+    },
+    {
+      "name": "인증 레벨 경험치",
+      "description": "지정된 경험치 획득 시 인증 레벨업 가능"
+    },
+    {
+      "name": "인증 레벨 경험치",
+      "description": "지정된 경험치 획득 시 인증 레벨업 가능"
+    },
+    {
+      "name": "인증 레벨 경험치",
+      "description": "지정된 경험치 획득 시 인증 레벨업 가능"
+    },
+    {
+      "name": "서프라이즈 극장 (영구)",
+      "description": "사용 시 발전소 스킨 서프라이즈 극장 (영구)을 획득할 수 있습니다."
+    },
+    {
+      "name": "서프라이즈 극장 (30일)",
+      "description": "사용 시 발전소 스킨 서프라이즈 극장 (30일)을 획득할 수 있습니다."
+    },
+    {
+      "name": "서프라이즈 극장 (14일)",
+      "description": "사용 시 발전소 스킨 서프라이즈 극장 (14일)을 획득할 수 있습니다."
+    },
+    {
+      "name": "서프라이즈 극장 (7일)",
+      "description": "사용 시 발전소 스킨 서프라이즈 극장 (7일)을 획득할 수 있습니다."
+    },
+    {
+      "name": "서프라이즈 극장 (3일)",
+      "description": "사용 시 발전소 스킨 서프라이즈 극장 (3일)을 획득할 수 있습니다."
+    },
+    {
+      "name": "서프라이즈 극장 (1일)",
+      "description": "사용 시 발전소 스킨 서프라이즈 극장 (1일)을 획득할 수 있습니다."
+    },
+    {
+      "name": "깡충깡충 투어 (영구)",
+      "description": "사용 시 행군 스킨 깡충깡충 투어 (영구)를 획득할 수 있습니다."
+    },
+    {
+      "name": "깡충깡충 투어 (30일)",
+      "description": "사용 시 행군 스킨 깡충깡충 투어 (30일)를 획득할 수 있습니다."
+    },
+    {
+      "name": "깡충깡충 투어 (14일)",
+      "description": "사용 시 행군 스킨 깡충깡충 투어 (14일)를 획득할 수 있습니다."
+    },
+    {
+      "name": "깡충깡충 투어 (7일)",
+      "description": "사용 시 행군 스킨 깡충깡충 투어 (7일)를 획득할 수 있습니다."
+    },
+    {
+      "name": "깡충깡충 투어 (3일)",
+      "description": "사용 시 행군 스킨 깡충깡충 투어 (3일)를 획득할 수 있습니다."
+    },
+    {
+      "name": "깡충깡충 투어 (1일)",
+      "description": "사용 시 행군 스킨 깡충깡충 투어 (1일)를 획득할 수 있습니다."
+    }
+  ],
+  "ja": [
+    {
+      "name": "タケマルの印",
+      "description": "タケマルのしつけに使用する素材"
+    },
+    {
+      "name": "ペットのタマゴ（タケマル）",
+      "description": "ペット「タケマル」を孵化できます"
+    },
+    {
+      "name": "星空の聖なる翼（無期限）",
+      "description": "星々の歌声がひとつになった夜に生まれた聖なる翼です。果てしない大空から、この世界への賛歌として贈られました"
+    },
+    {
+      "name": "ミッチ",
+      "description": "英雄ミッチの獲得と★昇級に使用します"
+    },
+    {
+      "name": "ミッチ（欠片）",
+      "description": "英雄ミッチの獲得と★昇級に使用します"
+    },
+    {
+      "name": "ウェーブブレイカー（欠片）",
+      "description": "ミッチの専用装備「ウェーブブレイカー」の強化に使用します"
+    },
+    {
+      "name": "核燃料",
+      "description": "膨大なエネルギーを秘めた燃料です。適切に利用することで、安定した電力を供給できます"
+    },
+    {
+      "name": "栄光の金の卵",
+      "description": "シーズン終了時、ランキング上位の指揮官のみが獲得できる特別な金の卵です。金の卵を獲得すると、同時に自動的に同盟チャットへ共有されます"
+    },
+    {
+      "name": "核燃料ウィークリーパス体験券",
+      "description": "核燃料ウィークリーパスの体験用アイテムです。保管された説明には期間と報酬の記載がありません。"
+    },
+    {
+      "name": "認証LvEXP",
+      "description": "指定のEXPを獲得し、認証Lvを上げることができる"
+    },
+    {
+      "name": "認証LvEXP",
+      "description": "指定のEXPを獲得し、認証Lvを上げることができる"
+    },
+    {
+      "name": "認証LvEXP",
+      "description": "指定のEXPを獲得し、認証Lvを上げることができる"
+    },
+    {
+      "name": "認証LvEXP",
+      "description": "指定のEXPを獲得し、認証Lvを上げることができる"
+    },
+    {
+      "name": "サプライズ劇場 (永久)",
+      "description": "使用すると発電所スキン「サプライズ劇場 (永久)」を獲得できます。"
+    },
+    {
+      "name": "サプライズ劇場 (30日)",
+      "description": "使用すると発電所スキン「サプライズ劇場 (30日)」を獲得できます。"
+    },
+    {
+      "name": "サプライズ劇場 (14日)",
+      "description": "使用すると発電所スキン「サプライズ劇場 (14日)」を獲得できます。"
+    },
+    {
+      "name": "サプライズ劇場 (7日)",
+      "description": "使用すると発電所スキン「サプライズ劇場 (7日)」を獲得できます。"
+    },
+    {
+      "name": "サプライズ劇場 (3日)",
+      "description": "使用すると発電所スキン「サプライズ劇場 (3日)」を獲得できます。"
+    },
+    {
+      "name": "サプライズ劇場 (1日)",
+      "description": "使用すると発電所スキン「サプライズ劇場 (1日)」を獲得できます。"
+    },
+    {
+      "name": "ぴょんぴょんツアー (永久)",
+      "description": "使用すると行軍スキン「ぴょんぴょんツアー (永久)」を獲得できます。"
+    },
+    {
+      "name": "ぴょんぴょんツアー (30日)",
+      "description": "使用すると行軍スキン「ぴょんぴょんツアー (30日)」を獲得できます。"
+    },
+    {
+      "name": "ぴょんぴょんツアー (14日)",
+      "description": "使用すると行軍スキン「ぴょんぴょんツアー (14日)」を獲得できます。"
+    },
+    {
+      "name": "ぴょんぴょんツアー (7日)",
+      "description": "使用すると行軍スキン「ぴょんぴょんツアー (7日)」を獲得できます。"
+    },
+    {
+      "name": "ぴょんぴょんツアー (3日)",
+      "description": "使用すると行軍スキン「ぴょんぴょんツアー (3日)」を獲得できます。"
+    },
+    {
+      "name": "ぴょんぴょんツアー (1日)",
+      "description": "使用すると行軍スキン「ぴょんぴょんツアー (1日)」を獲得できます。"
+    }
+  ],
+  "zh-tw": [
+    {
+      "name": "筍寶（印記）",
+      "description": "用於筍寶訓練的材料"
+    },
+    {
+      "name": "筍寶寵物蛋",
+      "description": "可孵化出指定寵物：筍寶"
+    },
+    {
+      "name": "星穹聖翼（永久）",
+      "description": "誕生於群星齊頌之夜，是浩瀚天穹賜予世間的禮讚。"
+    },
+    {
+      "name": "米奇",
+      "description": "用於招募和晉升英雄：米奇"
+    },
+    {
+      "name": "米奇（碎片）",
+      "description": "用於招募和晉升英雄：米奇"
+    },
+    {
+      "name": "破浪者（碎片）",
+      "description": "可強化米奇專屬裝備—破浪者"
+    },
+    {
+      "name": "核燃料",
+      "description": "蘊含大量能源，使用得當將獲得源源不絕的電力"
+    },
+    {
+      "name": "榮耀金蛋",
+      "description": "競技中，在賽季結算時只有排名靠前的指揮官才能獲得的特殊金蛋。在獲得金蛋時，會自動將金蛋傳送至聯盟頻道內"
+    },
+    {
+      "name": "核燃料週卡體驗券",
+      "description": "核燃料週卡的體驗道具。保留的說明未載明期限與獎勵。"
+    },
+    {
+      "name": "認證等級經驗",
+      "description": "獲得指定經驗，可提升認證等級"
+    },
+    {
+      "name": "認證等級經驗",
+      "description": "獲得指定經驗，可提升認證等級"
+    },
+    {
+      "name": "認證等級經驗",
+      "description": "獲得指定經驗，可提升認證等級"
+    },
+    {
+      "name": "認證等級經驗",
+      "description": "獲得指定經驗，可提升認證等級"
+    },
+    {
+      "name": "驚喜劇場 (永久)",
+      "description": "使用後可獲得發電站外觀「驚喜劇場 (永久)」。"
+    },
+    {
+      "name": "驚喜劇場 (30天)",
+      "description": "使用後可獲得發電站外觀「驚喜劇場 (30天)」。"
+    },
+    {
+      "name": "驚喜劇場 (14天)",
+      "description": "使用後可獲得發電站外觀「驚喜劇場 (14天)」。"
+    },
+    {
+      "name": "驚喜劇場 (7天)",
+      "description": "使用後可獲得發電站外觀「驚喜劇場 (7天)」。"
+    },
+    {
+      "name": "驚喜劇場 (3天)",
+      "description": "使用後可獲得發電站外觀「驚喜劇場 (3天)」。"
+    },
+    {
+      "name": "驚喜劇場 (1天)",
+      "description": "使用後可獲得發電站外觀「驚喜劇場 (1天)」。"
+    },
+    {
+      "name": "蹦蹦跳跳之旅 (永久)",
+      "description": "使用後可獲得行軍外觀「蹦蹦跳跳之旅 (永久)」。"
+    },
+    {
+      "name": "蹦蹦跳跳之旅 (30天)",
+      "description": "使用後可獲得行軍外觀「蹦蹦跳跳之旅 (30天)」。"
+    },
+    {
+      "name": "蹦蹦跳跳之旅 (14天)",
+      "description": "使用後可獲得行軍外觀「蹦蹦跳跳之旅 (14天)」。"
+    },
+    {
+      "name": "蹦蹦跳跳之旅 (7天)",
+      "description": "使用後可獲得行軍外觀「蹦蹦跳跳之旅 (7天)」。"
+    },
+    {
+      "name": "蹦蹦跳跳之旅 (3天)",
+      "description": "使用後可獲得行軍外觀「蹦蹦跳跳之旅 (3天)」。"
+    },
+    {
+      "name": "蹦蹦跳跳之旅 (1天)",
+      "description": "使用後可獲得行軍外觀「蹦蹦跳跳之旅 (1天)」。"
+    }
+  ],
+  "zh-cn": [
+    {
+      "name": "笋宝（印记）",
+      "description": "用于笋宝训练的材料"
+    },
+    {
+      "name": "笋宝宠物蛋",
+      "description": "可孵化出指定宠物：笋宝"
+    },
+    {
+      "name": "星穹圣翼（永久）",
+      "description": "诞生于群星齐颂之夜,是浩瀚天穹赐予世间的礼赞。"
+    },
+    {
+      "name": "米奇",
+      "description": "用于招募和晋升英雄：米奇"
+    },
+    {
+      "name": "米奇（碎片）",
+      "description": "用于招募和晋升英雄：米奇"
+    },
+    {
+      "name": "破浪者碎片",
+      "description": "可强化米奇专属装备—破浪者"
+    },
+    {
+      "name": "核燃料",
+      "description": "蕴含海量能源，使用得当将获得源源不绝的电力"
+    },
+    {
+      "name": "荣耀金蛋",
+      "description": "竞技中，在赛季结算时只有排名靠前的指挥官才能获得的特殊金蛋，在获得金蛋时会自动把金蛋发送到联盟频道内"
+    },
+    {
+      "name": "核燃料周卡体验券",
+      "description": "核燃料周卡的体验道具。保留的说明未注明期限与奖励。"
+    },
+    {
+      "name": "认证等级经验",
+      "description": "获得指定经验，可以提升认证等级"
+    },
+    {
+      "name": "认证等级经验",
+      "description": "获得指定经验，可以提升认证等级"
+    },
+    {
+      "name": "认证等级经验",
+      "description": "获得指定经验，可以提升认证等级"
+    },
+    {
+      "name": "认证等级经验",
+      "description": "获得指定经验，可以提升认证等级"
+    },
+    {
+      "name": "惊喜剧场 (永久)",
+      "description": "使用后可获得发电站外观“惊喜剧场 (永久)”。"
+    },
+    {
+      "name": "惊喜剧场 (30天)",
+      "description": "使用后可获得发电站外观“惊喜剧场 (30天)”。"
+    },
+    {
+      "name": "惊喜剧场 (14天)",
+      "description": "使用后可获得发电站外观“惊喜剧场 (14天)”。"
+    },
+    {
+      "name": "惊喜剧场 (7天)",
+      "description": "使用后可获得发电站外观“惊喜剧场 (7天)”。"
+    },
+    {
+      "name": "惊喜剧场 (3天)",
+      "description": "使用后可获得发电站外观“惊喜剧场 (3天)”。"
+    },
+    {
+      "name": "惊喜剧场 (1天)",
+      "description": "使用后可获得发电站外观“惊喜剧场 (1天)”。"
+    },
+    {
+      "name": "蹦蹦跳跳之旅 (永久)",
+      "description": "使用后可获得行军外观“蹦蹦跳跳之旅 (永久)”。"
+    },
+    {
+      "name": "蹦蹦跳跳之旅 (30天)",
+      "description": "使用后可获得行军外观“蹦蹦跳跳之旅 (30天)”。"
+    },
+    {
+      "name": "蹦蹦跳跳之旅 (14天)",
+      "description": "使用后可获得行军外观“蹦蹦跳跳之旅 (14天)”。"
+    },
+    {
+      "name": "蹦蹦跳跳之旅 (7天)",
+      "description": "使用后可获得行军外观“蹦蹦跳跳之旅 (7天)”。"
+    },
+    {
+      "name": "蹦蹦跳跳之旅 (3天)",
+      "description": "使用后可获得行军外观“蹦蹦跳跳之旅 (3天)”。"
+    },
+    {
+      "name": "蹦蹦跳跳之旅 (1天)",
+      "description": "使用后可获得行军外观“蹦蹦跳跳之旅 (1天)”。"
+    }
+  ],
+  "de": [
+    {
+      "name": "Abzeichen (Bambus)",
+      "description": "Wird für das Training des Bambus genutzt."
+    },
+    {
+      "name": "Haustier-Ei (Bambus)",
+      "description": "Lässt das folgende Haustier schlüpfen: Bambus."
+    },
+    {
+      "name": "Himmlische Flügel (Dauerhaft)",
+      "description": "Diese Flügel wurden in einer Nacht geboren, in der die Sterne im Einklang sangen, und sind ein Geschenk, das die Weiten des Himmels der Welt vermacht haben."
+    },
+    {
+      "name": "Mitch",
+      "description": "Wird verwendet, um den Helden Mitch zu rekrutieren und zu verbessern."
+    },
+    {
+      "name": "Mitch (Fragment)",
+      "description": "Wird verwendet, um den Helden Mitch zu rekrutieren und zu verbessern."
+    },
+    {
+      "name": "Wellenbrecher (Fragment)",
+      "description": "Wird verwendet, um Mitchs Prestige-Ausrüstung, Wellenbrecher, zu verstärken."
+    },
+    {
+      "name": "Kernbrennstoff",
+      "description": "Dieser Kraftstoff steckt voller Energie und kann bei sinnvoller Nutzung für eine konstante Stromversorgung sorgen."
+    },
+    {
+      "name": "Goldenes Ruhm-Ei",
+      "description": "Ein besonderes goldenes Ei, das am Ende der Saison exklusiv an die ranghöchsten Kommandanten der Arena vergeben wird. Eine Nachricht wird automatisch im Allianzkanal versendet, wenn es erhalten wird."
+    },
+    {
+      "name": "Test des Kernbrennstoff-Wochenpasses",
+      "description": "Testgegenstand für den Kernbrennstoff-Wochenpass. Dauer und Belohnungen sind in der erhaltenen Beschreibung nicht angegeben."
+    },
+    {
+      "name": "Zertifizierungs-EP",
+      "description": "Verdiene Zertifizierungs-EP, um die Zertifizierungsstufe zu verbessern."
+    },
+    {
+      "name": "Zertifizierungs-EP",
+      "description": "Verdiene Zertifizierungs-EP, um die Zertifizierungsstufe zu verbessern."
+    },
+    {
+      "name": "Zertifizierungs-EP",
+      "description": "Verdiene Zertifizierungs-EP, um die Zertifizierungsstufe zu verbessern."
+    },
+    {
+      "name": "Zertifizierungs-EP",
+      "description": "Verdiene Zertifizierungs-EP, um die Zertifizierungsstufe zu verbessern."
+    },
+    {
+      "name": "Überraschungstheater (Dauerhaft)",
+      "description": "Gewährt das Kraftwerk-Design „Überraschungstheater (Dauerhaft)“."
+    },
+    {
+      "name": "Überraschungstheater (30 Tage)",
+      "description": "Gewährt das Kraftwerk-Design „Überraschungstheater (30 Tage)“."
+    },
+    {
+      "name": "Überraschungstheater (14 Tage)",
+      "description": "Gewährt das Kraftwerk-Design „Überraschungstheater (14 Tage)“."
+    },
+    {
+      "name": "Überraschungstheater (7 Tage)",
+      "description": "Gewährt das Kraftwerk-Design „Überraschungstheater (7 Tage)“."
+    },
+    {
+      "name": "Überraschungstheater (3 Tage)",
+      "description": "Gewährt das Kraftwerk-Design „Überraschungstheater (3 Tage)“."
+    },
+    {
+      "name": "Überraschungstheater (1 Tag)",
+      "description": "Gewährt das Kraftwerk-Design „Überraschungstheater (1 Tag)“."
+    },
+    {
+      "name": "Hüpftour (Dauerhaft)",
+      "description": "Gewährt das Marsch-Design „Hüpftour (Dauerhaft)“."
+    },
+    {
+      "name": "Hüpftour (30 Tage)",
+      "description": "Gewährt das Marsch-Design „Hüpftour (30 Tage)“."
+    },
+    {
+      "name": "Hüpftour (14 Tage)",
+      "description": "Gewährt das Marsch-Design „Hüpftour (14 Tage)“."
+    },
+    {
+      "name": "Hüpftour (7 Tage)",
+      "description": "Gewährt das Marsch-Design „Hüpftour (7 Tage)“."
+    },
+    {
+      "name": "Hüpftour (3 Tage)",
+      "description": "Gewährt das Marsch-Design „Hüpftour (3 Tage)“."
+    },
+    {
+      "name": "Hüpftour (1 Tag)",
+      "description": "Gewährt das Marsch-Design „Hüpftour (1 Tag)“."
+    }
+  ],
+  "ru": [
+    {
+      "name": "Отметка: Бамбук",
+      "description": "Используется для обучения Бамбука."
+    },
+    {
+      "name": "Яйцо питомцев (Бамбук)",
+      "description": "Из него вылупится питомец: Бамбук."
+    },
+    {
+      "name": "Небесные крылья (навсегда)",
+      "description": "Рожденные в ночь, когда звезды пели в унисон, эти крылья — дар бескрайнего небосвода миру."
+    },
+    {
+      "name": "Митч",
+      "description": "Требуется для призыва и улучшения героя: Митч."
+    },
+    {
+      "name": "Митч (фрагмент)",
+      "description": "Требуется для призыва и улучшения героя: Митч."
+    },
+    {
+      "name": "Волнорез (фрагмент)",
+      "description": "Используется для усиления особого снаряжения Митча — «Волнореза»."
+    },
+    {
+      "name": "Ядерное топливо",
+      "description": "При разумном применении это высокоэнергетическое топливо способно обеспечить стабильную подачу электроэнергии."
+    },
+    {
+      "name": "Золотое яйцо славы",
+      "description": "Особое золотое яйцо, которое получат самые сильные шефы из топа арены в конце сезона. При получении оно будет автоматически отправлено в канал союза."
+    },
+    {
+      "name": "Пробный недельный пропуск ядерного топлива",
+      "description": "Пробный предмет для недельного пропуска ядерного топлива. Срок действия и награды не указаны в сохранённом описании."
+    },
+    {
+      "name": "Опыт сертификата",
+      "description": "Чтобы повысить уровень сертификата, получайте опыт сертификата."
+    },
+    {
+      "name": "Опыт сертификата",
+      "description": "Чтобы повысить уровень сертификата, получайте опыт сертификата."
+    },
+    {
+      "name": "Опыт сертификата",
+      "description": "Чтобы повысить уровень сертификата, получайте опыт сертификата."
+    },
+    {
+      "name": "Опыт сертификата",
+      "description": "Чтобы повысить уровень сертификата, получайте опыт сертификата."
+    },
+    {
+      "name": "Театр сюрпризов (Навсегда)",
+      "description": "Позволяет получить облик электростанции «Театр сюрпризов (Навсегда)»."
+    },
+    {
+      "name": "Театр сюрпризов (30 дн.)",
+      "description": "Позволяет получить облик электростанции «Театр сюрпризов (30 дн.)»."
+    },
+    {
+      "name": "Театр сюрпризов (14 дн.)",
+      "description": "Позволяет получить облик электростанции «Театр сюрпризов (14 дн.)»."
+    },
+    {
+      "name": "Театр сюрпризов (7 дн.)",
+      "description": "Позволяет получить облик электростанции «Театр сюрпризов (7 дн.)»."
+    },
+    {
+      "name": "Театр сюрпризов (3 дн.)",
+      "description": "Позволяет получить облик электростанции «Театр сюрпризов (3 дн.)»."
+    },
+    {
+      "name": "Театр сюрпризов (1 день)",
+      "description": "Позволяет получить облик электростанции «Театр сюрпризов (1 день)»."
+    },
+    {
+      "name": "Прыгучий тур (Навсегда)",
+      "description": "Позволяет получить облик марша «Прыгучий тур (Навсегда)»."
+    },
+    {
+      "name": "Прыгучий тур (30 дн.)",
+      "description": "Позволяет получить облик марша «Прыгучий тур (30 дн.)»."
+    },
+    {
+      "name": "Прыгучий тур (14 дн.)",
+      "description": "Позволяет получить облик марша «Прыгучий тур (14 дн.)»."
+    },
+    {
+      "name": "Прыгучий тур (7 дн.)",
+      "description": "Позволяет получить облик марша «Прыгучий тур (7 дн.)»."
+    },
+    {
+      "name": "Прыгучий тур (3 дн.)",
+      "description": "Позволяет получить облик марша «Прыгучий тур (3 дн.)»."
+    },
+    {
+      "name": "Прыгучий тур (1 день)",
+      "description": "Позволяет получить облик марша «Прыгучий тур (1 день)»."
+    }
+  ],
+  "nl": [
+    {
+      "name": "Markering (Bamboe)",
+      "description": "Gebruikt om Bamboe te trainen."
+    },
+    {
+      "name": "Huisdierenei (Bamboe)",
+      "description": "Broedt het aangewezen huisdier uit: Bamboe."
+    },
+    {
+      "name": "Hemelse vleugels (permanent)",
+      "description": "Deze vleugels ontstonden tijdens een nacht waarin de sterren als één stem zongen en zijn een eerbetoon dat de uitgestrekte hemel aan de wereld schonk."
+    },
+    {
+      "name": "Mitch",
+      "description": "Gebruikt om de held Mitch te werven en te upgraden"
+    },
+    {
+      "name": "Mitch (fragment)",
+      "description": "Gebruikt om de held Mitch te werven en te upgraden"
+    },
+    {
+      "name": "Golfbreker (fragment)",
+      "description": "Wordt gebruikt om de speciale uitrusting van Mitch, de Golfbreker, te verbeteren."
+    },
+    {
+      "name": "Nucleaire brandstof",
+      "description": "Deze brandstof zit boordevol energie en kan bij verstandig gebruik een gestage stroom elektriciteit leveren."
+    },
+    {
+      "name": "Gouden glorie-ei",
+      "description": "Een speciaal gouden ei exclusief voor hooggeplaatste arenabazen aan het einde van het seizoen. Als iemand een gouden ei ontvangt, wordt dit automatisch in het alliantiekanaal bekendgemaakt."
+    },
+    {
+      "name": "Proef voor de weekpas voor kernbrandstof",
+      "description": "Proefitem voor de weekpas voor kernbrandstof. De bewaarde beschrijving vermeldt geen duur of beloningen."
+    },
+    {
+      "name": "Certificatie-EXP",
+      "description": "Verzamel certificatie-EXP om het certificatielevel te verhogen."
+    },
+    {
+      "name": "Certificatie-EXP",
+      "description": "Verzamel certificatie-EXP om het certificatielevel te verhogen."
+    },
+    {
+      "name": "Certificatie-EXP",
+      "description": "Verzamel certificatie-EXP om het certificatielevel te verhogen."
+    },
+    {
+      "name": "Certificatie-EXP",
+      "description": "Verzamel certificatie-EXP om het certificatielevel te verhogen."
+    },
+    {
+      "name": "Verrassingstheater (Permanent)",
+      "description": "Gebruik om de energiecentraleskin Verrassingstheater (Permanent) te krijgen."
+    },
+    {
+      "name": "Verrassingstheater (30 dagen)",
+      "description": "Gebruik om de energiecentraleskin Verrassingstheater (30 dagen) te krijgen."
+    },
+    {
+      "name": "Verrassingstheater (14 dagen)",
+      "description": "Gebruik om de energiecentraleskin Verrassingstheater (14 dagen) te krijgen."
+    },
+    {
+      "name": "Verrassingstheater (7 dagen)",
+      "description": "Gebruik om de energiecentraleskin Verrassingstheater (7 dagen) te krijgen."
+    },
+    {
+      "name": "Verrassingstheater (3 dagen)",
+      "description": "Gebruik om de energiecentraleskin Verrassingstheater (3 dagen) te krijgen."
+    },
+    {
+      "name": "Verrassingstheater (1 dag)",
+      "description": "Gebruik om de energiecentraleskin Verrassingstheater (1 dag) te krijgen."
+    },
+    {
+      "name": "Huppeltocht (Permanent)",
+      "description": "Gebruik om de marsskin Huppeltocht (Permanent) te krijgen."
+    },
+    {
+      "name": "Huppeltocht (30 dagen)",
+      "description": "Gebruik om de marsskin Huppeltocht (30 dagen) te krijgen."
+    },
+    {
+      "name": "Huppeltocht (14 dagen)",
+      "description": "Gebruik om de marsskin Huppeltocht (14 dagen) te krijgen."
+    },
+    {
+      "name": "Huppeltocht (7 dagen)",
+      "description": "Gebruik om de marsskin Huppeltocht (7 dagen) te krijgen."
+    },
+    {
+      "name": "Huppeltocht (3 dagen)",
+      "description": "Gebruik om de marsskin Huppeltocht (3 dagen) te krijgen."
+    },
+    {
+      "name": "Huppeltocht (1 dag)",
+      "description": "Gebruik om de marsskin Huppeltocht (1 dag) te krijgen."
+    }
+  ],
+  "fr": [
+    {
+      "name": "Marque (Bambou)",
+      "description": "Utilisé pour entraîner le Bambou."
+    },
+    {
+      "name": "Œuf de familier (Bambou)",
+      "description": "Fait éclore le familier désigné : Bambou."
+    },
+    {
+      "name": "Ailes célestes (permanent)",
+      "description": "Nées une nuit où les étoiles chantaient à l'unisson, ces ailes sont un hommage offert au monde par les vastes cieux."
+    },
+    {
+      "name": "Mitch",
+      "description": "Permet de recruter et d'améliorer le héros Mitch."
+    },
+    {
+      "name": "Mitch (fragment)",
+      "description": "Permet de recruter et d'améliorer le héros Mitch."
+    },
+    {
+      "name": "Brise-vague (fragment)",
+      "description": "Permet d'optimiser l'équipement spécial de Mitch, Brise-vague."
+    },
+    {
+      "name": "Combustible nucléaire",
+      "description": "Très riche en énergie, ce combustible peut assurer un approvisionnement régulier en électricité s'il est utilisé à bon escient."
+    },
+    {
+      "name": "Œuf d'or de la gloire",
+      "description": "Un œuf d'or spécial attribué exclusivement aux meilleurs chefs d'arène à la fin de la saison. Dès son obtention, il est automatiquement partagé dans le canal de l'Alliance."
+    },
+    {
+      "name": "Essai du pass hebdomadaire de combustible nucléaire",
+      "description": "Objet d’essai du pass hebdomadaire de combustible nucléaire. La description conservée ne précise ni durée ni récompenses."
+    },
+    {
+      "name": "EXP de certification",
+      "description": "Gagnez de l'EXP de certification pour améliorer le niveau de certification."
+    },
+    {
+      "name": "EXP de certification",
+      "description": "Gagnez de l'EXP de certification pour améliorer le niveau de certification."
+    },
+    {
+      "name": "EXP de certification",
+      "description": "Gagnez de l'EXP de certification pour améliorer le niveau de certification."
+    },
+    {
+      "name": "EXP de certification",
+      "description": "Gagnez de l'EXP de certification pour améliorer le niveau de certification."
+    },
+    {
+      "name": "Théâtre des surprises (Permanent)",
+      "description": "Permet d’obtenir l’apparence de centrale électrique Théâtre des surprises (Permanent)."
+    },
+    {
+      "name": "Théâtre des surprises (30 jours)",
+      "description": "Permet d’obtenir l’apparence de centrale électrique Théâtre des surprises (30 jours)."
+    },
+    {
+      "name": "Théâtre des surprises (14 jours)",
+      "description": "Permet d’obtenir l’apparence de centrale électrique Théâtre des surprises (14 jours)."
+    },
+    {
+      "name": "Théâtre des surprises (7 jours)",
+      "description": "Permet d’obtenir l’apparence de centrale électrique Théâtre des surprises (7 jours)."
+    },
+    {
+      "name": "Théâtre des surprises (3 jours)",
+      "description": "Permet d’obtenir l’apparence de centrale électrique Théâtre des surprises (3 jours)."
+    },
+    {
+      "name": "Théâtre des surprises (1 jour)",
+      "description": "Permet d’obtenir l’apparence de centrale électrique Théâtre des surprises (1 jour)."
+    },
+    {
+      "name": "Circuit bondissant (Permanent)",
+      "description": "Permet d’obtenir l’apparence de marche Circuit bondissant (Permanent)."
+    },
+    {
+      "name": "Circuit bondissant (30 jours)",
+      "description": "Permet d’obtenir l’apparence de marche Circuit bondissant (30 jours)."
+    },
+    {
+      "name": "Circuit bondissant (14 jours)",
+      "description": "Permet d’obtenir l’apparence de marche Circuit bondissant (14 jours)."
+    },
+    {
+      "name": "Circuit bondissant (7 jours)",
+      "description": "Permet d’obtenir l’apparence de marche Circuit bondissant (7 jours)."
+    },
+    {
+      "name": "Circuit bondissant (3 jours)",
+      "description": "Permet d’obtenir l’apparence de marche Circuit bondissant (3 jours)."
+    },
+    {
+      "name": "Circuit bondissant (1 jour)",
+      "description": "Permet d’obtenir l’apparence de marche Circuit bondissant (1 jour)."
+    }
+  ],
+  "id": [
+    {
+      "name": "Tanda (Bambu)",
+      "description": "Digunakan untuk melatih Bambu."
+    },
+    {
+      "name": "Telur Peliharaan (Bambu)",
+      "description": "Menetaskan Peliharaan yang ditentukan: Bambu."
+    },
+    {
+      "name": "Sayap Samawi (Permanen)",
+      "description": "Lahir pada malam ketika bintang-bintang bernyanyi serempak, sayap-sayap ini adalah persembahan yang dianugerahkan langit luas kepada dunia."
+    },
+    {
+      "name": "Mitch",
+      "description": "Digunakan untuk merekrut dan meng-upgrade Hero: Mitch"
+    },
+    {
+      "name": "Mitch (Fragmen)",
+      "description": "Digunakan untuk merekrut dan meng-upgrade Hero: Mitch"
+    },
+    {
+      "name": "Pemecah Gelombang (Fragmen)",
+      "description": "Digunakan untuk memperkuat Perlengkapan Khas Mitch: Pemecah Gelombang."
+    },
+    {
+      "name": "Bahan Bakar Nuklir",
+      "description": "Dikemas padat dengan energi, bahan bakar ini dapat menyediakan pasokan listrik yang stabil kalau digunakan dengan bijak."
+    },
+    {
+      "name": "Kemuliaan Emas Telur",
+      "description": "Sebuah Telur Emas khusus eksklusif untuk Ketua Arena berperingkat tinggi di akhir musim. Otomatis dibagikan di saluran Aliansi ketika didapatkan."
+    },
+    {
+      "name": "Uji Coba Tiket Mingguan Bahan Bakar Nuklir",
+      "description": "Item uji coba untuk Tiket Mingguan Bahan Bakar Nuklir. Durasi dan hadiah tidak disebutkan dalam deskripsi yang tersimpan."
+    },
+    {
+      "name": "Sertifikasi EXP",
+      "description": "Dapatkan Sertifikasi EXP untuk meningkatkan Tingkat Sertifikasi."
+    },
+    {
+      "name": "Sertifikasi EXP",
+      "description": "Dapatkan Sertifikasi EXP untuk meningkatkan Tingkat Sertifikasi."
+    },
+    {
+      "name": "Sertifikasi EXP",
+      "description": "Dapatkan Sertifikasi EXP untuk meningkatkan Tingkat Sertifikasi."
+    },
+    {
+      "name": "Sertifikasi EXP",
+      "description": "Dapatkan Sertifikasi EXP untuk meningkatkan Tingkat Sertifikasi."
+    },
+    {
+      "name": "Teater Kejutan (Permanen)",
+      "description": "Gunakan untuk memperoleh tampilan Pembangkit Listrik Teater Kejutan (Permanen)."
+    },
+    {
+      "name": "Teater Kejutan (30 hari)",
+      "description": "Gunakan untuk memperoleh tampilan Pembangkit Listrik Teater Kejutan (30 hari)."
+    },
+    {
+      "name": "Teater Kejutan (14 hari)",
+      "description": "Gunakan untuk memperoleh tampilan Pembangkit Listrik Teater Kejutan (14 hari)."
+    },
+    {
+      "name": "Teater Kejutan (7 hari)",
+      "description": "Gunakan untuk memperoleh tampilan Pembangkit Listrik Teater Kejutan (7 hari)."
+    },
+    {
+      "name": "Teater Kejutan (3 hari)",
+      "description": "Gunakan untuk memperoleh tampilan Pembangkit Listrik Teater Kejutan (3 hari)."
+    },
+    {
+      "name": "Teater Kejutan (1 hari)",
+      "description": "Gunakan untuk memperoleh tampilan Pembangkit Listrik Teater Kejutan (1 hari)."
+    },
+    {
+      "name": "Tur Melompat (Permanen)",
+      "description": "Gunakan untuk memperoleh tampilan pasukan berbaris Tur Melompat (Permanen)."
+    },
+    {
+      "name": "Tur Melompat (30 hari)",
+      "description": "Gunakan untuk memperoleh tampilan pasukan berbaris Tur Melompat (30 hari)."
+    },
+    {
+      "name": "Tur Melompat (14 hari)",
+      "description": "Gunakan untuk memperoleh tampilan pasukan berbaris Tur Melompat (14 hari)."
+    },
+    {
+      "name": "Tur Melompat (7 hari)",
+      "description": "Gunakan untuk memperoleh tampilan pasukan berbaris Tur Melompat (7 hari)."
+    },
+    {
+      "name": "Tur Melompat (3 hari)",
+      "description": "Gunakan untuk memperoleh tampilan pasukan berbaris Tur Melompat (3 hari)."
+    },
+    {
+      "name": "Tur Melompat (1 hari)",
+      "description": "Gunakan untuk memperoleh tampilan pasukan berbaris Tur Melompat (1 hari)."
+    }
+  ],
+  "it": [
+    {
+      "name": "Marchio (Bambù)",
+      "description": "Permette di addestrare Bambù."
+    },
+    {
+      "name": "Uovo animale (Bambù)",
+      "description": "Fa schiudere l'animale designato: Bambù."
+    },
+    {
+      "name": "Ali celestiali (Permanente)",
+      "description": "Nate in una notte in cui le stelle cantavano all'unisono, queste ali sono un dono concesso al mondo dall'immensità dei cieli."
+    },
+    {
+      "name": "Mitch",
+      "description": "Si usa per reclutare e migliorare l’eroe Mitch."
+    },
+    {
+      "name": "Mitch (Frammento)",
+      "description": "Si usa per reclutare e migliorare l’eroe Mitch."
+    },
+    {
+      "name": "Fendionde (Frammento)",
+      "description": "Utilizzato per potenziare l'equipaggiamento speciale di Mitch, Fendionde."
+    },
+    {
+      "name": "Combustibile nucleare",
+      "description": "Ricco di energia, questo combustibile può fornire un flusso costante di elettricità se utilizzato con accortezza."
+    },
+    {
+      "name": "Uovo d’oro gloria",
+      "description": "Un Uovo d'oro speciale, esclusivo per i Capi classificati più in alto nell’Arena alla fine della stagione. Una volta ottenuto, viene condiviso automaticamente nel canale dell'Alleanza."
+    },
+    {
+      "name": "Prova del pass settimanale combustibile nucleare",
+      "description": "Oggetto di prova per il pass settimanale combustibile nucleare. La descrizione conservata non specifica durata e ricompense."
+    },
+    {
+      "name": "ESP di certificazione",
+      "description": "Guadagna ESP di certificazione per migliorare il Livello di certificazione."
+    },
+    {
+      "name": "ESP di certificazione",
+      "description": "Guadagna ESP di certificazione per migliorare il Livello di certificazione."
+    },
+    {
+      "name": "ESP di certificazione",
+      "description": "Guadagna ESP di certificazione per migliorare il Livello di certificazione."
+    },
+    {
+      "name": "ESP di certificazione",
+      "description": "Guadagna ESP di certificazione per migliorare il Livello di certificazione."
+    },
+    {
+      "name": "Teatro delle sorprese (Permanente)",
+      "description": "Permette di ottenere l’aspetto della centrale elettrica Teatro delle sorprese (Permanente)."
+    },
+    {
+      "name": "Teatro delle sorprese (30 giorni)",
+      "description": "Permette di ottenere l’aspetto della centrale elettrica Teatro delle sorprese (30 giorni)."
+    },
+    {
+      "name": "Teatro delle sorprese (14 giorni)",
+      "description": "Permette di ottenere l’aspetto della centrale elettrica Teatro delle sorprese (14 giorni)."
+    },
+    {
+      "name": "Teatro delle sorprese (7 giorni)",
+      "description": "Permette di ottenere l’aspetto della centrale elettrica Teatro delle sorprese (7 giorni)."
+    },
+    {
+      "name": "Teatro delle sorprese (3 giorni)",
+      "description": "Permette di ottenere l’aspetto della centrale elettrica Teatro delle sorprese (3 giorni)."
+    },
+    {
+      "name": "Teatro delle sorprese (1 giorno)",
+      "description": "Permette di ottenere l’aspetto della centrale elettrica Teatro delle sorprese (1 giorno)."
+    },
+    {
+      "name": "Tour saltellante (Permanente)",
+      "description": "Permette di ottenere l’aspetto della marcia Tour saltellante (Permanente)."
+    },
+    {
+      "name": "Tour saltellante (30 giorni)",
+      "description": "Permette di ottenere l’aspetto della marcia Tour saltellante (30 giorni)."
+    },
+    {
+      "name": "Tour saltellante (14 giorni)",
+      "description": "Permette di ottenere l’aspetto della marcia Tour saltellante (14 giorni)."
+    },
+    {
+      "name": "Tour saltellante (7 giorni)",
+      "description": "Permette di ottenere l’aspetto della marcia Tour saltellante (7 giorni)."
+    },
+    {
+      "name": "Tour saltellante (3 giorni)",
+      "description": "Permette di ottenere l’aspetto della marcia Tour saltellante (3 giorni)."
+    },
+    {
+      "name": "Tour saltellante (1 giorno)",
+      "description": "Permette di ottenere l’aspetto della marcia Tour saltellante (1 giorno)."
+    }
+  ],
+  "pl": [
+    {
+      "name": "Oznaczenie (Bambus)",
+      "description": "Używane do szkolenia Bambuska."
+    },
+    {
+      "name": "Jajko zwierzątka (Bambus)",
+      "description": "Wykluwa wskazane zwierzątko: Bambusek."
+    },
+    {
+      "name": "Niebiańskie Skrzydła (na stałe)",
+      "description": "Narodzone w noc, gdy gwiazdy śpiewały jednym głosem, te skrzydła są hołdem złożonym światu przez bezkresne niebiosa."
+    },
+    {
+      "name": "Mitch",
+      "description": "Używany do rekrutacji i ulepszenia bohatera: Mitch"
+    },
+    {
+      "name": "Mitch (fragment)",
+      "description": "Używany do rekrutacji i ulepszenia bohatera: Mitch"
+    },
+    {
+      "name": "Falołamacz (fragment)",
+      "description": "Służy do udoskonalania sprzętu rozpoznawczego Mitcha – Falołamacza."
+    },
+    {
+      "name": "Paliwo jądrowe",
+      "description": "Pełne energii, to paliwo może zapewnić stały dopływ prądu, jeśli zostanie wykorzystane mądrze."
+    },
+    {
+      "name": "Złote jajko chwały",
+      "description": "Specjalne złote jajko przyznawane na koniec sezonu najwyżej sklasyfikowanym naczelnikom areny. Po otrzymaniu jest automatycznie udostępniane na kanale sojuszu."
+    },
+    {
+      "name": "Próba tygodniowej przepustki na paliwo jądrowe",
+      "description": "Przedmiot próbny tygodniowej przepustki na paliwo jądrowe. Zachowany opis nie określa czasu trwania ani nagród."
+    },
+    {
+      "name": "PD certyfikatu",
+      "description": "Zdobywaj PD certyfikatu, aby podnieść poziom certyfikacji."
+    },
+    {
+      "name": "PD certyfikatu",
+      "description": "Zdobywaj PD certyfikatu, aby podnieść poziom certyfikacji."
+    },
+    {
+      "name": "PD certyfikatu",
+      "description": "Zdobywaj PD certyfikatu, aby podnieść poziom certyfikacji."
+    },
+    {
+      "name": "PD certyfikatu",
+      "description": "Zdobywaj PD certyfikatu, aby podnieść poziom certyfikacji."
+    },
+    {
+      "name": "Teatr niespodzianek (Na stałe)",
+      "description": "Pozwala zdobyć wygląd elektrowni „Teatr niespodzianek (Na stałe)”."
+    },
+    {
+      "name": "Teatr niespodzianek (30 dni)",
+      "description": "Pozwala zdobyć wygląd elektrowni „Teatr niespodzianek (30 dni)”."
+    },
+    {
+      "name": "Teatr niespodzianek (14 dni)",
+      "description": "Pozwala zdobyć wygląd elektrowni „Teatr niespodzianek (14 dni)”."
+    },
+    {
+      "name": "Teatr niespodzianek (7 dni)",
+      "description": "Pozwala zdobyć wygląd elektrowni „Teatr niespodzianek (7 dni)”."
+    },
+    {
+      "name": "Teatr niespodzianek (3 dni)",
+      "description": "Pozwala zdobyć wygląd elektrowni „Teatr niespodzianek (3 dni)”."
+    },
+    {
+      "name": "Teatr niespodzianek (1 dzień)",
+      "description": "Pozwala zdobyć wygląd elektrowni „Teatr niespodzianek (1 dzień)”."
+    },
+    {
+      "name": "Skoczna wycieczka (Na stałe)",
+      "description": "Pozwala zdobyć wygląd marszu „Skoczna wycieczka (Na stałe)”."
+    },
+    {
+      "name": "Skoczna wycieczka (30 dni)",
+      "description": "Pozwala zdobyć wygląd marszu „Skoczna wycieczka (30 dni)”."
+    },
+    {
+      "name": "Skoczna wycieczka (14 dni)",
+      "description": "Pozwala zdobyć wygląd marszu „Skoczna wycieczka (14 dni)”."
+    },
+    {
+      "name": "Skoczna wycieczka (7 dni)",
+      "description": "Pozwala zdobyć wygląd marszu „Skoczna wycieczka (7 dni)”."
+    },
+    {
+      "name": "Skoczna wycieczka (3 dni)",
+      "description": "Pozwala zdobyć wygląd marszu „Skoczna wycieczka (3 dni)”."
+    },
+    {
+      "name": "Skoczna wycieczka (1 dzień)",
+      "description": "Pozwala zdobyć wygląd marszu „Skoczna wycieczka (1 dzień)”."
+    }
+  ],
+  "pt": [
+    {
+      "name": "Marca (Bambu)",
+      "description": "Usado para treinar Bambu."
+    },
+    {
+      "name": "Ovo de Mascote (Bambu)",
+      "description": "Incuba o Mascote designado: Bambu."
+    },
+    {
+      "name": "Asas Celestiais (Permanente)",
+      "description": "Nascidas em uma noite em que as estrelas cantavam em uma só voz, estas asas são uma homenagem concedida ao mundo pela imensidão dos céus."
+    },
+    {
+      "name": "Mitch",
+      "description": "Use para recrutar e elevar o Herói: Mitch"
+    },
+    {
+      "name": "Mitch (Fragmento)",
+      "description": "Use para recrutar e elevar o Herói: Mitch"
+    },
+    {
+      "name": "Quebra-Onda (Fragmento)",
+      "description": "Use para aprimorar o Equipamento Característico do Mitch, Quebra-Ondas."
+    },
+    {
+      "name": "Combustível Nuclear",
+      "description": "Cheio de energia, este combustível pode fornecer um suprimento constante de eletricidade quando usado com sabedoria."
+    },
+    {
+      "name": "Ovo de Ouro da Glória",
+      "description": "Ovo de Ouro especial distribuído aos Comandantes da Arena com os melhores ranques no final da temporada. Ao ser obtido, ele é compartilhado automaticamente no canal da Aliança."
+    },
+    {
+      "name": "Teste do Passe Semanal de Combustível Nuclear",
+      "description": "Item de teste do Passe Semanal de Combustível Nuclear. A descrição preservada não informa a duração nem as recompensas."
+    },
+    {
+      "name": "EXP de Certificação",
+      "description": "Ganhe EXP de Certificação para melhorar o Nível de Certificação."
+    },
+    {
+      "name": "EXP de Certificação",
+      "description": "Ganhe EXP de Certificação para melhorar o Nível de Certificação."
+    },
+    {
+      "name": "EXP de Certificação",
+      "description": "Ganhe EXP de Certificação para melhorar o Nível de Certificação."
+    },
+    {
+      "name": "EXP de Certificação",
+      "description": "Ganhe EXP de Certificação para melhorar o Nível de Certificação."
+    },
+    {
+      "name": "Teatro de Surpresas (Permanente)",
+      "description": "Use para obter a aparência da Usina Elétrica Teatro de Surpresas (Permanente)."
+    },
+    {
+      "name": "Teatro de Surpresas (30 dias)",
+      "description": "Use para obter a aparência da Usina Elétrica Teatro de Surpresas (30 dias)."
+    },
+    {
+      "name": "Teatro de Surpresas (14 dias)",
+      "description": "Use para obter a aparência da Usina Elétrica Teatro de Surpresas (14 dias)."
+    },
+    {
+      "name": "Teatro de Surpresas (7 dias)",
+      "description": "Use para obter a aparência da Usina Elétrica Teatro de Surpresas (7 dias)."
+    },
+    {
+      "name": "Teatro de Surpresas (3 dias)",
+      "description": "Use para obter a aparência da Usina Elétrica Teatro de Surpresas (3 dias)."
+    },
+    {
+      "name": "Teatro de Surpresas (1 dia)",
+      "description": "Use para obter a aparência da Usina Elétrica Teatro de Surpresas (1 dia)."
+    },
+    {
+      "name": "Passeio Saltitante (Permanente)",
+      "description": "Use para obter a aparência de marcha Passeio Saltitante (Permanente)."
+    },
+    {
+      "name": "Passeio Saltitante (30 dias)",
+      "description": "Use para obter a aparência de marcha Passeio Saltitante (30 dias)."
+    },
+    {
+      "name": "Passeio Saltitante (14 dias)",
+      "description": "Use para obter a aparência de marcha Passeio Saltitante (14 dias)."
+    },
+    {
+      "name": "Passeio Saltitante (7 dias)",
+      "description": "Use para obter a aparência de marcha Passeio Saltitante (7 dias)."
+    },
+    {
+      "name": "Passeio Saltitante (3 dias)",
+      "description": "Use para obter a aparência de marcha Passeio Saltitante (3 dias)."
+    },
+    {
+      "name": "Passeio Saltitante (1 dia)",
+      "description": "Use para obter a aparência de marcha Passeio Saltitante (1 dia)."
+    }
+  ],
+  "es": [
+    {
+      "name": "Marca (Bambú)",
+      "description": "Se usa para entrenar a Bambú."
+    },
+    {
+      "name": "Huevo de mascota (Bambú)",
+      "description": "Al eclosionar, otorga la mascota designada: Bambú."
+    },
+    {
+      "name": "Alas celestiales (permanente)",
+      "description": "Nacidas en una noche en que las estrellas cantaron al unísono, estas alas son un tributo que los vastos cielos concedieron al mundo."
+    },
+    {
+      "name": "Mitch",
+      "description": "Se usa para reclutar y mejorar al héroe Mitch."
+    },
+    {
+      "name": "Mitch (fragmento)",
+      "description": "Se usa para reclutar y mejorar al héroe Mitch."
+    },
+    {
+      "name": "Rompemareas (fragmento)",
+      "description": "Se usa para potenciar el equipo distintivo de Mitch: Rompemareas."
+    },
+    {
+      "name": "Combustible nuclear",
+      "description": "Rebosante de energía, este combustible puede suministrar electricidad de forma constante si se usa con prudencia."
+    },
+    {
+      "name": "Huevo dorado de gloria",
+      "description": "Un huevo dorado especial exclusivo para los jefes de arena mejor clasificados al final de la temporada. Se comparte automáticamente en el canal de la alianza cuando se obtiene."
+    },
+    {
+      "name": "Prueba del Pase Semanal de Combustible Nuclear",
+      "description": "Objeto de prueba del Pase Semanal de Combustible Nuclear. La descripción conservada no especifica la duración ni las recompensas."
+    },
+    {
+      "name": "EXP de certificación",
+      "description": "Gana EXP de certificación para mejorar el nivel de certificación."
+    },
+    {
+      "name": "EXP de certificación",
+      "description": "Gana EXP de certificación para mejorar el nivel de certificación."
+    },
+    {
+      "name": "EXP de certificación",
+      "description": "Gana EXP de certificación para mejorar el nivel de certificación."
+    },
+    {
+      "name": "EXP de certificación",
+      "description": "Gana EXP de certificación para mejorar el nivel de certificación."
+    },
+    {
+      "name": "Teatro de Sorpresas (Permanente)",
+      "description": "Se usa para obtener la apariencia de la Central Eléctrica Teatro de Sorpresas (Permanente)."
+    },
+    {
+      "name": "Teatro de Sorpresas (30 días)",
+      "description": "Se usa para obtener la apariencia de la Central Eléctrica Teatro de Sorpresas (30 días)."
+    },
+    {
+      "name": "Teatro de Sorpresas (14 días)",
+      "description": "Se usa para obtener la apariencia de la Central Eléctrica Teatro de Sorpresas (14 días)."
+    },
+    {
+      "name": "Teatro de Sorpresas (7 días)",
+      "description": "Se usa para obtener la apariencia de la Central Eléctrica Teatro de Sorpresas (7 días)."
+    },
+    {
+      "name": "Teatro de Sorpresas (3 días)",
+      "description": "Se usa para obtener la apariencia de la Central Eléctrica Teatro de Sorpresas (3 días)."
+    },
+    {
+      "name": "Teatro de Sorpresas (1 día)",
+      "description": "Se usa para obtener la apariencia de la Central Eléctrica Teatro de Sorpresas (1 día)."
+    },
+    {
+      "name": "Tour Saltarín (Permanente)",
+      "description": "Se usa para obtener la apariencia de marcha Tour Saltarín (Permanente)."
+    },
+    {
+      "name": "Tour Saltarín (30 días)",
+      "description": "Se usa para obtener la apariencia de marcha Tour Saltarín (30 días)."
+    },
+    {
+      "name": "Tour Saltarín (14 días)",
+      "description": "Se usa para obtener la apariencia de marcha Tour Saltarín (14 días)."
+    },
+    {
+      "name": "Tour Saltarín (7 días)",
+      "description": "Se usa para obtener la apariencia de marcha Tour Saltarín (7 días)."
+    },
+    {
+      "name": "Tour Saltarín (3 días)",
+      "description": "Se usa para obtener la apariencia de marcha Tour Saltarín (3 días)."
+    },
+    {
+      "name": "Tour Saltarín (1 día)",
+      "description": "Se usa para obtener la apariencia de marcha Tour Saltarín (1 día)."
+    }
+  ],
+  "sv": [
+    {
+      "name": "Märke: (Bambu)",
+      "description": "Används för att träna Bambu."
+    },
+    {
+      "name": "Husdjursägg (Bambu)",
+      "description": "Kläcker motsvarande husdjur: Bambu."
+    },
+    {
+      "name": "Himlavingar (permanent)",
+      "description": "Dessa vingar uppstod en natt då stjärnorna sjöng och är en hyllning till världen från den vidsträckta himlen."
+    },
+    {
+      "name": "Mitch",
+      "description": "Används för att rekrytera och uppgradera hjälten Mitch"
+    },
+    {
+      "name": "Mitch (fragment)",
+      "description": "Används för att rekrytera och uppgradera hjälten Mitch"
+    },
+    {
+      "name": "Vågbrytare (fragment)",
+      "description": "Används för att förbättra Mitchs signaturutrustning, Vågbrytare."
+    },
+    {
+      "name": "Kärnbränsle",
+      "description": "Det här bränslet är fullpackat med energi och kan ge en stadig strömförsörjning om det används klokt."
+    },
+    {
+      "name": "Äroguldägg",
+      "description": "Ett särskilt guldägg som bara är tillgängligt för de högst rankade befälhavarna i arenan när säsongen är slut. Det delas automatiskt i allianskanalen när det erhålls."
+    },
+    {
+      "name": "Prov på veckopasset för kärnbränsle",
+      "description": "Provföremål för veckopasset för kärnbränsle. Den sparade beskrivningen anger inte varaktighet eller belöningar."
+    },
+    {
+      "name": "Certifierings-ERF",
+      "description": "Samla certifierings-ERF för att förbättra certifieringsnivån."
+    },
+    {
+      "name": "Certifierings-ERF",
+      "description": "Samla certifierings-ERF för att förbättra certifieringsnivån."
+    },
+    {
+      "name": "Certifierings-ERF",
+      "description": "Samla certifierings-ERF för att förbättra certifieringsnivån."
+    },
+    {
+      "name": "Certifierings-ERF",
+      "description": "Samla certifierings-ERF för att förbättra certifieringsnivån."
+    },
+    {
+      "name": "Överraskningsteatern (Permanent)",
+      "description": "Använd för att få kraftverkets utseende Överraskningsteatern (Permanent)."
+    },
+    {
+      "name": "Överraskningsteatern (30 dagar)",
+      "description": "Använd för att få kraftverkets utseende Överraskningsteatern (30 dagar)."
+    },
+    {
+      "name": "Överraskningsteatern (14 dagar)",
+      "description": "Använd för att få kraftverkets utseende Överraskningsteatern (14 dagar)."
+    },
+    {
+      "name": "Överraskningsteatern (7 dagar)",
+      "description": "Använd för att få kraftverkets utseende Överraskningsteatern (7 dagar)."
+    },
+    {
+      "name": "Överraskningsteatern (3 dagar)",
+      "description": "Använd för att få kraftverkets utseende Överraskningsteatern (3 dagar)."
+    },
+    {
+      "name": "Överraskningsteatern (1 dag)",
+      "description": "Använd för att få kraftverkets utseende Överraskningsteatern (1 dag)."
+    },
+    {
+      "name": "Hoppande rundtur (Permanent)",
+      "description": "Använd för att få marschutseendet Hoppande rundtur (Permanent)."
+    },
+    {
+      "name": "Hoppande rundtur (30 dagar)",
+      "description": "Använd för att få marschutseendet Hoppande rundtur (30 dagar)."
+    },
+    {
+      "name": "Hoppande rundtur (14 dagar)",
+      "description": "Använd för att få marschutseendet Hoppande rundtur (14 dagar)."
+    },
+    {
+      "name": "Hoppande rundtur (7 dagar)",
+      "description": "Använd för att få marschutseendet Hoppande rundtur (7 dagar)."
+    },
+    {
+      "name": "Hoppande rundtur (3 dagar)",
+      "description": "Använd för att få marschutseendet Hoppande rundtur (3 dagar)."
+    },
+    {
+      "name": "Hoppande rundtur (1 dag)",
+      "description": "Använd för att få marschutseendet Hoppande rundtur (1 dag)."
+    }
+  ],
+  "th": [
+    {
+      "name": "ตราประทับ (แบมบู)",
+      "description": "ใช้เพื่อฝึกฝนแบมบู"
+    },
+    {
+      "name": "ไข่สัตว์เลี้ยง (แบมบู)",
+      "description": "ฟักสัตว์เลี้ยงที่กำหนด: แบมบู"
+    },
+    {
+      "name": "ปีกสวรรค์ (ถาวร)",
+      "description": "ถือกำเนิดในค่ำคืนที่หมู่ดาวขับขานเป็นหนึ่งเดียว ปีกนี้คือบทสรรเสริญที่ท้องฟ้าอันกว้างใหญ่มอบให้แก่โลก"
+    },
+    {
+      "name": "มิตช์",
+      "description": "ใช้เพื่อรับสมัครและอัปเกรดฮีโร่มิตช์"
+    },
+    {
+      "name": "มิตช์ (ชิ้นส่วน)",
+      "description": "ใช้เพื่อรับสมัครและอัปเกรดฮีโร่มิตช์"
+    },
+    {
+      "name": "เวฟเบรกเกอร์ (ชิ้นส่วน)",
+      "description": "ใช้เพื่อเสริมพลังอุปกรณ์ลายเซ็นของมิตช์ เวฟเบรกเกอร์"
+    },
+    {
+      "name": "เชื้อเพลิงนิวเคลียร์",
+      "description": "อัดแน่นด้วยพลังงาน เชื้อเพลิงนี้จะมอบกระแสไฟฟ้าอย่างต่อเนื่องหากใช้งานอย่างชาญฉลาด"
+    },
+    {
+      "name": "ความรุ่งโรจน์ ทอง ไข่",
+      "description": "ไข่ทองคำพิเศษเฉพาะสำหรับหัวหน้าอารีน่าอันดับสูงในท้ายฤดูกาลเท่านั้น เมื่อได้รับ มันจะถูกแบ่งปันโดยอัตโนมัติในช่องทางพันธมิตร"
+    },
+    {
+      "name": "สิทธิ์ทดลองบัตรรายสัปดาห์เชื้อเพลิงนิวเคลียร์",
+      "description": "ไอเทมทดลองบัตรรายสัปดาห์เชื้อเพลิงนิวเคลียร์ คำอธิบายที่เก็บไว้ไม่ได้ระบุระยะเวลาหรือรางวัล"
+    },
+    {
+      "name": "ใบรับรอง EXP",
+      "description": "รับคะแนนประสบการณ์ในการรับรองเพื่อปรับปรุงระดับการรับรอง"
+    },
+    {
+      "name": "ใบรับรอง EXP",
+      "description": "รับคะแนนประสบการณ์ในการรับรองเพื่อปรับปรุงระดับการรับรอง"
+    },
+    {
+      "name": "ใบรับรอง EXP",
+      "description": "รับคะแนนประสบการณ์ในการรับรองเพื่อปรับปรุงระดับการรับรอง"
+    },
+    {
+      "name": "ใบรับรอง EXP",
+      "description": "รับคะแนนประสบการณ์ในการรับรองเพื่อปรับปรุงระดับการรับรอง"
+    },
+    {
+      "name": "โรงละครเซอร์ไพรส์ (ถาวร)",
+      "description": "ใช้เพื่อรับสกินโรงไฟฟ้า โรงละครเซอร์ไพรส์ (ถาวร)"
+    },
+    {
+      "name": "โรงละครเซอร์ไพรส์ (30 วัน)",
+      "description": "ใช้เพื่อรับสกินโรงไฟฟ้า โรงละครเซอร์ไพรส์ (30 วัน)"
+    },
+    {
+      "name": "โรงละครเซอร์ไพรส์ (14 วัน)",
+      "description": "ใช้เพื่อรับสกินโรงไฟฟ้า โรงละครเซอร์ไพรส์ (14 วัน)"
+    },
+    {
+      "name": "โรงละครเซอร์ไพรส์ (7 วัน)",
+      "description": "ใช้เพื่อรับสกินโรงไฟฟ้า โรงละครเซอร์ไพรส์ (7 วัน)"
+    },
+    {
+      "name": "โรงละครเซอร์ไพรส์ (3 วัน)",
+      "description": "ใช้เพื่อรับสกินโรงไฟฟ้า โรงละครเซอร์ไพรส์ (3 วัน)"
+    },
+    {
+      "name": "โรงละครเซอร์ไพรส์ (1 วัน)",
+      "description": "ใช้เพื่อรับสกินโรงไฟฟ้า โรงละครเซอร์ไพรส์ (1 วัน)"
+    },
+    {
+      "name": "ทัวร์กระโดดโลดเต้น (ถาวร)",
+      "description": "ใช้เพื่อรับสกินเดินทัพ ทัวร์กระโดดโลดเต้น (ถาวร)"
+    },
+    {
+      "name": "ทัวร์กระโดดโลดเต้น (30 วัน)",
+      "description": "ใช้เพื่อรับสกินเดินทัพ ทัวร์กระโดดโลดเต้น (30 วัน)"
+    },
+    {
+      "name": "ทัวร์กระโดดโลดเต้น (14 วัน)",
+      "description": "ใช้เพื่อรับสกินเดินทัพ ทัวร์กระโดดโลดเต้น (14 วัน)"
+    },
+    {
+      "name": "ทัวร์กระโดดโลดเต้น (7 วัน)",
+      "description": "ใช้เพื่อรับสกินเดินทัพ ทัวร์กระโดดโลดเต้น (7 วัน)"
+    },
+    {
+      "name": "ทัวร์กระโดดโลดเต้น (3 วัน)",
+      "description": "ใช้เพื่อรับสกินเดินทัพ ทัวร์กระโดดโลดเต้น (3 วัน)"
+    },
+    {
+      "name": "ทัวร์กระโดดโลดเต้น (1 วัน)",
+      "description": "ใช้เพื่อรับสกินเดินทัพ ทัวร์กระโดดโลดเต้น (1 วัน)"
+    }
+  ],
+  "tr": [
+    {
+      "name": "İşaret (Bambu)",
+      "description": "Bambu'yu eğitmek için kullanılır."
+    },
+    {
+      "name": "Evcil Hayvan Yumurtası (Bambu)",
+      "description": "Belirlenen Evcil Hayvanı yumurtadan çıkarır: Bambu."
+    },
+    {
+      "name": "Göksel Kanatlar (Kalıcı)",
+      "description": "Yıldızların hep bir ağızdan şarkı söylediği bir gecede dünyaya gelen bu kanatlar, uçsuz bucaksız göklerin dünyaya bahşettiği bir armağandır."
+    },
+    {
+      "name": "Mitch",
+      "description": "Kahraman Mitch'i takıma almak ve yükseltmek için kullanılır"
+    },
+    {
+      "name": "Mitch (Parçacık)",
+      "description": "Kahraman Mitch'i takıma almak ve yükseltmek için kullanılır"
+    },
+    {
+      "name": "Dalgakıran (Parçacık)",
+      "description": "Mitch'in İmza Teçhizatı olan Dalgakıranı geliştirmek için kullanılır."
+    },
+    {
+      "name": "Nükleer Yakıt",
+      "description": "Enerjiyle dolup taşan bu yakıt, akıllıca kullanıldığında düzenli bir elektrik arzı sağlayabilir."
+    },
+    {
+      "name": "Şanlı Altın Yumurta",
+      "description": "Sezon sonunda üst sıralardaki Arena Şeflerine verilen özel bir Altın Yumurta. Elde edildiğinde İttifak kanalında otomatik olarak paylaşılır."
+    },
+    {
+      "name": "Nükleer Yakıt Haftalık Bilet Denemesi",
+      "description": "Nükleer Yakıt Haftalık Bileti için deneme öğesi. Saklanan açıklamada süre ve ödüller belirtilmemiştir."
+    },
+    {
+      "name": "Sertifika TP",
+      "description": "Sertifika Seviyesini yükseltmek için Sertifika TP kazan."
+    },
+    {
+      "name": "Sertifika TP",
+      "description": "Sertifika Seviyesini yükseltmek için Sertifika TP kazan."
+    },
+    {
+      "name": "Sertifika TP",
+      "description": "Sertifika Seviyesini yükseltmek için Sertifika TP kazan."
+    },
+    {
+      "name": "Sertifika TP",
+      "description": "Sertifika Seviyesini yükseltmek için Sertifika TP kazan."
+    },
+    {
+      "name": "Sürpriz Tiyatrosu (Kalıcı)",
+      "description": "Sürpriz Tiyatrosu (Kalıcı) Elektrik Santrali görünümünü elde etmek için kullanılır."
+    },
+    {
+      "name": "Sürpriz Tiyatrosu (30 gün)",
+      "description": "Sürpriz Tiyatrosu (30 gün) Elektrik Santrali görünümünü elde etmek için kullanılır."
+    },
+    {
+      "name": "Sürpriz Tiyatrosu (14 gün)",
+      "description": "Sürpriz Tiyatrosu (14 gün) Elektrik Santrali görünümünü elde etmek için kullanılır."
+    },
+    {
+      "name": "Sürpriz Tiyatrosu (7 gün)",
+      "description": "Sürpriz Tiyatrosu (7 gün) Elektrik Santrali görünümünü elde etmek için kullanılır."
+    },
+    {
+      "name": "Sürpriz Tiyatrosu (3 gün)",
+      "description": "Sürpriz Tiyatrosu (3 gün) Elektrik Santrali görünümünü elde etmek için kullanılır."
+    },
+    {
+      "name": "Sürpriz Tiyatrosu (1 gün)",
+      "description": "Sürpriz Tiyatrosu (1 gün) Elektrik Santrali görünümünü elde etmek için kullanılır."
+    },
+    {
+      "name": "Zıp Zıp Turu (Kalıcı)",
+      "description": "Zıp Zıp Turu (Kalıcı) yürüyüş görünümünü elde etmek için kullanılır."
+    },
+    {
+      "name": "Zıp Zıp Turu (30 gün)",
+      "description": "Zıp Zıp Turu (30 gün) yürüyüş görünümünü elde etmek için kullanılır."
+    },
+    {
+      "name": "Zıp Zıp Turu (14 gün)",
+      "description": "Zıp Zıp Turu (14 gün) yürüyüş görünümünü elde etmek için kullanılır."
+    },
+    {
+      "name": "Zıp Zıp Turu (7 gün)",
+      "description": "Zıp Zıp Turu (7 gün) yürüyüş görünümünü elde etmek için kullanılır."
+    },
+    {
+      "name": "Zıp Zıp Turu (3 gün)",
+      "description": "Zıp Zıp Turu (3 gün) yürüyüş görünümünü elde etmek için kullanılır."
+    },
+    {
+      "name": "Zıp Zıp Turu (1 gün)",
+      "description": "Zıp Zıp Turu (1 gün) yürüyüş görünümünü elde etmek için kullanılır."
+    }
+  ],
+  "ms": [
+    {
+      "name": "Tanda (Bamboo)",
+      "description": "Digunakan untuk melatih Bamboo."
+    },
+    {
+      "name": "Telur Haiwan Peliharaan (Bamboo)",
+      "description": "Menetaskan Haiwan Peliharaan yang ditetapkan: Bamboo."
+    },
+    {
+      "name": "Sayap Samawi (Kekal)",
+      "description": "Lahir pada malam bintang-bintang menyanyi serentak, sayap ini adalah penghormatan yang dianugerahkan oleh syurga kepada dunia."
+    },
+    {
+      "name": "Mitch",
+      "description": "Digunakan untuk merekrut dan menaik taraf Wira, Mitch"
+    },
+    {
+      "name": "Mitch (Serpihan)",
+      "description": "Digunakan untuk merekrut dan menaik taraf Wira, Mitch"
+    },
+    {
+      "name": "Pemecah Ombak (Serpihan)",
+      "description": "Digunakan untuk mempertingkat Gear Eksklusif Mitch: Pemecah Ombak."
+    },
+    {
+      "name": "Bahan Api Nuklear",
+      "description": "Dipenuhi tenaga, bahan api ini boleh menyediakan bekalan elektrik yang stabil apabila digunakan dengan bijak."
+    },
+    {
+      "name": "Kejayaan Emas Telur",
+      "description": "Sebuah Telur Emas khas eksklusif kepada Ketua Arena berkedudukan tinggi pada akhir musim. Ia dikongsi secara automatik di saluran Perikatan apabila diperoleh."
+    },
+    {
+      "name": "Percubaan Pas Mingguan Bahan Api Nuklear",
+      "description": "Item percubaan untuk Pas Mingguan Bahan Api Nuklear. Tempoh dan ganjaran tidak dinyatakan dalam keterangan yang disimpan."
+    },
+    {
+      "name": "Pensijilan EXP",
+      "description": "Dapatkan EXP Pensijilan untuk meningkatkan Tahap Pensijilan."
+    },
+    {
+      "name": "Pensijilan EXP",
+      "description": "Dapatkan EXP Pensijilan untuk meningkatkan Tahap Pensijilan."
+    },
+    {
+      "name": "Pensijilan EXP",
+      "description": "Dapatkan EXP Pensijilan untuk meningkatkan Tahap Pensijilan."
+    },
+    {
+      "name": "Pensijilan EXP",
+      "description": "Dapatkan EXP Pensijilan untuk meningkatkan Tahap Pensijilan."
+    },
+    {
+      "name": "Teater Kejutan (Kekal)",
+      "description": "Gunakan untuk mendapatkan rupa Loji Kuasa Teater Kejutan (Kekal)."
+    },
+    {
+      "name": "Teater Kejutan (30 hari)",
+      "description": "Gunakan untuk mendapatkan rupa Loji Kuasa Teater Kejutan (30 hari)."
+    },
+    {
+      "name": "Teater Kejutan (14 hari)",
+      "description": "Gunakan untuk mendapatkan rupa Loji Kuasa Teater Kejutan (14 hari)."
+    },
+    {
+      "name": "Teater Kejutan (7 hari)",
+      "description": "Gunakan untuk mendapatkan rupa Loji Kuasa Teater Kejutan (7 hari)."
+    },
+    {
+      "name": "Teater Kejutan (3 hari)",
+      "description": "Gunakan untuk mendapatkan rupa Loji Kuasa Teater Kejutan (3 hari)."
+    },
+    {
+      "name": "Teater Kejutan (1 hari)",
+      "description": "Gunakan untuk mendapatkan rupa Loji Kuasa Teater Kejutan (1 hari)."
+    },
+    {
+      "name": "Jelajah Melompat (Kekal)",
+      "description": "Gunakan untuk mendapatkan rupa perarakan Jelajah Melompat (Kekal)."
+    },
+    {
+      "name": "Jelajah Melompat (30 hari)",
+      "description": "Gunakan untuk mendapatkan rupa perarakan Jelajah Melompat (30 hari)."
+    },
+    {
+      "name": "Jelajah Melompat (14 hari)",
+      "description": "Gunakan untuk mendapatkan rupa perarakan Jelajah Melompat (14 hari)."
+    },
+    {
+      "name": "Jelajah Melompat (7 hari)",
+      "description": "Gunakan untuk mendapatkan rupa perarakan Jelajah Melompat (7 hari)."
+    },
+    {
+      "name": "Jelajah Melompat (3 hari)",
+      "description": "Gunakan untuk mendapatkan rupa perarakan Jelajah Melompat (3 hari)."
+    },
+    {
+      "name": "Jelajah Melompat (1 hari)",
+      "description": "Gunakan untuk mendapatkan rupa perarakan Jelajah Melompat (1 hari)."
+    }
+  ],
+  "ar": [
+    {
+      "name": "علامة (بامبو)",
+      "description": "تُستخدم لتدريب بامبو."
+    },
+    {
+      "name": "بيضة حيوان أليف (بامبو)",
+      "description": "تفقس الحيوان الأليف المحدد: بامبو."
+    },
+    {
+      "name": "أجنحة سماوية (دائمة)",
+      "description": "وُلدت هذه الأجنحة في ليلة غنّت فيها النجوم معًا، وهي هدية من السماء الفسيحة إلى العالم."
+    },
+    {
+      "name": "ميتش",
+      "description": "يُستخدم لتجنيد البطل ميتش وترقيته."
+    },
+    {
+      "name": "ميتش (شظية)",
+      "description": "تُستخدم لتجنيد البطل ميتش وترقيته."
+    },
+    {
+      "name": "كاسر الأمواج (شظية)",
+      "description": "تُستخدم لتعزيز معدات ميتش المميزة، كاسر الأمواج."
+    },
+    {
+      "name": "وقود نووي",
+      "description": "وقود غني بالطاقة يمكنه توفير الكهرباء باستمرار عند استخدامه بحكمة."
+    },
+    {
+      "name": "البيضة الذهبية للمجد",
+      "description": "بيضة ذهبية خاصة بالقادة الأعلى ترتيبًا في الساحة عند نهاية الموسم. تُنشر تلقائيًا في قناة التحالف عند الحصول عليها."
+    },
+    {
+      "name": "تجربة التصريح الأسبوعي للوقود النووي",
+      "description": "عنصر تجريبي للتصريح الأسبوعي للوقود النووي. لا يحدد الوصف المحفوظ المدة أو المكافآت."
+    },
+    {
+      "name": "خبرة الاعتماد",
+      "description": "اكتسب خبرة الاعتماد لرفع مستوى الاعتماد."
+    },
+    {
+      "name": "خبرة الاعتماد",
+      "description": "اكتسب خبرة الاعتماد لرفع مستوى الاعتماد."
+    },
+    {
+      "name": "خبرة الاعتماد",
+      "description": "اكتسب خبرة الاعتماد لرفع مستوى الاعتماد."
+    },
+    {
+      "name": "خبرة الاعتماد",
+      "description": "اكتسب خبرة الاعتماد لرفع مستوى الاعتماد."
+    },
+    {
+      "name": "مسرح المفاجآت (دائم)",
+      "description": "يُستخدم للحصول على مظهر محطة الطاقة «مسرح المفاجآت (دائم)»."
+    },
+    {
+      "name": "مسرح المفاجآت (30 يومًا)",
+      "description": "يُستخدم للحصول على مظهر محطة الطاقة «مسرح المفاجآت (30 يومًا)»."
+    },
+    {
+      "name": "مسرح المفاجآت (14 يومًا)",
+      "description": "يُستخدم للحصول على مظهر محطة الطاقة «مسرح المفاجآت (14 يومًا)»."
+    },
+    {
+      "name": "مسرح المفاجآت (7 أيام)",
+      "description": "يُستخدم للحصول على مظهر محطة الطاقة «مسرح المفاجآت (7 أيام)»."
+    },
+    {
+      "name": "مسرح المفاجآت (3 أيام)",
+      "description": "يُستخدم للحصول على مظهر محطة الطاقة «مسرح المفاجآت (3 أيام)»."
+    },
+    {
+      "name": "مسرح المفاجآت (يوم واحد)",
+      "description": "يُستخدم للحصول على مظهر محطة الطاقة «مسرح المفاجآت (يوم واحد)»."
+    },
+    {
+      "name": "جولة القفز (دائم)",
+      "description": "يُستخدم للحصول على مظهر المسير «جولة القفز (دائم)»."
+    },
+    {
+      "name": "جولة القفز (30 يومًا)",
+      "description": "يُستخدم للحصول على مظهر المسير «جولة القفز (30 يومًا)»."
+    },
+    {
+      "name": "جولة القفز (14 يومًا)",
+      "description": "يُستخدم للحصول على مظهر المسير «جولة القفز (14 يومًا)»."
+    },
+    {
+      "name": "جولة القفز (7 أيام)",
+      "description": "يُستخدم للحصول على مظهر المسير «جولة القفز (7 أيام)»."
+    },
+    {
+      "name": "جولة القفز (3 أيام)",
+      "description": "يُستخدم للحصول على مظهر المسير «جولة القفز (3 أيام)»."
+    },
+    {
+      "name": "جولة القفز (يوم واحد)",
+      "description": "يُستخدم للحصول على مظهر المسير «جولة القفز (يوم واحد)»."
+    }
+  ],
+  "vi": [
+    {
+      "name": "Dấu Ấn (Bamboo)",
+      "description": "Dùng để huấn luyện Bamboo."
+    },
+    {
+      "name": "Trứng Thú Cưng (Bamboo)",
+      "description": "Nở ra thú cưng chỉ định: Bamboo."
+    },
+    {
+      "name": "Đôi Cánh Thiên Giới (Vĩnh viễn)",
+      "description": "Ra đời trong đêm các vì sao đồng thanh hát, đôi cánh là món quà mà bầu trời bao la ban tặng thế gian."
+    },
+    {
+      "name": "Mitch",
+      "description": "Dùng để chiêu mộ và nâng bậc anh hùng Mitch."
+    },
+    {
+      "name": "Mitch (Mảnh)",
+      "description": "Dùng để chiêu mộ và nâng bậc anh hùng Mitch."
+    },
+    {
+      "name": "Phá Sóng (Mảnh)",
+      "description": "Dùng để cường hóa trang bị đặc trưng của Mitch, Phá Sóng."
+    },
+    {
+      "name": "Nhiên Liệu Hạt Nhân",
+      "description": "Chứa nguồn năng lượng lớn, loại nhiên liệu này có thể cung cấp điện ổn định khi được sử dụng hợp lý."
+    },
+    {
+      "name": "Trứng Vàng Vinh Quang",
+      "description": "Trứng Vàng đặc biệt dành cho các thủ lĩnh đứng đầu Đấu Trường khi kết thúc mùa. Trứng tự động được chia sẻ trong kênh Liên Minh khi nhận."
+    },
+    {
+      "name": "Vé dùng thử tuần Nhiên Liệu Hạt Nhân",
+      "description": "Vật phẩm dùng thử vé tuần Nhiên Liệu Hạt Nhân. Mô tả lưu trữ không nêu thời hạn hoặc phần thưởng."
+    },
+    {
+      "name": "EXP Chứng Nhận",
+      "description": "Nhận EXP Chứng Nhận để tăng cấp Chứng Nhận."
+    },
+    {
+      "name": "EXP Chứng Nhận",
+      "description": "Nhận EXP Chứng Nhận để tăng cấp Chứng Nhận."
+    },
+    {
+      "name": "EXP Chứng Nhận",
+      "description": "Nhận EXP Chứng Nhận để tăng cấp Chứng Nhận."
+    },
+    {
+      "name": "EXP Chứng Nhận",
+      "description": "Nhận EXP Chứng Nhận để tăng cấp Chứng Nhận."
+    },
+    {
+      "name": "Nhà Hát Bất Ngờ (Vĩnh viễn)",
+      "description": "Dùng để nhận ngoại hình Nhà Máy Điện Nhà Hát Bất Ngờ (Vĩnh viễn)."
+    },
+    {
+      "name": "Nhà Hát Bất Ngờ (30 ngày)",
+      "description": "Dùng để nhận ngoại hình Nhà Máy Điện Nhà Hát Bất Ngờ (30 ngày)."
+    },
+    {
+      "name": "Nhà Hát Bất Ngờ (14 ngày)",
+      "description": "Dùng để nhận ngoại hình Nhà Máy Điện Nhà Hát Bất Ngờ (14 ngày)."
+    },
+    {
+      "name": "Nhà Hát Bất Ngờ (7 ngày)",
+      "description": "Dùng để nhận ngoại hình Nhà Máy Điện Nhà Hát Bất Ngờ (7 ngày)."
+    },
+    {
+      "name": "Nhà Hát Bất Ngờ (3 ngày)",
+      "description": "Dùng để nhận ngoại hình Nhà Máy Điện Nhà Hát Bất Ngờ (3 ngày)."
+    },
+    {
+      "name": "Nhà Hát Bất Ngờ (1 ngày)",
+      "description": "Dùng để nhận ngoại hình Nhà Máy Điện Nhà Hát Bất Ngờ (1 ngày)."
+    },
+    {
+      "name": "Chuyến Đi Nhảy Nhót (Vĩnh viễn)",
+      "description": "Dùng để nhận ngoại hình hành quân Chuyến Đi Nhảy Nhót (Vĩnh viễn)."
+    },
+    {
+      "name": "Chuyến Đi Nhảy Nhót (30 ngày)",
+      "description": "Dùng để nhận ngoại hình hành quân Chuyến Đi Nhảy Nhót (30 ngày)."
+    },
+    {
+      "name": "Chuyến Đi Nhảy Nhót (14 ngày)",
+      "description": "Dùng để nhận ngoại hình hành quân Chuyến Đi Nhảy Nhót (14 ngày)."
+    },
+    {
+      "name": "Chuyến Đi Nhảy Nhót (7 ngày)",
+      "description": "Dùng để nhận ngoại hình hành quân Chuyến Đi Nhảy Nhót (7 ngày)."
+    },
+    {
+      "name": "Chuyến Đi Nhảy Nhót (3 ngày)",
+      "description": "Dùng để nhận ngoại hình hành quân Chuyến Đi Nhảy Nhót (3 ngày)."
+    },
+    {
+      "name": "Chuyến Đi Nhảy Nhót (1 ngày)",
+      "description": "Dùng để nhận ngoại hình hành quân Chuyến Đi Nhảy Nhót (1 ngày)."
+    }
+  ],
+  "nb": [
+    {
+      "name": "Merke (Bamboo)",
+      "description": "Brukes til å trene Bamboo."
+    },
+    {
+      "name": "Kjæledyregg (Bamboo)",
+      "description": "Klekker det angitte kjæledyret: Bamboo."
+    },
+    {
+      "name": "Himmelske vinger (Permanent)",
+      "description": "Disse vingene ble til en natt da stjernene sang i kor, som en gave fra den vide himmelen til verden."
+    },
+    {
+      "name": "Mitch",
+      "description": "Brukes til å rekruttere og oppgradere helten Mitch."
+    },
+    {
+      "name": "Mitch (Fragment)",
+      "description": "Brukes til å rekruttere og oppgradere helten Mitch."
+    },
+    {
+      "name": "Bølgebryter (Fragment)",
+      "description": "Brukes til å forbedre Mitchs signaturutstyr, Bølgebryter."
+    },
+    {
+      "name": "Kjernebrensel",
+      "description": "Dette energirike brenselet kan gi en jevn strømforsyning når det brukes fornuftig."
+    },
+    {
+      "name": "Ærens gullegg",
+      "description": "Et spesielt gullegg for de høyest rangerte arenalederne ved sesongslutt. Det deles automatisk i alliansekanalen når det mottas."
+    },
+    {
+      "name": "Prøve på ukespass for kjernebrensel",
+      "description": "Prøvegjenstand for ukespasset for kjernebrensel. Den bevarte beskrivelsen oppgir ikke varighet eller belønninger."
+    },
+    {
+      "name": "Sertifiserings-EXP",
+      "description": "Få sertifiserings-EXP for å øke sertifiseringsnivået."
+    },
+    {
+      "name": "Sertifiserings-EXP",
+      "description": "Få sertifiserings-EXP for å øke sertifiseringsnivået."
+    },
+    {
+      "name": "Sertifiserings-EXP",
+      "description": "Få sertifiserings-EXP for å øke sertifiseringsnivået."
+    },
+    {
+      "name": "Sertifiserings-EXP",
+      "description": "Få sertifiserings-EXP for å øke sertifiseringsnivået."
+    },
+    {
+      "name": "Overraskelsesteater (Permanent)",
+      "description": "Bruk for å få kraftverkutseendet Overraskelsesteater (Permanent)."
+    },
+    {
+      "name": "Overraskelsesteater (30 dager)",
+      "description": "Bruk for å få kraftverkutseendet Overraskelsesteater (30 dager)."
+    },
+    {
+      "name": "Overraskelsesteater (14 dager)",
+      "description": "Bruk for å få kraftverkutseendet Overraskelsesteater (14 dager)."
+    },
+    {
+      "name": "Overraskelsesteater (7 dager)",
+      "description": "Bruk for å få kraftverkutseendet Overraskelsesteater (7 dager)."
+    },
+    {
+      "name": "Overraskelsesteater (3 dager)",
+      "description": "Bruk for å få kraftverkutseendet Overraskelsesteater (3 dager)."
+    },
+    {
+      "name": "Overraskelsesteater (1 dag)",
+      "description": "Bruk for å få kraftverkutseendet Overraskelsesteater (1 dag)."
+    },
+    {
+      "name": "Hoppetur (Permanent)",
+      "description": "Bruk for å få marsjutseendet Hoppetur (Permanent)."
+    },
+    {
+      "name": "Hoppetur (30 dager)",
+      "description": "Bruk for å få marsjutseendet Hoppetur (30 dager)."
+    },
+    {
+      "name": "Hoppetur (14 dager)",
+      "description": "Bruk for å få marsjutseendet Hoppetur (14 dager)."
+    },
+    {
+      "name": "Hoppetur (7 dager)",
+      "description": "Bruk for å få marsjutseendet Hoppetur (7 dager)."
+    },
+    {
+      "name": "Hoppetur (3 dager)",
+      "description": "Bruk for å få marsjutseendet Hoppetur (3 dager)."
+    },
+    {
+      "name": "Hoppetur (1 dag)",
+      "description": "Bruk for å få marsjutseendet Hoppetur (1 dag)."
+    }
+  ]
+}

@@ -38,11 +38,11 @@ function parseModifiers(level){
  }
  return ordered;
 }
-function buildSkillValues(capture,languageInput){
+function buildSkillValues(capture,languageInput,heroIds=require('../data/xssr-heroes.json').heroes.filter(h=>Number.isInteger(h.clientId)).map(h=>h.id)){
  const allHeroes=capture.table('survivor'),types=capture.table('survivor_skill_type'),main=capture.table('survivor_skill_main');
  const maps=Object.fromEntries(Object.entries(TABLES).map(([alias,name])=>[alias,new Map(capture.table(name).map(r=>[r.Id,r]))]));
  const skills={},heroSkills={},joins=[];
- for(const entry of require('../data/xssr-heroes.json').heroes){
+ for(const id of heroIds){const entry={id};
   const hero=allHeroes.find(r=>r.Id==='survivor_'+entry.id);assert(hero,'Missing bound hero '+entry.id);const heroId=hero.InternalId;heroSkills[heroId]=hero.SkillConfig.map(r=>r.key);
   for(const {key:id}of hero.SkillConfig){
    const skill=types.find(r=>r.InternalId===id);assert.equal(skill.Survivor.internalId,heroId);
@@ -74,7 +74,7 @@ function buildSkillValues(capture,languageInput){
 }
 if(require.main===module){
  const args=process.argv.slice(2),get=k=>args[args.indexOf(k)+1];assert(args.includes('--source')&&args.includes('--languages'),'Usage: --source CAPTURE --languages DICTIONARIES [--out FILE]');
- const result=buildSkillValues(createCapture(get('--source')),readLanguages(get('--languages'))),out=path.resolve(args.includes('--out')?get('--out'):path.join(__dirname,'../data/xssr-skill-values.json'));
+ let result=buildSkillValues(createCapture(get('--source')),readLanguages(get('--languages')),args.includes('--heroes')?get('--heroes').split(','):undefined);const out=path.resolve(args.includes('--out')?get('--out'):path.join(__dirname,'../data/xssr-skill-values.json'));if(args.includes('--merge')){const prior=JSON.parse(fs.readFileSync(out));for(const[id,skill]of Object.entries(result.skills))prior.skills[id]={...skill,version:result.version,indexSHA256:result.indexSHA256};Object.assign(prior.heroSkills,result.heroSkills);prior.joins=[...prior.joins.filter(j=>!Object.hasOwn(result.heroSkills,j.heroId)),...result.joins.map(j=>({...j,version:result.version,indexSHA256:result.indexSHA256}))];result=prior;}
  fs.writeFileSync(out,JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({skills:Object.keys(result.skills).length,levels:Object.values(result.skills).reduce((n,s)=>n+Object.keys(s.levels).length,0),parameters:result.joins.length}));
 }
 module.exports={buildSkillValues,parseModifiers,formatParameter};

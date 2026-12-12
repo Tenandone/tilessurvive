@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "reviewedOn": "2026-11-05",
+  "reviewedOn": "2026-12-12",
   "baseline": "c0cd3a3aea12e5e16550c36e0f77b63846d13948",
-  "retainedBasePolicy": "Preserve the 28 existing hero identities; retained publication is not a new independent verification of live availability in every State.",
+  "retainedBasePolicy": "Preserve every verified hero identity. Registration depends on reliable client or official evidence, not launch or server unlock status.",
   "newPublished": [
     {
       "id": "lava",
@@ -24,12 +24,12 @@
     "lucky-promoted",
     "sarge-promoted"
   ],
-  "heldFormReason": "The retained client explicitly defines each relationship. Named live release and applicable State conditions have not been independently established. Eva requires client version 2.6.800 and has no joined promotion group in this corpus.",
+  "heldFormReason": "These six records are promoted forms of existing heroes, not additional hero identities. Keep their own skill and growth conditions.",
   "pending": [
     {
       "id": "furiosa",
       "sourceName": "Furiosa",
-      "status": "released-by-official-announcement; verified-client-2.6.300",
+      "status": "verified-client-data",
       "sources": [
         "https://tilesurvivegame.com/en/blog/1198",
         "https://tilesurvivegame.com/en/blog/1206"
@@ -145,24 +145,51 @@
     {
       "id": "alita",
       "sourceName": "Alita",
-      "status": "upcoming-as-of-2026-11-03; verified-client-2.6.300",
+      "status": "verified-client-data",
       "sources": [
         "https://tilesurvivegame.com/en/blog/1213",
         "https://x.com/TilesSurvive/status/2117559350147379648"
       ],
       "clientId": 25300244,
       "clientData": "data/xssr-details.json"
+    },
+    {
+      "id": "mitch",
+      "sourceName": "Mitch",
+      "status": "verified-client-data",
+      "clientId": 25300245,
+      "sources": [
+        "https://tilesurvivegame.com/en/blog/1253",
+        "https://tilesurvivegame.com/ko/blog/1258"
+      ],
+      "clientData": "data/xssr-details.json"
+    },
+    {
+      "id": "vulcan",
+      "sourceName": "Vulcan",
+      "status": "official-data",
+      "clientId": null,
+      "sources": [
+        "https://tilesurvivegame.com/en/blog/1283",
+        "https://tilesurvivegame.com/ko/blog/1288"
+      ]
     }
   ],
-  "imagePolicy": "Retained authentic Lava portrait and skill icons; verified current-client native Furiosa and Alita portraits, skill icons and gear icons. Native keys and hashes are bound in data/xssr-presentation.json. No benchmark artwork is published.",
+  "imagePolicy": "Retained authentic Lava, Furiosa and Alita assets retain their own 2.6.300 source provenance; Mitch portrait and icon are verified 2.6.400 assets. Native keys and hashes are bound per asset in data/xssr-presentation.json. Vulcan has no verified character image and uses no substitute hero art.",
   "officialCatalog": "data/xssr-heroes.json",
   "supplementalClient": {
-    "game": "2.6.300",
-    "build": 1531,
-    "reviewedOn": "2026-11-05",
+    "game": "2.6.400",
+    "build": 1546,
+    "reviewedOn": "2026-12-12",
     "data": "data/xssr-details.json",
     "growthProfiles": "data/hero-growth-profiles.json",
     "skillValues": "data/xssr-skill-values.json",
     "clientPresenceProvesLiveRelease": false
+  },
+  "publicationPolicy": {
+    "requiresLaunch": false,
+    "requiresServerUnlock": false,
+    "requiresVerifiedExistence": true,
+    "missingNumericValues": "unknown; excluded from numeric calculations"
   }
 }

@@ -25,7 +25,7 @@ python -B scripts/client-audit/compare.py --before "<previous-review>/cfg" --aft
 
 첫 스냅샷은 `--before`를 생략한다. 신규/삭제/변경 class+ID가 있으면 diff는 `REVIEW_NEW_DATA`와 exit2를 반환한다. 변경 파일·레코드·언어·이미지·출시 근거를 검토한 뒤에만 결과의 정확한 `changeSHA256`을 `--ack-change-sha`로 전달한다. 이 인수는 구조적 오류를 무시하지 않는다. 다른 스냅샷과의 diff는 시간순·출시순을 자동으로 증명하지 않는다.
 
-선택된 typed 참조의 고아, 파싱 실패, 정규화 차이, 같은 class+ID의 상충 값은 구조 gate를 실패시킨다. 정수 map key, 문자열 ID, EId, nonzero reference tag는 별도의 도메인 의미 검증이 필요하며 고아 0만으로 안전하다고 판단하지 않는다. `scripts/build-hero-pet-relations.js`의 검증된 소비 계약과 이미지 연결 검사는 이 범용 검사 다음에 별도로 실행한다. 새 영웅·펫이 diff에 나오더라도 출시는 자동 승인하지 않는다.
+선택된 typed 참조의 고아, 파싱 실패, 정규화 차이, 같은 class+ID의 상충 값은 구조 gate를 실패시킨다. 정수 map key, 문자열 ID, EId, nonzero reference tag는 별도의 도메인 의미 검증이 필요하며 고아 0만으로 안전하다고 판단하지 않는다. `scripts/build-hero-pet-relations.js`의 검증된 소비 계약과 이미지 연결 검사는 이 범용 검사 다음에 별도로 실행한다. 새 영웅·펫 후보는 플레이어 객체와 NPC·중복·진급형을 구분한 뒤 게시하며, 실제 출시나 서버 해금은 게시의 선행 조건이 아니다.
 
 ## 언어·Lua 원본 대조
 
@@ -54,3 +54,20 @@ python -B scripts/client-audit/test_audit.py
 - type4의 8바이트는 보존하며 signedLE64는 후보일 뿐이다. 전체 필드에 임의 단위나 게임 공식을 부여하지 않는다.
 - 보관 자료 밖의 새 APK, 서버 상태, 미확보 파일의 분모는 알 수 없다. 전체 게임 추출률/완전 해석률을 만들지 않는다.
 - 이 도구는 원본 감사 도구다. 사이트 release gate, 21개 언어·URL·UI 회귀, 운영 확인을 대체하지 않는다.
+
+## 2026-12 콘텐츠 갱신 경로
+
+Node 22 환경에서 기존 보관 코호트를 사용한다. 공개 공지의 최신 버전과 실제 확보한 원본 버전은 별개다. 현재 숫자 자료는 2.6.400/1546이며, 일부 재사용 이미지는 자체 2.6.300 출처를 유지한다. 버전·index SHA·원본 SHA는 영웅/스킬/성장/이미지별 바인딩으로 검증한다.
+
+```powershell
+node scripts/build-xssr-skill-values.js --source "<capture>" --languages "<dictionaries>" --out "<private-review>/xssr-skill-values.json"
+node scripts/build-xssr-details.js --source "<capture>" --languages "<dictionaries>" --skill-values "<private-review>/xssr-skill-values.json" --out "<private-review>/details"
+node scripts/build-hero-growth-caps.js --source "<capture>" --out "<private-review>/hero-growth-caps.json"
+npm run updates:check
+```
+
+두 XSSR 빌더의 기본 대상은 정수 clientId가 검증된 영웅이다. 새 영웅 전체 탐지는 이름/ID 범위 검색 대신 전체 Survivor 테이블 비교로 수행한다. 공식 공지만 있는 영웅은 `data/xssr-heroes.json`과 21언어 경로·문구로 등록하며, 미확보 clientId·스킬 수치·성장 비용·이미지를 만들지 않는다. `release.status`는 검색·비교·등록 허가 조건이 아니다.
+
+공식 시스템 변경은 `data/game-updates.json`과 `data/game-updates-copy.json`을 갱신한다. 장비 레벨을 성급으로 단순 치환하지 않으며, 서로 다른 EXP 곡선의 적용 조건이 미확정이면 기존 표 범위를 표시한다. 원본 검토를 마친 공개용 부분집합만 반영하고 `node scripts/sync-xssr-formation.js`로 검증된 편성 바인딩을 갱신한다.
+
+원본 재구성 테스트는 `TILES_CLIENT_CORPUS`, `XSSR_CAPTURE_ROOT`(2.6.300), `XSSR_CAPTURE_26400_ROOT`(2.6.400)에 비공개 경로를 설정한다. 이 경로와 원본/DB/전체 추출물은 저장소에 넣지 않는다. 격리 작업 공간에서 `npm run build` 후 전체 회귀 검사와 두 번째 빌드의 변경 0건을 확인한다. `npm run build:release:check`는 이미 생성된 전체 산출물을 엄격히 검증하며, push/배포를 수행하지 않는다.

@@ -26,7 +26,7 @@
         "gearSkill": "Gear skill",
         "unknown": "Details pending",
         "invalidRange": "Choose a valid range with the target at or above the current value.",
-        "previewCalc": "Growth costs are available; release timing still depends on your State.",
+        "previewCalc": "Materials required for the configured target skill level.",
         "rank": "Stars",
         "rankGrowth": "Star growth",
         "rankNote": "Each star has 6 steps. The 10 recruitment fragments are separate.",
@@ -54,7 +54,7 @@
         "toLevel": "Target level",
         "calculate": "Calculate",
         "skillCosts": "Skill upgrade materials (SLG)",
-        "skillCostNote": "Materials for the configured destination level; actual unlocks depend on your State.",
+        "skillCostNote": "Materials required for the configured target skill level.",
         "gearCostNote": "Materials for each destination level.",
         "fragments": "Hero fragments",
         "universalNote": "For a hero you already own, 1 universal fragment converts to 1 hero fragment. Tables and calculators use hero-specific fragments.",
@@ -85,6 +85,12 @@
           "Carrot bombs deal area damage.",
           "Raises her Crit for the whole battle.",
           "Increases all her stats."
+        ],
+        "mitch": [
+          "Swings his surfboard down with a powerful slam, dealing damage equal to 100% of Attack to enemies in front and reducing their Skill Damage by 5% for 3 sec.",
+          "\"Now that's what I call riding the waves!\"\nMitch surges forward on a wave, dealing damage equal to 1000% of his Attack to enemies along the way. He then enters the Raging Tide state for 6 sec. During this time, his Auto Attack Damage increases by 100%, and his Attack Range increases by 50%.",
+          "When using an Active Skill, grants a shield equal to 300% of Mitch's Attack to himself and the allied Hero with the lowest Health. The shield lasts for 5 sec.",
+          "Mitch's all Stats +20%."
         ]
       },
       "petReasons": {
@@ -113,7 +119,7 @@
         "gearSkill": "장비 스킬",
         "unknown": "상세 정보 준비 중",
         "invalidRange": "목표가 현재 값 이상인 유효한 구간을 선택하세요.",
-        "previewCalc": "성장 비용을 확인할 수 있으며, 실제 출시 시점은 서버별로 다릅니다.",
+        "previewCalc": "설정된 목표 스킬 레벨에 필요한 재료입니다.",
         "rank": "성급",
         "rankGrowth": "성급 성장",
         "rankNote": "성급마다 6스텝이 있습니다. 모집 조각 10개는 별도입니다.",
@@ -141,7 +147,7 @@
         "toLevel": "목표 레벨",
         "calculate": "계산",
         "skillCosts": "스킬 강화 재료 (SLG)",
-        "skillCostNote": "설정된 목표 레벨에 필요한 재료입니다. 실제 해금은 서버에 따라 다릅니다.",
+        "skillCostNote": "설정된 목표 스킬 레벨에 필요한 재료입니다.",
         "gearCostNote": "각 목표 레벨에 필요한 재료입니다.",
         "fragments": "영웅 조각",
         "universalNote": "보유한 영웅은 공용 조각 1개를 전용 조각 1개로 교환할 수 있습니다. 표와 계산기는 전용 조각 기준입니다.",
@@ -172,6 +178,12 @@
           "당근 폭탄으로 범위 피해를 줍니다.",
           "전투가 끝날 때까지 자신의 치명타를 높입니다.",
           "자신의 모든 속성을 높입니다."
+        ],
+        "mitch": [
+          "서핑보드를 휘둘러 전방을 강하게 내리친 다음, 앞방의 적군에게 공격력의 100%만큼 대미지를 입히고 해당 적군이 입히는 스킬 대미지를 5% 감소시키며, 3초간 지속됩니다.",
+          "\"이거야말로 진정한 파도타기지!\"\n파도를 타고 전방으로 돌진해 경로상의 적에게 공격력의 1000%만큼 대미지를 입힙니다. 이후 분노의 파도 상태에 들어가며, 6초간 지속됩니다. 지속 시간 동안 자동 공격 대미지가 100% 증가하고, 공격 범위가 50% 증가합니다.",
+          "전투 스킬 사용 시 자신과 현재 체력 비율이 가장 낮은 아군 영웅에게 미치 공격력의 300%만큼 실드를 부여하며, 5초간 지속됩니다.",
+          "자신의 모든 속성이 20% 증가합니다."
         ]
       },
       "petReasons": {
@@ -200,7 +212,7 @@
         "gearSkill": "装備スキル",
         "unknown": "詳細準備中",
         "invalidRange": "目標が現在値以上となる有効な範囲を選んでください。",
-        "previewCalc": "育成費用を確認できます。実際の登場時期はサーバーごとに異なります。",
+        "previewCalc": "設定された目標スキルレベルに必要な素材です。",
         "rank": "星ランク",
         "rankGrowth": "星ランク育成",
         "rankNote": "各星ランクは6ステップです。募集用の欠片10個は別です。",
@@ -228,7 +240,7 @@
         "toLevel": "目標レベル",
         "calculate": "計算",
         "skillCosts": "スキル強化素材（SLG）",
-        "skillCostNote": "設定された到達レベルに必要な素材です。実際の解放はステートによって異なります。",
+        "skillCostNote": "設定された目標スキルレベルに必要な素材です。",
         "gearCostNote": "各到達レベルに必要な素材です。",
         "fragments": "英雄の欠片",
         "universalNote": "所有済みの英雄は共通の欠片1個を専用の欠片1個と交換できます。表と計算は専用の欠片を基準にしています。",
@@ -259,6 +271,12 @@
           "ニンジン爆弾で範囲ダメージを与えます。",
           "戦闘終了まで自身のクリティカルを高めます。",
           "自身の全能力値を高めます。"
+        ],
+        "mitch": [
+          "サーフボードを勢いよく振り下ろし、前方の敵に攻撃力の100%に相当するダメージを与えます。さらに、対象の敵がスキルで与えるダメージを5%減少させます。効果は3秒間持続します",
+          "「本物の波乗り、見せてやるぜ！」\n波に乗って前方へ突進し、進路上の敵に攻撃力の1000%に相当するダメージを与えます。その後、怒涛状態となり、6秒間、自動攻撃のダメージが100%上昇し、攻撃範囲が50%拡大します",
+          "アクティブ発動時、自身と残りHPの割合が最も低い味方英雄に、ミッチの攻撃力の300%に相当する耐久値のシールドを付与します。シールドは5秒間持続します",
+          "自身の全ステータスが20%上昇します"
         ]
       },
       "petReasons": {
@@ -287,7 +305,7 @@
         "gearSkill": "裝備技能",
         "unknown": "詳細資訊待補充",
         "invalidRange": "請選擇有效區間，目標不得低於目前值。",
-        "previewCalc": "可查看成長成本，實際開放時間仍取決於伺服器。",
+        "previewCalc": "達到設定的目標技能等級所需材料。",
         "rank": "星級",
         "rankGrowth": "星級成長",
         "rankNote": "每個星級有6個步驟，招募所需10個碎片另計。",
@@ -315,7 +333,7 @@
         "toLevel": "目標等級",
         "calculate": "計算",
         "skillCosts": "技能升級材料（SLG）",
-        "skillCostNote": "設定目標等級所需的材料；實際解鎖依伺服器而異。",
+        "skillCostNote": "達到設定的目標技能等級所需材料。",
         "gearCostNote": "每個目標等級所需的材料。",
         "fragments": "英雄碎片",
         "universalNote": "已擁有的英雄可按1個通用碎片兌換1個專屬碎片。表格與計算器均按專屬碎片計算。",
@@ -346,6 +364,12 @@
           "胡蘿蔔炸彈造成範圍傷害。",
           "整場戰鬥中提高自身暴擊。",
           "提高自身所有屬性。"
+        ],
+        "mitch": [
+          "揮動衝浪板向前重砸，對前方敵人造成攻擊力100%的傷害，並使其造成的技能傷害降低5%，持續3秒。",
+          "「讓你見識真正的乘風破浪！」\n乘浪向前衝鋒，對沿途敵人造成攻擊力1000%的傷害。隨後進入怒潮狀態，持續6秒。期間，自動攻擊傷害提升100%，攻擊範圍提升50%。",
+          "施放戰技時，為自己和目前生命值百分比最低的友軍英雄提供相當於米奇攻擊力300%的護盾，持續5秒。",
+          "自身全屬性+20%。"
         ]
       },
       "petReasons": {
@@ -374,7 +398,7 @@
         "gearSkill": "装备技能",
         "unknown": "详细信息待补充",
         "invalidRange": "请选择有效区间，目标不得低于当前值。",
-        "previewCalc": "可查看成长成本，实际开放时间仍取决于服务器。",
+        "previewCalc": "达到设定的目标技能等级所需材料。",
         "rank": "星级",
         "rankGrowth": "星级成长",
         "rankNote": "每个星级有6个步骤，招募所需10个碎片另计。",
@@ -402,7 +426,7 @@
         "toLevel": "目标等级",
         "calculate": "计算",
         "skillCosts": "技能升级材料（SLG）",
-        "skillCostNote": "设定目标等级所需的材料；实际解锁因服务器而异。",
+        "skillCostNote": "达到设定的目标技能等级所需材料。",
         "gearCostNote": "每个目标等级所需的材料。",
         "fragments": "英雄碎片",
         "universalNote": "已拥有的英雄可按1个通用碎片兑换1个专属碎片。表格与计算器均按专属碎片计算。",
@@ -433,6 +457,12 @@
           "胡萝卜炸弹造成范围伤害。",
           "整场战斗中提高自身暴击。",
           "提高自身所有属性。"
+        ],
+        "mitch": [
+          "挥动冲浪板向前重砸，对前方敌人造成攻击力100%的伤害，并使其造成的技能伤害降低5%，持续3秒。",
+          "“让你见识真正的乘风破浪！”\n乘浪向前冲锋，对沿途敌人造成攻击力1000%的伤害。随后进入怒潮状态，持续6秒。期间，自动攻击伤害提升100%，攻击范围提升50%。",
+          "释放战技时，为自己和当前生命值百分比最低的友军英雄提供相当于米奇攻击力300%的护盾，持续5秒。",
+          "自身全属性+20%。"
         ]
       },
       "petReasons": {
@@ -461,7 +491,7 @@
         "gearSkill": "Ausrüstungsfähigkeit",
         "unknown": "Details folgen",
         "invalidRange": "Wähle einen gültigen Bereich mit einem Ziel ab dem aktuellen Wert.",
-        "previewCalc": "Entwicklungskosten sind verfügbar; der Veröffentlichungstermin hängt weiterhin vom Server ab.",
+        "previewCalc": "Benötigte Materialien für die festgelegte Zielstufe der Fertigkeit.",
         "rank": "Sterne",
         "rankGrowth": "Sternentwicklung",
         "rankNote": "Jeder Stern hat 6 Schritte. Die 10 Rekrutierungsfragmente sind separat.",
@@ -489,7 +519,7 @@
         "toLevel": "Zielstufe",
         "calculate": "Berechnen",
         "skillCosts": "Materialien zur Fertigkeitsverbesserung (SLG)",
-        "skillCostNote": "Materialien für die konfigurierte Zielstufe; tatsächliche Freischaltungen hängen vom Staat ab.",
+        "skillCostNote": "Benötigte Materialien für die festgelegte Zielstufe der Fertigkeit.",
         "gearCostNote": "Materialien für jede Zielstufe.",
         "fragments": "Heldenfragmente",
         "universalNote": "Bei einem bereits besessenen Helden wird 1 universelles Fragment gegen 1 Heldenfragment getauscht. Tabellen und Rechner verwenden heldenspezifische Fragmente.",
@@ -520,6 +550,12 @@
           "Karottenbomben verursachen Flächenschaden.",
           "Erhöht ihren kritischen Wert für den gesamten Kampf.",
           "Erhöht alle eigenen Werte."
+        ],
+        "mitch": [
+          "Schwingt sein Surfbrett mit einem mächtigen Schlag und fügt Gegnern vor ihm Schaden in Höhe von 100% des Angriffs zu und verringert ihren Fähigkeitenschaden um 5% für 3 Sek.",
+          "„Das nenne ich mal richtig auf den Wellen reiten!“\nMitch reitet eine Welle voraus und fügt Gegnern vor ihm 1000% seines Angriffs zu. Dann geht er in den Zustand Wütende Gezeiten über für 6 Sek. Währenddessen erhöht sich sein Schaden von Autom. Angriff um 100%, und sein Angriffsradius um 50%.",
+          "Wenn er eine aktive Fähigkeit verwendet, gewährt er einen Schild in Höhe von 300% des Angriffs von Mitch für sich und einen verbündeten Helden mit dem geringsten Zustand. Der Schild bleibt 5 Sek. bestehen.",
+          "Alle Werte von Mitch +20%."
         ]
       },
       "petReasons": {
@@ -548,7 +584,7 @@
         "gearSkill": "Навык снаряжения",
         "unknown": "Подробности ожидаются",
         "invalidRange": "Выберите допустимый диапазон с целью не ниже текущего значения.",
-        "previewCalc": "Затраты на развитие доступны; дата выхода зависит от сервера.",
+        "previewCalc": "Материалы для указанного целевого уровня навыка.",
         "rank": "Звёзды",
         "rankGrowth": "Развитие звёзд",
         "rankNote": "В каждой звезде 6 шагов. 10 фрагментов для найма учитываются отдельно.",
@@ -576,7 +612,7 @@
         "toLevel": "Целевой уровень",
         "calculate": "Рассчитать",
         "skillCosts": "Материалы улучшения навыков (SLG)",
-        "skillCostNote": "Материалы для заданного целевого уровня; фактическое открытие зависит от штата.",
+        "skillCostNote": "Материалы для указанного целевого уровня навыка.",
         "gearCostNote": "Материалы для каждого целевого уровня.",
         "fragments": "Фрагменты героя",
         "universalNote": "Для уже имеющегося героя 1 универсальный фрагмент обменивается на 1 фрагмент героя. Таблицы и расчёты используют фрагменты конкретного героя.",
@@ -607,6 +643,12 @@
           "Морковные бомбы наносят урон по области.",
           "Повышает свой критический показатель до конца боя.",
           "Повышает все свои характеристики."
+        ],
+        "mitch": [
+          "С размаху ударяет по земле доской, нанося врагам перед собой урон в размере 100% от атаки и снижая их урон от навыков на 5% на 3 сек.",
+          "«Вот это я понимаю — покорение волн!»\nМитч вырывается вперед на волне, нанося врагам на своем пути урон в размере 1000% от атаки, а затем переходит в состояние «Бушующий прилив» на 6 сек. В течение этого времени его урон от автоатаки увеличивается на 100%, а дальность атаки — на 50%.",
+          "При использовании активного навыка накладывает щит в размере 300% от атаки Митча на него самого и на союзного героя с наименьшим уровнем здоровья. Щит действует в течение 5 сек.",
+          "+20%% ко всем хар-кам Митча."
         ]
       },
       "petReasons": {
@@ -635,7 +677,7 @@
         "gearSkill": "Compétence d’équipement",
         "unknown": "Détails à venir",
         "invalidRange": "Choisissez une plage valide dont la cible est au moins égale à la valeur actuelle.",
-        "previewCalc": "Les coûts de progression sont disponibles ; la sortie dépend toujours du serveur.",
+        "previewCalc": "Matériaux nécessaires pour le niveau de compétence cible.",
         "rank": "Étoiles",
         "rankGrowth": "Progression en étoiles",
         "rankNote": "Chaque étoile comporte 6 étapes. Les 10 fragments de recrutement sont séparés.",
@@ -663,7 +705,7 @@
         "toLevel": "Niveau cible",
         "calculate": "Calculer",
         "skillCosts": "Matériaux d’amélioration des compétences (SLG)",
-        "skillCostNote": "Matériaux pour le niveau cible configuré ; le déblocage réel dépend de l’État.",
+        "skillCostNote": "Matériaux nécessaires pour le niveau de compétence cible.",
         "gearCostNote": "Matériaux pour chaque niveau cible.",
         "fragments": "Fragments de héros",
         "universalNote": "Pour un héros déjà possédé, 1 fragment universel s’échange contre 1 fragment du héros. Tableaux et calculs utilisent les fragments propres au héros.",
@@ -694,6 +736,12 @@
           "Les bombes-carottes infligent des dégâts de zone.",
           "Augmente son critique pour tout le combat.",
           "Augmente toutes ses statistiques."
+        ],
+        "mitch": [
+          "Réalise une puissante frappe percutante à l'aide de sa planche de surf, infligeant des dégâts égaux à 100% de l'attaque aux ennemis qui se trouvent droit devant, et réduisant leurs dégâts de compétence de 5% pendant 3 s.",
+          "« C'est ce que j'appelle chevaucher les vagues ! »\nMitch surgit sur une vague, infligeant des dégâts égaux à 1000% de son attaque aux ennemis se trouvant sur sa trajectoire. Il passe alors en état Marée courroucée pendant 6 s. Tant que l'effet est actif, les dégâts de ses attaques auto et sa portée d'attaque augmentent respectivement de 100% et de 50%.",
+          "Lorsqu'il utilise une compétence active, octroie un bouclier égal à 300% de l'attaque de Mitch à lui-même et au héros allié dont la santé est la plus faible. Le bouclier dure 5 s.",
+          "Toutes les stats de Mitch +20%."
         ]
       },
       "petReasons": {
@@ -722,7 +770,7 @@
         "gearSkill": "Habilidad de equipo",
         "unknown": "Detalles pendientes",
         "invalidRange": "Elige un rango válido con el objetivo igual o superior al valor actual.",
-        "previewCalc": "Los costes de progreso están disponibles; la fecha de lanzamiento depende del servidor.",
+        "previewCalc": "Materiales necesarios para el nivel objetivo de la habilidad.",
         "rank": "Estrellas",
         "rankGrowth": "Progreso de estrellas",
         "rankNote": "Cada estrella tiene 6 pasos. Los 10 fragmentos de reclutamiento van aparte.",
@@ -750,7 +798,7 @@
         "toLevel": "Nivel objetivo",
         "calculate": "Calcular",
         "skillCosts": "Materiales para mejorar habilidades (SLG)",
-        "skillCostNote": "Materiales para el nivel de destino configurado; el desbloqueo real depende del estado.",
+        "skillCostNote": "Materiales necesarios para el nivel objetivo de la habilidad.",
         "gearCostNote": "Materiales para cada nivel de destino.",
         "fragments": "Fragmentos de héroe",
         "universalNote": "Para un héroe que ya tienes, 1 fragmento universal se cambia por 1 fragmento de ese héroe. Las tablas y calculadoras usan fragmentos específicos.",
@@ -781,6 +829,12 @@
           "Las bombas zanahoria causan daño de área.",
           "Aumenta su crítico durante toda la batalla.",
           "Aumenta todas sus estadísticas."
+        ],
+        "mitch": [
+          "Descarga su tabla de surf con un golpe poderoso que inflige un daño equivalente a 100% de su ataque a los enemigos de enfrente y reduce su daño de habilidad en 5% durante 3 s.",
+          "«¡Esto sí es surfear las olas!»\nMitch avanza sobre una ola e inflige un daño equivalente a 1000% de su ataque a los enemigos en su camino. Luego entra en el estado Marea furiosa durante 6 s. Durante ese tiempo, su daño de autoataque aumenta en 100% y su rango de ataque aumenta en 50%.",
+          "Al usar una habilidad activa, Mitch se otorga a sí mismo y al héroe aliado con menos salud un escudo equivalente a 300% de su ataque. El escudo dura 5 s.",
+          "Todas las estadísticas de Mitch +20%."
         ]
       },
       "petReasons": {
@@ -809,7 +863,7 @@
         "gearSkill": "Habilidade do equipamento",
         "unknown": "Detalhes em breve",
         "invalidRange": "Escolha um intervalo válido com a meta igual ou superior ao valor atual.",
-        "previewCalc": "Os custos de evolução estão disponíveis; o lançamento ainda depende do servidor.",
+        "previewCalc": "Materiais necessários para o nível-alvo configurado da habilidade.",
         "rank": "Estrelas",
         "rankGrowth": "Evolução de estrelas",
         "rankNote": "Cada estrela tem 6 etapas. Os 10 fragmentos de recrutamento são separados.",
@@ -837,7 +891,7 @@
         "toLevel": "Nível desejado",
         "calculate": "Calcular",
         "skillCosts": "Materiais de melhoria de habilidades (SLG)",
-        "skillCostNote": "Materiais para o nível de destino configurado; o desbloqueio real depende do Estado.",
+        "skillCostNote": "Materiais necessários para o nível-alvo configurado da habilidade.",
         "gearCostNote": "Materiais para cada nível de destino.",
         "fragments": "Fragmentos de herói",
         "universalNote": "Para um herói que você já possui, 1 fragmento universal é trocado por 1 fragmento do herói. Tabelas e cálculos usam fragmentos específicos.",
@@ -868,6 +922,12 @@
           "Bombas de cenoura causam dano em área.",
           "Aumenta o próprio crítico durante toda a batalha.",
           "Aumenta todos os próprios atributos."
+        ],
+        "mitch": [
+          "Desfere uma pancada com sua prancha de surfe com força total, causando dano igual a 100% do Ataque aos inimigos à frente e reduzindo em 5%o Dano de Habilidade deles por 3 seg.",
+          "\"Isso é o que eu chamo de pegar a onda certa!\"\nMitch avança rapidamente montado em uma onda, causando dano igual a 1000% do seu Ataque aos inimigos no caminho. Em seguida, ele entra no estado de Maré Furiosa por 6 seg. Durante esse período, o Dano de Ataque Automático dele aumenta em 100%, e o seu Alcance de Ataque aumenta em 50%.",
+          "Ao usar uma Habilidade de Combate, concede um Escudo igual a 300% do Ataque de Mitch a si mesmo e ao Herói aliado com o menor HP. O Escudo dura 5 seg.",
+          "+20% de todos os atributos de Mitch."
         ]
       },
       "petReasons": {
@@ -896,7 +956,7 @@
         "gearSkill": "Abilità equipaggiamento",
         "unknown": "Dettagli in arrivo",
         "invalidRange": "Scegli un intervallo valido con un obiettivo almeno pari al valore attuale.",
-        "previewCalc": "I costi di crescita sono disponibili; l’uscita dipende ancora dal server.",
+        "previewCalc": "Materiali necessari per il livello obiettivo dell’abilità.",
         "rank": "Stelle",
         "rankGrowth": "Crescita in stelle",
         "rankNote": "Ogni stella ha 6 passaggi. I 10 frammenti di reclutamento sono separati.",
@@ -924,7 +984,7 @@
         "toLevel": "Livello obiettivo",
         "calculate": "Calcola",
         "skillCosts": "Materiali di potenziamento abilità (SLG)",
-        "skillCostNote": "Materiali per il livello di destinazione configurato; lo sblocco effettivo dipende dallo Stato.",
+        "skillCostNote": "Materiali necessari per il livello obiettivo dell’abilità.",
         "gearCostNote": "Materiali per ogni livello di destinazione.",
         "fragments": "Frammenti eroe",
         "universalNote": "Per un eroe già posseduto, 1 frammento universale si scambia con 1 frammento dell’eroe. Tabelle e calcoli usano frammenti specifici.",
@@ -955,6 +1015,12 @@
           "Le bombe carota infliggono danni ad area.",
           "Aumenta il proprio critico per tutta la battaglia.",
           "Aumenta tutte le proprie statistiche."
+        ],
+        "mitch": [
+          "Fa calare la sua tavola da surf con un colpo potente, infliggendo ai nemici di fronte danni pari a 100% del suo Attacco e riducendo i danni delle loro abilità di 5% per 3 sec.",
+          "\"Ecco cosa significa cavalcare le onde!\"\nMitch avanza impetuosamente sulla cresta di un'onda, infliggendo ai nemici che incontra lungo il tragitto danni pari a 1000% del suo Attacco. Dopodiché, entra nello stato di Marea Furiosa per 6 sec. Durante questo periodo, i danni dei suoi attacchi base aumentano di 100% e la sua gittata di attacco aumenta di 50%.",
+          "Quando viene utilizzata un'Abilità Attiva, conferisce uno scudo pari a 300% dell'Attacco di Mitch a se stesso e all'Eroe alleato con la Salute più bassa. Lo scudo ha una durata di 5 sec.",
+          "Tutte le statistiche di Mitch +20%."
         ]
       },
       "petReasons": {
@@ -983,7 +1049,7 @@
         "gearSkill": "Uitrustingsvaardigheid",
         "unknown": "Details volgen",
         "invalidRange": "Kies een geldig bereik met een doel dat minstens gelijk is aan de huidige waarde.",
-        "previewCalc": "Groeikosten zijn beschikbaar; de verschijningsdatum hangt nog af van de server.",
+        "previewCalc": "Benodigde materialen voor het ingestelde doelniveau van de vaardigheid.",
         "rank": "Sterren",
         "rankGrowth": "Sterontwikkeling",
         "rankNote": "Elke ster heeft 6 stappen. De 10 rekruteringsfragmenten staan apart.",
@@ -1011,7 +1077,7 @@
         "toLevel": "Doelniveau",
         "calculate": "Berekenen",
         "skillCosts": "Materialen voor vaardigheidsupgrades (SLG)",
-        "skillCostNote": "Materialen voor het ingestelde doelniveau; daadwerkelijke vrijgave verschilt per staat.",
+        "skillCostNote": "Benodigde materialen voor het ingestelde doelniveau van de vaardigheid.",
         "gearCostNote": "Materialen voor elk doelniveau.",
         "fragments": "Heldenfragmenten",
         "universalNote": "Voor een held die je al bezit, wissel je 1 universeel fragment voor 1 heldenfragment. Tabellen en berekeningen gebruiken heldspecifieke fragmenten.",
@@ -1042,6 +1108,12 @@
           "Wortelbommen veroorzaken gebiedsschade.",
           "Verhoogt haar kritieke waarde voor de hele strijd.",
           "Verhoogt al haar eigenschappen."
+        ],
+        "mitch": [
+          "Zwaait met zijn surfplank in een krachtige klap, waarbij schade gelijk aan 100% van de aanvalskracht wordt toegebracht aan vijanden voor hem hun toegebrachte vaardigheidsschade 3 seconden lang met 5% wordt verminderd.",
+          "\"Dat noem ik pas een golf!\"\nMitch stormt naar voren op een golf en brengt onderweg schade aan vijanden toe gelijk aan 1000% van zijn aanvalskracht. Daarna komt hij 6 seconden lang in de staat Woedende vloed. Tijdens deze periode neemt zijn automatische aanvalsschade met 100% toe en zijn aanvalsbereik met 50%.",
+          "Bij het gebruik van een actieve vaardigheid geeft hij zichzelf en de geallieerde held met de laagste gezondheid een schild gelijk aan 300% van Mitch's aanvalskracht. Het schild duurt 5 seconden.",
+          "Alle statistieken van Mitch +20%."
         ]
       },
       "petReasons": {
@@ -1070,7 +1142,7 @@
         "gearSkill": "Umiejętność wyposażenia",
         "unknown": "Szczegóły wkrótce",
         "invalidRange": "Wybierz poprawny zakres z celem nie niższym niż obecna wartość.",
-        "previewCalc": "Koszty rozwoju są dostępne; termin premiery nadal zależy od serwera.",
+        "previewCalc": "Materiały wymagane do wskazanego docelowego poziomu umiejętności.",
         "rank": "Gwiazdki",
         "rankGrowth": "Rozwój gwiazdek",
         "rankNote": "Każda gwiazdka ma 6 kroków. 10 fragmentów rekrutacji liczy się osobno.",
@@ -1098,7 +1170,7 @@
         "toLevel": "Docelowy poziom",
         "calculate": "Oblicz",
         "skillCosts": "Materiały ulepszania umiejętności (SLG)",
-        "skillCostNote": "Materiały dla ustawionego poziomu docelowego; rzeczywiste odblokowanie zależy od stanu.",
+        "skillCostNote": "Materiały wymagane do wskazanego docelowego poziomu umiejętności.",
         "gearCostNote": "Materiały dla każdego poziomu docelowego.",
         "fragments": "Fragmenty bohatera",
         "universalNote": "Dla posiadanego bohatera 1 uniwersalny fragment wymienia się na 1 fragment bohatera. Tabele i kalkulatory używają fragmentów konkretnego bohatera.",
@@ -1129,6 +1201,12 @@
           "Marchewkowe bomby zadają obrażenia obszarowe.",
           "Zwiększa własną wartość trafień krytycznych na całą bitwę.",
           "Zwiększa wszystkie własne statystyki."
+        ],
+        "mitch": [
+          "Zamachuje się deską surfingową i uderza nią z całej siły, zadając obrażenia równe 100% ataku wrogom przed sobą oraz zmniejszając zadawane przez nich obrażenia od umiejętności o 5% przez 3 s.",
+          "„Teraz pokażę ci, czym jest prawdziwe ujeżdżanie fal!”\nMitch mknie naprzód na fali, zadając obrażenia równe 1000% swojego ataku wrogom na drodze. Następnie wchodzi w stan wzburzonego przypływu na 6 s. W tym czasie obrażenia jego automatycznego ataku rosną o 100%, a zasięg ataku zwiększa się o 50%.",
+          "Podczas użycia aktywnej umiejętności, nadaje sobie i sojuszniczemu bohaterowi z najniższym procentem zdrowia tarczę równą 300% ataku Mitcha. Tarcza utrzymuje się przez 5 s.",
+          "Wszystkie statystyki Mitcha +20%."
         ]
       },
       "petReasons": {
@@ -1157,7 +1235,7 @@
         "gearSkill": "Utrustningsfärdighet",
         "unknown": "Detaljer kommer",
         "invalidRange": "Välj ett giltigt intervall med målet minst lika högt som nuvarande värde.",
-        "previewCalc": "Utvecklingskostnader finns; lanseringen beror fortfarande på servern.",
+        "previewCalc": "Material som krävs för färdighetens valda målnivå.",
         "rank": "Stjärnor",
         "rankGrowth": "Stjärnutveckling",
         "rankNote": "Varje stjärna har 6 steg. De 10 rekryteringsfragmenten räknas separat.",
@@ -1185,7 +1263,7 @@
         "toLevel": "Målnivå",
         "calculate": "Beräkna",
         "skillCosts": "Material för förmågeuppgradering (SLG)",
-        "skillCostNote": "Material för den angivna målnivån; faktisk upplåsning beror på din stat.",
+        "skillCostNote": "Material som krävs för färdighetens valda målnivå.",
         "gearCostNote": "Material för varje målnivå.",
         "fragments": "Hjältefragment",
         "universalNote": "För en hjälte du redan äger byts 1 universellt fragment mot 1 hjältefragment. Tabeller och beräkningar använder hjältespecifika fragment.",
@@ -1216,6 +1294,12 @@
           "Morotsbomber ger områdesskada.",
           "Höjer sitt kritiska värde under hela striden.",
           "Ökar alla egna egenskaper."
+        ],
+        "mitch": [
+          "Han svingar sin surfbräda nedåt med ett kraftfullt slag som åsamkar skada motsvarande 100% anfall på fiender framför honom och minskar deras färdighetsskada med 5% i 3 sekunder.",
+          "\"Nu ska du få se vad riktig surfning är!\"\nMitch rider fram på en våg och åsamkar skada motsvarande 1000% anfall på fiender längs vägen. Han går sedan in i rasande tidvatten-tillståndet i 6 sekunder. Under denna tid ökar hans automatiska anfallsskada med 100%, och hans anfallsräckvidd med 50%.",
+          "När en aktiv färdighet används ger Mitch sig själv och den allierade hjälte som har lägst hälsa en sköld motsvarande 300% av hans anfall. Skölden varar i 5 sekunder.",
+          "Alla Mitchs egenskaper +20%."
         ]
       },
       "petReasons": {
@@ -1244,7 +1328,7 @@
         "gearSkill": "Utstyrsferdighet",
         "unknown": "Detaljer kommer",
         "invalidRange": "Velg et gyldig intervall med målet minst lik gjeldende verdi.",
-        "previewCalc": "Utviklingskostnader er tilgjengelige; lanseringen avhenger fortsatt av serveren.",
+        "previewCalc": "Materialer som kreves for ferdighetens valgte målnivå.",
         "rank": "Stjerner",
         "rankGrowth": "Stjerneutvikling",
         "rankNote": "Hver stjerne har 6 trinn. De 10 rekrutteringsfragmentene er separate.",
@@ -1272,7 +1356,7 @@
         "toLevel": "Målnivå",
         "calculate": "Beregn",
         "skillCosts": "Materialer til evneoppgradering (SLG)",
-        "skillCostNote": "Materialer for det angitte målnivået; faktisk opplåsing avhenger av staten din.",
+        "skillCostNote": "Materialer som kreves for ferdighetens valgte målnivå.",
         "gearCostNote": "Materialer for hvert målnivå.",
         "fragments": "Heltefragmenter",
         "universalNote": "For en helt du allerede eier, byttes 1 universelt fragment mot 1 heltefragment. Tabeller og beregninger bruker heltespesifikke fragmenter.",
@@ -1303,6 +1387,12 @@
           "Gulrotbomber gir områdeskade.",
           "Øker egen kritisk verdi gjennom hele kampen.",
           "Øker alle egne egenskaper."
+        ],
+        "mitch": [
+          "Slår med surfbrettet og gjør skade tilsvarende 100% av angrep på fiender foran. Reduserer ferdighetsskaden deres med 5% i 3 sekunder.",
+          "Stormer frem på en bølge og gjør skade tilsvarende 1000% av angrep på fiender i veien. Går inn i Rasende tidevann i 6 sekunder, med 100% mer automatisk angrepsskade og 50% større angrepsrekkevidde.",
+          "Når han bruker en aktiv ferdighet, gir han seg selv og den allierte helten med lavest helseandel et skjold tilsvarende 300% av Mitchs angrep i 5 sekunder.",
+          "Øker alle egne egenskaper med 20%."
         ]
       },
       "petReasons": {
@@ -1325,7 +1415,27 @@
           "Stormer frem og kaster fiender opp med {0} av angrep i skade, snur og spinner to ganger for {1} skade og bedøver i {2} sekunder.",
           "Øker maksimal helse med {0} og alle helters angrep i fremste rad med {1} gjennom hele kampen.",
           "Øker alle egne egenskaper med {0}."
+        ],
+        "mitch": [
+          "Slår med surfbrettet og gjør skade tilsvarende {0} av angrep på fiender foran. Reduserer ferdighetsskaden deres med {1} i {2} sekunder.",
+          "Stormer frem på en bølge og gjør skade tilsvarende {0} av angrep på fiender i veien. Går inn i Rasende tidevann i {3} sekunder, med {1} mer automatisk angrepsskade og {2} større angrepsrekkevidde.",
+          "Når han bruker en aktiv ferdighet, gir han seg selv og den allierte helten med lavest helseandel et skjold tilsvarende {0} av Mitchs angrep i {1} sekunder.",
+          "Øker alle egne egenskaper med {0}."
         ]
+      },
+      "skillNames": {
+        "mitch": [
+          "Surfbrettslag",
+          "Bølgebryterangrep",
+          "Tidevannsvern",
+          "Det rasende havets hjerte"
+        ]
+      },
+      "gearNames": {
+        "mitch": "Bølgebryter"
+      },
+      "gearSkillNames": {
+        "mitch": "Bølgevakt"
       }
     },
     "tr": {
@@ -1345,7 +1455,7 @@
         "gearSkill": "Ekipman becerisi",
         "unknown": "Ayrıntılar bekleniyor",
         "invalidRange": "Hedefi mevcut değere eşit veya daha yüksek olan geçerli bir aralık seç.",
-        "previewCalc": "Gelişim maliyetleri mevcut; çıkış zamanı hâlâ sunucuya bağlıdır.",
+        "previewCalc": "Belirlenen hedef beceri seviyesi için gereken malzemeler.",
         "rank": "Yıldızlar",
         "rankGrowth": "Yıldız gelişimi",
         "rankNote": "Her yıldızda 6 adım vardır. 10 alım parçası ayrıdır.",
@@ -1373,7 +1483,7 @@
         "toLevel": "Hedef seviye",
         "calculate": "Hesapla",
         "skillCosts": "Yetenek yükseltme malzemeleri (SLG)",
-        "skillCostNote": "Ayarlanan hedef seviye için gereken malzemeler; gerçek açılma eyaletinize bağlıdır.",
+        "skillCostNote": "Belirlenen hedef beceri seviyesi için gereken malzemeler.",
         "gearCostNote": "Her hedef seviye için gereken malzemeler.",
         "fragments": "Kahraman parçaları",
         "universalNote": "Zaten sahip olduğun kahraman için 1 evrensel parça, 1 kahraman parçasına çevrilir. Tablolar ve hesaplamalar kahramana özel parçaları kullanır.",
@@ -1404,6 +1514,12 @@
           "Havuç bombaları alan hasarı verir.",
           "Tüm savaş boyunca kendi Kritik değerini artırır.",
           "Kendi tüm niteliklerini artırır."
+        ],
+        "mitch": [
+          "Sörf tahtasını güçlü bir darbeyle aşağıya savurarak önündeki düşmanlara Saldırının 100% kadarına eşit hasar verir ve onların Beceri Hasarını 3 boyunca 5% azaltır.",
+          "\"İşte dalgaların sürülmesi diye buna derim!\"\nMitch bir dalganın üstünde ileriye doğru atılarak yolundaki düşmanlara kendi Saldırısının 1000% kadarına eşit hasar verir. Ardından 6 sn. boyunca Öfkeli Gelgit durumuna girer. Bu süre boyunca Mitch'in Otomatik Saldırı Hasarı 100% artar ve Saldırı Menzili 50% artar.",
+          "Aktif Beceri kullanıldığında kendisine ve Sağlığı en düşük olan müttefik Kahramana Mitch'in Saldırısının 300% kadarına eşit bir kalkan kazandırır. Kalkan 5 sn. sürer.",
+          "Mitch'in tüm İstatistikleri +20%."
         ]
       },
       "petReasons": {
@@ -1432,7 +1548,7 @@
         "gearSkill": "Skill perlengkapan",
         "unknown": "Detail menyusul",
         "invalidRange": "Pilih rentang valid dengan target setidaknya sama dengan nilai saat ini.",
-        "previewCalc": "Biaya pengembangan tersedia; waktu rilis tetap bergantung pada server.",
+        "previewCalc": "Material yang dibutuhkan untuk level skill target yang ditentukan.",
         "rank": "Bintang",
         "rankGrowth": "Pengembangan bintang",
         "rankNote": "Setiap bintang memiliki 6 langkah. 10 fragmen rekrutmen terpisah.",
@@ -1460,7 +1576,7 @@
         "toLevel": "Level target",
         "calculate": "Hitung",
         "skillCosts": "Bahan peningkatan skill (SLG)",
-        "skillCostNote": "Bahan untuk level tujuan yang dikonfigurasi; pembukaan sebenarnya bergantung pada State.",
+        "skillCostNote": "Material yang dibutuhkan untuk level skill target yang ditentukan.",
         "gearCostNote": "Bahan untuk setiap level tujuan.",
         "fragments": "Fragmen hero",
         "universalNote": "Untuk hero yang sudah dimiliki, 1 fragmen universal ditukar menjadi 1 fragmen hero. Tabel dan kalkulator menggunakan fragmen khusus hero.",
@@ -1491,6 +1607,12 @@
           "Bom wortel memberi damage area.",
           "Meningkatkan Crit sendiri sepanjang pertempuran.",
           "Meningkatkan semua atribut sendiri."
+        ],
+        "mitch": [
+          "Mengayunkan papan selancarnya ke bawah dengan hantaman kuat, memberikan damage setara dengan 100% Serangan kepada musuh di depan dan mengurangi Damage Skill mereka sebesar 5% selama 3 detik.",
+          "\"Nah, ini baru namanya menaklukkan ombak!\"\nMitch melesat maju menunggangi ombak, memberikan damage setara dengan 1000% Serangannya kepada musuh yang dilewati. Dia kemudian memasuki status Air Pasang Mengamuk selama 6 detik. Selama waktu ini, Damage Serangan Otomatisnya meningkat sebesar 100%, dan Jarak Serangannya meningkat sebesar 50%.",
+          "Saat menggunakan Skill Aktif, memberikan perisai setara dengan 300% Serangan Mitch kepada dirinya sendiri dan Hero sekutu dengan Kesehatan terendah. Perisai bertahan selama 5 detik.",
+          "Semua Stat Mitch +20%."
         ]
       },
       "petReasons": {
@@ -1519,7 +1641,7 @@
         "gearSkill": "Kemahiran kelengkapan",
         "unknown": "Butiran menyusul",
         "invalidRange": "Pilih julat sah dengan sasaran sekurang-kurangnya sama dengan nilai semasa.",
-        "previewCalc": "Kos perkembangan tersedia; masa pelancaran masih bergantung pada pelayan.",
+        "previewCalc": "Bahan yang diperlukan untuk tahap kemahiran sasaran yang ditetapkan.",
         "rank": "Bintang",
         "rankGrowth": "Perkembangan bintang",
         "rankNote": "Setiap bintang mempunyai 6 langkah. 10 serpihan perekrutan adalah berasingan.",
@@ -1547,7 +1669,7 @@
         "toLevel": "Tahap sasaran",
         "calculate": "Kira",
         "skillCosts": "Bahan peningkatan kemahiran (SLG)",
-        "skillCostNote": "Bahan untuk tahap sasaran yang ditetapkan; pembukaan sebenar bergantung pada State.",
+        "skillCostNote": "Bahan yang diperlukan untuk tahap kemahiran sasaran yang ditetapkan.",
         "gearCostNote": "Bahan untuk setiap tahap sasaran.",
         "fragments": "Serpihan wira",
         "universalNote": "Untuk wira yang sudah dimiliki, 1 serpihan universal ditukar menjadi 1 serpihan wira. Jadual dan pengiraan menggunakan serpihan khusus wira.",
@@ -1578,6 +1700,12 @@
           "Bom lobak merah memberikan kerosakan kawasan.",
           "Meningkatkan Crit sendiri sepanjang pertempuran.",
           "Meningkatkan semua atribut sendiri."
+        ],
+        "mitch": [
+          "Mengayun papan luncurnya ke bawah dengan hentaman kuat, mengenakan kerosakan bersamaan 100% daripada Serangan kepada musuh di hadapan dan mengurangkan Kerosakan Kemahiran mereka sebanyak 5% selama 3 saat.",
+          "\"Inilah yang dipanggil mengharung ombak!\"\nMitch melonjak ke hadapan menunggang ombak, mengenakan kerosakan bersamaan 1000% daripada Serangannya kepada musuh yang dilalui. Dia kemudian memasuki keadaan Ombak Mengamuk selama 6 saat. Dalam tempoh ini, Kerosakan Serangan Automatiknya meningkat sebanyak 100%, dan Jarak Serangannya meningkat sebanyak 50%.",
+          "Apabila menggunakan Kemahiran Aktif, memberikan perisai bersamaan 300% daripada Serangan Mitch kepada dirinya sendiri dan Wira sekutu dengan Kesihatan paling rendah. Perisai ini bertahan selama 5 saat.",
+          "Semua Statistik Mitch +20%."
         ]
       },
       "petReasons": {
@@ -1606,7 +1734,7 @@
         "gearSkill": "Kỹ năng trang bị",
         "unknown": "Đang bổ sung chi tiết",
         "invalidRange": "Chọn khoảng hợp lệ với mục tiêu không thấp hơn giá trị hiện tại.",
-        "previewCalc": "Đã có chi phí phát triển; thời điểm ra mắt vẫn tùy máy chủ.",
+        "previewCalc": "Nguyên liệu cần cho cấp kỹ năng mục tiêu đã chọn.",
         "rank": "Sao",
         "rankGrowth": "Phát triển sao",
         "rankNote": "Mỗi sao có 6 bước. 10 mảnh chiêu mộ được tính riêng.",
@@ -1634,7 +1762,7 @@
         "toLevel": "Cấp mục tiêu",
         "calculate": "Tính",
         "skillCosts": "Nguyên liệu nâng kỹ năng (SLG)",
-        "skillCostNote": "Nguyên liệu cho cấp đích được thiết lập; việc mở khóa thực tế tùy State.",
+        "skillCostNote": "Nguyên liệu cần cho cấp kỹ năng mục tiêu đã chọn.",
         "gearCostNote": "Nguyên liệu cho từng cấp đích.",
         "fragments": "Mảnh anh hùng",
         "universalNote": "Với anh hùng đã sở hữu, 1 mảnh chung đổi được 1 mảnh của anh hùng. Bảng và máy tính dùng mảnh riêng của anh hùng.",
@@ -1665,6 +1793,12 @@
           "Bom cà rốt gây sát thương diện rộng.",
           "Tăng chỉ số Chí mạng của bản thân trong suốt trận đấu.",
           "Tăng mọi chỉ số của bản thân."
+        ],
+        "mitch": [
+          "Vung ván đánh kẻ địch phía trước, gây sát thương bằng 100% Tấn công và giảm sát thương kỹ năng của chúng 5% trong 3 giây.",
+          "Lướt sóng lao về phía trước, gây sát thương bằng 1000% Tấn công cho kẻ địch trên đường. Vào trạng thái Sóng cuồng nộ trong 6 giây, tăng sát thương đòn đánh tự động 100% và tầm đánh 50%.",
+          "Khi dùng kỹ năng chủ động, tạo khiên bằng 300% Tấn công của Mitch cho bản thân và anh hùng đồng minh có tỷ lệ Sinh lực thấp nhất trong 5 giây.",
+          "Tăng mọi chỉ số của bản thân 20%."
         ]
       },
       "petReasons": {
@@ -1687,7 +1821,27 @@
           "Lao tới hất tung kẻ địch, gây {0} Tấn công; quay lại xoay hai vòng gây {1} và Làm choáng {2} giây.",
           "Tăng Sinh lực tối đa {0} và tăng Tấn công mọi anh hùng hàng trước {1} suốt trận đấu.",
           "Tăng mọi chỉ số của bản thân {0}."
+        ],
+        "mitch": [
+          "Vung ván đánh kẻ địch phía trước, gây sát thương bằng {0} Tấn công và giảm sát thương kỹ năng của chúng {1} trong {2} giây.",
+          "Lướt sóng lao về phía trước, gây sát thương bằng {0} Tấn công cho kẻ địch trên đường. Vào trạng thái Sóng cuồng nộ trong {3} giây, tăng sát thương đòn đánh tự động {1} và tầm đánh {2}.",
+          "Khi dùng kỹ năng chủ động, tạo khiên bằng {0} Tấn công của Mitch cho bản thân và anh hùng đồng minh có tỷ lệ Sinh lực thấp nhất trong {1} giây.",
+          "Tăng mọi chỉ số của bản thân {0}."
         ]
+      },
+      "skillNames": {
+        "mitch": [
+          "Đập ván lướt sóng",
+          "Xung kích phá sóng",
+          "Thủy triều bảo hộ",
+          "Trái tim biển cả cuồng nộ"
+        ]
+      },
+      "gearNames": {
+        "mitch": "Kẻ phá sóng"
+      },
+      "gearSkillNames": {
+        "mitch": "Hộ vệ sóng"
       }
     },
     "th": {
@@ -1707,7 +1861,7 @@
         "gearSkill": "สกิลอุปกรณ์",
         "unknown": "กำลังเตรียมรายละเอียด",
         "invalidRange": "เลือกช่วงที่ถูกต้องโดยค่าเป้าหมายไม่น้อยกว่าค่าปัจจุบัน",
-        "previewCalc": "ดูค่าใช้จ่ายการพัฒนาได้ ส่วนเวลาเปิดใช้ยังขึ้นกับเซิร์ฟเวอร์",
+        "previewCalc": "วัสดุที่จำเป็นสำหรับเลเวลทักษะเป้าหมายที่กำหนด",
         "rank": "ดาว",
         "rankGrowth": "พัฒนาดาว",
         "rankNote": "แต่ละดาวมี 6 ขั้น ส่วนชิ้นส่วนรับสมัคร 10 ชิ้นคิดแยกต่างหาก",
@@ -1735,7 +1889,7 @@
         "toLevel": "เลเวลเป้าหมาย",
         "calculate": "คำนวณ",
         "skillCosts": "วัสดุอัปเกรดสกิล (SLG)",
-        "skillCostNote": "วัสดุสำหรับเลเวลเป้าหมายตามที่กำหนด การปลดล็อกจริงขึ้นอยู่กับรัฐ",
+        "skillCostNote": "วัสดุที่จำเป็นสำหรับเลเวลทักษะเป้าหมายที่กำหนด",
         "gearCostNote": "วัสดุสำหรับแต่ละเลเวลเป้าหมาย",
         "fragments": "ชิ้นส่วนฮีโร่",
         "universalNote": "สำหรับฮีโร่ที่มีแล้ว ชิ้นส่วนทั่วไป 1 ชิ้นแลกเป็นชิ้นส่วนเฉพาะฮีโร่ 1 ชิ้นได้ ตารางและเครื่องคำนวณใช้ชิ้นส่วนเฉพาะฮีโร่",
@@ -1766,6 +1920,12 @@
           "ระเบิดแครอทสร้างความเสียหายวงกว้าง",
           "เพิ่มค่าคริติคอลของตนเองตลอดการต่อสู้",
           "เพิ่มค่าสถานะทั้งหมดของตนเอง"
+        ],
+        "mitch": [
+          "เหวี่ยงกระดานโต้คลื่นทุบลงไปข้างหน้าอย่างรุนแรง สร้างแดเมจเท่ากับ 100% ของพลังโจมตีให้กับศัตรูด้านหน้า และลดแดเมจจากสกิลของศัตรูลง 5% เป็นเวลา 3 วินาที",
+          "\"ให้แกได้เห็นการโต้คลื่นของจริง!\"\nมิตช์พุ่งทะยานไปข้างหน้าด้วยคลื่นยักษ์ สร้างแดเมจเท่ากับ 1000% ของพลังโจมตีให้กับศัตรูตลอดเส้นทาง จากนั้นเข้าสู่สถานะ กระแสน้ำเกรี้ยวกราด เป็นเวลา 6 วินาที ระหว่างนี้ แดเมจจากการโจมตีอัตโนมัติเพิ่มขึ้น 100% และระยะโจมตีเพิ่มขึ้น 50%",
+          "เมื่อใช้สกิลใช้งาน มอบโล่เท่ากับ 300% ของพลังโจมตีของมิตช์ให้กับตัวเองและฮีโร่ฝ่ายเดียวกันที่มีเปอร์เซ็นต์พลังชีวิตต่ำที่สุด โล่มีผลเป็นเวลา 5 วินาที",
+          "ค่าพลังทั้งหมดของมิตช์ +20%"
         ]
       },
       "petReasons": {
@@ -1794,7 +1954,7 @@
         "gearSkill": "مهارة العتاد",
         "unknown": "التفاصيل قيد الإعداد",
         "invalidRange": "اختر نطاقًا صالحًا تكون فيه القيمة المستهدفة مساوية للحالية أو أكبر منها.",
-        "previewCalc": "تكاليف التطوير متاحة؛ يبقى موعد الإطلاق مرتبطًا بخادمك.",
+        "previewCalc": "المواد المطلوبة لمستوى المهارة المستهدف المحدد.",
         "rank": "النجوم",
         "rankGrowth": "تطوير النجوم",
         "rankNote": "لكل نجمة 6 خطوات. شظايا التجنيد العشر منفصلة.",
@@ -1822,7 +1982,7 @@
         "toLevel": "المستوى المستهدف",
         "calculate": "احسب",
         "skillCosts": "مواد ترقية المهارات (SLG)",
-        "skillCostNote": "المواد اللازمة للمستوى المستهدف المحدد؛ الفتح الفعلي يعتمد على ولايتك.",
+        "skillCostNote": "المواد المطلوبة لمستوى المهارة المستهدف المحدد.",
         "gearCostNote": "المواد اللازمة لكل مستوى مستهدف.",
         "fragments": "شظايا البطل",
         "universalNote": "للبطل الذي تملكه بالفعل، تُستبدل 1 شظية عامة مقابل 1 شظية خاصة بالبطل. تستخدم الجداول والحسابات شظايا البطل الخاصة.",
@@ -1853,6 +2013,12 @@
           "تُلحق قنابل الجزر ضررًا جماعيًا.",
           "تزيد قيمة الضربة الحرجة لديها طوال المعركة.",
           "تزيد جميع سماتها."
+        ],
+        "mitch": [
+          "يضرب الأعداء أمامه بلوح التزلج، مسببًا ضررًا يعادل 100% من الهجوم ويقلل ضرر مهاراتهم بمقدار 5% لمدة 3 ثوانٍ.",
+          "يندفع على موجة، مسببًا ضررًا يعادل 1000% من الهجوم للأعداء في طريقه. يدخل حالة المد الهائج لمدة 6 ثوانٍ، فتزداد أضرار هجماته التلقائية بمقدار 100% ومدى هجومه بمقدار 50%.",
+          "عند استخدام المهارة النشطة، يمنح نفسه والبطل الحليف صاحب أدنى نسبة صحة درعًا يعادل 300% من هجوم ميتش لمدة 5 ثوانٍ.",
+          "يزيد جميع سماته بمقدار 20%."
         ]
       },
       "petReasons": {
@@ -1875,8 +2041,36 @@
           "تندفع وتُسقط الأعداء بضرر {0} من الهجوم، ثم تدور مرتين بضرر {1} وتسبب صعقًا لمدة {2} ثوانٍ.",
           "تزيد الصحة القصوى بمقدار {0} وهجوم جميع أبطال الصف الأمامي بمقدار {1} طوال المعركة.",
           "تزيد جميع سماتها بمقدار {0}."
+        ],
+        "mitch": [
+          "يضرب الأعداء أمامه بلوح التزلج، مسببًا ضررًا يعادل {0} من الهجوم ويقلل ضرر مهاراتهم بمقدار {1} لمدة {2} ثوانٍ.",
+          "يندفع على موجة، مسببًا ضررًا يعادل {0} من الهجوم للأعداء في طريقه. يدخل حالة المد الهائج لمدة {3} ثوانٍ، فتزداد أضرار هجماته التلقائية بمقدار {1} ومدى هجومه بمقدار {2}.",
+          "عند استخدام المهارة النشطة، يمنح نفسه والبطل الحليف صاحب أدنى نسبة صحة درعًا يعادل {0} من هجوم ميتش لمدة {1} ثوانٍ.",
+          "يزيد جميع سماته بمقدار {0}."
         ]
+      },
+      "skillNames": {
+        "mitch": [
+          "ضربة لوح التزلج",
+          "اندفاع كاسر الأمواج",
+          "حماية المد",
+          "قلب البحر الهائج"
+        ]
+      },
+      "gearNames": {
+        "mitch": "كاسر الأمواج"
+      },
+      "gearSkillNames": {
+        "mitch": "حارس الأمواج"
       }
     }
+  },
+  "authoredLocalizationPolicy": {
+    "locales": [
+      "ar",
+      "vi",
+      "nb"
+    ],
+    "scope": "Mitch skill names, templates and gear labels are authored translations, not captured client-localized strings."
   }
 }

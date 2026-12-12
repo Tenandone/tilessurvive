@@ -13,25 +13,27 @@ test('reviewed client rows and release decisions remain separate; new or unheld 
  const fabricated=structuredClone(publication);fabricated.newPublished[0].releaseEvidence=['https://example.org/guide'];assert.throws(()=>G.validatePublication(data,fabricated,routes),/official evidence/);
 });
 
-test('official introductions authorize localized routes without becoming client records or universal releases',()=>{
- const extra=G.officialAdditions(data,routes,introductions);assert.deepEqual(extra.map(h=>h.id),['furiosa','alita']);assert.deepEqual(extra.map(h=>h.clientId),[25300243,25300244]);
- assert.equal(G.validatePublication(data,publication,routes,introductions).catalogIdentities,31);
- assert.equal(G.reviewedSitemap().added.length,42+require('./reviewed-routes').routes().length);assert.equal(new Set(G.reviewedSitemap().expected).size,G.reviewedSitemap().expected.length);
+test('evidence-backed introductions authorize all localized routes without inventing unknown client data',()=>{
+ const extra=G.officialAdditions(data,routes,introductions);assert.deepEqual(extra.map(h=>h.id),['furiosa','alita','mitch','vulcan']);assert.deepEqual(extra.map(h=>h.clientId),[25300243,25300244,25300245,null]);
+ assert.equal(G.validatePublication(data,publication,routes,introductions).catalogIdentities,routes.heroes.length);
+ assert.equal(G.reviewedSitemap().added.length,extra.length*registry.length+require('./reviewed-routes').routes().length);assert.equal(new Set(G.reviewedSitemap().expected).size,G.reviewedSitemap().expected.length);
  const fake=structuredClone(introductions);fake.heroes.find(h=>h.id==='furiosa').clientId=999;assert.throws(()=>G.officialAdditions(data,routes,fake),/fabricate a client/);
- const released=structuredClone(introductions);released.heroes.find(h=>h.id==='alita').release.universalUnlock=true;assert.throws(()=>G.officialAdditions(data,routes,released),/server eligibility/);
+ const releaseIndependent=structuredClone(introductions);for(const h of releaseIndependent.heroes)delete h.release.status;assert.equal(G.officialAdditions(data,routes,releaseIndependent).length,extra.length);
+ const unknown=structuredClone(introductions);unknown.heroes.find(h=>h.id==='vulcan').clientId=999;assert.throws(()=>G.officialAdditions(data,routes,unknown),/fabricate a client/);
+ const invented=structuredClone(introductions);invented.heroes.find(h=>h.id==='vulcan').skills=[{clientId:123}];assert.throws(()=>G.officialAdditions(data,routes,invented),/fabricate client skill/);
  const thirdParty=structuredClone(introductions);thirdParty.heroes.find(h=>h.id==='furiosa').release.sources=['https://tilesmania.com/ko/heroes'];assert.throws(()=>G.officialAdditions(data,routes,thirdParty),/official evidence/);
  const wrong=structuredClone(routes);wrong.heroes.find(h=>h.id==='alita').routes.fr='/fr/heroes/furiosa/';assert.throws(()=>G.officialAdditions(data,wrong,introductions),/route shape/);
  const missing=structuredClone(introductions);delete missing.heroes.find(h=>h.id==='alita').names.fr;assert.throws(()=>G.officialAdditions(data,routes,missing),/hero name/);
  const undeclared=structuredClone(routes);undeclared.heroes.push({id:'unreviewed',routes:{}});assert.throws(()=>G.officialAdditions(data,undeclared,introductions),/reviewed identity routes/);
 });
 test('official introductions cannot enter calculation models or display fabricated client IDs and private paths',()=>{
- assert.deepEqual(G.validateOfficialIsolation(root),{officialPages:42,calculationIdentities:31,officialGameplayRows:2});
+ const verified=require('./lib/xssr-catalog').verifiedHeroes(),extra=G.officialAdditions(data,routes,introductions);assert.deepEqual(G.validateOfficialIsolation(root),{officialPages:extra.length*registry.length,calculationIdentities:data.heroes.filter(h=>h.variant==='base').length+verified.length,officialGameplayRows:verified.length});
  const formation=structuredClone(require('../data/v4-formation.json'));formation.heroes.push({...formation.heroes[0],id:'furiosa',clientId:null});assert.throws(()=>G.validateOfficialIsolation(root,{formation}),/verified client identities/);
  const relations=structuredClone(require('../data/hero-pet-relations.json'));relations.rules.push({...relations.rules[0],heroId:'alita'});assert.throws(()=>G.validateOfficialIsolation(root,{relations}),/Unsupported pairing/);
  for(const insert of ['<span data-xssr-skill="999999">Invented skill</span>','<p>C:\\Users\\private\\decoded-language</p>'])assert.throws(()=>G.validateOfficialIsolation(root,{readPage:file=>read(file).replace('<h1>',''+insert+'<h1>')}),/verified client skills|Private client/);
 });
 test('all 21 current home and X-SSR pages retain reciprocal language navigation and exact current-page maps',()=>{
- for(const group of groups.filter(g=>['','heroes/lava/','heroes/furiosa/','heroes/alita/'].includes(g.id)))for(const locale of registry){const route=group.routes[locale.code];assert(G.validateDocument(read(route.slice(1)+'index.html'),{locale:locale.code,route,routes:group.routes,registry}));}
+ for(const group of groups.filter(g=>['',...introductions.heroes.map(h=>'heroes/'+h.id+'/')].includes(g.id)))for(const locale of registry){const route=group.routes[locale.code];assert(G.validateDocument(read(route.slice(1)+'index.html'),{locale:locale.code,route,routes:group.routes,registry}));}
 });
 test('a six-language finalizer regression, stale route map and copied managed TOC all block publication',()=>{
  const group=groups.find(g=>g.id===''),route=group.routes.en,html=read('en/index.html'),options={locale:'en',route,routes:group.routes,registry};
@@ -43,6 +45,33 @@ test('numeric model strings, old table values, executable programs, ads and TEN 
  const html='<script type="application/json" id="costs">{"cost":"100","time":3}</script><script>window.answer=7;</script><table><tr><td>100</td><td>3</td></tr></table><script src="https://pagead2.googlesyndication.com/adsbygoogle.js"></script><a href="https://www.lootbar.com/ko/shop/ten/top-up/tiles-survive">TEN</a>';
  G.verifyPreserved(html,html,'fixture');
  for(const [a,b]of [['"100"','"101"'],['window.answer=7','window.answer=8'],['<td>100</td>','<td>101</td>'],['adsbygoogle.js','adsbygoogle-removed.js'],['/shop/ten/','/shop/other/']])assert.throws(()=>G.verifyPreserved(html,html.replace(a,b),'fixture'),/protected|numeric table/);
+});
+test('X-SSR calculator advertising uses the existing exact policy without weakening preserved-page guards',()=>{
+ const Atlas=require('./build-hero-atlas'),Ads=require('./install-adsense');
+ const withLoader=file=>Ads.removeLoader(read(file),file).replace('</head>',Ads.SNIPPET+'</head>');
+ const file='en/heroes/mitch/index.html',route='/en/heroes/mitch/',before=withLoader(file),after=Atlas.project(before,'en',route);
+ assert.equal(Ads.inspect(before,file).installed,true);
+ assert.equal(Ads.inspect(after,file).installed,false);
+ assert(parseHTML(after).document.querySelector('[data-hero-atlas-owned="xssr"][data-client-hero-id="25300245"] [data-xssr-calculator] button[data-xssr-calculate]'));
+ assert.equal(Atlas.project(after,'en',route),after,'Calculator policy must survive standalone regeneration');
+ assert.doesNotThrow(()=>G.verifyPreserved(before,after,file));
+ const changed=after.replace('data-xssr-calculate','data-unverified-calculate');
+ assert.notEqual(changed,after);assert.throws(()=>G.verifyPreserved(before,changed,file),/Hero atlas ownership mismatch/);
+ // Neither a normal hero nor an official-only announcement can borrow this
+ // policy, even if an unrelated element advertises a calculator marker.
+ for(const id of ['rusty','vulcan']){
+  const normalFile='en/heroes/'+id+'/index.html',normalRoute='/en/heroes/'+id+'/',normal=Atlas.project(withLoader(normalFile),'en',normalRoute);
+  assert.equal(Ads.inspect(normal,normalFile).installed,true,id+' retains its loader');
+  assert.doesNotThrow(()=>G.verifyPreserved(normal,normal,normalFile));
+  const removed=Ads.removeLoader(normal,normalFile);
+  assert.throws(()=>G.verifyPreserved(normal,removed,normalFile),/protected ads/);
+  const forged=removed.replace('</main>','<section data-xssr-calculator><button data-xssr-calculate>Unverified</button></section></main>');
+  assert.throws(()=>G.verifyPreserved(normal,forged,normalFile),/protected ads/);
+ }
+ const foreign=Ads.SNIPPET.replace(Ads.PUBLISHER,'ca-pub-1111111111111111');
+ assert.throws(()=>Atlas.project(before.replace(Ads.SNIPPET,foreign),'en',route),/unexpected AdSense publisher/);
+ assert.throws(()=>G.verifyPreserved(before,after.replace('</head>',foreign+'</head>'),file),/unexpected AdSense publisher/);
+ assert.throws(()=>Atlas.project(after.replace('</head>','<meta name="google-adsense-account" content="ca-pub-1111111111111111"></head>'),'en',route),/unexpected AdSense publisher/);
 });
 test('Aegis keeps exact published bytes while real source changes are regenerated',()=>{
  const html=Buildings.project(read('ko/buildings/aegis-monument/index.html'),'ko','aegis-monument');assert.equal(B.project(html,'ko','aegis-monument'),html);

@@ -4126,6 +4126,166 @@
           "height": 712
         }
       }
+    },
+    {
+      "id": "mitch",
+      "routes": {
+        "en": "/en/heroes/mitch/",
+        "ko": "/ko/heroes/mitch/",
+        "ja": "/ja/heroes/mitch/",
+        "zh-tw": "/zh-tw/heroes/mitch/",
+        "de": "/de/heroes/mitch/",
+        "ru": "/ru/heroes/mitch/",
+        "zh-cn": "/zh-cn/heroes/mitch/",
+        "ar": "/ar/heroes/mitch/",
+        "nl": "/nl/heroes/mitch/",
+        "fr": "/fr/heroes/mitch/",
+        "id": "/id/heroes/mitch/",
+        "it": "/it/heroes/mitch/",
+        "pl": "/pl/heroes/mitch/",
+        "pt": "/pt/heroes/mitch/",
+        "es": "/es/heroes/mitch/",
+        "sv": "/sv/heroes/mitch/",
+        "th": "/th/heroes/mitch/",
+        "tr": "/tr/heroes/mitch/",
+        "vi": "/vi/heroes/mitch/",
+        "ms": "/ms/heroes/mitch/",
+        "nb": "/nb/heroes/mitch/"
+      },
+      "images": {
+        "en": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "ko": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "ja": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "zh-tw": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "de": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "ru": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "zh-cn": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "ar": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "nl": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "fr": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "id": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "it": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "pl": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "pt": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "es": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "sv": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "th": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "tr": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "vi": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "ms": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        },
+        "nb": {
+          "src": "/img/game-26400/heroes/mitch-squad.png",
+          "width": 360,
+          "height": 492
+        }
+      }
+    },
+    {
+      "id": "vulcan",
+      "routes": {
+        "en": "/en/heroes/vulcan/",
+        "ko": "/ko/heroes/vulcan/",
+        "ja": "/ja/heroes/vulcan/",
+        "zh-tw": "/zh-tw/heroes/vulcan/",
+        "de": "/de/heroes/vulcan/",
+        "ru": "/ru/heroes/vulcan/",
+        "zh-cn": "/zh-cn/heroes/vulcan/",
+        "ar": "/ar/heroes/vulcan/",
+        "nl": "/nl/heroes/vulcan/",
+        "fr": "/fr/heroes/vulcan/",
+        "id": "/id/heroes/vulcan/",
+        "it": "/it/heroes/vulcan/",
+        "pl": "/pl/heroes/vulcan/",
+        "pt": "/pt/heroes/vulcan/",
+        "es": "/es/heroes/vulcan/",
+        "sv": "/sv/heroes/vulcan/",
+        "th": "/th/heroes/vulcan/",
+        "tr": "/tr/heroes/vulcan/",
+        "vi": "/vi/heroes/vulcan/",
+        "ms": "/ms/heroes/vulcan/",
+        "nb": "/nb/heroes/vulcan/"
+      },
+      "images": {}
     }
   ]
 }

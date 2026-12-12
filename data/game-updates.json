@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-12",
+  "latestAnnouncementVersion": "2.6.600",
+  "sourceKind": "official-announcement",
+  "translationPolicy": "Editorial summaries; official article terminology is used where available. These summaries are not client localization records.",
+  "sources": {
+    "2.6.400": {
+      "date": "2026-11-05",
+      "ids": {
+        "en": 1221,
+        "zh-tw": 1222,
+        "de": 1223,
+        "fr": 1224,
+        "ja": 1225,
+        "ko": 1226,
+        "ru": 1227
+      }
+    },
+    "2.6.500": {
+      "date": "2026-11-19",
+      "ids": {
+        "en": 1268,
+        "zh-tw": 1269,
+        "de": 1270,
+        "fr": 1271,
+        "ja": 1272,
+        "ko": 1273,
+        "ru": 1274
+      }
+    },
+    "2.6.600": {
+      "date": "2026-12-04",
+      "ids": {
+        "en": 1298,
+        "zh-tw": 1299,
+        "de": 1300,
+        "fr": 1301,
+        "ja": 1302,
+        "ko": 1303,
+        "ru": 1304
+      }
+    },
+    "2026-10-30": {
+      "date": "2026-10-30",
+      "ids": {
+        "en": 1213,
+        "zh-tw": 1214,
+        "de": 1215,
+        "fr": 1216,
+        "ja": 1217,
+        "ko": 1218,
+        "ru": 1219
+      }
+    },
+    "2026-11-13": {
+      "date": "2026-11-13",
+      "ids": {
+        "en": 1253,
+        "zh-tw": 1254,
+        "de": 1255,
+        "fr": 1256,
+        "ja": 1257,
+        "ko": 1258,
+        "ru": 1259
+      }
+    },
+    "2026-11-27": {
+      "date": "2026-11-27",
+      "ids": {
+        "en": 1283,
+        "zh-tw": 1284,
+        "de": 1285,
+        "fr": 1286,
+        "ja": 1287,
+        "ko": 1288,
+        "ru": 1289
+      }
+    }
+  },
+  "facts": {
+    "gear": {
+      "source": "2.6.600",
+      "progression": "stars",
+      "conversionBasis": "cumulative-fragments-spent",
+      "sameTotalFragmentsForSkillUnlockAndMaximum": true,
+      "preservesExistingProgressStatsAndSkills": true,
+      "allHeroGearSkillsEnhanced": true,
+      "xssrAdditionalEffectStar": 10,
+      "starCosts": null,
+      "levelToStarMapping": null,
+      "newSkillValues": null,
+      "individualIllustrations": true,
+      "upgradeView": [
+        "progress",
+        "next-star-stats",
+        "materials",
+        "skill-unlock-conditions"
+      ]
+    },
+    "pets": {
+      "sources": [
+        "2.6.400",
+        "2.6.600"
+      ],
+      "growthPointsPerCompletedMajorTrainingStage": 1,
+      "trainingRewardBonusesApplyToAllPets": true,
+      "utilityPetsCanDeploy": false,
+      "quickFeedLevelsPerTapWhenSufficient": 1,
+      "newPetIds": [
+        173800011
+      ],
+      "growthNodesAutoActivate": true,
+      "quickFeedInsufficientFoodConsumed": false,
+      "petSource": "utility-pet.json"
+    },
+    "exploration": {
+      "source": "2.6.500",
+      "maximumStage": 1100,
+      "rewardName": {
+        "en": "Frostlight Sovereign",
+        "ko": "서릿빛 군주",
+        "ja": "氷曜の帝王",
+        "zh-tw": "冰曜君王",
+        "de": "Frostlichtgebieter",
+        "ru": "Ледяной владыка",
+        "fr": "Souverain de Givréclat"
+      },
+      "rewardCondition": "clear-all-stages",
+      "maximumSimultaneousTeams": 1,
+      "skillValues": null
+    },
+    "faction": {
+      "source": "2.6.600",
+      "newBranch": "mariner",
+      "talentPointBasis": "owned-hero-star-ratings",
+      "nodeValues": null
+    },
+    "events": {
+      "source": "2.6.500",
+      "turboTurtleRemoved": {
+        "1": [
+          "research"
+        ],
+        "2": [
+          "hero-gear"
+        ]
+      },
+      "signatureGearFragmentStages": [
+        1,
+        5,
+        7
+      ],
+      "allianceDuelAdded": {
+        "monday": [
+          "troop-training",
+          "signature-gear-fragments"
+        ],
+        "tuesday": [
+          "nuclear-fuel"
+        ],
+        "friday": [
+          "hero-gear",
+          "chief-collections",
+          "signature-gear-fragments"
+        ],
+        "saturday": [
+          "behemoth",
+          "hero",
+          "research",
+          "nuclear-fuel"
+        ]
+      },
+      "pointsPerFragment": null,
+      "risingLegendSeason": 3
+    },
+    "nuclear": {
+      "sources": [
+        "2026-10-30",
+        "2.6.400",
+        "2.6.600"
+      ],
+      "powerPlantPrerequisiteLevel": 30,
+      "announcedNuclearLevels": [
+        1,
+        2,
+        3
+      ],
+      "stagesPerNuclearLevel": 5,
+      "resource": "nuclear-fuel",
+      "newBuilding": "nuclear-fuel-factory",
+      "newCostTable": null,
+      "weeklyPassTrialIconUpdated": true
+    },
+    "other": {
+      "sources": [
+        "2.6.400",
+        "2026-11-13",
+        "2.6.500",
+        "2.6.600"
+      ],
+      "lostFrontierSimultaneousMonsters": 3,
+      "reservoirRaidBetaCaptureSeconds": {
+        "before": 180,
+        "after": 5
+      },
+      "reservoirRaidRuleIsBeta": true,
+      "blizzardCommanderCapRaised": true,
+      "blizzardCommanderNewCap": null,
+      "gravekeeperMaximumHpRaised": true,
+      "gravekeeperNewHp": null,
+      "unclaimedLostFrontierChestRewards": "mail-at-event-end"
+    }
+  },
+  "sections": [
+    {
+      "id": "gear",
+      "sources": [
+        "2.6.600"
+      ],
+      "links": [
+        "database/exclusive-gear/",
+        "guides/equipment-material-plan/"
+      ]
+    },
+    {
+      "id": "faction",
+      "sources": [
+        "2.6.600",
+        "2026-11-27"
+      ],
+      "links": [
+        "heroes/",
+        "database/hero-star/"
+      ]
+    },
+    {
+      "id": "exploration",
+      "sources": [
+        "2.6.500"
+      ],
+      "links": [
+        "behemoths/",
+        "database/behemoth-cell/"
+      ]
+    },
+    {
+      "id": "pets",
+      "sources": [
+        "2.6.400",
+        "2.6.600",
+        "2026-11-27",
+        "2026-10-30"
+      ],
+      "links": [
+        "database/pet-system/",
+        "guides/pet-training-plan/"
+      ]
+    },
+    {
+      "id": "events",
+      "sources": [
+        "2.6.500"
+      ],
+      "links": [
+        "database/turtle-race/",
+        "database/alliance-duel/",
+        "guides/event-score-plan/"
+      ]
+    },
+    {
+      "id": "nuclear",
+      "sources": [
+        "2026-10-30",
+        "2.6.400",
+        "2.6.600"
+      ],
+      "links": [
+        "eras/nuclear-age/",
+        "buildings/"
+      ]
+    },
+    {
+      "id": "other",
+      "sources": [
+        "2.6.400",
+        "2026-11-13",
+        "2.6.500",
+        "2.6.600",
+        "2026-10-30",
+        "2026-11-27"
+      ],
+      "links": [
+        "guides/reservoir-raid/",
+        "events/",
+        "seasons/season-4/"
+      ]
+    }
+  ]
+}

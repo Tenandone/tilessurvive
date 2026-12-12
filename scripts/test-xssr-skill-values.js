@@ -3,8 +3,11 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
 const {buildSkillValues,parseModifiers,formatParameter}=require('./build-xssr-skill-values');
 const {createCapture,readLanguages}=require('./build-xssr-details');
 const published=require('../data/xssr-skill-values.json');
-assert.equal(Object.keys(published.skills).length,12);
-assert.equal(Object.values(published.skills).reduce((n,s)=>n+Object.keys(s.levels).length,0),465);
+const detailHeroes=Object.values(require('../data/xssr-details.json').heroes),skillIds=detailHeroes.flatMap(h=>h.skills.map(s=>String(s.clientId)));
+assert.deepEqual(Object.keys(published.skills).sort(),skillIds.sort());
+assert.equal(Object.values(published.skills).reduce((n,s)=>n+Object.keys(s.levels).length,0),detailHeroes.reduce((n,h)=>n+h.skills.reduce((n,s)=>n+s.configuredLevelRange.max-s.configuredLevelRange.min+1,0),0));
+assert.deepEqual(published.skills[25401414].levels[1],['100%','5%','3']);
+assert.deepEqual(published.skills[25401414].levels[50],['149%','5%','3']);
 assert.deepEqual(published.skills[25401397].levels[1],['120%','10%','2','10%','2']);
 assert.deepEqual(published.skills[25401398].levels[50],['521.5%','968.5%','2']);
 assert.deepEqual(published.skills[25401399].levels[50],['14.9%','3.725%']);
@@ -41,4 +44,4 @@ if(args.includes('--source')){
   assert(path.resolve(temp).startsWith(path.resolve(os.tmpdir())+path.sep));fs.rmSync(temp,{recursive:true});
  }
 }
-console.log('X-SSR skill parameters: PASS (12 skills, 465 levels; raw build, unit and missing-source guards)');
+console.log('X-SSR skill parameters: PASS ('+skillIds.length+' skills; exact hero bindings, unit and missing-source guards)');

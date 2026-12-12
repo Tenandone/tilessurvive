@@ -9,7 +9,7 @@ test('hero answers retain 21 complete localized templates and identical neutral 
  for(const locale of codes){
   assert.deepEqual(Object.keys(C.locales[locale]).sort(),keys);
   for(const key of keys){assert(C.locales[locale][key].trim());assert.deepEqual(parameters(C.locales[locale][key]),parameters(C.locales.en[key]),locale+':'+key);}
-  const guides=A.guides(locale);assert.equal(guides.length,3);assert.deepEqual(guides.map(g=>g.answers.map(a=>a.model)),baseline);
+  const guides=A.guides(locale);assert.equal(guides.length,D.heroes().length);assert.deepEqual(guides.map(g=>g.answers.map(a=>a.model)),baseline);
   assert(!/undefined|NaN|\{\w+\}|<color=/.test(JSON.stringify(guides)));
   for(const g of guides){assert.equal(g.answers.length,5);assert.equal(new Set(g.answers.map(a=>a.id)).size,5);assert(g.title.includes(D.name(D.heroes().find(h=>h.clientId===g.targetId).id,locale)));}
  }
@@ -69,14 +69,14 @@ test('skill effect answers preserve native units and existing localized formatte
  }
  assert.deepEqual(A.guides('en')[2].answers[2].model.parameters[0].values,['100%','30%','10%','2']);
 });
-test('gear effects retain source attributes and unreleased availability remains conditional',()=>{
+test('gear effects retain source attributes and every answer identifies its actual client cohort',()=>{
  for(const g of A.guides('ko')){
   const h=D.heroes().find(h=>h.clientId===g.targetId),a=g.answers[4];
   assert.deepEqual(a.model.attributes.map(r=>[r.attack,r.defense,r.health,r.power]),[[3600,720,240000,98880],[30960,6190,2064000,977876]]);
   assert.deepEqual(a.model.source.recordIds,[h.exclusiveGear.levels[0].clientRowId,h.exclusiveGear.levels.at(-1).clientRowId]);
-  for(const answer of g.answers){assert.equal(answer.model.scope.liveServerUnlockVerified,false);assert.deepEqual(answer.model.source.version,{game:'2.6.300',build:1531});assert.equal(answer.model.source.verifiedAt,'2026-11-05');}
+  const version=h.version||D.data.version;for(const answer of g.answers){assert(!Object.hasOwn(answer.model.scope,'releaseStatus'));assert.deepEqual(answer.model.source.version,{game:version.game,build:version.build});assert.equal(answer.model.source.verifiedAt,version.reviewedOn);}
  }
- const alita=A.guides('ko')[2];assert(alita.basis.text.includes(C.locales.ko.preview));assert.equal(alita.answers[0].model.scope.releaseStatus,'upcoming');
+ for(const guide of A.guides('ko')){assert(!guide.basis.text.includes(C.locales.ko.preview));assert(guide.answers[3].paragraphs[0].includes('2.6.600'),'Historical level costs must be distinguished from the current star system');}
 });
 test('all answer links reuse existing localized canonical pages and anchors without a new calculator',()=>{
  for(const locale of codes)for(const g of A.guides(locale)){

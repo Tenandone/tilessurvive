@@ -194,6 +194,62 @@
       "nativeKey": "sp_icon_survivor_skill_lava_3",
       "retainedExisting": true,
       "extractedSourceSHA256": "708f29a391b3d889d2a07cbbf2ad91ae7bc2b1dda701b0b6773328e09f0cf594"
+    },
+    "sp_avatar_survivor_squad_mitch": {
+      "src": "/img/game-26400/heroes/mitch-squad.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "3392aa895daa0c0afd593bec16770a53f892edd9ad606b8e51794d1deca7aeac",
+      "nativeKey": "sp_avatar_survivor_squad_mitch",
+      "retainedExisting": false,
+      "extractedSourceSHA256": "3392aa895daa0c0afd593bec16770a53f892edd9ad606b8e51794d1deca7aeac",
+      "version": {
+        "game": "2.6.400",
+        "build": 1546,
+        "reviewedOn": "2026-12-12"
+      }
+    },
+    "sp_avatar_skill_survivor_mitch": {
+      "src": "/img/game-26400/heroes/mitch-icon.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "aa0cfc8f247e630ecd3bd2bea1168d479effae86d342ca53e623793ce8382bad",
+      "nativeKey": "sp_avatar_skill_survivor_mitch",
+      "retainedExisting": false,
+      "extractedSourceSHA256": "aa0cfc8f247e630ecd3bd2bea1168d479effae86d342ca53e623793ce8382bad",
+      "version": {
+        "game": "2.6.400",
+        "build": 1546,
+        "reviewedOn": "2026-12-12"
+      }
+    },
+    "sp_avatar_skill_survivor_alita": {
+      "src": "/img/game-26400/heroes/alita-icon.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "01dcd9065db27e6805b528fbfef610c8cca63d45bdab2638252f6670d3f998d8",
+      "nativeKey": "sp_avatar_skill_survivor_alita",
+      "retainedExisting": false,
+      "extractedSourceSHA256": "01dcd9065db27e6805b528fbfef610c8cca63d45bdab2638252f6670d3f998d8",
+      "version": {
+        "game": "2.6.400",
+        "build": 1546,
+        "reviewedOn": "2026-12-12"
+      }
+    },
+    "sp_avatar_skill_survivor_furiosa": {
+      "src": "/img/game-26400/heroes/furiosa-icon.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "4e0379ef3767fb4c81feb133cf579b8438a1384e55828096581e9b4f21116294",
+      "nativeKey": "sp_avatar_skill_survivor_furiosa",
+      "retainedExisting": false,
+      "extractedSourceSHA256": "4e0379ef3767fb4c81feb133cf579b8438a1384e55828096581e9b4f21116294",
+      "version": {
+        "game": "2.6.400",
+        "build": 1546,
+        "reviewedOn": "2026-12-12"
+      }
     }
   },
   "heroes": {
@@ -329,6 +385,20 @@
         "nativeKey": "sp_icon_exclusive_gear_skill_furiosa",
         "retainedExisting": false,
         "extractedSourceSHA256": "b7435925ffc3632287d4ba050e4ed079c9d91368f806cd60f09d948ff2088bf6"
+      },
+      "thumbnail": {
+        "src": "/img/game-26400/heroes/furiosa-icon.png",
+        "width": 128,
+        "height": 128,
+        "sha256": "4e0379ef3767fb4c81feb133cf579b8438a1384e55828096581e9b4f21116294",
+        "nativeKey": "sp_avatar_skill_survivor_furiosa",
+        "retainedExisting": false,
+        "extractedSourceSHA256": "4e0379ef3767fb4c81feb133cf579b8438a1384e55828096581e9b4f21116294",
+        "version": {
+          "game": "2.6.400",
+          "build": 1546,
+          "reviewedOn": "2026-12-12"
+        }
       }
     },
     "alita": {
@@ -396,7 +466,72 @@
         "nativeKey": "sp_icon_exclusive_gear_skill_alita",
         "retainedExisting": false,
         "extractedSourceSHA256": "56545c3cf009ac736e3a1b88f63d05e24b99f9d939cdf8c9eef5843708388d17"
+      },
+      "thumbnail": {
+        "src": "/img/game-26400/heroes/alita-icon.png",
+        "width": 128,
+        "height": 128,
+        "sha256": "01dcd9065db27e6805b528fbfef610c8cca63d45bdab2638252f6670d3f998d8",
+        "nativeKey": "sp_avatar_skill_survivor_alita",
+        "retainedExisting": false,
+        "extractedSourceSHA256": "01dcd9065db27e6805b528fbfef610c8cca63d45bdab2638252f6670d3f998d8",
+        "version": {
+          "game": "2.6.400",
+          "build": 1546,
+          "reviewedOn": "2026-12-12"
+        }
       }
+    },
+    "mitch": {
+      "version": {
+        "game": "2.6.400",
+        "build": 1546,
+        "reviewedOn": "2026-12-12"
+      },
+      "portrait": {
+        "src": "/img/game-26400/heroes/mitch-squad.png",
+        "width": 360,
+        "height": 492,
+        "sha256": "3392aa895daa0c0afd593bec16770a53f892edd9ad606b8e51794d1deca7aeac",
+        "nativeKey": "sp_avatar_survivor_squad_mitch",
+        "retainedExisting": false,
+        "extractedSourceSHA256": "3392aa895daa0c0afd593bec16770a53f892edd9ad606b8e51794d1deca7aeac",
+        "version": {
+          "game": "2.6.400",
+          "build": 1546,
+          "reviewedOn": "2026-12-12"
+        }
+      },
+      "squadPortrait": {
+        "src": "/img/game-26400/heroes/mitch-squad.png",
+        "width": 360,
+        "height": 492,
+        "sha256": "3392aa895daa0c0afd593bec16770a53f892edd9ad606b8e51794d1deca7aeac",
+        "nativeKey": "sp_avatar_survivor_squad_mitch",
+        "retainedExisting": false,
+        "extractedSourceSHA256": "3392aa895daa0c0afd593bec16770a53f892edd9ad606b8e51794d1deca7aeac",
+        "version": {
+          "game": "2.6.400",
+          "build": 1546,
+          "reviewedOn": "2026-12-12"
+        }
+      },
+      "thumbnail": {
+        "src": "/img/game-26400/heroes/mitch-icon.png",
+        "width": 128,
+        "height": 128,
+        "sha256": "aa0cfc8f247e630ecd3bd2bea1168d479effae86d342ca53e623793ce8382bad",
+        "nativeKey": "sp_avatar_skill_survivor_mitch",
+        "retainedExisting": false,
+        "extractedSourceSHA256": "aa0cfc8f247e630ecd3bd2bea1168d479effae86d342ca53e623793ce8382bad",
+        "version": {
+          "game": "2.6.400",
+          "build": 1546,
+          "reviewedOn": "2026-12-12"
+        }
+      },
+      "skills": {},
+      "gearSkillIcon": null
     }
   }
 }

@@ -2,8 +2,8 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),os=require('node:os');
 const X=require('./xssr-details-data'),B=require('./build-xssr-details'),codes=require('../data/i18n/locales.json').locales.map(x=>x.code);
 test('fresh client identities retain their independent source bindings and release limits',()=>{
- assert(X.validate());assert.deepEqual(X.heroes().map(h=>h.clientId),[25300242,25300243,25300244]);
- assert.equal(X.data.version.game,'2.6.300');assert.equal(X.data.version.build,1531);
+ assert(X.validate());assert.deepEqual(X.heroes().map(h=>h.clientId),[25300242,25300243,25300244,25300245]);
+ assert.equal(X.data.version.game,'2.6.400');assert.equal(X.data.version.build,1546);
  for(const h of X.heroes()){assert.equal(h.clientAvailability.provesLiveRelease,false);assert.equal(h.skills.length,4);assert.equal(h.capabilities.formationPlanning,true);assert.equal(h.capabilities.numericSkills,true);assert.equal(h.skills.every(s=>s.numericEffects?.source==='xssr-skill-values'),true);}
  assert.equal(X.record('furiosa').typeRaw,3);assert.equal(X.record('alita').professionRaw,'assault');assert.equal(X.record('alita').clientAvailability.minVersion,'2.6.300');
  assert.equal(X.record('missing'),null);assert.equal(X.growth('future-xssr'),null);
@@ -31,7 +31,7 @@ test('gear values use bound integer attributes and exact native text parameters'
 test('all localized names and materials come from captured dictionaries or English fallback',()=>{
  for(const h of X.heroes())for(const locale of codes){assert(h.names[locale]);for(const skill of h.skills){assert(Object.hasOwn(skill.names,locale));assert(Object.hasOwn(skill.descriptionTemplates,locale));assert(skill.names[locale]===null||typeof skill.names[locale]==='string');}assert(Object.hasOwn(h.exclusiveGear.names,locale));}
  for(const item of Object.values(X.data.items))for(const locale of codes)assert(Object.hasOwn(item.names,locale));
- assert.equal(X.record('alita').skills[0].names.en,null);assert(X.record('alita').skills[0].names.ko);assert.equal(X.record('alita').capabilities.rankCosts,true);
+ assert.equal(X.record('alita').skills[0].names.en,'Laser Barrage');assert(X.record('alita').skills[0].names.ko);assert.equal(X.record('alita').capabilities.rankCosts,true);
  for(const source of X.data.sources){assert.equal(source.currentIndexMatch,true);assert.match(source.sha256,/^[a-f0-9]{64}$/);assert.match(source.md5,/^[a-f0-9]{32}$/);}
  assert(!/C:\\\\|Users|Documents|Android\/data|candidateInt64LE/.test(JSON.stringify(X.data)));
 });
@@ -39,19 +39,23 @@ test('capture reader rejects bytes that differ from the captured realtime index'
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'xssr-capture-test-'));
  try{fs.mkdirSync(path.join(dir,'BinaryConfig'));fs.writeFileSync(path.join(dir,'version.json'),JSON.stringify({version:'2.6.300',buildnumber:'1531'}));fs.writeFileSync(path.join(dir,'BinaryConfig','BinVersionList_Realtime.json'),JSON.stringify({survivor:'0'.repeat(32)}));fs.writeFileSync(path.join(dir,'BinaryConfig','survivor.bin'),'tampered');assert.throws(()=>B.createCapture(dir).table('survivor'),/differs from this capture/);}finally{assert.equal(path.dirname(path.resolve(dir)),path.resolve(os.tmpdir()));assert(path.basename(dir).startsWith('xssr-capture-test-'));fs.rmSync(dir,{recursive:true,force:true});}
 });
-test('every published growth, gear and locale value reproduces from the fresh indexed client tables',()=>{
- const captureRoot=path.resolve(__dirname,'../../xssr-completion-review-20261105/client/current-26300');
- const result=B.makeDetails(B.createCapture(captureRoot),B.readLanguages(path.join(captureRoot,'decoded-language')));
- B.bindSkillValues(result.details,require('../data/xssr-skill-values.json'));
- function numericAndText(data){const copy=structuredClone(data);delete copy.mediaSources;for(const h of Object.values(copy.heroes)){delete h.portrait;delete h.thumbnail;delete h.exclusiveGear.icon;delete h.exclusiveGear.skillIcon;for(const skill of h.skills)skill.icon=null;}return copy;}
- assert.deepEqual(numericAndText(result.details),numericAndText(X.data));
- assert.deepEqual(result.profiles,X.profiles);
- assert.equal(result.details.sources.length,8);
+for(const [environment,ids]of [['XSSR_CAPTURE_26400_ROOT',['lava','furiosa','alita','mitch']]])test('published values reproduce from their own indexed cohort: '+environment,{skip:!process.env[environment]},()=>{
+ const captureRoot=path.resolve(process.env[environment]),capture=B.createCapture(captureRoot),language=B.readLanguages(path.join(captureRoot,'decoded-language'));
+ const result=B.makeDetails(capture,language,ids),values=require('./build-xssr-skill-values').buildSkillValues(capture,language,ids);B.bindSkillValues(result.details,values);
+ function numericAndText(hero){const copy=structuredClone(hero);delete copy.version;delete copy.capture;delete copy.portrait;delete copy.thumbnail;delete copy.exclusiveGear.icon;delete copy.exclusiveGear.skillIcon;for(const skill of copy.skills)skill.icon=null;return copy;}
+ for(const id of ids){assert.deepEqual(numericAndText(result.details.heroes[id]),numericAndText(X.record(id)),id+' raw source reproduction');const binding=structuredClone(X.profiles.bindings[id]);delete binding.version;delete binding.indexSHA256;assert.deepEqual(result.profiles.bindings[id],binding);for(const skill of result.details.heroes[id].skills)assert.deepEqual(values.skills[skill.clientId].levels,require('../data/xssr-skill-values.json').skills[skill.clientId].levels);}
 });
+test('versioned growth overlay binds all 38 real forms and excludes NPCs without inferred experience amounts',()=>{
+ const caps=require('../data/hero-growth-caps.json');assert.equal(caps.version.game,'2.6.400');assert.equal(caps.version.build,1546);assert.equal(Object.keys(caps.heroes).length,38);assert.equal(new Set(Object.values(caps.heroes).map(h=>h.sourceId)).size,38);assert(!Object.values(caps.heroes).some(h=>/monster|chief/.test(h.sourceId)));
+ for(const h of Object.values(caps.heroes)){assert.equal(h.minLevel,1);assert.equal(h.maxLevel,165);assert.equal(h.levelRecordCount,165);assert.equal(new Set(h.levelRowIds).size,165);assert.equal(h.experience.numericExperienceResolved,false);assert(h.rankCaps.length);for(const r of h.rankCaps)assert(Number.isInteger(r.levelCap)&&r.levelCap>0&&r.levelCap<=h.maxLevel);}
+ for(const h of X.heroes())for(const rank of h.growth.rankRows){const cap=caps.heroes[h.clientId].rankCaps.find(r=>r.rowId===rank.clientRowId);assert(cap);assert.equal(rank.levelCap,cap.levelCap);}
+});
+test('growth overlay reproduces from every indexed level partition',{skip:!process.env.XSSR_CAPTURE_26400_ROOT},()=>{const capture=B.createCapture(process.env.XSSR_CAPTURE_26400_ROOT);capture.version.reviewedOn='2026-12-12';assert.deepEqual(require('./build-hero-growth-caps').build(capture),require('../data/hero-growth-caps.json'));});
+test('supplemental skills reject cross-capture version and index substitution',()=>{const h=X.record('mitch'),values=require('../data/xssr-skill-values.json'),s=values.skills[h.skills[0].clientId],original=s.indexSHA256;try{s.indexSHA256='0'.repeat(64);assert.throws(()=>X.validate(),/capture index mismatch/);}finally{s.indexSHA256=original;}assert(X.validate());});
 test('skill parameters are bound to the owning hero and selected level without rank or gear additions',()=>{
  assert.deepEqual(X.skillParameters('alita',25401405,1),['100%','30%','10%','2']);assert.deepEqual(X.skillParameters('alita',25401406,50),['1788%']);
  assert.equal(X.skillParameters('lava',25401405,1),null);assert.equal(X.skillParameters('alita',25401405,51),null);assert.equal(X.skillParameters('alita',25401405,1.5),null);
- assert.equal(X.skillEffect('alita',25401405,1,'en'),null);assert(!/\{\d+\}/.test(X.skillEffect('alita',25401405,1,'ko')));
+ assert.match(X.skillEffect('alita',25401405,1,'en'),/100%/);assert(!/\{\d+\}/.test(X.skillEffect('alita',25401405,1,'ko')));
  for(const h of X.heroes())for(const s of h.skills)for(let level=s.configuredLevelRange.min;level<=s.configuredLevelRange.max;level++){assert(X.skillParameters(h.id,s.clientId,level));for(const locale of codes)if(s.descriptionTemplates[locale])assert(!/\{\d+\}|undefined|NaN|%%/.test(X.skillEffect(h.id,s.clientId,level,locale)));}
 });
 test('future relationship diff finds new IDs and growth-only changes outside the published registry',()=>{

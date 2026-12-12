@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-11-04T08:55:46.238Z",
-  "itemCount": 9364,
+  "itemCount": 9406,
   "items": [
     {
       "language": "ar",
@@ -985,8 +985,8 @@
     {
       "language": "ar",
       "type": "update",
-      "title": "تحديثات Tiles Survive | TilesSurvive.net",
-      "description": "تابع ملاحظات تحديث Tiles Survive الرسمية وردود المطورين دون نسخ الإعلانات كاملةً.",
+      "title": "تحديثات اللعبة: الأبطال والمعدات والتقدم | TilesSurvive.net",
+      "description": "تغييرات مؤكدة حتى الإصدار 2.6.600 مع الأدلة المرتبطة. تظل الجداول الرقمية مرتبطة بإصدارات العميل المسجلة.",
       "url": "/ar/updates/"
     },
     {
@@ -1387,8 +1387,8 @@
     {
       "language": "ar",
       "type": "database",
-      "title": "دليل الحيوانات الأليفة · 7 | TilesSurvive.net",
-      "description": "قارن الأدوار، ثم استكشف أدلة التطور المتاحة. البيض → الفقس → التغذية والتدريب → مكافآت الأبطال",
+      "title": "دليل الحيوانات الأليفة · 11 | TilesSurvive.net",
+      "description": "Bamboo · خدمات — يساعد بامبو في إطعام الحيوانات الأليفة وفقس البيض ولا يشارك في القتال. تزداد خبرة الإطعام بنسبة 5%.",
       "url": "/ar/database/pet-system/"
     },
     {
@@ -4744,8 +4744,8 @@
     {
       "language": "de",
       "type": "database",
-      "title": "Pet-Verzeichnis · 7 | TilesSurvive.net",
-      "description": "Vergleichen Sie die Rollen und erkunden Sie dann die verfügbaren Wachstumsnachweise. Eier → Schlüpfen → Fütterung & Training → Heldenboni",
+      "title": "Pet-Verzeichnis · 11 | TilesSurvive.net",
+      "description": "Bambus · Hilfe — Bambus ist zwar kein besonders guter Kämpfer, verfügt aber über einzigartige Produktionsfähigkeiten. Erhöht die Haustierfütterung-EP um 5 %.",
       "url": "/de/database/pet-system/"
     },
     {
@@ -5472,8 +5472,8 @@
     {
       "language": "de",
       "type": "update",
-      "title": "Tiles Survive Updates | TilesSurvive.net",
-      "description": "Verfolgen Sie offizielle Tiles Survive-Patchnotizen und Entwickler-Feedback, ohne vollständige Ankündigungen zu kopieren.",
+      "title": "Spielupdates: Helden, Ausrüstung und Fortschritt | TilesSurvive.net",
+      "description": "Bestätigte Änderungen bis 2.6.600 und passende Anleitungen. Zahlentabellen gelten weiterhin für ihre dokumentierte Clientversion.",
       "url": "/de/updates/"
     },
     {
@@ -7763,8 +7763,8 @@
     {
       "language": "en",
       "type": "database",
-      "title": "Pet directory · 7 | TilesSurvive.net",
-      "description": "Compare roles, then explore the available growth evidence. Eggs → Hatching → Feeding & training → Hero bonuses",
+      "title": "Pet directory · 11 | TilesSurvive.net",
+      "description": "Bamboo · Utility — Bamboo isn't much of a fighter, but it has unique production skills. Increases Pet Feeding EXP by 5%.",
       "url": "/en/database/pet-system/"
     },
     {
@@ -8823,8 +8823,8 @@
     {
       "language": "en",
       "type": "update",
-      "title": "Tiles Survive Updates | TilesSurvive.net",
-      "description": "Track official Tiles Survive patch notes and developer feedback without copying full announcements.",
+      "title": "Game updates: heroes, gear and progression | TilesSurvive.net",
+      "description": "Verified changes through version 2.6.600, with links to the affected guides. Numeric tables remain tied to their recorded client versions.",
       "url": "/en/updates/"
     },
     {
@@ -9230,8 +9230,8 @@
     {
       "language": "es",
       "type": "update",
-      "title": "Actualizaciones de Tiles Survive | TilesSurvive.net",
-      "description": "Sigue las notas oficiales de actualización y las respuestas de los desarrolladores de Tiles Survive sin copiar anuncios completos.",
+      "title": "Actualizaciones: héroes, equipo y progreso | TilesSurvive.net",
+      "description": "Cambios confirmados hasta 2.6.600 y guías relacionadas. Las tablas numéricas conservan la versión del cliente indicada.",
       "url": "/es/updates/"
     },
     {
@@ -10216,8 +10216,8 @@
     {
       "language": "es",
       "type": "database",
-      "title": "Directorio de mascotas · 7 | TilesSurvive.net",
-      "description": "Compara las funciones y después explora las pruebas disponibles sobre el progreso. Huevos → Eclosión → Alimentación y entrenamiento → Bonificaciones para héroes",
+      "title": "Directorio de mascotas · 11 | TilesSurvive.net",
+      "description": "Bambú · Utilidad — Bambú no es muy bueno peleando, pero tiene habilidades de producción únicas. Aumenta la EXP de alimentación de mascota un 5%.",
       "url": "/es/database/pet-system/"
     },
     {
@@ -14309,8 +14309,8 @@
     {
       "language": "fr",
       "type": "update",
-      "title": "Mises à jour de Tiles Survive | TilesSurvive.net",
-      "description": "Suivez les notes de mise à jour officielles et les réponses des développeurs de Tiles Survive sans reproduire les annonces complètes.",
+      "title": "Mises à jour : héros, équipement et progression | TilesSurvive.net",
+      "description": "Changements confirmés jusqu’à la version 2.6.600 et guides associés. Les tableaux restent rattachés à leur version client documentée.",
       "url": "/fr/updates/"
     },
     {
@@ -14790,8 +14790,8 @@
     {
       "language": "fr",
       "type": "database",
-      "title": "Répertoire des familiers · 7 | TilesSurvive.net",
-      "description": "Comparez les rôles, puis explorez les données de progression disponibles. Œufs → Éclosion → Alimentation et entraînement → Bonus aux héros",
+      "title": "Répertoire des familiers · 11 | TilesSurvive.net",
+      "description": "Bambou · Utilitaire — Bambou n'est pas vraiment un combattant, mais il possède des compétences de production uniques. Augmente l'EXP de nourrissage des familiers de 5 %.",
       "url": "/fr/database/pet-system/"
     },
     {
@@ -16299,8 +16299,8 @@
     {
       "language": "id",
       "type": "database",
-      "title": "Direktori peliharaan · 7 | TilesSurvive.net",
-      "description": "Bandingkan peran, lalu jelajahi bukti pengembangan yang tersedia. Telur → Penetasan → Pakan dan pelatihan → Bonus pahlawan",
+      "title": "Direktori peliharaan · 11 | TilesSurvive.net",
+      "description": "Bambu · Utilitas — Bambu bukan petarung handal, tetapi punya skill produksi yang unik. Meningkatkan EXP Pemberian Makan Peliharaan sebesar 5%.",
       "url": "/id/database/pet-system/"
     },
     {
@@ -17434,8 +17434,8 @@
     {
       "language": "id",
       "type": "update",
-      "title": "Pembaruan Tiles Survive | TilesSurvive.net",
-      "description": "Ikuti catatan pembaruan resmi dan tanggapan pengembang Tiles Survive tanpa menyalin pengumuman lengkap.",
+      "title": "Pembaruan: hero, perlengkapan, dan perkembangan | TilesSurvive.net",
+      "description": "Perubahan terverifikasi hingga 2.6.600 beserta panduan terkait. Tabel angka tetap mengikuti versi klien yang tercatat.",
       "url": "/id/updates/"
     },
     {
@@ -18568,8 +18568,8 @@
     {
       "language": "it",
       "type": "update",
-      "title": "Aggiornamenti Tiles Survive | TilesSurvive.net",
-      "description": "Segui le note ufficiali delle patch e le risposte degli sviluppatori di Tiles Survive senza copiare gli annunci integrali.",
+      "title": "Aggiornamenti: eroi, equipaggiamento e crescita | TilesSurvive.net",
+      "description": "Modifiche confermate fino alla 2.6.600 e guide collegate. Le tabelle numeriche restano associate alla versione client indicata.",
       "url": "/it/updates/"
     },
     {
@@ -19542,8 +19542,8 @@
     {
       "language": "it",
       "type": "database",
-      "title": "Elenco animali · 7 | TilesSurvive.net",
-      "description": "Confronta i ruoli, poi esplora i dati di crescita disponibili. Uova → Schiusa → Alimentazione e addestramento → Bonus eroi",
+      "title": "Elenco animali · 11 | TilesSurvive.net",
+      "description": "Bambù · Utilità — Bambù non è un granché nel combattimento, ma possiede abilità produttive uniche. Aumenta l'ESP ottenuto nutrendo gli animali di un 5%.",
       "url": "/it/database/pet-system/"
     },
     {
@@ -23448,8 +23448,8 @@
     {
       "language": "ja",
       "type": "update",
-      "title": "Tiles Survive アップデート | TilesSurvive.net",
-      "description": "公式パッチノートと開発者フィードバックの重要な変更を確認できます。",
+      "title": "最新更新：英雄・専用装備・育成 | TilesSurvive.net",
+      "description": "2.6.600までの公式情報と関連ガイド。数値表には取得元のクライアント版が適用されます。",
       "url": "/ja/updates/"
     },
     {
@@ -24385,8 +24385,8 @@
     {
       "language": "ja",
       "type": "database",
-      "title": "ペット図鑑 · 7 | TilesSurvive.net",
-      "description": "役割を比較し、確認できた育成資料を調べられます。 卵の獲得 → 孵化 → 給餌・訓練 → 英雄への支援",
+      "title": "ペット図鑑 · 11 | TilesSurvive.net",
+      "description": "タケマル · 機能型 — タケマルは戦闘こそ苦手ですが、独自の生産スキルを持っています ペットへの餌やりで獲得する経験値が5%増加します.",
       "url": "/ja/database/pet-system/"
     },
     {
@@ -27370,8 +27370,8 @@
     {
       "language": "ko",
       "type": "update",
-      "title": "타일서바이벌 업데이트 | TilesSurvive.net",
-      "description": "공식 타일서바이벌 패치노트와 개발자 피드백의 핵심 변경사항을 확인하세요.",
+      "title": "최신 게임 업데이트: 영웅·전용 장비·성장 | TilesSurvive.net",
+      "description": "2.6.600까지 공식 공지에서 확인한 변경사항과 관련 공략입니다. 수치표는 각 표에 기록된 클라이언트 버전을 기준으로 제공합니다.",
       "url": "/ko/updates/"
     },
     {
@@ -27515,8 +27515,8 @@
     {
       "language": "ko",
       "type": "database",
-      "title": "펫 도감 · 7 | TilesSurvive.net",
-      "description": "역할을 비교하고, 확인된 성장 자료까지 이어서 살펴보세요. 알 획득 → 부화 → 먹이·훈련 → 영웅 지원",
+      "title": "펫 도감 · 11 | TilesSurvive.net",
+      "description": "판바오 · 기능형 — 판바오는 전투에 소질 없지만, 아주 특별한 생산 스킬을 보유하고 있습니다. 펫에게 먹이를 줄 때 경험치가 5% 증가합니다.",
       "url": "/ko/database/pet-system/"
     },
     {
@@ -28796,8 +28796,8 @@
     {
       "language": "ms",
       "type": "database",
-      "title": "Direktori haiwan peliharaan · 7 | TilesSurvive.net",
-      "description": "Bandingkan peranan, kemudian terokai bukti pertumbuhan tersedia. Telur → Penetasan → Pemberian makanan dan latihan → Bonus wira",
+      "title": "Direktori haiwan peliharaan · 11 | TilesSurvive.net",
+      "description": "Bamboo · Utiliti — Bamboo tak pandai berlawan, tetapi ia mempunyai kemahiran pengeluaran yang unik. Meningkatkan EXP Beri Makan Haiwan Peliharaan sebanyak 5%.",
       "url": "/ms/database/pet-system/"
     },
     {
@@ -29287,8 +29287,8 @@
     {
       "language": "ms",
       "type": "update",
-      "title": "Kemas Kini Tiles Survive | TilesSurvive.net",
-      "description": "Ikuti nota kemas kini rasmi Tiles Survive dan maklum balas pembangun tanpa menyalin pengumuman penuh.",
+      "title": "Kemas kini: wira, kelengkapan dan perkembangan | TilesSurvive.net",
+      "description": "Perubahan disahkan hingga 2.6.600 serta panduan berkaitan. Jadual angka kekal mengikut versi klien yang direkodkan.",
       "url": "/ms/updates/"
     },
     {
@@ -32059,8 +32059,8 @@
     {
       "language": "nb",
       "type": "database",
-      "title": "Kjæledyroversikt · 7 | TilesSurvive.net",
-      "description": "Sammenlign roller og utforsk tilgjengelig dokumentasjon om vekst. Egg → Klekking → Fôring og trening → Heltebonuser",
+      "title": "Kjæledyroversikt · 11 | TilesSurvive.net",
+      "description": "Bamboo · Nytte — Bamboo hjelper med fôring og klekking og deltar ikke i kamp. Gir 5 % mer erfaring ved fôring.",
       "url": "/nb/database/pet-system/"
     },
     {
@@ -33652,8 +33652,8 @@
     {
       "language": "nb",
       "type": "update",
-      "title": "Tiles Survive-oppdateringer | TilesSurvive.net",
-      "description": "Følg offisielle Tiles Survive-oppdateringsnotater og utviklertilbakemeldinger uten at hele kunngjøringene kopieres.",
+      "title": "Spilloppdateringer: helter, utstyr og utvikling | TilesSurvive.net",
+      "description": "Bekreftede endringer til 2.6.600 og tilhørende veiledninger. Talltabeller gjelder de dokumenterte klientversjonene.",
       "url": "/nb/updates/"
     },
     {
@@ -35039,8 +35039,8 @@
     {
       "language": "nl",
       "type": "database",
-      "title": "Huisdierenoverzicht · 7 | TilesSurvive.net",
-      "description": "Vergelijk rollen en bekijk daarna de beschikbare ontwikkelingsgegevens. Eieren → Uitkomen → Voeren en training → Heldenbonussen",
+      "title": "Huisdierenoverzicht · 11 | TilesSurvive.net",
+      "description": "Bamboe · Nuttig — Bamboe is geen groot vechter maar heeft unieke productievaardigheden. Verhoogt huisdiervoer-XP met 5%.",
       "url": "/nl/database/pet-system/"
     },
     {
@@ -36445,8 +36445,8 @@
     {
       "language": "nl",
       "type": "update",
-      "title": "Tiles Survive-updates | TilesSurvive.net",
-      "description": "Volg officiële Tiles Survive-patchnotities en ontwikkelaarsfeedback zonder volledige aankondigingen te kopiëren.",
+      "title": "Spelupdates: helden, uitrusting en groei | TilesSurvive.net",
+      "description": "Bevestigde wijzigingen tot 2.6.600 en bijbehorende gidsen. Getallentabellen horen bij hun vermelde clientversie.",
       "url": "/nl/updates/"
     },
     {
@@ -37135,8 +37135,8 @@
     {
       "language": "pl",
       "type": "update",
-      "title": "Aktualizacje Tiles Survive | TilesSurvive.net",
-      "description": "Śledź oficjalne informacje o aktualizacjach Tiles Survive i odpowiedzi twórców bez kopiowania pełnych ogłoszeń.",
+      "title": "Aktualizacje: bohaterowie, sprzęt i rozwój | TilesSurvive.net",
+      "description": "Potwierdzone zmiany do wersji 2.6.600 i powiązane poradniki. Tabele liczbowe dotyczą zapisanych wersji klienta.",
       "url": "/pl/updates/"
     },
     {
@@ -37741,8 +37741,8 @@
     {
       "language": "pl",
       "type": "database",
-      "title": "Katalog zwierzaków · 7 | TilesSurvive.net",
-      "description": "Porównaj role, a następnie sprawdź dostępne dane rozwoju. Jaja → Wykluwanie → Karmienie i szkolenie → Premie bohaterów",
+      "title": "Katalog zwierzaków · 11 | TilesSurvive.net",
+      "description": "Bambusek · Funkcyjny — Bambus nie jest zbyt dobry w walce, ale ma wyjątkowe umiejętności produkcyjne. Zwiększa punkty doświadczenia z karmienia zwierzątka o 5%.",
       "url": "/pl/database/pet-system/"
     },
     {
@@ -40355,8 +40355,8 @@
     {
       "language": "pt",
       "type": "update",
-      "title": "Atualizações de Tiles Survive | TilesSurvive.net",
-      "description": "Acompanhe notas oficiais de atualizações e comentários dos desenvolvedores de Tiles Survive sem copiar anúncios completos.",
+      "title": "Atualizações: heróis, equipamento e evolução | TilesSurvive.net",
+      "description": "Mudanças confirmadas até 2.6.600 e guias relacionados. As tabelas numéricas mantêm a versão do cliente indicada.",
       "url": "/pt/updates/"
     },
     {
@@ -40689,8 +40689,8 @@
     {
       "language": "pt",
       "type": "database",
-      "title": "Catálogo de pets · 7 | TilesSurvive.net",
-      "description": "Compare as funções e consulte as evidências de evolução disponíveis. Ovos → Eclosão → Alimentação e treinamento → Bônus para heróis",
+      "title": "Catálogo de pets · 11 | TilesSurvive.net",
+      "description": "Bambu · Suporte — O Bambu não é muito de brigar, mas tem habilidades de produção únicas. Aumenta em 5% o EXP de Alimentação do Mascote.",
       "url": "/pt/database/pet-system/"
     },
     {
@@ -44344,8 +44344,8 @@
     {
       "language": "ru",
       "type": "database",
-      "title": "Каталог питомцев · 7 | TilesSurvive.net",
-      "description": "Сравните роли и изучите доступные данные о развитии. Яйца → Вылупление → Кормление и тренировка → Бонусы героям",
+      "title": "Каталог питомцев · 11 | TilesSurvive.net",
+      "description": "Бамбук · Функциональн. — Боец из Бамбука неважный, зато он обладает уникальными производственными навыками. Увеличивает опыт кормления питомца на 5%.",
       "url": "/ru/database/pet-system/"
     },
     {
@@ -44870,8 +44870,8 @@
     {
       "language": "ru",
       "type": "update",
-      "title": "Обновления Tiles Survive | TilesSurvive.net",
-      "description": "Основные изменения из официальных патчноутов и ответов разработчиков.",
+      "title": "Обновления: герои, снаряжение и развитие | TilesSurvive.net",
+      "description": "Подтверждённые изменения до 2.6.600 и связанные руководства. Числовые таблицы относятся к указанным версиям клиента.",
       "url": "/ru/updates/"
     },
     {
@@ -47378,8 +47378,8 @@
     {
       "language": "sv",
       "type": "database",
-      "title": "Husdjursregister · 7 | TilesSurvive.net",
-      "description": "Jämför roller och utforska sedan tillgängliga utvecklingsbelägg. Ägg → Kläckning → Utfodring och träning → Hjältebonusar",
+      "title": "Husdjursregister · 11 | TilesSurvive.net",
+      "description": "Bambu · Funktionell — Bambu är ingen stridsmaskin, men besitter unika produktionsfärdigheter. Ökar husdjurs-EXP efter utfodring med 5%.",
       "url": "/sv/database/pet-system/"
     },
     {
@@ -49092,8 +49092,8 @@
     {
       "language": "sv",
       "type": "update",
-      "title": "Tiles Survive-uppdateringar | TilesSurvive.net",
-      "description": "Följ officiella uppdateringsanteckningar och utvecklaråterkoppling för Tiles Survive utan att kopiera hela meddelanden.",
+      "title": "Speluppdateringar: hjältar, utrustning och utveckling | TilesSurvive.net",
+      "description": "Bekräftade ändringar till 2.6.600 och relaterade guider. Siffertabeller gäller sina dokumenterade klientversioner.",
       "url": "/sv/updates/"
     },
     {
@@ -51675,8 +51675,8 @@
     {
       "language": "th",
       "type": "database",
-      "title": "รายชื่อสัตว์เลี้ยง · 7 | TilesSurvive.net",
-      "description": "เปรียบเทียบบทบาทแล้วดูหลักฐานการพัฒนาที่มี ไข่ → ฟัก → ให้อาหารและฝึก → โบนัสวีรชน",
+      "title": "รายชื่อสัตว์เลี้ยง · 11 | TilesSurvive.net",
+      "description": "แบมบู · ยูทิลิตี้ — แบมบูไม่ถนัดการต่อสู้ แต่มีสกิลการผลิตที่เป็นเอกลักษณ์ เพิ่มค่าประสบการณ์การให้อาหารสัตว์เลี้ยง 5% ใช้งานเพื่อรับอาหารสัตว์เลี้ยงแบบสุ่มทั้งปริมาณและคุณภาพ (คูลดาวน์: 24 ชม.",
       "url": "/th/database/pet-system/"
     },
     {
@@ -52510,8 +52510,8 @@
     {
       "language": "th",
       "type": "update",
-      "title": "อัปเดต Tiles Survive | TilesSurvive.net",
-      "description": "ติดตามบันทึกแพตช์ทางการและคำตอบนักพัฒนา Tiles Survive โดยไม่คัดลอกประกาศทั้งหมด",
+      "title": "อัปเดตเกม: ฮีโร่ อุปกรณ์ และการเติบโต | TilesSurvive.net",
+      "description": "การเปลี่ยนแปลงที่ยืนยันถึงเวอร์ชัน 2.6.600 พร้อมคู่มือที่เกี่ยวข้อง ตารางตัวเลขยังอิงเวอร์ชันไคลเอนต์ที่ระบุ",
       "url": "/th/updates/"
     },
     {
@@ -53310,8 +53310,8 @@
     {
       "language": "tr",
       "type": "database",
-      "title": "Evcil hayvan dizini · 7 | TilesSurvive.net",
-      "description": "Rolleri karşılaştırın, ardından mevcut gelişim kanıtlarını inceleyin. Yumurtalar → Kuluçka → Besleme ve eğitim → Kahraman bonusları",
+      "title": "Evcil hayvan dizini · 11 | TilesSurvive.net",
+      "description": "Bambu · İşlevsel — Bamboo pek de iyi bir savaşçı değildir ama eşsiz üretim becerilerine sahiptir. Evcil Hayvan Besleme TP'sini %5 artırır.",
       "url": "/tr/database/pet-system/"
     },
     {
@@ -55377,8 +55377,8 @@
     {
       "language": "tr",
       "type": "update",
-      "title": "Tiles Survive Güncellemeleri | TilesSurvive.net",
-      "description": "Duyuruların tamamını kopyalamadan resmî Tiles Survive yama notlarını ve geliştirici geri bildirimlerini takip edin.",
+      "title": "Oyun güncellemeleri: kahramanlar, ekipman ve gelişim | TilesSurvive.net",
+      "description": "2.6.600 sürümüne kadar doğrulanmış değişiklikler ve ilgili rehberler. Sayısal tablolar belirtilen istemci sürümüne aittir.",
       "url": "/tr/updates/"
     },
     {
@@ -56071,8 +56071,8 @@
     {
       "language": "vi",
       "type": "update",
-      "title": "Cập nhật Tiles Survive | TilesSurvive.net",
-      "description": "Theo dõi ghi chú cập nhật và phản hồi nhà phát triển Tiles Survive chính thức mà không sao chép toàn bộ thông báo.",
+      "title": "Cập nhật: anh hùng, trang bị và phát triển | TilesSurvive.net",
+      "description": "Các thay đổi được xác nhận đến 2.6.600 và hướng dẫn liên quan. Bảng số liệu vẫn áp dụng cho phiên bản máy khách đã ghi.",
       "url": "/vi/updates/"
     },
     {
@@ -56318,8 +56318,8 @@
     {
       "language": "vi",
       "type": "database",
-      "title": "Danh mục thú cưng · 7 | TilesSurvive.net",
-      "description": "So sánh vai trò rồi khám phá bằng chứng phát triển có sẵn. Trứng → Ấp → Cho ăn & huấn luyện → Phần cộng thêm Anh hùng",
+      "title": "Danh mục thú cưng · 11 | TilesSurvive.net",
+      "description": "Bamboo · Hỗ trợ sản xuất — Bamboo giúp nuôi thú cưng và ấp trứng, không tham chiến. Tăng 5% EXP khi cho ăn.",
       "url": "/vi/database/pet-system/"
     },
     {
@@ -61039,8 +61039,8 @@
     {
       "language": "zh-cn",
       "type": "database",
-      "title": "宠物图鉴 · 7 | TilesSurvive.net",
-      "description": "比较角色定位，并查阅已确认的成长数据。 取得蛋 → 孵化 → 喂食与训练 → 英雄加成",
+      "title": "宠物图鉴 · 11 | TilesSurvive.net",
+      "description": "笋宝 · 功能型 — 笋宝不擅长战斗，却拥有独特的生产技能 宠物喂食经验提升5%.",
       "url": "/zh-cn/database/pet-system/"
     },
     {
@@ -61857,8 +61857,8 @@
     {
       "language": "zh-cn",
       "type": "update",
-      "title": "Tiles Survive 更新 | TilesSurvive.net",
-      "description": "追踪官方更新公告与开发者回馈的重要变更。",
+      "title": "最新更新：英雄、专属装备与成长 | TilesSurvive.net",
+      "description": "截至2.6.600的官方更新与相关攻略。数值表仍以各自记录的客户端版本为准。",
       "url": "/zh-cn/updates/"
     },
     {
@@ -64645,8 +64645,8 @@
     {
       "language": "zh-tw",
       "type": "database",
-      "title": "寵物圖鑑 · 7 | TilesSurvive.net",
-      "description": "比較角色定位，並查閱已確認的成長資料。 取得蛋 → 孵化 → 餵食與訓練 → 英雄加成",
+      "title": "寵物圖鑑 · 11 | TilesSurvive.net",
+      "description": "筍寶 · 功能型 — 筍寶不擅長戰鬥，卻擁有獨特的生產技能 寵物餵食經驗提升5%.",
       "url": "/zh-tw/database/pet-system/"
     },
     {
@@ -64963,8 +64963,8 @@
     {
       "language": "zh-tw",
       "type": "update",
-      "title": "Tiles Survive 更新 | TilesSurvive.net",
-      "description": "追蹤官方更新公告與開發者回饋的重要變更。",
+      "title": "最新更新：英雄、專屬裝備與成長 | TilesSurvive.net",
+      "description": "截至2.6.600的官方更新與相關攻略。數值表仍以各自記錄的客戶端版本為準。",
       "url": "/zh-tw/updates/"
     },
     {
@@ -65916,7 +65916,7 @@
       "language": "en",
       "type": "heroe",
       "title": "Alita · Skills · Growth requirements | TilesSurvive.net",
-      "description": "An upcoming Aeronaut X-SSR hero. Bad Bunny Mk. I combines rapid lasers and carrot bombs with self-cleansing and resistance to control effects.",
+      "description": "Alita is an Aeronaut X-SSR hero. Bad Bunny Mk. I combines rapid lasers and carrot bombs with self-cleansing and resistance to control effects.",
       "url": "/en/heroes/alita/"
     },
     {
@@ -65930,7 +65930,7 @@
       "language": "ko",
       "type": "heroe",
       "title": "알리타 · 스킬 · 성장 조건 | TilesSurvive.net",
-      "description": "출시가 예고된 하늘 X-SSR 영웅입니다. 배드 래빗 1호의 연속 레이저와 당근 폭탄을 사용하고, 자신의 디버프를 해제하며 제어 효과에 저항합니다.",
+      "description": "알리타는 하늘 진영의 X-SSR 영웅입니다. 배드 래빗 1호의 레이저와 당근 폭탄으로 공격하고, 자신의 디버프를 해제하며 제어 효과에 저항합니다.",
       "url": "/ko/heroes/alita/"
     },
     {
@@ -65943,8 +65943,8 @@
     {
       "language": "ja",
       "type": "heroe",
-      "title": "Alita · スキル · 育成条件 | TilesSurvive.net",
-      "description": "登場予定のAeronautのX-SSR英雄。Bad Bunny Mk. Iで連続レーザーとニンジン爆弾を放ち、自身のデバフを解除して行動妨害に抵抗します。",
+      "title": "アリータ · スキル · 育成条件 | TilesSurvive.net",
+      "description": "アリータは天空陣営のX-SSR英雄です。バッドバニー1号のレーザーとニンジン爆弾に加え、自身の弱体効果の解除と行動制限への耐性を備えます。",
       "url": "/ja/heroes/alita/"
     },
     {
@@ -65957,8 +65957,8 @@
     {
       "language": "zh-tw",
       "type": "heroe",
-      "title": "Alita · 技能 · 成長條件 | TilesSurvive.net",
-      "description": "即將登場的Aeronaut陣營X-SSR英雄。駕駛Bad Bunny Mk. I發射連續雷射與胡蘿蔔炸彈，解除自身減益並抵抗控制效果。",
+      "title": "阿麗塔 · 技能 · 成長條件 | TilesSurvive.net",
+      "description": "阿麗塔是天空陣營的X-SSR英雄。壞兔子一號結合雷射、胡蘿蔔炸彈、自身負面效果解除與控制抗性。",
       "url": "/zh-tw/heroes/alita/"
     },
     {
@@ -65972,7 +65972,7 @@
       "language": "de",
       "type": "heroe",
       "title": "Alita · Fähigkeiten · Entwicklungsvoraussetzungen | TilesSurvive.net",
-      "description": "Eine kommende X-SSR-Heldin der Aeronaut-Fraktion. Bad Bunny Mk. I kombiniert Laser und Karottenbomben mit dem Entfernen eigener Schwächungen und Widerstand gegen Kontrolleffekte.",
+      "description": "Alita ist eine X-SSR-Heldin der Aeronauten. Bad Bunny Mk. I kombiniert Laser und Karottenbomben mit Selbstreinigung und Widerstand gegen Kontrolleffekte.",
       "url": "/de/heroes/alita/"
     },
     {
@@ -65985,8 +65985,8 @@
     {
       "language": "ru",
       "type": "heroe",
-      "title": "Alita · Навыки · Условия развития | TilesSurvive.net",
-      "description": "Будущая героиня X-SSR фракции Aeronaut. Bad Bunny Mk. I использует лазеры и морковные бомбы; героиня снимает с себя ослабления и сопротивляется эффектам контроля.",
+      "title": "Алита · Навыки · Условия развития | TilesSurvive.net",
+      "description": "Алита — герой X-SSR небесной фракции. Bad Bunny Mk. I сочетает лазеры и морковные бомбы со снятием собственных ослаблений и сопротивлением контролю.",
       "url": "/ru/heroes/alita/"
     },
     {
@@ -65999,8 +65999,8 @@
     {
       "language": "zh-cn",
       "type": "heroe",
-      "title": "Alita · 技能 · 成长条件 | TilesSurvive.net",
-      "description": "即将登场的Aeronaut阵营X-SSR英雄。驾驶Bad Bunny Mk. I发射连续激光与胡萝卜炸弹，解除自身减益并抵抗控制效果。",
+      "title": "阿丽塔 · 技能 · 成长条件 | TilesSurvive.net",
+      "description": "阿丽塔是天空阵营的X-SSR英雄。坏兔子一号结合激光、胡萝卜炸弹、自身负面效果解除与控制抗性。",
       "url": "/zh-cn/heroes/alita/"
     },
     {
@@ -66014,7 +66014,7 @@
       "language": "ar",
       "type": "heroe",
       "title": "Alita · المهارات · متطلبات التطوير | TilesSurvive.net",
-      "description": "بطلة X-SSR قادمة من فصيل Aeronaut. تجمع Bad Bunny Mk. I بين الليزر وقنابل الجزر وإزالة التأثيرات السلبية الذاتية ومقاومة تأثيرات التحكم.",
+      "description": "أليتا بطلة X-SSR من فصيل السماء. تجمع آلة Bad Bunny Mk. I بين الليزر وقنابل الجزر وإزالة التأثيرات السلبية عن نفسها ومقاومة التحكم.",
       "url": "/ar/heroes/alita/"
     },
     {
@@ -66028,7 +66028,7 @@
       "language": "nl",
       "type": "heroe",
       "title": "Alita · Vaardigheden · Ontwikkelingsvereisten | TilesSurvive.net",
-      "description": "Een aankomende X-SSR-heldin van de Aeronaut-factie. Bad Bunny Mk. I combineert lasers en wortelbommen met het verwijderen van eigen verzwakkingen en weerstand tegen controle-effecten.",
+      "description": "Alita is een X-SSR-held van de luchtvaarders. Bad Bunny Mk. I combineert lasers en wortelbommen met het verwijderen van eigen negatieve effecten en weerstand tegen controle.",
       "url": "/nl/heroes/alita/"
     },
     {
@@ -66042,7 +66042,7 @@
       "language": "fr",
       "type": "heroe",
       "title": "Alita · Compétences · Conditions de progression | TilesSurvive.net",
-      "description": "Une future héroïne X-SSR de la faction Aeronaut. Bad Bunny Mk. I combine lasers et bombes-carottes, dissipation de ses propres malus et résistance aux effets de contrôle.",
+      "description": "Alita est une héroïne X-SSR de la faction aérienne. Bad Bunny Mk. I combine lasers et bombes carottes avec la dissipation de ses malus et une résistance au contrôle.",
       "url": "/fr/heroes/alita/"
     },
     {
@@ -66056,7 +66056,7 @@
       "language": "id",
       "type": "heroe",
       "title": "Alita · Skill · Persyaratan pengembangan | TilesSurvive.net",
-      "description": "Hero X-SSR faksi Aeronaut yang akan hadir. Bad Bunny Mk. I menggabungkan laser dan bom wortel dengan pembersihan debuff sendiri serta ketahanan terhadap efek kontrol.",
+      "description": "Alita adalah hero X-SSR faksi langit. Bad Bunny Mk. I memadukan laser dan bom wortel dengan pembersihan debuff sendiri serta ketahanan terhadap kontrol.",
       "url": "/id/heroes/alita/"
     },
     {
@@ -66070,7 +66070,7 @@
       "language": "it",
       "type": "heroe",
       "title": "Alita · Abilità · Requisiti di crescita | TilesSurvive.net",
-      "description": "Eroina X-SSR della fazione Aeronaut in arrivo. Bad Bunny Mk. I combina laser e bombe carota con la rimozione dei propri malus e la resistenza agli effetti di controllo.",
+      "description": "Alita è un’eroina X-SSR della fazione aerea. Bad Bunny Mk. I unisce laser e bombe carota alla rimozione dei propri effetti negativi e alla resistenza al controllo.",
       "url": "/it/heroes/alita/"
     },
     {
@@ -66084,7 +66084,7 @@
       "language": "pl",
       "type": "heroe",
       "title": "Alita · Umiejętności · Wymagania rozwoju | TilesSurvive.net",
-      "description": "Nadchodząca bohaterka X-SSR frakcji Aeronaut. Bad Bunny Mk. I łączy lasery i marchewkowe bomby z usuwaniem własnych osłabień i odpornością na efekty kontroli.",
+      "description": "Alita to bohaterka X-SSR powietrznej frakcji. Bad Bunny Mk. I łączy lasery i marchewkowe bomby z usuwaniem własnych osłabień oraz odpornością na kontrolę.",
       "url": "/pl/heroes/alita/"
     },
     {
@@ -66098,7 +66098,7 @@
       "language": "pt",
       "type": "heroe",
       "title": "Alita · Habilidades · Requisitos de desenvolvimento | TilesSurvive.net",
-      "description": "Futura heroína X-SSR da facção Aeronaut. Bad Bunny Mk. I combina lasers e bombas de cenoura com remoção dos próprios efeitos negativos e resistência a controle.",
+      "description": "Alita é uma heroína X-SSR da facção aérea. Bad Bunny Mk. I combina lasers e bombas de cenoura com remoção dos próprios efeitos negativos e resistência ao controle.",
       "url": "/pt/heroes/alita/"
     },
     {
@@ -66112,7 +66112,7 @@
       "language": "es",
       "type": "heroe",
       "title": "Alita · Habilidades · Requisitos de desarrollo | TilesSurvive.net",
-      "description": "Próxima heroína X-SSR de la facción Aeronaut. Bad Bunny Mk. I combina láseres y bombas zanahoria con la eliminación de sus propios efectos negativos y resistencia al control.",
+      "description": "Alita es una heroína X-SSR de la facción aérea. Bad Bunny Mk. I combina láseres y bombas de zanahoria con limpieza de efectos negativos propios y resistencia al control.",
       "url": "/es/heroes/alita/"
     },
     {
@@ -66126,7 +66126,7 @@
       "language": "sv",
       "type": "heroe",
       "title": "Alita · Färdigheter · Utvecklingskrav | TilesSurvive.net",
-      "description": "En kommande X-SSR-hjälte från Aeronaut-fraktionen. Bad Bunny Mk. I kombinerar lasrar och morotsbomber med att ta bort egna försvagningar och stå emot kontrolleffekter.",
+      "description": "Alita är en X-SSR-hjälte i luftfraktionen. Bad Bunny Mk. I kombinerar laser och morotsbomber med rening av egna negativa effekter och motstånd mot kontroll.",
       "url": "/sv/heroes/alita/"
     },
     {
@@ -66139,8 +66139,8 @@
     {
       "language": "th",
       "type": "heroe",
-      "title": "Alita · สกิล · เงื่อนไขการพัฒนา | TilesSurvive.net",
-      "description": "ฮีโร่ X-SSR ฝ่าย Aeronaut ที่กำลังจะมา ใช้ Bad Bunny Mk. I ยิงเลเซอร์และระเบิดแครอท พร้อมลบดีบัฟของตนเองและต้านทานผลควบคุม",
+      "title": "อลิตา · สกิล · เงื่อนไขการพัฒนา | TilesSurvive.net",
+      "description": "อลิตาเป็นฮีโร่ X-SSR ฝ่ายท้องฟ้า Bad Bunny Mk. I ใช้เลเซอร์และระเบิดแครอต พร้อมล้างดีบัฟของตนเองและต้านทานการควบคุม",
       "url": "/th/heroes/alita/"
     },
     {
@@ -66154,7 +66154,7 @@
       "language": "tr",
       "type": "heroe",
       "title": "Alita · Beceriler · Gelişim gereksinimleri | TilesSurvive.net",
-      "description": "Yakında gelecek Aeronaut grubundan bir X-SSR kahramanı. Bad Bunny Mk. I lazer ve havuç bombalarını, kendi zayıflatmalarını temizleme ve kontrol etkilerine dirençle birleştirir.",
+      "description": "Alita, gökyüzü grubunun X-SSR kahramanıdır. Bad Bunny Mk. I, lazerleri ve havuç bombalarını kendi zayıflatmalarını temizleme ve kontrol direnciyle birleştirir.",
       "url": "/tr/heroes/alita/"
     },
     {
@@ -66168,7 +66168,7 @@
       "language": "vi",
       "type": "heroe",
       "title": "Alita · Kỹ năng · Điều kiện phát triển | TilesSurvive.net",
-      "description": "Anh hùng X-SSR phe Aeronaut sắp ra mắt. Bad Bunny Mk. I kết hợp laser và bom cà rốt với khả năng tự xóa bất lợi và kháng hiệu ứng khống chế.",
+      "description": "Alita là anh hùng X-SSR thuộc phe bầu trời. Bad Bunny Mk. I kết hợp laser, bom cà rốt, tự xóa hiệu ứng bất lợi và kháng khống chế.",
       "url": "/vi/heroes/alita/"
     },
     {
@@ -66182,7 +66182,7 @@
       "language": "ms",
       "type": "heroe",
       "title": "Alita · Kemahiran · Keperluan pembangunan | TilesSurvive.net",
-      "description": "Wira X-SSR puak Aeronaut yang akan datang. Bad Bunny Mk. I menggabungkan laser dan bom lobak merah dengan penyingkiran kesan negatif sendiri serta rintangan terhadap kawalan.",
+      "description": "Alita ialah wira X-SSR puak langit. Bad Bunny Mk. I menggabungkan laser dan bom lobak merah dengan pembuangan debuf sendiri serta ketahanan kawalan.",
       "url": "/ms/heroes/alita/"
     },
     {
@@ -66196,8 +66196,302 @@
       "language": "nb",
       "type": "heroe",
       "title": "Alita · Ferdigheter · Utviklingskrav | TilesSurvive.net",
-      "description": "En kommende X-SSR-helt fra Aeronaut-fraksjonen. Bad Bunny Mk. I kombinerer lasere og gulrotbomber med å fjerne egne svekkelser og motstå kontrolleffekter.",
+      "description": "Alita er en X-SSR-helt i luftfraksjonen. Bad Bunny Mk. I kombinerer lasere og gulrotbomber med fjerning av egne negative effekter og motstand mot kontroll.",
       "url": "/nb/heroes/alita/"
+    },
+    {
+      "language": "en",
+      "type": "heroe",
+      "title": "Mitch · Skills · Growth requirements | TilesSurvive.net",
+      "description": "Mitch is a Mariner X-SSR hero and former lifeguard. His surfboard attacks weaken enemy skill damage, while waves enhance his normal attacks and help shield allies.",
+      "url": "/en/heroes/mitch/"
+    },
+    {
+      "language": "en",
+      "type": "heroe",
+      "title": "Vulcan · Skills · Growth requirements | TilesSurvive.net",
+      "description": "Vulcan is a Stalwart X-SSR ranged damage dealer who fights with the Lava Bow. He combines explosive area damage with increased Attack and attack speed.",
+      "url": "/en/heroes/vulcan/"
+    },
+    {
+      "language": "ko",
+      "type": "heroe",
+      "title": "미치 · 스킬 · 성장 조건 | TilesSurvive.net",
+      "description": "미치는 바다 진영의 X-SSR 영웅이자 전직 구조대원입니다. 서핑보드 공격으로 적의 스킬 대미지를 낮추고, 파도로 자동 공격을 강화하며 아군에게 실드를 지원합니다.",
+      "url": "/ko/heroes/mitch/"
+    },
+    {
+      "language": "ko",
+      "type": "heroe",
+      "title": "불칸 · 스킬 · 성장 조건 | TilesSurvive.net",
+      "description": "불칸은 볼케이노활을 사용하는 산맥 진영의 X-SSR 원거리 딜러입니다. 폭발하는 범위 공격과 자신의 공격력·공격 속도 증가를 함께 활용합니다.",
+      "url": "/ko/heroes/vulcan/"
+    },
+    {
+      "language": "ja",
+      "type": "heroe",
+      "title": "ミッチ · スキル · 育成条件 | TilesSurvive.net",
+      "description": "ミッチは海洋陣営のX-SSR英雄で、元ライフガードです。サーフボードで敵のスキルダメージを弱め、波で通常攻撃を強化し、味方をシールドで支援します。",
+      "url": "/ja/heroes/mitch/"
+    },
+    {
+      "language": "ja",
+      "type": "heroe",
+      "title": "ヴァルカン · スキル · 育成条件 | TilesSurvive.net",
+      "description": "ヴァルカンは溶岩の弓を使う山岳陣営のX-SSR遠距離アタッカーです。爆発による範囲攻撃と、自身の攻撃力・攻撃速度の上昇が特徴です。",
+      "url": "/ja/heroes/vulcan/"
+    },
+    {
+      "language": "zh-tw",
+      "type": "heroe",
+      "title": "米奇 · 技能 · 成長條件 | TilesSurvive.net",
+      "description": "米奇是海洋陣營的X-SSR英雄，曾任救生員。他用衝浪板攻擊降低敵方技能傷害，以海浪強化普通攻擊，並為友軍提供護盾支援。",
+      "url": "/zh-tw/heroes/mitch/"
+    },
+    {
+      "language": "zh-tw",
+      "type": "heroe",
+      "title": "炎岳 · 技能 · 成長條件 | TilesSurvive.net",
+      "description": "炎岳是使用熔岩弓的山岳陣營X-SSR遠程輸出英雄，結合爆炸範圍傷害及自身攻擊力、攻擊速度提升。",
+      "url": "/zh-tw/heroes/vulcan/"
+    },
+    {
+      "language": "de",
+      "type": "heroe",
+      "title": "Mitch · Fähigkeiten · Entwicklungsvoraussetzungen | TilesSurvive.net",
+      "description": "Mitch ist ein X-SSR-Held der Seefahrer und ehemaliger Rettungsschwimmer. Sein Surfbrett schwächt gegnerischen Fähigkeitsschaden; Wellen verstärken seine normalen Angriffe und unterstützen Verbündete mit Schilden.",
+      "url": "/de/heroes/mitch/"
+    },
+    {
+      "language": "de",
+      "type": "heroe",
+      "title": "Vulcan · Fähigkeiten · Entwicklungsvoraussetzungen | TilesSurvive.net",
+      "description": "Vulcan ist ein X-SSR-Fernkämpfer der Standhaften mit dem Lavabogen. Er verbindet explosiven Flächenschaden mit erhöhtem Angriff und Angriffstempo.",
+      "url": "/de/heroes/vulcan/"
+    },
+    {
+      "language": "ru",
+      "type": "heroe",
+      "title": "Митч · Навыки · Условия развития | TilesSurvive.net",
+      "description": "Митч — герой X-SSR морской фракции и бывший спасатель. Удары доской снижают урон навыков врага, волны усиливают обычные атаки и помогают защищать союзников щитами.",
+      "url": "/ru/heroes/mitch/"
+    },
+    {
+      "language": "ru",
+      "type": "heroe",
+      "title": "Вулкан · Навыки · Условия развития | TilesSurvive.net",
+      "description": "Вулкан — герой X-SSR горной фракции, наносящий дальний урон лавовым луком. Он сочетает взрывной урон по области с усилением атаки и скорости атаки.",
+      "url": "/ru/heroes/vulcan/"
+    },
+    {
+      "language": "zh-cn",
+      "type": "heroe",
+      "title": "米奇 · 技能 · 成长条件 | TilesSurvive.net",
+      "description": "米奇是海洋阵营的X-SSR英雄，曾任救生员。他用冲浪板攻击降低敌方技能伤害，以海浪强化普通攻击，并为友军提供护盾支援。",
+      "url": "/zh-cn/heroes/mitch/"
+    },
+    {
+      "language": "zh-cn",
+      "type": "heroe",
+      "title": "炎岳 · 技能 · 成长条件 | TilesSurvive.net",
+      "description": "炎岳是使用熔岩弓的山岳阵营X-SSR远程输出英雄，结合爆炸范围伤害及自身攻击力、攻击速度提升。",
+      "url": "/zh-cn/heroes/vulcan/"
+    },
+    {
+      "language": "ar",
+      "type": "heroe",
+      "title": "Mitch · المهارات · متطلبات التطوير | TilesSurvive.net",
+      "description": "ميتش بطل X-SSR من الفصيل البحري وعمل سابقًا منقذًا. تقلل ضربات لوح التزلج ضرر مهارات الأعداء، وتعزز الأمواج هجماته العادية وتدعم الحلفاء بالدروع.",
+      "url": "/ar/heroes/mitch/"
+    },
+    {
+      "language": "ar",
+      "type": "heroe",
+      "title": "فولكان · المهارات · متطلبات التطوير | TilesSurvive.net",
+      "description": "فولكان بطل X-SSR بعيد المدى من الفصيل الجبلي، يستخدم قوس الحمم. يجمع بين ضرر الانفجار الجماعي وزيادة هجومه وسرعة هجومه.",
+      "url": "/ar/heroes/vulcan/"
+    },
+    {
+      "language": "nl",
+      "type": "heroe",
+      "title": "Mitch · Vaardigheden · Ontwikkelingsvereisten | TilesSurvive.net",
+      "description": "Mitch is een X-SSR-held van de zeevaarders en een voormalige badmeester. Zijn surfplank verzwakt vijandelijke vaardigheidsschade; golven versterken zijn normale aanvallen en ondersteunen bondgenoten met schilden.",
+      "url": "/nl/heroes/mitch/"
+    },
+    {
+      "language": "nl",
+      "type": "heroe",
+      "title": "Vulcan · Vaardigheden · Ontwikkelingsvereisten | TilesSurvive.net",
+      "description": "Vulcan is een X-SSR-afstandsheld van de bergfactie met de Lavaboog. Hij combineert explosieve gebiedsschade met meer aanval en aanvalssnelheid.",
+      "url": "/nl/heroes/vulcan/"
+    },
+    {
+      "language": "fr",
+      "type": "heroe",
+      "title": "Mitch · Compétences · Conditions de progression | TilesSurvive.net",
+      "description": "Mitch est un héros X-SSR de la faction maritime et un ancien sauveteur. Sa planche affaiblit les dégâts de compétence ennemis ; les vagues renforcent ses attaques normales et protègent ses alliés avec des boucliers.",
+      "url": "/fr/heroes/mitch/"
+    },
+    {
+      "language": "fr",
+      "type": "heroe",
+      "title": "Vulcan · Compétences · Conditions de progression | TilesSurvive.net",
+      "description": "Vulcan est un héros X-SSR à distance de la faction montagneuse, armé de l’Arc de lave. Il combine explosions de zone et augmentation de son attaque et de sa vitesse d’attaque.",
+      "url": "/fr/heroes/vulcan/"
+    },
+    {
+      "language": "id",
+      "type": "heroe",
+      "title": "Mitch · Skill · Persyaratan pengembangan | TilesSurvive.net",
+      "description": "Mitch adalah hero X-SSR faksi laut dan mantan penjaga pantai. Papan selancarnya mengurangi damage skill musuh; ombak memperkuat serangan normal dan membantu melindungi sekutu dengan perisai.",
+      "url": "/id/heroes/mitch/"
+    },
+    {
+      "language": "id",
+      "type": "heroe",
+      "title": "Vulcan · Skill · Persyaratan pengembangan | TilesSurvive.net",
+      "description": "Vulcan adalah penyerang jarak jauh X-SSR faksi pegunungan yang memakai Busur Lava. Ia memadukan ledakan area dengan peningkatan serangan dan kecepatan serang.",
+      "url": "/id/heroes/vulcan/"
+    },
+    {
+      "language": "it",
+      "type": "heroe",
+      "title": "Mitch · Abilità · Requisiti di crescita | TilesSurvive.net",
+      "description": "Mitch è un eroe X-SSR della fazione marina ed ex bagnino. La tavola riduce i danni delle abilità nemiche; le onde potenziano gli attacchi normali e proteggono gli alleati con scudi.",
+      "url": "/it/heroes/mitch/"
+    },
+    {
+      "language": "it",
+      "type": "heroe",
+      "title": "Vulcan · Abilità · Requisiti di crescita | TilesSurvive.net",
+      "description": "Vulcan è un eroe X-SSR a distanza della fazione montana, armato di Arco di lava. Combina danni esplosivi ad area con aumenti di attacco e velocità d’attacco.",
+      "url": "/it/heroes/vulcan/"
+    },
+    {
+      "language": "pl",
+      "type": "heroe",
+      "title": "Mitch · Umiejętności · Wymagania rozwoju | TilesSurvive.net",
+      "description": "Mitch to bohater X-SSR morskiej frakcji i były ratownik. Jego deska osłabia obrażenia umiejętności wrogów, a fale wzmacniają zwykłe ataki i wspierają sojuszników tarczami.",
+      "url": "/pl/heroes/mitch/"
+    },
+    {
+      "language": "pl",
+      "type": "heroe",
+      "title": "Vulcan · Umiejętności · Wymagania rozwoju | TilesSurvive.net",
+      "description": "Vulcan to dystansowy bohater X-SSR górskiej frakcji z Łukiem Lawy. Łączy wybuchowe obrażenia obszarowe ze zwiększonym atakiem i szybkością ataku.",
+      "url": "/pl/heroes/vulcan/"
+    },
+    {
+      "language": "pt",
+      "type": "heroe",
+      "title": "Mitch · Habilidades · Requisitos de desenvolvimento | TilesSurvive.net",
+      "description": "Mitch é um herói X-SSR da facção marítima e antigo salva-vidas. A prancha reduz o dano de habilidade inimigo; as ondas reforçam ataques normais e ajudam a proteger aliados com escudos.",
+      "url": "/pt/heroes/mitch/"
+    },
+    {
+      "language": "pt",
+      "type": "heroe",
+      "title": "Vulcan · Habilidades · Requisitos de desenvolvimento | TilesSurvive.net",
+      "description": "Vulcan é um herói X-SSR de dano à distância da facção montanhosa que usa o Arco de Lava. Combina dano explosivo em área com aumentos de ataque e velocidade de ataque.",
+      "url": "/pt/heroes/vulcan/"
+    },
+    {
+      "language": "es",
+      "type": "heroe",
+      "title": "Mitch · Habilidades · Requisitos de desarrollo | TilesSurvive.net",
+      "description": "Mitch es un héroe X-SSR de la facción marina y antiguo socorrista. Su tabla reduce el daño de habilidad enemigo; las olas potencian sus ataques normales y ayudan a proteger a los aliados con escudos.",
+      "url": "/es/heroes/mitch/"
+    },
+    {
+      "language": "es",
+      "type": "heroe",
+      "title": "Vulcan · Habilidades · Requisitos de desarrollo | TilesSurvive.net",
+      "description": "Vulcan es un héroe X-SSR de daño a distancia de la facción montañosa que usa el Arco de lava. Combina daño explosivo de área con aumentos de ataque y velocidad de ataque.",
+      "url": "/es/heroes/vulcan/"
+    },
+    {
+      "language": "sv",
+      "type": "heroe",
+      "title": "Mitch · Färdigheter · Utvecklingskrav | TilesSurvive.net",
+      "description": "Mitch är en X-SSR-hjälte i havsfraktionen och tidigare livräddare. Surfbrädan försvagar fiendens färdighetsskada; vågor stärker normala attacker och ger allierade sköldstöd.",
+      "url": "/sv/heroes/mitch/"
+    },
+    {
+      "language": "sv",
+      "type": "heroe",
+      "title": "Vulcan · Färdigheter · Utvecklingskrav | TilesSurvive.net",
+      "description": "Vulcan är en X-SSR-avståndshjälte i bergsfraktionen med Lavabågen. Han kombinerar explosiv områdesskada med högre attack och attackhastighet.",
+      "url": "/sv/heroes/vulcan/"
+    },
+    {
+      "language": "th",
+      "type": "heroe",
+      "title": "มิตช์ · สกิล · เงื่อนไขการพัฒนา | TilesSurvive.net",
+      "description": "มิตช์เป็นฮีโร่ X-SSR ฝ่ายทะเลและอดีตเจ้าหน้าที่ช่วยชีวิต กระดานโต้คลื่นลดความเสียหายสกิลของศัตรู ส่วนคลื่นช่วยเสริมการโจมตีปกติและมอบโล่ให้พันธมิตร",
+      "url": "/th/heroes/mitch/"
+    },
+    {
+      "language": "th",
+      "type": "heroe",
+      "title": "วัลแคน · สกิล · เงื่อนไขการพัฒนา | TilesSurvive.net",
+      "description": "วัลแคนเป็นฮีโร่โจมตีระยะไกล X-SSR ฝ่ายภูเขาที่ใช้ธนูลาวา ผสานความเสียหายระเบิดเป็นพื้นที่กับการเพิ่มพลังโจมตีและความเร็วโจมตีของตนเอง",
+      "url": "/th/heroes/vulcan/"
+    },
+    {
+      "language": "tr",
+      "type": "heroe",
+      "title": "Mitch · Beceriler · Gelişim gereksinimleri | TilesSurvive.net",
+      "description": "Mitch, deniz grubunun X-SSR kahramanı ve eski bir cankurtarandır. Sörf tahtası düşman beceri hasarını azaltır; dalgalar normal saldırıları güçlendirir ve müttefiklere kalkan desteği sağlar.",
+      "url": "/tr/heroes/mitch/"
+    },
+    {
+      "language": "tr",
+      "type": "heroe",
+      "title": "Vulcan · Beceriler · Gelişim gereksinimleri | TilesSurvive.net",
+      "description": "Vulcan, Lav Yayı kullanan dağ grubunun X-SSR menzilli hasar kahramanıdır. Patlayıcı alan hasarını artırılmış saldırı ve saldırı hızıyla birleştirir.",
+      "url": "/tr/heroes/vulcan/"
+    },
+    {
+      "language": "vi",
+      "type": "heroe",
+      "title": "Mitch · Kỹ năng · Điều kiện phát triển | TilesSurvive.net",
+      "description": "Mitch là anh hùng X-SSR thuộc phe biển và từng làm cứu hộ. Ván lướt sóng làm giảm sát thương kỹ năng của địch; sóng tăng sức mạnh đòn đánh thường và hỗ trợ lá chắn cho đồng minh.",
+      "url": "/vi/heroes/mitch/"
+    },
+    {
+      "language": "vi",
+      "type": "heroe",
+      "title": "Vulcan · Kỹ năng · Điều kiện phát triển | TilesSurvive.net",
+      "description": "Vulcan là anh hùng gây sát thương tầm xa X-SSR thuộc phe núi, sử dụng Cung Dung Nham. Anh kết hợp sát thương nổ diện rộng với tăng tấn công và tốc độ đánh.",
+      "url": "/vi/heroes/vulcan/"
+    },
+    {
+      "language": "ms",
+      "type": "heroe",
+      "title": "Mitch · Kemahiran · Keperluan pembangunan | TilesSurvive.net",
+      "description": "Mitch ialah wira X-SSR puak laut dan bekas penyelamat pantai. Papan luncurnya mengurangkan kerosakan kemahiran musuh; ombak memperkuat serangan biasa dan membantu melindungi sekutu dengan perisai.",
+      "url": "/ms/heroes/mitch/"
+    },
+    {
+      "language": "ms",
+      "type": "heroe",
+      "title": "Vulcan · Kemahiran · Keperluan pembangunan | TilesSurvive.net",
+      "description": "Vulcan ialah wira jarak jauh X-SSR puak gunung yang menggunakan Busur Lava. Dia menggabungkan letupan kawasan dengan peningkatan serangan dan kelajuan serangan.",
+      "url": "/ms/heroes/vulcan/"
+    },
+    {
+      "language": "nb",
+      "type": "heroe",
+      "title": "Mitch · Ferdigheter · Utviklingskrav | TilesSurvive.net",
+      "description": "Mitch er en X-SSR-helt i sjøfraksjonen og tidligere livredder. Surfebrettet svekker fiendens ferdighetsskade; bølger styrker vanlige angrep og gir allierte skjoldstøtte.",
+      "url": "/nb/heroes/mitch/"
+    },
+    {
+      "language": "nb",
+      "type": "heroe",
+      "title": "Vulcan · Ferdigheter · Utviklingskrav | TilesSurvive.net",
+      "description": "Vulcan er en X-SSR-avstandshelt i fjellfraksjonen med Lavabuen. Han kombinerer eksplosiv områdeskade med økt angrep og angrepshastighet.",
+      "url": "/nb/heroes/vulcan/"
     },
     {
       "language": "en",

@@ -1,0 +1,14 @@
+'use strict';
+// Explicit, indexed level/rank facts overlay the retained atlas cohort.
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const {createCapture}=require('./build-xssr-details');
+function build(capture){
+ const all=capture.table('survivor'),heroes=all.filter(h=>h.Tags?.includes('hero')),ranks=capture.table('survivor_rank_main'),experience=capture.table('survivor_level');
+ const index=JSON.parse(fs.readFileSync(path.join(capture.root,'BinaryConfig/BinVersionList_Realtime.json'))),tables=Object.keys(index).filter(k=>/^survivor_level_main(?:_\d+)?$/.test(k)).sort(),levels=new Map();
+ for(const table of tables)for(const row of capture.table(table)){const prior=levels.get(row.InternalId);if(prior)assert.deepEqual(prior,row,'Conflicting level row across indexed partitions');else levels.set(row.InternalId,row);}
+ const records={};
+ for(const h of heroes){const own=[...levels.values()].filter(r=>r.SurvivorType?.internalId===h.InternalId).sort((a,b)=>a.Level-b.Level),rank=ranks.filter(r=>r.SurvivorType?.internalId===h.InternalId).sort((a,b)=>a.Rank-b.Rank||a.RankSmall-b.RankSmall),exp=experience.filter(r=>r.Rarity===h.Rarity);assert(own.length&&rank.length&&exp.length,'Missing growth owner '+h.Id);assert.equal(new Set(own.map(r=>r.Level)).size,own.length);assert.deepEqual(own.map(r=>r.Level),Array.from({length:own.length},(_,i)=>i+1));assert(rank.every(r=>Number.isSafeInteger(r.SurvivorLevelMax)&&r.SurvivorLevelMax>0));records[h.InternalId]={clientId:h.InternalId,sourceId:h.Id,minLevel:own[0].Level,maxLevel:own.at(-1).Level,levelRecordCount:own.length,levelRowIds:own.map(r=>r.InternalId),experience:{recordCount:exp.length,min:Math.min(...exp.map(r=>r.Level)),max:Math.max(...exp.map(r=>r.Level)),numericExperienceResolved:false},rankCaps:rank.map(r=>({rowId:r.InternalId,rank:r.Rank,step:r.RankSmall,levelCap:r.SurvivorLevelMax}))};}
+ return{schemaVersion:1,version:capture.version,indexSHA256:capture.indexSHA256,sources:capture.sources,scope:'Explicit hero level rows and rank level caps from one indexed capture; no experience amounts or unknown costs are inferred.',heroes:records};
+}
+if(require.main===module){const args=process.argv.slice(2),get=k=>args[args.indexOf(k)+1];assert(args.includes('--source'),'--source CAPTURE required');const capture=createCapture(get('--source'));if(args.includes('--reviewed-on'))capture.version.reviewedOn=get('--reviewed-on');const result=build(capture),output=args.includes('--out')?get('--out'):path.join(__dirname,'../data/hero-growth-caps.json');fs.writeFileSync(output,JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({heroes:Object.keys(result.heroes).length,levels:Object.values(result.heroes).reduce((n,h)=>n+h.levelRecordCount,0),sources:result.sources.length}));}
+module.exports={build};
