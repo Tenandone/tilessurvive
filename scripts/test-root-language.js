@@ -59,6 +59,9 @@ test('raw root HTML contains the complete English dashboard and 21 direct langua
   checkAlternates(document);
   const menu = [...document.querySelectorAll('header a[data-root-locale]')];
   assert.equal(menu.length, 21);
+  const directory = [...document.querySelectorAll('[data-language-directory] a')];
+  assert.deepEqual(directory.map(a=>[a.textContent,a.getAttribute('lang'),a.getAttribute('hreflang'),a.getAttribute('href'),a.dataset.rootLocale]),
+    registry.map(l=>[l.nativeName,l.htmlLang,l.hreflang,'/'+l.code+'/',l.code]));
   for (const l of registry) {
     const link = menu.find(a => a.dataset.rootLocale === l.code);
     assert(link, l.code);

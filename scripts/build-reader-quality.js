@@ -82,10 +82,21 @@ function seasonText(html,l,slug){
  const title=text(source.querySelector('main h1')),description=text(source.querySelector('main .hero-card > p'));
  const d=parseHTML(html).document;
  if(slug==='seasons/'){
-  const summary=d.querySelector('main .visually-hidden-seo p');
-  assert(summary&&html.includes(summary.outerHTML),l+' season index summary');
-  const current=text(summary);
-  return current.includes(title)?html:html.replace(summary.outerHTML,'<p>'+esc(current)+' · '+esc(title)+'</p>');
+  // Mirror the existing season cards. Keep IV's regional rollout copy and
+  // derive the new range from the same PC milestones as the reward tables.
+  const last=d.querySelector('.season-grid .season-card a[href="/'+l+'/seasons/season-4/"]')?.closest('article');
+  assert(last&&html.includes(last.outerHTML)&&text(last.querySelector('h3'))===title,l+' season IV card');
+  const data=require('../data/festival-266.json'),{t}=require('../data/festival-266/'+l+'.json');
+  const number=new Intl.NumberFormat(l);
+  const range=kind=>{
+   const values=data.goals.filter(([key])=>key===kind).map(([,value])=>value);
+   assert(values.length>1&&values.every(Number.isFinite));
+   return number.format(Math.min(...values))+'–'+number.format(Math.max(...values));
+  };
+  const entry=require('./build-seasonal-content').voyage(l);
+  const name=esc(entry.name),href='/'+l+'/'+entry.link;
+  const card='<article class="season-card" data-season="5"><a class="season-thumb" href="'+href+'" aria-label="'+name+'"><span style="display:grid;place-items:center;width:100%;height:100%;min-height:180px;background:#fff3cf"><img style="width:104px;height:104px;object-fit:contain" width="104" height="104" alt="" src="'+esc(entry.image)+'" loading="lazy"></span></a><div class="season-body"><h3>'+name+'</h3><p>'+esc(t.personal)+' <bdi>'+range(1)+'</bdi><br>'+esc(t.alliance)+' <bdi>'+range(2)+'</bdi></p><a class="season-link" href="'+href+'">'+esc(t.goals+' · '+t.rewards)+'</a></div></article>';
+  return html.replace(last.outerHTML,()=>last.outerHTML+wrap(card));
  }
  const intro=d.querySelector('main section[aria-labelledby="introTitle"]');
  const previous=intro.querySelector('[data-season-rollout]')||[...intro.children].find(n=>n.localName==='p'&&/\b3|3[^0-9]/.test(n.textContent));
@@ -95,9 +106,18 @@ function seasonText(html,l,slug){
 }
 function project(html,l,route){
  const file=route.slice(1)+(route.endsWith('/')?'index.html':''),slug=route.slice(l.length+2);
- html=html.replace(marker,'');
+ // Retire only the obsolete, text-only keyword summaries. Accessibility
+ // labels, data, interactive sections and all visible content are retained.
+ html=html.replace(marker,'').replace(/[ \t]*<section class="visually-hidden-seo" aria-label="[^"]*">\s*<p>[^<]*<\/p>\s*<\/section>/gu,'');
  if(Ads.excludedPage(html,file))html=Ads.removeLoader(html,file);
  if(slug==='seasons/'||slug==='guides/beginner-guide/')html=seasonText(html,l,slug);
+ // The separate LIVE guide has its own four-language switcher. Link it
+ // only from those editions' about pages, not from game strategy pages.
+ const liveGuide={en:'TikTok LIVE Match guide',ko:'TikTok LIVE 매치 가이드',pt:'Guia de partidas do TikTok LIVE',es:'Guía de partidas de TikTok LIVE'};
+ if(slug==='about/'&&liveGuide[l]){
+  const aside='<aside class="home-section section-card"><a href="/tiktok-live-match/">'+liveGuide[l]+'</a> · 한국어 / English / Español / Português</aside>';
+  html=html.replace('</main>',wrap(aside)+'</main>');
+ }
  if(slug==='search/'){
   const links=['heroes','buildings','guides','tools','events','codes'].map(k=>'<a href="/'+l+'/'+k+'/">'+esc(ui(l)[k])+'</a>').join(' · ');
   html=html.replace(/<meta\b[^>]*name="robots"[^>]*>/i,'<meta name="robots" content="noindex,follow">')
@@ -109,6 +129,13 @@ function project(html,l,route){
   assert(section.test(html),route+' missing example');
   html=html.replace(section,(_,start,end)=>start+wrap(plan.map(spec=>excerpt(l,spec)).join(''))+end);
  }
+ if(slug==='guides/season-preparation/'){
+  const {t}=require('../data/festival-266/'+l+'.json');
+  const item=require('./build-seasonal-content').voyage(l);
+  const link='<p class="ts40-context"><a href="/'+l+'/seasons/golden-voyage/">'+esc(item.name+' · '+t.rewards)+'</a> — '+esc(t.personDesc+' '+t.allyDesc)+'</p>';
+  html=html.replace(/(<section\b[^>]*id="guide-example"[^>]*>[\s\S]*?<\/h2>)/,m=>m+wrap(link));
+  assert(html.includes(link),'Season guide example '+l);
+ }
  if(/^guides\/discount-topup(?:-promotion)?\/$/.test(slug))html=reduceLinks(html,l);
  return Meta.project(html,l,route);
 }
@@ -117,9 +144,22 @@ function sitemap(xml){
  const omit=new Set(locales.map(l=>searchURL(l.code)));
  return xml.replace(/<url>\s*<loc>([^<]+)<\/loc>[\s\S]*?<\/url>\r?\n?/g,(block,url)=>omit.has(url)?'':block);
 }
+// This exact retired path still receives requests. GitHub Pages has no
+// configurable HTTP redirect table. Keep the old URL usable without JS.
+const retiredSeason='zh-tw/seasons/season-1-wave-of-fury/index.html';
+function seasonRedirect(base=root){
+ const target='/zh-tw/seasons/season-1/';
+ const d=parseHTML(read(target.slice(1)+'index.html',base)).document;
+ const title=esc(text(d.querySelector('main h1')));
+ const doc='<!DOCTYPE html>\n<html lang="zh-TW" data-lang="zh-tw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+title+' | TilesSurvive.net</title><meta name="description" content="前往新版'+title+'攻略"><link rel="canonical" href="https://tilessurvive.net'+target+'"><meta http-equiv="refresh" content="0; url='+target+'"></head><body><h1><a href="'+target+'">'+title+'</a></h1></body></html>\n';
+ return require('./site-identity').project(doc,{root:base});
+}
 function run(base,apply){
  cache.clear();let changed=0,pages=0,comparisons=0,excluded=0,links=0;
  function write(file,a,b){if(a===b)return;assert(apply,'Stale reader projection '+file);fs.writeFileSync(path.join(base,file),b);changed++;}
+ const alias=path.join(base,retiredSeason);
+ if(apply)fs.mkdirSync(path.dirname(alias),{recursive:true});
+ write(retiredSeason,fs.existsSync(alias)?read(retiredSeason,base):'',seasonRedirect(base));
  const xml=read('sitemap.xml',base);write('sitemap.xml',xml,sitemap(xml));
  for(const file of ['404.html',...locales.flatMap(l=>fs.readdirSync(path.join(base,l.code),{recursive:true}).filter(p=>/(^|[\\/])index\.html$/.test(p)).map(p=>l.code+'/'+p.replaceAll('\\','/')))]){
   const locale=file.split('/')[0],route='/'+file.replace(/index\.html$/,''),before=read(file,base);
@@ -134,5 +174,5 @@ function run(base,apply){
 }
 function build(){const result=run(root,true);result.metadata=Meta.build();console.log(JSON.stringify(result));return result;}
 function validate(base=root){return run(base,false);}
-module.exports={build,validate,project,sitemap,guides,excerpt};
+module.exports={build,validate,project,sitemap,guides,excerpt,retiredSeason,seasonRedirect};
 if(require.main===module)console.log(process.argv.includes('--apply')?build():validate());

@@ -46,7 +46,9 @@ function build(){
  const file=path.join(ROOT,'sitemap.xml'),before=fs.readFileSync(file,'utf8');
  const prior=new Set([...before.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]));
  const missing=[...urls].map(r=>ORIGIN+r).filter(url=>!prior.has(url));
- if(missing.length)fs.writeFileSync(file,before.replace('</urlset>',missing.map(url=>'<url><loc>'+url+'</loc><lastmod>2026-12-12</lastmod></url>').join('\n')+'\n</urlset>'));
+ const merged=missing.length?before.replace('</urlset>',missing.map(url=>'<url><loc>'+url+'</loc></url>').join('\n')+'\n</urlset>'):before;
+ const after=require('./sitemap-revisions').projectSitemap(merged);
+ if(after!==before)fs.writeFileSync(file,after);
  return {urls:urls.size,sitemapAdded:missing.length};
 }
 module.exports={approved,validateSource,record,build};

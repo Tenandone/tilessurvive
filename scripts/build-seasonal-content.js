@@ -10,11 +10,18 @@ const stamp=f=>'/'+f+'?v='+crypto.createHash('sha256').update(read(f)).digest('h
 const links=l=>'/'+l+'/';
 const assets=()=>`<link rel="stylesheet" href="${stamp('css/festival-266.css')}"><script src="${stamp('js/festival-266.js')}" defer></script>`;
 const num=(value=0,attr='')=>`<input type="number" min="0" max="1000000000" step="1" inputmode="numeric" required value="${value}" ${attr}>`;
+// Multiple rewards link to this page. Only the S5 decoration identifies
+// the voyage itself in the published 2.6.600 catalog.
+function voyage(l){
+ const item=M.items[315];
+ assert.equal(item.link,season);
+ return {name:copy(l).items[315][0],image:item.image,link:item.link};
+}
 function meta(l,relative){
  const d=copy(l),t=d.t;
  if(relative===winter)return {title:t.winter+' · '+t.main,description:[t.rules.split(/(?<=[。.!?])\s*/u)[0],t.snow,t.harvest,t.rewards+' · 0–2,100'].join(' '),image:M.items[243].image};
  assert.equal(relative,season);
- return {title:d.items[315][0]+' · '+t.season+' · '+t.rewards,description:t.personDesc+' '+t.allyDesc,image:M.items[315].image};
+ return {title:voyage(l).name+' · '+t.season+' · '+t.rewards,description:t.personDesc+' '+t.allyDesc,image:voyage(l).image};
 }
 function intro(l,relative){
  const d=copy(l),t=d.t,{title,image}=meta(l,relative),url=links(l);
@@ -91,5 +98,5 @@ function build(){
  }
  return {changed,items:M.items.length,locales:reg.length};
 }
-module.exports={assets,build,project,validateOwnership,meta,copy,items,season,winter};
+module.exports={assets,build,project,validateOwnership,meta,voyage,copy,items,season,winter};
 if(require.main===module)console.log(build());

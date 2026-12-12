@@ -41,10 +41,10 @@ test('answer links remain local or explicitly referenced official pages and neve
   const u=new URL(link.href,A.ORIGIN);assert.equal(u.origin,A.ORIGIN);assert(u.pathname.startsWith('/'+l.code+'/'));const file=u.pathname.slice(1)+'index.html';assert(fs.existsSync(path.join(A.ROOT,file)),link.href);if(u.hash){if(!ids.has(file))ids.set(file,new Set([...parseHTML(read(file)).document.querySelectorAll('[id]')].map(n=>n.id)));assert(ids.get(file).has(decodeURIComponent(u.hash.slice(1))),link.href);}
  }
 });
-test('sitemap updates only actual answer pages with a fixed content revision and preserves every URL',()=>{
+test('sitemap updates only pages with reviewed content dates and preserves every URL',()=>{
  const B=require('./build-answer-guides'),xml=read('sitemap.xml'),after=B.projectSitemap(xml),urls=s=>[...s.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);assert.deepEqual(urls(after),urls(xml));assert.equal(B.projectSitemap(after),after);
  const sample='<urlset><url><loc>https://tilessurvive.net/ko/eras/nuclear-age/</loc><lastmod>2020-01-01</lastmod></url><url><loc>https://tilessurvive.net/ko/privacy/</loc><lastmod>2020-01-01</lastmod></url></urlset>';
- assert.equal(B.projectSitemap(sample),sample.replace('<lastmod>2020-01-01</lastmod>','<lastmod>'+B.CONTENT_REVISION+'</lastmod>'));
+ assert.equal(B.projectSitemap(sample),sample.replace('<lastmod>2020-01-01</lastmod>','<lastmod>2026-12-12</lastmod>'));
 });
 test('copy action uses only the canonical answer URL, without query, calculation inputs or storage',async()=>{
  const g=A.guides('ko').find(g=>g.kind==='nuclear'),{document}=parseHTML('<html><head><link rel="canonical" href="https://tilessurvive.net'+g.route+'"></head><body>'+A.render(g,'ko')+'</body></html>');let copied;const listeners=[];

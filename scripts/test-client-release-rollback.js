@@ -11,7 +11,11 @@ test('release pipeline projects every unified building before Nuclear links and 
  assert(building<plan.indexOf('scripts/build-site-identity.js'));
  assert.equal(plan.at(-1),'scripts/build-root-home.js','The root inherits the finished localized homes');
  assert.equal(new Set(plan).size,plan.length,'Each release owner runs once');
- assert.deepEqual([...plan].sort(),['build-v3-platform','build-analytics-privacy','build-hero-atlas','build-hero-pet-pages','v4-workbench-content','build-gift-codes','build-buildings-unified','build-nuclear-age','build-v5-landing','build-hero-atlas-search','build-v4-search','build-answer-guides','build-game-updates','build-v3-search','build-reader-quality','build-v6-system','build-site-identity','build-root-home'].map(name=>'scripts/'+name+'.js').sort());
+ assert.deepEqual([...plan].sort(),['build-v3-platform','build-analytics-privacy','build-hero-atlas','build-hero-pet-pages','v4-workbench-content','build-gift-codes','build-buildings-unified','build-nuclear-age','build-v5-landing','build-hero-atlas-search','build-v4-search','build-answer-guides','build-266-gear','build-companions-266','build-seasonal-content','build-game-updates','pc-routes','build-v3-search','build-reader-quality','build-v6-system','build-site-identity','build-root-home'].map(name=>'scripts/'+name+'.js').sort());
+ for(const owner of ['build-266-gear','build-companions-266','build-seasonal-content']){
+  assert(plan.indexOf('scripts/'+owner+'.js')<plan.indexOf('scripts/pc-routes.js'));
+ }
+ assert(plan.indexOf('scripts/pc-routes.js')<plan.indexOf('scripts/build-v3-search.js'));
  assert(plan.indexOf('scripts/build-game-updates.js')<plan.indexOf('scripts/build-v3-search.js'),'Updated content must be indexed in the same build');
  assert(!plan.some(file=>/build-(?:global-locales|german-50|simplified-chinese|building-system)\.js$/.test(file)),'Legacy regeneration must not run in release publication');
 });

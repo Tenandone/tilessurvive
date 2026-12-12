@@ -4,7 +4,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
 const model=require('../js/common-events'),facts={...require('../data/common-events.json'),codes:require('../data/tilessurvive-coupons.json').coupons.filter(c=>c.verified).map(c=>({...c,endsAt:c.expiresAt}))};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function copy(l){const c=require('../data/v51-event-copy.json').locales[l];assert(c,'Missing common-event locale '+l);return c;}
-function icon(id,cls=''){const file=path.join(__dirname,'../img/ui/lucide',id+'.svg');if(!fs.existsSync(file))throw Error('Missing icon '+id);return fs.readFileSync(file,'utf8').replace('class="',`class="v6-icon ${cls} `).replace('<svg ','<svg aria-hidden="true" focusable="false" ');}
+function icon(id,cls=''){const file=path.join(__dirname,'../img/ui/lucide',id+'.svg');if(!fs.existsSync(file))throw Error('Missing icon '+id);return fs.readFileSync(file,'utf8').replace(/\r\n?/g,'\n').replace('class="',`class="v6-icon ${cls} `).replace('<svg ','<svg aria-hidden="true" focusable="false" ');}
 const rewardIcons={gems:'gem',lucky:'ghost',cell:'flask-conical',speedup:'hourglass'};
 function validate(){for(const e of facts.events){assert(model.valid(e),'Unverified or invalid event');assert(e.sources?.length);assert(e.milestones.every(m=>m.threshold>0&&m.threshold<=e.goal&&m.quantity>0));assert.equal(e.milestones.at(-1).threshold,e.goal);}return true;}
 // Static HTML must remain accurate between builds. Only the browser clock

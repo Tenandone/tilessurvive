@@ -3,3 +3,6 @@
 *.css text eol=lf
 *.json text eol=lf
 *.xml text eol=lf
+# These text assets are embedded in pages or pinned by a byte-level manifest.
+img/nuclear-age/fuel-table-*.svg text eol=lf
+img/ui/lucide/*.svg text eol=lf

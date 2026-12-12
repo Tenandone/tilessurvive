@@ -45,6 +45,16 @@ function fixture({locale = 'en', search = '', stored = null, blocked = false} = 
   return {document, window, find, change, click, storage, removed, copy, url: () => url, originalCalculator, originalForm, originalFrom};
 }
 
+test('opening a default plan does not synthesize a query string', () => {
+  const f = fixture({search: '?utm_source=guide#growth-plan'});
+  assert.equal(f.url().search,'?utm_source=guide');
+  assert.equal(f.url().hash,'#growth-plan');
+  f.change('[name="to"]','15');
+  f.change('[name="v3-bonus"]','1');
+  assert.equal(f.url().searchParams.get('v3-bonus'),'1');
+  assert.equal(f.url().searchParams.get('utm_source'),'guide');
+});
+
 test('all explicit held-resource query fields override stored plans and retain query/hash', () => {
   for (let i = 0; i < 4; i++) {
     const f = fixture({search: '?held-' + i + '=123&utm_source=fixture#growth-plan', stored: saved});

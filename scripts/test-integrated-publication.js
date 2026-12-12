@@ -19,7 +19,13 @@ test('each season summary and beginner introduction uses the local Season IV ann
     const paragraph = documentAt(code + '/guides/beginner-guide').querySelector('[data-season-rollout]');
     assert.equal(paragraph.querySelector('a').getAttribute('href'), '/' + code + '/seasons/season-4/');
     assert.equal(paragraph.textContent, intro + ' ' + title);
-    assert(documentAt(code + '/seasons').querySelector('main .visually-hidden-seo p').textContent.includes(title), code);
+    const hub = documentAt(code + '/seasons');
+    assert.equal(hub.querySelector('main .visually-hidden-seo'),null);
+    assert.equal(hub.querySelector('.season-card a[href="/'+code+'/seasons/season-4/"]').closest('article').querySelector('h3').textContent,title);
+    const fifth = '/' + code + '/seasons/golden-voyage/';
+    assert.equal(hub.querySelectorAll('.season-grid [data-season="5"]').length,1);
+    assert.equal(hub.querySelector('.season-grid [data-season="5"] .season-link').getAttribute('href'),fifth);
+    assert(documentAt(code + '/guides/season-preparation').querySelector('#guide-example a[href="'+fifth+'"]'));
     for (const slug of ['seasons','guides/beginner-guide']) {
       const html = read(code + '/' + slug);
       assert.equal(Reader.project(html, code, '/' + code + '/' + slug + '/'), html, code + '/' + slug);

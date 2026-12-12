@@ -4,6 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "audit:indexability": "node scripts/audit-indexability.js",
+    "test:indexability": "node --test scripts/test-indexability.js scripts/test-indexing-publication.js",
     "build": "node scripts/build-client-release.js --apply",
     "postbuild:50": "node scripts/install-adsense.js --apply && npm run build:community",
     "postbuild:building-system": "node scripts/install-adsense.js --apply && npm run build:community && npm run build:v3",

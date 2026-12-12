@@ -5,6 +5,8 @@ const path = require('node:path');
 const assert = require('node:assert/strict');
 const root = path.resolve(__dirname,'..');
 const labels = {
+  '/id/seasons/season-2/':'Kebangkitan Naga – Bangunan dan hadiah Musim II',
+  '/ms/seasons/season-2/':'Kebangkitan Naga – Gen naga dan ganjaran Musim II',
   '/nb/contact/':'Kontakt redaksjonen',
   '/de/guides/reservoir-raid/':'Reservoir-Raid – Rollen, Gebäude und Siegbedingungen',
   '/nl/heroes/':'Helden en hun vaardigheden',
@@ -22,6 +24,13 @@ for(const slug of ['aegis-monument','artifact-workshop','blessed-healing-stele',
   labels['/ms/buildings/'+slug+'/']=null;
 }
 function project(html,locale,route) {
+  // Retired paths survived in sharing metadata on older locale editions.
+  // Only align self-canonical pages. Keep redirects and aliases untouched.
+  const own='https://tilessurvive.net'+route;
+  if (html.includes('property="og:url"') && html.match(/<link\b(?=[^>]*rel="canonical")[^>]*href="([^"]+)"/i)?.[1]===own) {
+    html=html.replace(/<meta\b(?=[^>]*property="og:url")[^>]*>/gi, tag=>
+      tag.replace(/content="https:\/\/tilessurvive\.net\/[^"]*"/,'content="'+own+'"'));
+  }
   if(!Object.hasOwn(labels,route))return html;
   const heading=html.match(/<h1\b[^>]*>([^<>]+)<\/h1>/i)?.[1];
   const label=labels[route] ?? (heading && heading+' – Fungsi dan naik taraf');

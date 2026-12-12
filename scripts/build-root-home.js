@@ -89,6 +89,33 @@ function prepareHome(source, locale, available, root) {
     else anchor.setAttribute('data-root-locale', code);
   }
   assert.equal(document.querySelectorAll('[data-root-locale]').length, available.length);
+  // Make x-default a usable language directory, also without scripts. Keep the
+  // full dashboard and its local links below it, even on a first visit.
+  const directory = document.createElement('nav');
+  directory.setAttribute('data-language-directory','');
+  directory.setAttribute('style','box-sizing:border-box;width:min(1180px,calc(100% - 28px));margin:1rem auto 0;padding:clamp(.75rem,2vw,1.2rem);border:1px solid #d7d8ca;border-radius:14px;background:#fffdf7;color:#173c38');
+  const label = require('../data/i18n/ui/'+locale+'.json').copy.language;
+  assert(label, 'Missing language selector label: '+locale);
+  directory.setAttribute('aria-label',label);
+  const heading = document.createElement('strong');
+  heading.textContent = label + ' · ' + available.length;
+  directory.append(heading);
+  const choices = document.createElement('div');
+  choices.setAttribute('style','display:flex;flex-wrap:wrap;gap:.2em .95em;align-items:center;margin-block-start:.4em;font-size:.95rem');
+  for (const code of available) {
+    const {nativeName, htmlLang, hreflang, dir} = L.byCode.get(code);
+    const a = document.createElement('a');
+    a.setAttribute('href','/'+code+'/');
+    a.setAttribute('hreflang',hreflang);
+    a.setAttribute('lang',htmlLang);
+    a.setAttribute('dir',dir);
+    a.setAttribute('style','display:inline-flex;align-items:center;min-height:2.2em;color:#21554e;text-decoration:underline;text-underline-offset:.2em');
+    a.setAttribute('data-root-locale',code);
+    a.textContent = nativeName;
+    choices.append(a);
+  }
+  directory.append(choices);
+  document.querySelector('main').before(directory);
   L.jsonScript(document,'ts-locale-routes',Object.fromEntries(available.map(code=>[code,'/'+code+'/'])));
   // Retain direct language paths for all ordinary navigation. Home section links
   // stay on the current root document even with the shared <base href="/">.
