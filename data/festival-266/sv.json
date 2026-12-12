@@ -1,0 +1,1552 @@
+{
+ "t": {
+  "rewards": "Belöningar",
+  "day": "Dag {0}",
+  "state": "Stat",
+  "store": "Butik",
+  "reset": "Starta om",
+  "personal": "Solo",
+  "event": "Event",
+  "all": "Alla",
+  "items": "Föremål",
+  "hero": "Hjältar",
+  "beast": "Jättebest",
+  "decoration": "Dekoration",
+  "duration": "{0} d",
+  "permanent": "Permanent",
+  "stock": "Ägs",
+  "rank": "Nr.",
+  "box": "Lådor",
+  "skin": "Utseende",
+  "need": "Krav",
+  "season": "Säsong",
+  "pet": "Husdjur",
+  "goals": "Mål",
+  "gear": "Signaturutrustning",
+  "points": "Poäng",
+  "alliance": "Allians",
+  "attack": "Anfall",
+  "main": "Vintrigt underland",
+  "winter": "7 vinterdagar",
+  "rules": "Eventet 7 vinterdagar pågår i 7 dagar, då 3 uppsättningar uppgifter låses upp varje dag. Slutför dagens uppgifter för att få värmepoäng som får luftballongen att stiga och låser upp framstegsbelöningar. Uppgifterna återställs dagligen. Ej uthämtade belöningar för dagliga uppgifter skickas inte i efterhand. Ej uthämtade framstegsbelöningar skickas via post efter att eventet avslutats.",
+  "harvest": "Skördens väktare",
+  "snow": "Snöbollskampen",
+  "personDesc": "Uppgradera ditt säsongsfartyg för att öka frätskyddet.",
+  "allyDesc": "Delta i säsongsmässiga event för att få råolja från djupet",
+  "progress": "Framsteg:",
+  "resource": "Resurser",
+  "toy": "Tassigt lekland",
+  "ranks": [
+   "Legend",
+   "Mästare",
+   "Jade",
+   "Diamant",
+   "Platina",
+   "Guld",
+   "Silver",
+   "Brons"
+  ],
+  "task": [
+   "Använd {0} snöbollar",
+   "Slutför {0} underrättelser",
+   "Delta i gruppanfall mot infekterade odjur {0} gånger",
+   "Hämta daglig uppgiftskista x{0}",
+   "Använd {0} min acceleratorer",
+   "Utbilda {0} trupper på vilken nivå som helst",
+   "Använd {0} jättebestceller för jättebestförstärkning",
+   "Hämta daglig uppgiftskista x{0}",
+   "Utför avancerad eller riktad rekrytering {0} gånger",
+   "Delta i gruppanfall mot infekterade odjur {0} gånger",
+   "Använd {0} min acceleratorer",
+   "Hämta daglig uppgiftskista x{0}",
+   "Utmana andra befälhavare i arenan {0} gånger"
+  ]
+ },
+ "items": [
+  [
+   "Märke (Pinchy)",
+   "Används för att träna Pinchy."
+  ],
+  [
+   "Husdjursägg (Pinchy)",
+   "Kläcker motsvarande husdjur: Pinchy."
+  ],
+  [
+   "Energiburk",
+   "Använd under Pärlkonflikten för att öka ditt lags stridskraft. Går ut när eventet slutar."
+  ],
+  [
+   "Skördemynt",
+   "Exklusiv valuta som intjänas under eventet Thanksgivingfest. Kan bytas mot belöningar i Skördemarknaden."
+  ],
+  [
+   "Pumpabomb",
+   "Använd pumpabomben för att anfalla infekterade och få eventbelöningar under eventet Skördens väktare."
+  ],
+  [
+   "Skördekista",
+   "En kista som fås genom att delta i event. Öppna den för att få belöningar."
+  ],
+  [
+   "Skördebränsle",
+   "Håller lastbilen tankad och igång, lastad med nyskördade grödor!"
+  ],
+  [
+   "Färska förnödenheter",
+   "Denna glittrande gyllene låda är fylld med festliga godsaker! Använd den för att ge din lastbil en hastighetsökning och spurta fram med ett fullt lass skördegodis."
+  ],
+  [
+   "Tomattortilla",
+   "Tortillabröd som fyllts med tomater, grönsaker och kryddor. En stapelvara i handeln."
+  ],
+  [
+   "Värmepoäng",
+   "Använd detta under eventet Sjudagarshöjning för att hjälpa luftballongen att stiga högre."
+  ],
+  [
+   "Stödpoäng",
+   "Utför stöduppgifter för att få stödpoäng. Nå statsöverskridande milstolpar för stödpoäng för att låsa upp stödbonusar."
+  ],
+  [
+   "Karnevalskista",
+   "En kista som släpps under karnevalöverraskningseventet. Öppna den för att få överraskningsbelöningar och energidrycker."
+  ],
+  [
+   "Hundmynt",
+   "Eventvaluta som används för att snurra på Lyckohjulet. Ditt högsta antal hundmynt avgör vilken placering du får. Oanvända hundmynt konverteras när Tassigt lekland-eventet är slut."
+  ],
+  [
+   "Energikex",
+   "Ett benformat energikex som ger uthållighet. Använd ett för att starta varje runda. Oanvända energikex försvinner när Tassigt lekland-eventet är slut."
+  ],
+  [
+   "Pipande and",
+   "Bit i den och hör den kvacka! Din valp kommer att älska att bära omkring den."
+  ],
+  [
+   "Svajande ben",
+   "Ett knöligt litet ben som din valp kan tugga på så mycket den vill!"
+  ],
+  [
+   "Märke (Puffy)",
+   "Används för att träna Puffy."
+  ],
+  [
+   "Husdjursägg (Puffy)",
+   "Kläcker motsvarande husdjur: Puffy."
+  ],
+  [
+   "Strålande sten (Puffy)",
+   "Ett sällsynt material som används för att låsa upp Puffys strålande form."
+  ],
+  [
+   "Skördebiljett",
+   "Används för att delta i Tryck och skörda. Varje försök kostar ett visst antal skördebiljetter."
+  ],
+  [
+   "Kupong för skördebiljettpaket",
+   "Ger rabatt vid köp av ett skördebiljettpaket. Endast en kupong kan användas under eventet, så välj paket med omsorg. Denna kupong konverteras när eventet avslutas."
+  ],
+  [
+   "Extra bricka",
+   "Lägger till en extra bricka på transportbandet."
+  ],
+  [
+   "Blanda",
+   "Blandar avfyrarna i kön."
+  ],
+  [
+   "Avfyrarväljare",
+   "Gör det möjligt att välja valfri avfyrare i kön."
+  ],
+  [
+   "Superavfyrare",
+   "Välj en färg för att utnyttja en superavfyrare och rensa bort alla pixlar i den valda färgen."
+  ],
+  [
+   "Återuppliva",
+   "Återuppliva och vänd striden för att fortsätta spela!"
+  ],
+  [
+   "Skördekorg",
+   "Donera skördekorgar för att visa din allians lite kärlek och påskynda förberedelserna inför festen."
+  ],
+  [
+   "Vulcan",
+   "Används för att rekrytera och uppgradera hjälten Vulcan"
+  ],
+  [
+   "Vulcan (fragment)",
+   "Används för att rekrytera och uppgradera hjälten Vulcan"
+  ],
+  [
+   "Himlabrännaren (fragment)",
+   "Används för att förbättra Vulcans signaturutrustning, Himlabrännaren."
+  ],
+  [
+   "Åskvingad lieman",
+   "Fås i Stigande legend."
+  ],
+  [
+   "Julsnöglob",
+   "🎄 Event · Event"
+  ],
+  [
+   "Julstrumpa",
+   "🎄 Event · Event"
+  ],
+  [
+   "Önskeljus",
+   "🎄 Event · Event"
+  ],
+  [
+   "Legendarisk · Lådor 🎄",
+   "🎄 Event · Lådor"
+  ],
+  [
+   "Episk · Lådor 🎄",
+   "🎄 Event · Lådor"
+  ],
+  [
+   "Sällsynt · Lådor 🎄",
+   "🎄 Event · Lådor"
+  ],
+  [
+   "Mystisk kistkupong",
+   "Används för att få särskild rabatt på paket med mystiska kistor som ger fantastiska belöningar! Konverteras när eventet är slut."
+  ],
+  [
+   "Tuggring",
+   "Tugga på den, rulla den, jaga den! Oändligt mycket kul för din valp."
+  ],
+  [
+   "Godisboll",
+   "En liten tugga, och godiset trillar ut!"
+  ],
+  [
+   "Krispig påse",
+   "Krasch, krasch! Det prasslande ljudet ber bara om ett lekfullt angrepp!"
+  ],
+  [
+   "Dragrep",
+   "Ta tag i ena änden och låt din valp ta den andra. Nu kör vi igång dragkampen!"
+  ],
+  [
+   "Studsgroda",
+   "Den lilla grodan hoppar omkring och din valp hoppar efter den!"
+  ],
+  [
+   "Leksaksbil",
+   "Titta på den lilla bilen som susar iväg, med din valp springande efter!"
+  ],
+  [
+   "Minitennisboll",
+   "En studsig liten tennisboll som din valp kan hämta."
+  ],
+  [
+   "Minifotboll",
+   "En knuff med nosen, en knuff med tassen. Dags för valpfotboll!"
+  ],
+  [
+   "Minibasketboll",
+   "Den lilla basketbollen studsar, och din valp hoppar efter den!"
+  ],
+  [
+   "Minibaseboll",
+   "Kasta den lilla basebollen och vänta medan din valp hämtar den."
+  ],
+  [
+   "Fotboll",
+   "Den rullar hit och dit och skickar ut din valp på en lekfull jakt!"
+  ],
+  [
+   "Taggboll",
+   "Mjuka, rundade taggar gör denna boll rolig att tugga på och leka med."
+  ],
+  [
+   "Flygande benskiva",
+   "Kasta den benformade frisbeen och se din valp fånga den och ta med den tillbaka!"
+  ],
+  [
+   "Tregreppsfrisbee",
+   "Tre praktiska urskärningar gör att din valp lätt kan plocka upp den här frisbeen!"
+  ],
+  [
+   "Valpens strandparasoll",
+   "En skuggig liten plats där din valp kan koppla av vid stranden."
+  ],
+  [
+   "Ankbadring",
+   "Låt din valp hoppa ombord på den coola flytande ankan och flyta runt!"
+  ],
+  [
+   "Valpsnorkel",
+   "Glasögon på, snorkel redo! En hel undervattensvärld väntar din valp!"
+  ],
+  [
+   "Flamingoflytring",
+   "Låt din valp vila på flamingoflötet och guppa mjukt med vågorna."
+  ],
+  [
+   "Tassbräda",
+   "Titta på medan din valp rider på vågorna på en surfbräda med tassavtryck!"
+  ],
+  [
+   "Benhink",
+   "Skopa upp sand, begrav skatter och gräv fram överraskningar med din valp!"
+  ],
+  [
+   "Bensnöbräda",
+   "Titta på medan din valp åker utför en snöig backe på en snowboard!"
+  ],
+  [
+   "Valpens skidglasögon",
+   "Glasögon på! Din valp är redo för lite snökul, trots vinden!"
+  ],
+  [
+   "Tasspulka",
+   "Alla ombord! Ta med din valp på en pulkatur i snön."
+  ],
+  [
+   "Valpens snötub",
+   "Titta på din valp som snurrar utför en snöklädd backe i ett snörör!"
+  ],
+  [
+   "Valpens vintermössa",
+   "En mysig mössa som håller valpens öron varma under snöiga äventyr."
+  ],
+  [
+   "Valpens snöskor",
+   "Ta på din valp dessa små stövlar och låt de snöiga äventyren börja!"
+  ],
+  [
+   "Valpens hinder",
+   "Ett litet hopp, och din valp tar sig över hindret!"
+  ],
+  [
+   "Valpens balansbro",
+   "En tass i taget! Klarar valpen ta sig över utan att vingla?"
+  ],
+  [
+   "Valpens tunnel",
+   "In med valpen och ut poppar ett glatt litet ansikte!"
+  ],
+  [
+   "Valpens hoppring",
+   "Titta på din valp som hoppar rakt igenom däckringen!"
+  ],
+  [
+   "Valpens slalompinnar",
+   "Gira åt vänster och höger mellan stolparna med snabba, smarta svängar!"
+  ],
+  [
+   "Bengunga",
+   "Steg för steg får din valp den benformade gungbrädan att tippa och vippa!"
+  ],
+  [
+   "Valpens löpband",
+   "Få de där tassarna i rörelse! Låt din valp njuta av en löprunda inomhus."
+  ],
+  [
+   "Valpens lekställning",
+   "Fullastad med hängande leksaker för din valp att hoppa efter och bita i!"
+  ],
+  [
+   "Benhantelställ",
+   "Tre rader med benformade vikter! Vilken väljer din valp först?"
+  ],
+  [
+   "Klubbvingel",
+   "Hoppa på klubban och se den vagga tillbaka igen!"
+  ],
+  [
+   "Benslottskana",
+   "Klättra upp i benslottet och susa ner för rutschkanan!"
+  ],
+  [
+   "Kapten Tass",
+   "Alla ombord på Kapten Tass! Din valp är kaptenen på denna gungande lilla båt!"
+  ],
+  [
+   "Valpens ballonggunga",
+   "Låt din valp svinga genom luften och drömma om att flyga!"
+  ],
+  [
+   "Kunglig studsmatta",
+   "En liten kronformad studsmatta som din valp kan hoppa glatt på!"
+  ],
+  [
+   "Valpens skateboardpark",
+   "Skateboarden är redo! Titta på medan valpen åker nerför ramperna!"
+  ],
+  [
+   "Valpfallskärm",
+   "Låt din valp fånga vinden och sväva genom skyn!"
+  ],
+  [
+   "Valpens segelbåt",
+   "Sätt segel med din valp och utforska vart vinden för er!"
+  ],
+  [
+   "Valpens dykkapsel",
+   "Dykhjälmen på! Din valp ska ut och utforska djupets under!"
+  ],
+  [
+   "Bunbun",
+   "En busig och förtjusande liten kanin som älskar att pynta allt med blommor."
+  ],
+  [
+   "Curly",
+   "Hängselbyxorna har två fickor: en för kottar, och en för kottar som är alldeles för fina för att ätas."
+  ],
+  [
+   "Gaspy",
+   "En liten hamster som lätt blir förvånad och har en tendens att överreagera på det mesta."
+  ],
+  [
+   "Hugsy",
+   "En varm och vänlig liten igelkott som regelbundet mjukar upp sina taggar bara för att kunna krama sina vänner ordentligt."
+  ],
+  [
+   "Whizzy",
+   "Vad är det mest rättvisa sättet att dela ett bakverk? Ett tryck på glasögonen, så är svaret glasklart!"
+  ],
+  [
+   "Chirpy",
+   "En liten sparv som älskar skvaller och förvandlar varje saftig nyhet till en klatschig ramsa."
+  ],
+  [
+   "Ribbit",
+   "En liten groda som älskar att se fin ut. Innan varje tebjudning ser den till att blomkragen sitter helt rakt."
+  ],
+  [
+   "Snoozy",
+   "Den här katten bryr sig bara om två saker: om kattkexen är tillräckligt knapriga och om kudden får tillräckligt med solsken."
+  ],
+  [
+   "MuuMuu",
+   "Att väcka hela gården med ett enda kraftfullt mu är vad MuuMuu gör allra bäst."
+  ],
+  [
+   "Pockets",
+   "Den här lilla grisen älskar att stoppa allt i fickorna, särskilt de runda knapparna den inte kan tänka sig att slänga."
+  ],
+  [
+   "Puffball",
+   "Ett fluffigt litet får som älskar att rulla ihop sig till ett klot och sola sig i solskenet."
+  ],
+  [
+   "Bää",
+   "Den här lilla geten har dålig syn. Även med glasögon på måste den fortfarande gå nära för att se tydligt."
+  ],
+  [
+   "Hoppy",
+   "En studsig liten ponny som älskar att hoppa runt och alltid verkar tappa hatten på vägen."
+  ],
+  [
+   "Stompy",
+   "En envis liten åsna som vägrar släppa sin älskade morot, ens när det är dags att sova."
+  ],
+  [
+   "Clucky",
+   "I samma stund den tar på sig förklädet är den redo att laga frukost. Och när frukosten är klar kvackar den glatt tre gånger för att berätta!"
+  ],
+  [
+   "Quacky",
+   "En stolt liten sjöman i ankarhatt, som dirigerar fallna löv att lägga till vid dammens kant."
+  ],
+  [
+   "Fluga",
+   "Den här lilla fladdermusen håller alltid sin gula fluga perfekt på plats. Den älskar särskilt att gå på lektioner upp och ner."
+  ],
+  [
+   "Dozy",
+   "Den här björnen känner sig bara trygg med sovmössan på. Den är duktig på att påstå att den lyssnar trots att den blundar."
+  ],
+  [
+   "Buttons",
+   "Den här lilla grävlingen har alltid en bit krita i fickan. Dess favoritsysselsättning är att göra om underjordiska tunnlar till kluriga labyrinter."
+  ],
+  [
+   "Rascal",
+   "Ju snyggare den här räven knäpper sin väst, desto större är chansen att den redan har planerat sitt nästa spratt."
+  ],
+  [
+   "Väska",
+   "Läroböcker tar bara upp ett hörn av den här tvättbjörnens väska. Resten är strikt reserverat för nattamat."
+  ],
+  [
+   "Professor Uggla",
+   "Den här ugglan älskar att undervisa med ett öga öppet och ett stängt, men missar ändå aldrig en enda elev som slumrar till."
+  ],
+  [
+   "Lovey",
+   "Det här lejonet brukar skratta oavbrutet, men när det närmar sig flodhästen med en bukett blir det så nervöst att det bara kan le."
+  ],
+  [
+   "Grumpy",
+   "Den svartsjuka lilla zebran drar i sin halsduk och muttrar att buketten inte ens är särskilt fin."
+  ],
+  [
+   "Sträckning",
+   "Den här giraffen älskar skvaller. Med en enda sträckning av halsen lyckades den höra hela kärleksförklaringen!"
+  ],
+  [
+   "Memo",
+   "Den här elefanten är bäst på att bevara hemligheter. Den skriver tyst ner datumet för kärleksförklaringen på en lapp och stoppar den i västfickan."
+  ],
+  [
+   "Smitten",
+   "Den blå hatten brukade vara flodhästens mest värdefulla ägodel. Men efter att ha fått blommor märker den inte ens att hatten sitter snett."
+  ],
+  [
+   "Skugga",
+   "Den här vargen kan inte dölja sitt nöjda flin under den röda luvan. När allt kommer omkring var det den som valde platsen åt flodhästen."
+  ],
+  [
+   "Groovy",
+   "Hörlurarna sitter nästan permanent på den här gorillans huvud. Den älskar att lyssna på regndropparnas smatter mot trädens löv."
+  ],
+  [
+   "Sömnig",
+   "Den här sengångaren tar läggdags på stort allvar, men inte ens under rumsinspektioner kan den tänka sig att lägga ifrån sig sin månmönstrade kudde."
+  ],
+  [
+   "Scout",
+   "Den här lilla tukanen älskar att leda vägen i sin halmhatt. Den känner till varje vägskäl, men kan inte låta bli att ta en omväg för att njuta av utsikten."
+  ],
+  [
+   "Sleuth",
+   "Glasögonen sitter nästan alltid uppskjutna i pannan. Den har en vana att följa två ledtrådar samtidigt, en med vardera ögat."
+  ],
+  [
+   "Crafty",
+   "Den här lilla krokodilen har alltid verktyg i fickorna. Så snart den hör ett knarrande golv är den redo att laga det."
+  ],
+  [
+   "Citrus",
+   "Det här vattensvinet är bra på att välja de sötaste apelsinerna och älskar att balansera den allra sötaste på huvudet."
+  ],
+  [
+   "Kapten",
+   "De gyllene knapparna är alltid putsade så att de glänser. Den försöker se sträng och värdig ut, men kan inte låta bli att le mot alla besökare."
+  ],
+  [
+   "Waddles",
+   "Den här kejsarpingvinen älskar att välkomna gäster i sin röda mantel och kommer ihåg namnet på alla besökare."
+  ],
+  [
+   "Skeppare",
+   "Den här valrossen reser aldrig utan sin gyllene kompass. Även på den mest välbekanta vägen vill den fortfarande titta ner och kontrollera riktningen."
+  ],
+  [
+   "Bubbles",
+   "Den här lilla sälen älskar att bära sin höga hatt lite på sned, men när den presenterar nästa nummer uttalar den varje ord klart och tydligt."
+  ],
+  [
+   "Boomer",
+   "I samma stund som den här mammuten knyter på sig sin röda bandana är den redo att spela bas. Den älskar att få första raden att stampa takten till basslingan."
+  ],
+  [
+   "Muller",
+   "Den här noshörningen älskar nitprydda läderjackor och förvrängda gitarrer. Oavsett hur högt volymen är önskar den alltid att den kunde dra upp den ännu mer."
+  ],
+  [
+   "Skrik",
+   "Med sitt spretiga turkosa hår älskar den här sabeltandade tigern att sjunga refrängen så högt att till och med ishålorna ekar tillbaka."
+  ],
+  [
+   "Squeaky",
+   "Vanligtvis rör sig den här sengångaren så långsamt att inte ens läderjackans dragkedja hörs. Men när det gäller att nå höga toner är den alltid redo att visa upp sig."
+  ],
+  [
+   "Rexy",
+   "Den här kungen är noggrann med varje detalj i sin röda dräkt och gyllene krona. Inget gläder den mer än att höra hur majestätisk den ser ut när den ler."
+  ],
+  [
+   "Queenie",
+   "Hennes krona sitter alltid alldeles rakt och inget stör henne mer än en sned servett vid bankettbordet."
+  ],
+  [
+   "Trixie",
+   "Hon älskar att dansa i sin stjärnprydda klänning och glömmer aldrig att böja sig ner för att hälsa på sina mindre vänner."
+  ],
+  [
+   "Dash",
+   "Dess rödfjädrade hjälm sitter aldrig snett. Den älskar att vara först i ledet, men visar anmärkningsvärt tålamod när den står vakt."
+  ],
+  [
+   "Communitybidragare (7 dagar)",
+   "Låser upp ramen Communitybidragare i 7 dagar."
+  ],
+  [
+   "Communitybidragare (14 dagar)",
+   "Låser upp ramen Communitybidragare i 14 dagar."
+  ],
+  [
+   "Communitybidragare (90 dagar)",
+   "Låser upp ramen Communitybidragare i 90 dagar."
+  ],
+  [
+   "Pärltidvatten (7 d)",
+   "Låser upp ramen Pärltidvatten i 7 dagar."
+  ],
+  [
+   "Julflipper",
+   "🎄 Event · Event"
+  ],
+  [
+   "Rabattkupong för flipperkulpaket",
+   "🎄 Event · Butik"
+  ],
+  [
+   "Pepparkakshjärta",
+   "🎄 Event · Event"
+  ],
+  [
+   "Välsignelsens ranka",
+   "🎄 Event · Event"
+  ],
+  [
+   "Skördekista",
+   "Chans att få följande belöningar:"
+  ],
+  [
+   "Solopoäng",
+   "Samla tillräckligt med solopoäng i Pärlkonflikt för att hämta ut framstegsbelöningar."
+  ],
+  [
+   "Festhammare",
+   "🎄 Event · Event"
+  ],
+  [
+   "Stjärnnyckel",
+   "🎄 Event · Event"
+  ],
+  [
+   "Kalkonfeststad (permanent)",
+   "Låser upp kraftverksutseendet Kalkonfeststad permanent."
+  ],
+  [
+   "Kalkonfeststad (30 d)",
+   "Låser upp kraftverksutseendet Kalkonfeststad i 30 dagar."
+  ],
+  [
+   "Kalkonfeststad (14 d)",
+   "Låser upp kraftverksutseendet Kalkonfeststad i 14 dagar."
+  ],
+  [
+   "Kalkonfeststad (7 d)",
+   "Låser upp kraftverksutseendet Kalkonfeststad i 7 dagar."
+  ],
+  [
+   "Kalkonfeststad (3 d)",
+   "Låser upp kraftverksutseendet Kalkonfeststad i 3 dagar."
+  ],
+  [
+   "Kalkonfeststad (1 d)",
+   "Låser upp kraftverksutseendet Kalkonfeststad i 1 dag."
+  ],
+  [
+   "Kalkonmagnaten (permanent)",
+   "Låser upp marschutseendet Kalkonmagnaten permanent."
+  ],
+  [
+   "Kalkonmagnaten (30 d)",
+   "Låser upp marschutseendet Kalkonmagnaten i 30 dagar."
+  ],
+  [
+   "Kalkonmagnaten (14 d)",
+   "Låser upp marschutseendet Kalkonmagnaten i 14 dagar."
+  ],
+  [
+   "Kalkonmagnaten (7 d)",
+   "Låser upp marschutseendet Kalkonmagnaten i 7 dagar."
+  ],
+  [
+   "Kalkonmagnaten (3 d)",
+   "Låser upp marschutseendet Kalkonmagnaten i 3 dagar."
+  ],
+  [
+   "Kalkonmagnaten (1 d)",
+   "Låser upp marschutseendet Kalkonmagnaten i 1 dag."
+  ],
+  [
+   "Fest från ovan (permanent)",
+   "Låser upp kraftverkseffekten Fest från ovan permanent."
+  ],
+  [
+   "Fest från ovan (30 d)",
+   "Låser upp kraftverkseffekten Fest från ovan i 30 dagar."
+  ],
+  [
+   "Fest från ovan (14 d)",
+   "Låser upp kraftverkseffekten Fest från ovan i 14 dagar."
+  ],
+  [
+   "Fest från ovan (7 d)",
+   "Låser upp kraftverkseffekten Fest från ovan i 7 dagar."
+  ],
+  [
+   "Fest från ovan (3 d)",
+   "Låser upp kraftverkseffekten Fest från ovan i 3 dagar."
+  ],
+  [
+   "Fest från ovan (1 d)",
+   "Låser upp kraftverkseffekten Fest från ovan i 1 dag."
+  ],
+  [
+   "Höstens finsmakare (permanent)",
+   "Låser upp ramen Höstens finsmakare permanent."
+  ],
+  [
+   "Skördemagnat (permanent)",
+   "Låser upp titeln Skördemagnat permanent."
+  ],
+  [
+   "Skördekall (permanent)",
+   "Låser upp chattbubblan Skördekall permanent."
+  ],
+  [
+   "Skördesalong (permanent)",
+   "Låser upp namnkortet Skördesalong permanent."
+  ],
+  [
+   "Svampkälla (permanent)",
+   "Låser upp kraftverksutseendet Svampkälla permanent."
+  ],
+  [
+   "Svampkälla (30 d)",
+   "Låser upp kraftverksutseendet Svampkälla i 30 dagar."
+  ],
+  [
+   "Svampkälla (14 d)",
+   "Låser upp kraftverksutseendet Svampkälla i 14 dagar."
+  ],
+  [
+   "Svampkälla (7 d)",
+   "Låser upp kraftverksutseendet Svampkälla i 7 dagar."
+  ],
+  [
+   "Svampkälla (3 d)",
+   "Låser upp kraftverksutseendet Svampkälla i 3 dagar."
+  ],
+  [
+   "Svampkälla (1 d)",
+   "Låser upp kraftverksutseendet Svampkälla i 1 dag."
+  ],
+  [
+   "Bastusvamp (permanent)",
+   "Låser upp marschutseendet Bastusvamp permanent."
+  ],
+  [
+   "Bastusvamp (30 d)",
+   "Låser upp marschutseendet Bastusvamp i 30 dagar."
+  ],
+  [
+   "Bastusvamp (14 d)",
+   "Låser upp marschutseendet Bastusvamp i 14 dagar."
+  ],
+  [
+   "Bastusvamp (7 d)",
+   "Låser upp marschutseendet Bastusvamp i 7 dagar."
+  ],
+  [
+   "Bastusvamp (3 d)",
+   "Låser upp marschutseendet Bastusvamp i 3 dagar."
+  ],
+  [
+   "Bastusvamp (1 d)",
+   "Låser upp marschutseendet Bastusvamp i 1 dag."
+  ],
+  [
+   "Mysigt hett bad",
+   "Låser upp klistermärket: Mysigt hett bad"
+  ],
+  [
+   "Kalkonkocken",
+   "Låser upp klistermärket: Kalkonkocken"
+  ],
+  [
+   "Ymnighetshorn",
+   "Gyllene pumpor och doftande majs! Ymnighetshornet svämmar över av höstens rikedomar och bringar skördeglädje!"
+  ],
+  [
+   "Kalkonens storresa",
+   "Gyllene fjädrar fångar vinden när hjulen för hösten framåt. Skördens sånger ekar från fälten ända upp till molnen."
+  ],
+  [
+   "Pärltidvatten (permanent)",
+   "Låser upp ramen Pärltidvatten permanent."
+  ],
+  [
+   "Pärltidvatten (30 d)",
+   "Låser upp ramen Pärltidvatten i 30 dagar."
+  ],
+  [
+   "Pärltidvatten (14 d)",
+   "Låser upp ramen Pärltidvatten i 14 dagar."
+  ],
+  [
+   "Pärltidvatten (3 d)",
+   "Låser upp ramen Pärltidvatten i 3 dagar."
+  ],
+  [
+   "Pärltidvatten (1 d)",
+   "Låser upp ramen Pärltidvatten i 1 dag."
+  ],
+  [
+   "Communitybidragare (3 dagar)",
+   "Låser upp ramen Communitybidragare i 3 dagar."
+  ],
+  [
+   "Communitybidragare (1 dag)",
+   "Låser upp ramen Communitybidragare i 1 dag."
+  ],
+  [
+   "Frank: Guld!",
+   "Låser upp klistermärket: Frank: Guld!"
+  ],
+  [
+   "Frank: Leksak!",
+   "Låser upp klistermärket: Frank: Leksak!"
+  ],
+  [
+   "Frank: Yr",
+   "Låser upp klistermärket: Frank: Yr"
+  ],
+  [
+   "Frank: Här kommer jag",
+   "Låser upp klistermärket: Frank: Här kommer jag"
+  ],
+  [
+   "Frank: Tappat kontrollen",
+   "Låser upp klistermärket: Frank: Tappat kontrollen"
+  ],
+  [
+   "Foder för snappsköldpaddor",
+   "Säsong · Säsong"
+  ],
+  [
+   "Certifierings-ERF",
+   "Samla certifierings-ERF för att förbättra certifieringsnivån."
+  ],
+  [
+   "Kupong 1+1 / Ta 2, betala för 1-kupong för snöbollspaket",
+   "Föremål · Butik • Använd den här kupongen för att få en extra belöning vid köp av ett utvalt snöbollspaket. • 🎄 Event · Butik • Skördens väktare · Butik"
+  ],
+  [
+   "Kupong 1+3",
+   "Föremål · Butik"
+  ],
+  [
+   "Festförberedelsekupong",
+   "Används för att få särskild rabatt på festförberedelsepaket som ger fantastiska belöningar! Endast en kupong kan lösas in under eventet. Oanvända kuponger konverteras efter eventets slut."
+  ],
+  [
+   "Anpassad skördeexpresslåda",
+   "Välj något av följande föremål som belöning. Lådan konverteras när eventet är slut:"
+  ],
+  [
+   "Kartklistermärke: Fly",
+   "Använd för att låsa upp kartklistermärket: Fly. (Kan inte användas i chatten.)"
+  ],
+  [
+   "Kartklistermärke: Nervös",
+   "Använd för att låsa upp kartklistermärket: Nervös. (Kan inte användas i chatten.)"
+  ],
+  [
+   "Anpassad titellåda",
+   "Välj en titel eller en utseendebiljett:"
+  ],
+  [
+   "Anpassad marschutseendelåda",
+   "Välj ett marschutseende eller en utseendebiljett:"
+  ],
+  [
+   "Tassig planet (permanent)",
+   "Låser upp ramen Tassig planet permanent."
+  ],
+  [
+   "Tassig planet (30 dagar)",
+   "Låser upp ramen Tassig planet i 30 dagar."
+  ],
+  [
+   "Tassig planet (14 dagar)",
+   "Låser upp ramen Tassig planet i 14 dagar."
+  ],
+  [
+   "Tassig planet (7 dagar)",
+   "Låser upp ramen Tassig planet i 7 dagar."
+  ],
+  [
+   "Tassig planet (3 dagar)",
+   "Låser upp ramen Tassig planet i 3 dagar."
+  ],
+  [
+   "Tassig planet (1 dag)",
+   "Låser upp ramen Tassig planet i 1 dag."
+  ],
+  [
+   "Mästerspelare (permanent)",
+   "Låser upp titeln Mästerspelare permanent."
+  ],
+  [
+   "Mästerspelare (30 dagar)",
+   "Låser upp titeln Mästerspelare i 30 dagar."
+  ],
+  [
+   "Mästerspelare (14 dagar)",
+   "Låser upp titeln Mästerspelare i 14 dagar."
+  ],
+  [
+   "Mästerspelare (7 dagar)",
+   "Låser upp titeln Mästerspelare i 7 dagar."
+  ],
+  [
+   "Mästerspelare (3 dagar)",
+   "Låser upp titeln Mästerspelare i 3 dagar."
+  ],
+  [
+   "Mästerspelare (1 dag)",
+   "Låser upp titeln Mästerspelare i 1 dag."
+  ],
+  [
+   "Civilisationens herre S3 (permanent)",
+   "Låser upp titeln Civilisationens herre S3 från Stigande legend S3 permanent."
+  ],
+  [
+   "Oförskräckt pionjär S3 (permanent)",
+   "Låser upp titeln Oförskräckt pionjär S3 från Stigande legend S3 permanent."
+  ],
+  [
+   "Stigande stjärna S3 (permanent)",
+   "Låser upp titeln Stigande stjärna S3 från Stigande legend S3 permanent."
+  ],
+  [
+   "Ärans ord S3 (permanent)",
+   "Låser upp chattbubblan Ärans ord S3 från Stigande legend S3 permanent."
+  ],
+  [
+   "Ärans krona S3 (permanent)",
+   "Låser upp ramen Ärans krona S3 från Stigande legend S3 permanent."
+  ],
+  [
+   "Ultimata kronan (60 d)",
+   "Låser upp ramen för Stigande legend: Ultimata kronan i 60 dagar."
+  ],
+  [
+   "Frostljushärskaren",
+   "Född i djupet av en uråldrig glaciär har denna mäktiga jättebest absorberat norrskenets kraft under oräkneliga polarnätter. Som polarhimlens obestridda härskare kan den med ett enda vingslag frammana en storm som förmörkar hela himlavalvet, medan en störtskur av rakbladsvassa isfjädrar rasar fiendens led på ett ögonblick. Endast de som är starka nog att klara av de hundra nyöppnade nivåerna i Hedersexpeditionen kan vinna dess trohet och vända stridens utgång genom att strida vid dess sida."
+  ],
+  [
+   "Anpassad dekorationslåda",
+   "Använd för att välja en av följande belöningar."
+  ],
+  [
+   "Tassigt lekland – klistermärkeslåda I",
+   "Använd för att välja ett av följande föremål."
+  ],
+  [
+   "Tassigt lekland – klistermärkeslåda II",
+   "Använd för att välja ett av följande föremål."
+  ],
+  [
+   "Polkagris",
+   "🎄 Event · Event"
+  ],
+  [
+   "1 sötvatten",
+   "Ger din bosättning 1 sötvatten"
+  ],
+  [
+   "10 sötvatten",
+   "Ger din bosättning 10 sötvatten."
+  ],
+  [
+   "100 sötvatten",
+   "Ger din bosättning 100 sötvatten."
+  ],
+  [
+   "1000 sötvatten",
+   "Ger din bosättning 1000 sötvatten."
+  ],
+  [
+   "10 000 sötvatten",
+   "Ger din bosättning 10 000 sötvatten."
+  ],
+  [
+   "100 000 sötvatten",
+   "Ger din bosättning 100 000 sötvatten."
+  ],
+  [
+   "1 miljon sötvatten",
+   "Ger din bosättning 1 miljon sötvatten."
+  ],
+  [
+   "1 bränsle",
+   "Ger din bosättning 1 bränsle"
+  ],
+  [
+   "10 bränsle",
+   "Ger din bosättning 10 bränsle."
+  ],
+  [
+   "100 bränsle",
+   "Ger din bosättning 100 bränsle."
+  ],
+  [
+   "1000 bränsle",
+   "Ger din bosättning 1000 bränsle."
+  ],
+  [
+   "10 000 bränsle",
+   "Ger din bosättning 10 000 bränsle."
+  ],
+  [
+   "100 000 bränsle",
+   "Ger din bosättning 100 000 bränsle."
+  ],
+  [
+   "1 miljon bränsle",
+   "Ger din bosättning 1 miljon bränsle."
+  ],
+  [
+   "Ö-guldägg",
+   "Ett särskilt guldägg som ges till befälhavare som blir MVP för sin styrka under den pågående Pärlkonflikten. Delas automatiskt i statens chatt."
+  ],
+  [
+   "Snöflingeläsk",
+   "🎄 Event · Event"
+  ],
+  [
+   "Dubbel boost",
+   "Aktiveras automatiskt när den hämtas och fördubblar den tillryggalagda sträckan under begränsad tid."
+  ],
+  [
+   "Valbar kista från Julexpressen",
+   "Välj något av följande föremål som belöning. Lådan konverteras när eventet är slut:"
+  ],
+  [
+   "Märke (Enhörning)",
+   "Används för att träna enhörningen."
+  ],
+  [
+   "Husdjursägg (Enhörning)",
+   "Kläcker motsvarande husdjur: Enhörning."
+  ],
+  [
+   "Snöboll",
+   "Kasta snöbollar på snölopporna i snöbollskampen för att få eventbelöningar."
+  ],
+  [
+   "Kupong för snöbollspaket",
+   "Använd den här kupongen för att få rabatt vid köp av utvalda snöbollspaket."
+  ],
+  [
+   "Kristallmynt",
+   "Fås i snöbollskampen. Kan bytas mot belöningar på kristallmarknaden."
+  ],
+  [
+   "Anpassade erbjudanden",
+   "Välj någon av följande belöningar:"
+  ],
+  [
+   "Snögubbens presentcentral (Permanent)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Snögubbens presentcentral (30 d)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Snögubbens presentcentral (14 d)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Snögubbens presentcentral (7 d)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Snögubbens presentcentral (3 d)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Snögubbens presentcentral (1 d)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Snören (Permanent)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Snören (30 d)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Snören (14 d)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Snören (7 d)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Snören (3 d)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Snören (1 d)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Julkrans (Permanent)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Julkrans (30 d)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Julkrans (14 d)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Julkrans (7 d)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Julkrans (3 d)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Julkrans (1 d)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Julklockor (Permanent)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Julfestens stjärna (Permanent)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Hälsning från renen (Permanent)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Varm jul (Permanent)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Snögubbens presentcentral · Snökung (Permanent)",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Snökungens krona",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Mums!",
+   "🎄 Event · Event • 🎄 Event · Utseende"
+  ],
+  [
+   "Hoppsan!",
+   "🎄 Event · Event • 🎄 Event · Utseende"
+  ],
+  [
+   "Tidens biograf (Permanent)",
+   "Dekoration · Utseende"
+  ],
+  [
+   "Tidens biograf (30 d)",
+   "Dekoration · Utseende"
+  ],
+  [
+   "Tidens biograf (14 d)",
+   "Dekoration · Utseende"
+  ],
+  [
+   "Tidens biograf (7 d)",
+   "Dekoration · Utseende"
+  ],
+  [
+   "Tidens biograf (3 d)",
+   "Dekoration · Utseende"
+  ],
+  [
+   "Tidens biograf (1 d)",
+   "Dekoration · Utseende"
+  ],
+  [
+   "Popcornkryssare (Permanent)",
+   "Dekoration · Utseende"
+  ],
+  [
+   "Popcornkryssare (30 d)",
+   "Dekoration · Utseende"
+  ],
+  [
+   "Popcornkryssare (14 d)",
+   "Dekoration · Utseende"
+  ],
+  [
+   "Popcornkryssare (7 d)",
+   "Dekoration · Utseende"
+  ],
+  [
+   "Popcornkryssare (3 d)",
+   "Dekoration · Utseende"
+  ],
+  [
+   "Popcornkryssare (1 d)",
+   "Dekoration · Utseende"
+  ],
+  [
+   "Pepparkakskungens resa",
+   "🎄 Event · Dekoration"
+  ],
+  [
+   "Skenande ren",
+   "🎄 Event · Dekoration"
+  ],
+  [
+   "Regnbågsskimrande snäckhjärta (Permanent)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Regnbågsskimrande snäckhjärta (45 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Regnbågsskimrande snäckhjärta (30 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Regnbågsskimrande snäckhjärta (14 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Regnbågsskimrande snäckhjärta (7 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Regnbågsskimrande snäckhjärta (3 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Regnbågsskimrande snäckhjärta (1 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Färgsprakande surffest (Permanent)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Färgsprakande surffest (45 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Färgsprakande surffest (30 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Färgsprakande surffest (14 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Färgsprakande surffest (7 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Färgsprakande surffest (3 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Färgsprakande surffest (1 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Legendarisk avfärd (Permanent)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Legendarisk avfärd (45 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Legendarisk avfärd (30 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Legendarisk avfärd (14 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Legendarisk avfärd (7 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Legendarisk avfärd (3 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Legendarisk avfärd (1 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Navigatörens rop (Permanent)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Navigatörens rop (45 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Navigatörens rop (30 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Navigatörens rop (14 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Navigatörens rop (7 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Navigatörens rop (3 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "Navigatörens rop (1 d)",
+   "Säsong · Säsong"
+  ],
+  [
+   "S5 · Gyllene sjöresa",
+   "Säsong · Säsong"
+  ],
+  [
+   "Gale",
+   "Föremål · Hjältar"
+  ],
+  [
+   "Gale-fragment",
+   "Föremål · Hjältar"
+  ],
+  [
+   "Fragment av hemkomstfallskärmen",
+   "Hjältar · Gale · Signaturutrustning"
+  ],
+  [
+   "Anpassad chattbubblelåda",
+   "Välj en chattbubbla eller en utseendebiljett:"
+  ],
+  [
+   "Kartdekal · Halkning",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Kartdekal · Sammanbrott",
+   "🎄 Event · Utseende"
+  ],
+  [
+   "Råolja från djupet",
+   "Säsong · Säsong"
+  ],
+  [
+   "Fragment av apokalypsgitarren",
+   "Förbättra Rosies signaturutrustning – apokalypsgitarren"
+  ],
+  [
+   "Fragment av stormarmborstet",
+   "Förbättra Maddies signaturutrustning – stormarmborstet"
+  ],
+  [
+   "Fragment av obsidiangranat",
+   "Förbättra Rays signaturvapen – obsidiangranaten"
+  ],
+  [
+   "Fragment av återupplivningspiskan",
+   "Förbättra Laylas signaturutrustning – återupplivningspiskan"
+  ],
+  [
+   "Voltstorm (fragment)",
+   "Används för att förbättra Nikolas signaturutrustning, voltstormen."
+  ],
+  [
+   "Horisontjägare (fragment)",
+   "Används för att förbättra Beccas signaturutrustning, horisontjägaren."
+  ],
+  [
+   "Stjärneld (fragment)",
+   "Används för att förbättra Tonys signaturutrustning, stjärnelden."
+  ],
+  [
+   "Åsksköldfragment",
+   "Används för att förbättra Mikes signaturutrustning, åskskölden."
+  ],
+  [
+   "Krusning (fragment)",
+   "Används för att förbättra Candys signaturutrustning, krusningen."
+  ],
+  [
+   "Stormbrytarfragment",
+   "Används för att förbättra Wrights signaturutrustning, stormbrytaren."
+  ],
+  [
+   "Fragment av hajbettsblaster",
+   "Används för att förbättra Kikis signaturutrustning, hajbettsblastern."
+  ],
+  [
+   "Fragment av fenrisulvens hammare",
+   "Används för att förbättra Taras signaturutrustning, fenrisulvens hammare."
+  ],
+  [
+   "Skrattande galenskapsfragment",
+   "Används för att stärka Jacobs signaturutrustning, den skrattande galenskapen."
+  ],
+  [
+   "Åsknävsfragment",
+   "Används för att förbättra Tarzans signaturutrustning, åsknäven."
+  ],
+  [
+   "Gudspetsarfragment",
+   "Används för att förbättra Chirons signaturutrustning, gudspetsaren."
+  ],
+  [
+   "Isfort",
+   "Ett evigt frostslott som förblir kallt även under riktigt varma somrar."
+  ],
+  [
+   "Stort andeträd",
+   "Rötterna når jordens minnen medan bladen bevarar berättelserna om allt som skett här."
+  ],
+  [
+   "Helig portal",
+   "En mystisk sten som verkar markera gränsen mellan två olika världar."
+  ],
+  [
+   "Fragment av avgrundsankare",
+   "Kan användas för att förbättra Hajs signaturutrustning, avgrundsankaret"
+  ],
+  [
+   "Vattenbladsfragment",
+   "Kan användas för att förbättra Ragnars signaturutrustning, vattenbladet"
+  ],
+  [
+   "Pyroslungsfragment",
+   "Används för att förbättra Knottys signaturutrustning, pyroslungan."
+  ],
+  [
+   "Havets röst (fragment)",
+   "Används för att stärka Undines signaturutrustning: Havets röst"
+  ],
+  [
+   "Ärans krona I (permanent)",
+   "Låser upp ramen Ärans krona I permanent."
+  ],
+  [
+   "Ärans ord I (permanent)",
+   "Låser upp chattbubblan Ärans ord I permanent."
+  ],
+  [
+   "Högtryckstvätt (fragment)",
+   "Används för att förbättra Daves signaturutrustning, högtryckstvätten."
+  ],
+  [
+   "Valfria lådor",
+   "Välj ett föremål som din belöning. Varje belöning kan bara väljas en gång. Utseendet Åskvingad lieman kan endast väljas om du redan äger Flammande lieman."
+  ],
+  [
+   "Ärans krona II (permanent)",
+   "Låser upp ramen Ärans krona II permanent."
+  ],
+  [
+   "Ärans ord II (permanent)",
+   "Låser upp chattbubblan Ärans ord II permanent."
+  ],
+  [
+   "Fragment av lavaklor",
+   "Används för att förbättra Lavas signaturutrustning, lavaklor."
+  ],
+  [
+   "Husdjursägg (Chompy)",
+   "Kläcker motsvarande husdjur: Chompy."
+  ],
+  [
+   "Husdjursägg (Hopper)",
+   "Kläcker motsvarande husdjur: Hopper."
+  ],
+  [
+   "Ragehorn (fragment)",
+   "Används för att förbättra Furiosas signaturutrustning, Ragehorn."
+  ],
+  [
+   "Surffest (7 d)",
+   "Dekoration · Utseende"
+  ],
+  [
+   "Surffest (3 d)",
+   "Dekoration · Utseende"
+  ],
+  [
+   "Communitybidragare (30 d)",
+   "Låser upp ramen Communitybidragare i 30 dagar."
+  ],
+  [
+   "Husdjursägg (Bambu)",
+   "Kläcker motsvarande husdjur: Bambu."
+  ],
+  [
+   "Stygga kaninen mk. I (fragment)",
+   "Används för att förbättra Alitas signaturutrustning, Stygga kaninen mk. I."
+  ],
+  [
+   "Vågbrytare (fragment)",
+   "Används för att förbättra Mitchs signaturutrustning, Vågbrytare."
+  ],
+  [
+   "Provkupong för veckopass med kärnbränsle",
+   "Används för att låsa upp fördelarna från veckopasset för kärnbränsle i 7 dagar."
+  ]
+ ],
+ "reward": [
+  "Snöboll",
+  "Skräddarsydd låda med nivå 2-resurser",
+  "1 timme accelerator",
+  "Hjältefärdighetshandbok",
+  "Värvningskupong.",
+  "Pumpabomb",
+  "100 bränsle",
+  "100 sötvatten",
+  "Freja (fragment)",
+  "Pollett för avancerad rekrytering",
+  "Befordringsmedalj",
+  "Klass Tange Voucter",
+  "Precisionsritning",
+  "Konfliktmedalj",
+  "Omsmidningshammare",
+  "Regnbågsskimrande snäckhjärta (45 d)",
+  "Färgsprakande surffest (45 d)",
+  "Navigatörens rop (45 d)",
+  "Pollett för signaturutrustning",
+  "Jättebestceller",
+  "500 allianssilver",
+  "Skräddarsydd låda med nivå 1-resurser",
+  "Regnbågsskimrande snäckhjärta (30 d)",
+  "Färgsprakande surffest (30 d)",
+  "Regnbågsskimrande snäckhjärta (14 d)",
+  "Färgsprakande surffest (14 d)",
+  "Navigatörens rop (30 d)",
+  "Navigatörens rop (14 d)",
+  "Navigatörens rop (7 d)",
+  "Legendariskt hjältefragment",
+  "Äromynt",
+  "Diamant",
+  "Avancerad flytt",
+  "Marsch boost I",
+  "Värmepoäng"
+ ]
+}

@@ -9,7 +9,7 @@ const L=require('../lib/global-localization'),registry=require('../../data/i18n/
 const templates=new Map(),terms=require('../../data/i18n/client-terms.json').terms;
 let convertChinese;
 function text(template,values){return template.replace(/\{(\w+)\}/g,(_,k)=>{assert(Object.hasOwn(values,k),'Missing pet answer binding '+k);return String(values[k]);});}
-function name(entity,locale){const value=entity?.names?.[locale]?.value||entity?.names?.[locale];assert(typeof value==='string'&&value.trim(),'Missing pet answer official name '+locale);return value;}
+function name(entity,locale){const value=require('../pet-display-labels').name(entity,locale)||entity?.names?.[locale]?.value||entity?.names?.[locale];assert(typeof value==='string'&&value.trim(),'Missing pet answer official name '+locale);return value;}
 function description(values,locale){
  if(values[locale])return values[locale];
  if(locale==='zh-cn'){
@@ -30,7 +30,11 @@ function ruleInput(rule,pet){const input=MathPet.emptyInput(M);input[rule.requir
 function guides(locale){
  const lang=registry.find(l=>l.code===locale);assert(lang&&C[locale]&&F[locale]&&H[locale],'Unsupported pet guide locale');
  const c=C[locale],f=F[locale],h=H[locale],nf=new Intl.NumberFormat(lang.numberLocale),fmt=n=>nf.format(n);
- return M.pets.map(pet=>{
+ // These retained effect tables cover the original ten combat pets. New PC
+ // pets have their own complete companion guide; never invent missing effects.
+ const supported=new Set([...S.pets,...P.pets].map(p=>p.id));
+ assert.equal(supported.size,10,'Retained pet-answer source coverage changed');
+ return M.pets.filter(p=>supported.has(p.id)).map(pet=>{
   const retained=S.pets.find(p=>p.id===pet.id),phase=P.pets.find(p=>p.id===pet.id),source=retained||phase;assert(source,'Missing pet effect source');
   const sourceFile=retained?'data/pet-skill-levels.json':'data/content-60/pets-phase2/model.json',petName=name(pet,locale),route=`/${locale}/database/pet-system/${pet.id}/`;
   const skills=source.skills.map(skill=>{

@@ -60,7 +60,11 @@ function collect({root=ROOT}={}){
  const oldAggregateUrls=new Set(aggregate.items.map(i=>i.url));assert.equal(oldAggregateUrls.size,aggregate.items.length);
  const allShardRows=new Map(Object.values(shards).flatMap(s=>s.items.map(i=>[i.url,i])));
  const aggregateItems=aggregate.items.map(item=>updates.get(item.url)||item);
- for(const row of newRows.values())if(!oldAggregateUrls.has(row.url))aggregateItems.push(row);
+ // Recover an interrupted previous write only for an independently validated
+ // atlas row already present in a locale shard. Unknown shard-only rows fail.
+ for(const row of allShardRows.values())if(!oldAggregateUrls.has(row.url)){
+  assert(routes.has(row.url)||locales.some(l=>row.url===`/${l}/heroes/lava/#lava-skills`||row.url===`/${l}/heroes/lava/#lava-growth`),'Unreviewed shard-only search route');aggregateItems.push(row);
+ }
  assert.equal(aggregateItems.length,allShardRows.size,'Aggregate/shard identity parity');
  for(const row of aggregateItems)assert.deepEqual(row,allShardRows.get(row.url),'Aggregate/shard content parity '+row.url);
  assert.deepEqual(aggregateItems.slice(0,aggregate.items.length).map(i=>i.url),aggregate.items.map(i=>i.url));

@@ -25,6 +25,7 @@ function build({requireAll=false,heroIds=null,includeGearHub=true}={}) {
   const rel=hero?heroRoute(lang,hero.id):`${lang}/database/exclusive-gear/index.html`,file=path.join(root,rel);
   if(!fs.existsSync(file)){if(requireAll)throw Error('Missing6-language route '+rel);skipped.push(rel);continue;}
   const before=fs.readFileSync(file,'utf8'),d=parseHTML(before).document;
+  if(d.querySelector('[data-gear266-owner],[data-gear266-page]')){pages++;continue;}
   if(targeted && !hero){
    const existingLinks=d.querySelector('#gear-stats-50 .ts-growth50-links');assert(existingLinks,'Missing existing gear links '+rel);
    const replacement=parseHTML(render(lang)).document.querySelector('.ts-growth50-links');existingLinks.replaceWith(replacement);

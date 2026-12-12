@@ -1,0 +1,1552 @@
+{
+ "t": {
+  "rewards": "Recompensas",
+  "day": "Dia {0}",
+  "state": "Estado",
+  "store": "Loja",
+  "reset": "Reiniciar",
+  "personal": "Solo",
+  "event": "Eventos",
+  "all": "Tudo",
+  "items": "Item",
+  "hero": "Heróis",
+  "beast": "Beemote",
+  "decoration": "Decoração",
+  "duration": "{0} d",
+  "permanent": "Permanente",
+  "stock": "Em posse",
+  "rank": "Nº.",
+  "box": "Caixas",
+  "skin": "Estilo",
+  "need": "Requisitos",
+  "season": "Temporada",
+  "pet": "Mascotes",
+  "goals": "Alvo",
+  "gear": "Equipamento Característico",
+  "points": "Pontos",
+  "alliance": "Aliança",
+  "attack": "Ataque",
+  "main": "País das Maravilhas de Inverno",
+  "winter": "7 Dias de Inverno",
+  "rules": "O evento 7 Dias de Inverno dura 7 dias, com 3 conjuntos de tarefas desbloqueados por dia. Conclua as tarefas do dia para ganhar Pontos de Calor, fazendo o balão de ar quente subir mais alto e desbloqueando recompensas de progresso. As tarefas são redefinidas diariamente, e as recompensas de Tarefas Diárias não resgatadas não serão enviadas a você. As recompensas de progresso não resgatadas serão enviadas pelo correio após o término do evento.",
+  "harvest": "Guardiões da Colheita",
+  "snow": "Confronto de Bolas de Neve",
+  "personDesc": "Eleve o navio da temporada para aumentar a Resistência à Corrosão.",
+  "allyDesc": "Participe dos eventos da temporada para resgatar Petróleo do Fundo do Mar",
+  "progress": "Progresso:",
+  "resource": "Recursos",
+  "toy": "Brinquedolândia Patástica",
+  "ranks": [
+   "Lenda",
+   "Mestre",
+   "Jade",
+   "Diamante",
+   "Platina",
+   "Ouro",
+   "Prata",
+   "Bronze"
+  ],
+  "task": [
+   "Use bola de neve x{0}",
+   "Conclua a Inteligência x{0}",
+   "Conclua Ofensiva contra Fera Infectada x{0}",
+   "Receba Caixa de Tarefa Diária X{0}",
+   "Use {0} min de Acelerações",
+   "Treine {0} Tropas de qualquer nível",
+   "Use Célula de Beemote x{0} para o Fortalecimento de Beemote",
+   "Receba Caixa de Tarefa Diária X{0}",
+   "Realize um Recrutamento Avançado ou Recrutamento Direcionado x{0}",
+   "Conclua Ofensiva contra Fera Infectada x{0}",
+   "Use {0} min de Acelerações",
+   "Receba Caixa de Tarefa Diária X{0}",
+   "Desafie outros Comandantes na Arena x{0}"
+  ]
+ },
+ "items": [
+  [
+   "Marca (Beliscão)",
+   "Usada para treinar Beliscão."
+  ],
+  [
+   "Ovo de Mascote (Beliscão)",
+   "Incuba o Mascote designado: Beliscão."
+  ],
+  [
+   "Cápsula de Energia",
+   "Use durante o Confronto das Pérolas para aumentar o poder da equipe. Expira quando o evento termina."
+  ],
+  [
+   "Moeda da Colheita",
+   "Moeda exclusiva obtida durante o evento Banquete de Ação de Graças. Pode ser trocada por recompensas no Mercado da Colheita."
+  ],
+  [
+   "Bomba de Abóbora",
+   "Use a Bomba de Abóbora durante o evento Guardiões da Colheita para atacar Infectados e ganhar recompensas do evento."
+  ],
+  [
+   "Baú da Colheita",
+   "Um baú obtido ao participar de eventos. Abra-o para receber recompensas."
+  ],
+  [
+   "Combustível da Colheita",
+   "Mantém o caminhão abastecido e rodando, transportando uma carga completa de colheitas recém colhidas!"
+  ],
+  [
+   "Suprimentos Frescos",
+   "Esta caixa dourada reluzente está cheia de guloseimas festivas! Use para dar um impulso de velocidade ao seu caminhão e disparar na frente com uma carga completa de iguarias da colheita."
+  ],
+  [
+   "Wrap de Tomate",
+   "Tortilhas recheadas com tomate, vegetais e molhos. Uma mercadoria essencial para negociações."
+  ],
+  [
+   "Pontos de Calor",
+   "Use durante o evento Crescimento de 7 Dias para ajudar o Balão de Ar Quente a subir."
+  ],
+  [
+   "Ponto de Apoio",
+   "Conclua as Tarefas de Apoio para ganhar Pontos de Apoio. Alcance as metas estaduais de Pontos de Apoio para desbloquear os Bônus de Apoio."
+  ],
+  [
+   "Baú de Carnaval",
+   "Baú obtido no evento Surpresa de Carnaval. Abra-o, e receba recompensas surpresas e Energéticos."
+  ],
+  [
+   "Moeda Canina",
+   "Moeda de evento usada para girar a Roda da Sorte. O maior recorde de Moedas Caninas determina a classificação. As Moedas Caninas não usadas serão convertidas quando o evento Brinquedolândia Patástica chegar ao fim."
+  ],
+  [
+   "Barra de Energia",
+   "Barra de Energia em formato de osso que concede vigor. Use uma para iniciar cada rodada. As Barras de Energia não usadas serão removidas quando o evento Brinquedolândia Patástica chegar ao fim."
+  ],
+  [
+   "Patinho Barulhento",
+   "Dê uma mordida e ouça o quá-quá! Seu cãozinho vai querer levar ele pra todo lado."
+  ],
+  [
+   "Osso Molenga",
+   "Um ossinho molenga para o seu cãozinho morder à vontade!"
+  ],
+  [
+   "Marca (Fofura)",
+   "Usada para treinar Fofura."
+  ],
+  [
+   "Ovo de Mascote (Fofura)",
+   "Incuba o Mascote designado: Fofura."
+  ],
+  [
+   "Pedra Radiante (Fofura)",
+   "Material raro usado para desbloquear a Forma Radiante de Fofura."
+  ],
+  [
+   "Bilhete da Colheita",
+   "Use para participar do Empurra-Empurra da Colheita. Cada tentativa consome determinada quantidade de Bilhetes da Colheita."
+  ],
+  [
+   "Cupom de Pacote de Bilhete de Colheita",
+   "Concede um desconto na compra de um Pacote de Bilhete de Colheita. Apenas um cupom pode ser usado durante o evento, então escolha o pacote com cuidado. Este cupom será convertido quando o evento terminar."
+  ],
+  [
+   "Bandeja Extra",
+   "Adiciona uma bandeja extra à esteira."
+  ],
+  [
+   "Embaralhar",
+   "Embaralha os lançadores na fila."
+  ],
+  [
+   "Seletor de Lançadores",
+   "Permite selecionar qualquer lançador da fila."
+  ],
+  [
+   "Superlançador",
+   "Selecione uma cor para invocar um Superlançador e eliminar todos os pixels dessa cor."
+  ],
+  [
+   "Reviver",
+   "Reviva e vire o jogo para continuar jogando!"
+  ],
+  [
+   "Cesta da Colheita",
+   "Doe Cestas da Colheita para demonstrar seu carinho pela Aliança e avançar nos preparativos para o Banquete."
+  ],
+  [
+   "Vulcan",
+   "Use para recrutar e elevar o Herói: Vulcan"
+  ],
+  [
+   "Vulcan (Fragmento)",
+   "Use para recrutar e elevar o Herói: Vulcan"
+  ],
+  [
+   "Queimacéu (Fragmento)",
+   "Use para aprimorar a arma característica de Vulcan: Queimacéu."
+  ],
+  [
+   "Ceifador Trovejante",
+   "Obtido na Lenda em Ascensão."
+  ],
+  [
+   "Globo de Natal",
+   "🎄 Eventos · Eventos"
+  ],
+  [
+   "Meia de Natal",
+   "🎄 Eventos · Eventos"
+  ],
+  [
+   "Vela dos desejos",
+   "🎄 Eventos · Eventos"
+  ],
+  [
+   "Lendário · Caixas 🎄",
+   "🎄 Eventos · Caixas"
+  ],
+  [
+   "Progressivo · Caixas 🎄",
+   "🎄 Eventos · Caixas"
+  ],
+  [
+   "Raro · Caixas 🎄",
+   "🎄 Eventos · Caixas"
+  ],
+  [
+   "Cupom de Caixa Misteriosa",
+   "Usado para obter um desconto especial em pacotes de Caixa Misteriosa e ganhar recompensas! Quando o evento terminar, ele será convertido."
+  ],
+  [
+   "Mordedor de Argola",
+   "Morda, role, corra atrás! Diversão sem fim para o seu cãozinho."
+  ],
+  [
+   "Bola de Petiscos",
+   "Uma mordidinha e lá vêm os petiscos!"
+  ],
+  [
+   "Saquinho Barulhento",
+   "Crec, crec! Esse barulhinho é um convite irresistível para dar o bote!"
+  ],
+  [
+   "Corda de Cabo de Guerra",
+   "Segure uma ponta e deixe seu cãozinho pegar a outra. Que comece o cabo de guerra!"
+  ],
+  [
+   "Sapinho Saltitante",
+   "Este sapinho sai pulando e seu cãozinho salta atrás dele!"
+  ],
+  [
+   "Carrinho de Brinquedo",
+   "O carrinho dispara na frente e seu cãozinho vai correndo atrás!"
+  ],
+  [
+   "Bolinha de Tênis",
+   "Uma bolinha de tênis saltitante para o seu cãozinho buscar."
+  ],
+  [
+   "Bolinha de Futebol",
+   "Um empurrãozinho com o focinho, um toque com a pata. Hora do futebol canino!"
+  ],
+  [
+   "Bolinha de Basquete",
+   "A bolinha de basquete quica e seu cãozinho pula atrás dela!"
+  ],
+  [
+   "Bolinha de Beisebol",
+   "Jogue a bolinha de beisebol e espere seu cãozinho trazê-la de volta."
+  ],
+  [
+   "Bola de Futebol",
+   "Rola de um lado pro outro e faz seu cãozinho correr atrás!"
+  ],
+  [
+   "Bolinha Espinhosa",
+   "Os espinhos macios e arredondados deixam esta bolinha divertida para morder e brincar."
+  ],
+  [
+   "Disco Voador Ossinho",
+   "Jogue o disco em formato de osso e seu cãozinho vai pegá-lo e trazê-lo de volta!"
+  ],
+  [
+   "Disco de Pega Tripla",
+   "Três aberturas facilitam a vida do seu cãozinho na hora de pegar esse disco!"
+  ],
+  [
+   "Guarda-Sol Canino",
+   "Um cantinho na sombra para o seu cãozinho relaxar na praia."
+  ],
+  [
+   "Boia de Pato",
+   "Deixe seu cãozinho subir na boia de patinho e flutuar por aí!"
+  ],
+  [
+   "Kit de Mergulho Canino",
+   "Máscara no rosto, snorkel a postos! Um mundo submarino inteiro espera seu cãozinho!"
+  ],
+  [
+   "Flamingo Inflável",
+   "Deixe seu cãozinho relaxar na boia de flamingo e relaxar com o balanço das ondas."
+  ],
+  [
+   "Prancha de Surfe de Patinhas",
+   "Veja seu cãozinho pegar onda em uma prancha de patinhas!"
+  ],
+  [
+   "Baldinho de Ossinho",
+   "Junte areia, enterre tesouros e desenterre surpresas com seu cãozinho!"
+  ],
+  [
+   "Snowboard de Ossinho",
+   "Veja seu cãozinho descer a montanha de neve de snowboard!"
+  ],
+  [
+   "Óculos de Esqui Canino",
+   "Óculos no rosto! Seu cãozinho está pronto pra se divertir na neve, com direito a muito vento no focinho!"
+  ],
+  [
+   "Trenó de Patinhas",
+   "Todos a bordo! Leve seu cãozinho para um passeio de trenó na neve."
+  ],
+  [
+   "Boia de Neve Canina",
+   "Seu peludo vai deslizar ladeira abaixo numa boia superdivertida!"
+  ],
+  [
+   "Gorro Canino",
+   "Gorro aconchegante para deixar as orelhas do seu cãozinho quentinhas nas aventuras na neve."
+  ],
+  [
+   "Botas de Neve Caninas",
+   "Calce as botinhas no seu cãozinho e que comecem as aventuras na neve!"
+  ],
+  [
+   "Obstáculo Canino",
+   "Um pulinho e seu cãozinho passa pelo obstáculo!"
+  ],
+  [
+   "Ponte de Equilíbrio Canino",
+   "Uma pata de cada vez! Será que seu cãozinho consegue atravessar sem cair?"
+  ],
+  [
+   "Túnel de Agility Canino",
+   "Seu cãozinho entra de um lado e sai do outro com uma carinha feliz!"
+  ],
+  [
+   "Arco de Salto Canino",
+   "Veja seu cãozinho saltar bem no meio do arco de pneu!"
+  ],
+  [
+   "Slalom Canino",
+   "Ziguezagueie entre os bastões com muita agilidade!"
+  ],
+  [
+   "Gangorra de Ossinho",
+   "Passo a passo, seu cãozinho faz a gangorra em formato de osso subir e descer!"
+  ],
+  [
+   "Esteira Canina",
+   "Hora de mexer essas patinhas! Deixe seu cãozinho correr sem sair de casa."
+  ],
+  [
+   "Parquinho Canino",
+   "Cheio de brinquedos pendurados para o seu cãozinho pular em cima e morder!"
+  ],
+  [
+   "Suporte de Pesos de Ossinho",
+   "Três fileiras de pesos em formato de osso! Qual será que seu cãozinho vai escolher primeiro?"
+  ],
+  [
+   "João-Bobo de Coxinha",
+   "Ataque a coxinha e veja como ela volta balançando!"
+  ],
+  [
+   "Escorregador Castelo de Osso",
+   "Suba no castelo de osso e deslize escorregador abaixo!"
+  ],
+  [
+   "Capitão Patas",
+   "Todos a bordo do Capitão Patas! Seu cãozinho é o capitão deste barquinho balançante!"
+  ],
+  [
+   "Balanço de Balão Canino",
+   "Faça seu cãozinho balançar no ar e sonhar que está voando!"
+  ],
+  [
+   "Cama Elástica Real",
+   "Cama elástica pequena em formato de coroa para o seu cãozinho pular de alegria!"
+  ],
+  [
+   "Pista de Skate Canina",
+   "Skate pronto! Seu cãozinho vai deslizar pelas rampas!"
+  ],
+  [
+   "Pataquedas",
+   "Seu cãozinho vai pegar carona na brisa e voar pelo céu!"
+  ],
+  [
+   "Veleiro Canino",
+   "Zarpe com seu cãozinho e explore aonde o vento levar!"
+  ],
+  [
+   "Cápsula de Mergulho Canina",
+   "Capacete de mergulho no lugar! Seu cãozinho vai explorar as maravilhas das profundezas!"
+  ],
+  [
+   "Orelhudo",
+   "Coelhinho fofo e travesso que adora enfeitar tudo com flores."
+  ],
+  [
+   "Cachinho",
+   "Seu macacão tem dois bolsos: um para pinhas e outro para aquelas pinhas preciosas demais para serem comidas."
+  ],
+  [
+   "Espantinho",
+   "Hamsterzinho que se surpreende fácil e costuma exagerar na reação a praticamente tudo."
+  ],
+  [
+   "Abracinho",
+   "Ouriço caloroso e simpático que amacia os espinhos só para poder dar um abraço de verdade nos amigos."
+  ],
+  [
+   "Zunzum",
+   "Qual é o jeito mais justo de dividir um petisco? É só ajeitar os óculos e a resposta fica clara!"
+  ],
+  [
+   "Piu",
+   "Pardalzinho fofoqueiro que transforma cada novidade quentinha em uma rima chiclete."
+  ],
+  [
+   "Croac",
+   "Sapinho vaidoso. Antes de cada chá da tarde, ele confere se a gola florida está perfeitamente alinhada."
+  ],
+  [
+   "Soneca",
+   "Este gatinho só se importa com duas coisas: se os biscoitos estão crocantes o bastante e se a almofada pega sol suficiente."
+  ],
+  [
+   "MuMu",
+   "Acordar a fazenda inteira com um mugido poderoso é a especialidade da Mumu."
+  ],
+  [
+   "Bolsinhos",
+   "Este porquinho adora enfiar tudo nos bolsos do macacão, principalmente aqueles botões redondos que ele não tem coragem de jogar fora."
+  ],
+  [
+   "Pompom",
+   "Ovelhinha fofinha que adora se enrolar como uma bolinha e tomar sol."
+  ],
+  [
+   "Mé-Mé",
+   "Este cabritinho não enxerga muito bem. Mesmo de óculos, ainda precisa chegar bem perto para ver direito."
+  ],
+  [
+   "Pulinho",
+   "Pônei saltitante que adora pular por aí e sempre parece perder o chapéu pelo caminho."
+  ],
+  [
+   "Pisadão",
+   "Burrinho teimoso que se recusa a largar sua amada cenoura, mesmo na hora de dormir."
+  ],
+  [
+   "Cocó",
+   "Assim que coloca o avental, já está pronto para preparar o café da manhã. E, quando a comida fica pronta, avisa com três piados animados!"
+  ],
+  [
+   "Quá-Quá",
+   "Marinheirinho orgulhoso de chapéu de âncora, orientando as folhas caídas a atracar na beira do lago."
+  ],
+  [
+   "Gravatinha",
+   "Este morceguinho mantém a gravata-borboleta amarela sempre alinhada. Ele adora assistir às aulas de cabeça para baixo."
+  ],
+  [
+   "Cochilo",
+   "O urso só se sente seguro de touca de dormir. Sua especialidade é dizer que está ouvindo enquanto mantém os olhos fechados."
+  ],
+  [
+   "Botãozinho",
+   "Este texugo sempre leva giz no bolso do macacão. Seu passatempo preferido é transformar túneis subterrâneos em labirintos desafiadores."
+  ],
+  [
+   "Pestinha",
+   "Quanto mais alinhado a raposa abotoa o colete, mais provável é que ela já esteja tramando a próxima travessura."
+  ],
+  [
+   "Mochilinha",
+   "Os livros ocupam só um cantinho da bolsa deste guaxinim. O resto do espaço é reservado exclusivamente para os lanchinhos da madrugada."
+  ],
+  [
+   "Prof. Corujão",
+   "A coruja adora dar aula com um olho aberto e o outro fechado, mas sempre enxerga um aluno cochilando."
+  ],
+  [
+   "Amorzinho",
+   "Sempre sorridente, este leão fica tão nervoso ao se aproximar do hipopótamo com um buquê que a única coisa que consegue fazer é sorrir."
+  ],
+  [
+   "Rabugento",
+   "Esta zebrinha ciumenta puxa o lenço do pescoço e resmunga que o buquê nem é tão bonito assim."
+  ],
+  [
+   "Esticadinho",
+   "Esta girafa adora uma fofoca. Esticou o pescoço para ouvir a conversa inteirinha!"
+  ],
+  [
+   "Memo",
+   "Este elefante é ótimo em guardar segredos. Ele anota discretamente a data da conversa em um bilhete e guarda-o no bolso do colete."
+  ],
+  [
+   "Caidinho",
+   "O chapéu azul era o bem mais precioso deste hipopótamo. Mas, depois de ganhar flores, ele nem percebe que o chapéu está torto."
+  ],
+  [
+   "Sombra",
+   "Este lobo não consegue esconder o sorriso convencido sob o capuz vermelho. Afinal, foi ele quem escolheu o lugar para o hipopótamo."
+  ],
+  [
+   "Descolado",
+   "Os fones de ouvido praticamente vivem grudados na cabeça do gorila. Ele adora ouvir a chuva batucar nas folhas largas."
+  ],
+  [
+   "Pestana",
+   "Este bicho-preguiça leva o horário de apagar as luzes muito a sério, mas, mesmo durante a ronda nos quartos, não consegue largar o travesseiro de lua crescente."
+  ],
+  [
+   "Escoteiro",
+   "Este tucaninho adora guiar o caminho com seu chapéu de palha. Ele conhece cada bifurcação, mas não resiste a um desvio para apreciar a paisagem."
+  ],
+  [
+   "Detetive",
+   "Os óculos de proteção quase sempre ficam apoiados na testa. Tem o hábito de seguir duas pistas ao mesmo tempo, uma com cada olho."
+  ],
+  [
+   "Criativo",
+   "Este crocodilinho sempre leva ferramentas nos bolsos do macacão. Quando ouve uma tábua rangendo, não resiste e vai logo consertar."
+  ],
+  [
+   "Laranjinha",
+   "Capivara com talento para escolher as laranjas mais doces e que adora equilibrar a mais docinha de todas na cabeça."
+  ],
+  [
+   "Capitão",
+   "Seus botões dourados estão sempre brilhando. Ela se esforça para parecer séria e imponente, mas sempre acaba sorrindo para as visitas."
+  ],
+  [
+   "Bamboleio",
+   "Este pinguim-imperador adora receber os convidados com sua capa vermelha e consegue lembrar o nome de cada visitante."
+  ],
+  [
+   "Marujo",
+   "Esta morsa nunca viaja sem sua bússola dourada. Mesmo no caminho mais conhecido, ainda precisa dar uma olhadinha para conferir."
+  ],
+  [
+   "Bolinha",
+   "Esta foquinha adora usar a cartola de lado, mas, ao anunciar a próxima atração, pronuncia cada palavra com clareza perfeita."
+  ],
+  [
+   "Bumito",
+   "Assim que amarra a bandana vermelha, este mamute já está pronto para tocar baixo. Ele adora fazer a primeira fila bater o pé no ritmo do seu instrumento."
+  ],
+  [
+   "Rumbão",
+   "Este rinoceronte adora jaquetas de couro e guitarras distorcidas. Não importa o quanto o volume esteja alto, ele sempre quer aumentar mais."
+  ],
+  [
+   "Presalhão",
+   "Com o cabelo verde-azulado espetado, este tigre-dente-de-sabre adora soltar a voz no refrão tão alto que até as cavernas de gelo ecoam."
+  ],
+  [
+   "Chiadinho",
+   "Normalmente, esta preguiça se move tão lentamente que nem o zíper da jaqueta de couro faz barulho. Mas quando o assunto é alcançar notas altas, ela está sempre pronta para se exibir."
+  ],
+  [
+   "Rexinho",
+   "Este rei é exigente com cada detalhe do manto vermelho e da coroa dourada. Nada o agrada mais do que ouvir como fica majestoso quando sorri."
+  ],
+  [
+   "Quínia",
+   "A coroa dela está sempre perfeitamente alinhada e nada a incomoda mais do que um guardanapo torto na mesa do banquete."
+  ],
+  [
+   "Trícia",
+   "Ela adora dançar com seu vestido estrelado e nunca se esquece de se abaixar para cumprimentar os amigos mais baixinhos."
+  ],
+  [
+   "Corisco",
+   "Seu capacete de penas vermelhas nunca fica torto. Adora ser o primeiro da fila, mas quando está de guarda, mostra uma paciência impressionante."
+  ],
+  [
+   "Contribuinte da Comunidade (7 dias)",
+   "Desbloqueia a moldura de Contribuinte da Comunidade por 7 dias."
+  ],
+  [
+   "Contribuinte da Comunidade (14 dias)",
+   "Desbloqueia a moldura de Contribuinte da Comunidade por 14 dias."
+  ],
+  [
+   "Contribuinte da Comunidade (90 dias)",
+   "Desbloqueia a moldura de Contribuinte da Comunidade por 90 dias."
+  ],
+  [
+   "Maré de Pérolas (7d)",
+   "Desbloqueia a Moldura Maré de Pérolas por 7 dias."
+  ],
+  [
+   "Pinball de Natal",
+   "🎄 Eventos · Eventos"
+  ],
+  [
+   "Cupom de Desconto do Pacote de Pinball",
+   "🎄 Eventos · Loja"
+  ],
+  [
+   "Coração de gengibre",
+   "🎄 Eventos · Eventos"
+  ],
+  [
+   "Videira de Bênção",
+   "🎄 Eventos · Eventos"
+  ],
+  [
+   "Baú da Colheita",
+   "Chance de receber as seguintes recompensas:"
+  ],
+  [
+   "Pontos Solo",
+   "Acumule Pontos Solo suficientes no Confronto das Pérolas para resgatar as recompensas de progresso."
+  ],
+  [
+   "Martelo festivo",
+   "🎄 Eventos · Eventos"
+  ],
+  [
+   "Chave estelar",
+   "🎄 Eventos · Eventos"
+  ],
+  [
+   "Cidade do Banquete de Peru (Permanente)",
+   "Desbloqueia permanentemente o estilo de Usina Cidade do Banquete de Peru."
+  ],
+  [
+   "Cidade do Banquete de Peru (30d)",
+   "Desbloqueia o estilo de Usina Cidade do Banquete de Peru por 30 dias."
+  ],
+  [
+   "Cidade do Banquete de Peru (14d)",
+   "Desbloqueia o estilo de Usina Cidade do Banquete de Peru por 14 dias."
+  ],
+  [
+   "Cidade do Banquete de Peru (7d)",
+   "Desbloqueia o estilo de Usina Cidade do Banquete de Peru por 7 dias."
+  ],
+  [
+   "Cidade do Banquete de Peru (3d)",
+   "Desbloqueia o estilo de Usina Cidade do Banquete de Peru por 3 dias."
+  ],
+  [
+   "Cidade do Banquete de Peru (1d)",
+   "Desbloqueia o estilo de Usina Cidade do Banquete de Peru por 1 dia."
+  ],
+  [
+   "Barão do Peru (Permanente)",
+   "Desbloqueia permanentemente o estilo de Marcha Barão do Peru."
+  ],
+  [
+   "Barão do Peru (30d)",
+   "Desbloqueia o estilo de Marcha Barão do Peru por 30 dias."
+  ],
+  [
+   "Barão do Peru (14d)",
+   "Desbloqueia o estilo de Marcha Barão do Peru por 14 dias."
+  ],
+  [
+   "Barão do Peru (7d)",
+   "Desbloqueia o estilo de Marcha Barão do Peru por 7 dias."
+  ],
+  [
+   "Barão do Peru (3d)",
+   "Desbloqueia o estilo de Marcha Barão do Peru por 3 dias."
+  ],
+  [
+   "Barão do Peru (1d)",
+   "Desbloqueia o estilo de Marcha Barão do Peru por 1 dia."
+  ],
+  [
+   "Banquete Celestial (Permanente)",
+   "Desbloqueia permanentemente o efeito de Usina Banquete Celestial."
+  ],
+  [
+   "Banquete Celestial (30d)",
+   "Desbloqueia o efeito de Usina Banquete Celestial por 30 dias."
+  ],
+  [
+   "Banquete Celestial (14d)",
+   "Desbloqueia o efeito de Usina Banquete Celestial por 14 dias."
+  ],
+  [
+   "Banquete Celestial (7d)",
+   "Desbloqueia o efeito de Usina Banquete Celestial por 7 dias."
+  ],
+  [
+   "Banquete Celestial (3d)",
+   "Desbloqueia o efeito de Usina Banquete Celestial por 3 dias."
+  ],
+  [
+   "Banquete Celestial (1d)",
+   "Desbloqueia o efeito de Usina Banquete Celestial por 1 dia."
+  ],
+  [
+   "Comida de Outono (Permanente)",
+   "Desbloqueia permanentemente a Moldura Comida de Outono."
+  ],
+  [
+   "Barão da Colheita (Permanente)",
+   "Desbloqueia permanentemente o título Barão da Colheita."
+  ],
+  [
+   "Chamado da Colheita (Permanente)",
+   "Desbloqueia permanentemente o balão de bate-papo Chamado da Colheita."
+  ],
+  [
+   "Recanto da Colheita (Permanente)",
+   "Desbloqueia permanentemente o cartão de nome Recanto da Colheita."
+  ],
+  [
+   "Nascentes Fúngicas (Permanente)",
+   "Desbloqueia permanentemente o estilo de Usina Nascentes Fúngicas."
+  ],
+  [
+   "Nascentes Fúngicas (30d)",
+   "Desbloqueia o estilo de Usina Nascentes Fúngicas por 30 dias."
+  ],
+  [
+   "Nascentes Fúngicas (14d)",
+   "Desbloqueia o estilo de Usina Nascentes Fúngicas por 14 dias."
+  ],
+  [
+   "Nascentes Fúngicas (7d)",
+   "Desbloqueia o estilo de Usina Nascentes Fúngicas por 7 dias."
+  ],
+  [
+   "Nascentes Fúngicas (3d)",
+   "Desbloqueia o estilo de Usina Nascentes Fúngicas por 3 dias."
+  ],
+  [
+   "Nascentes Fúngicas (1d)",
+   "Desbloqueia o estilo de Usina Nascentes Fúngicas por 1 dia."
+  ],
+  [
+   "Cogumelo Termal (Permanente)",
+   "Desbloqueia permanentemente o estilo de Marcha Cogumelo Termal."
+  ],
+  [
+   "Cogumelo Termal (30d)",
+   "Desbloqueia o estilo de Marcha Cogumelo Termal por 30 dias."
+  ],
+  [
+   "Cogumelo Termal (14d)",
+   "Desbloqueia o estilo de Marcha Cogumelo Termal por 14 dias."
+  ],
+  [
+   "Cogumelo Termal (7d)",
+   "Desbloqueia o estilo de Marcha Cogumelo Termal por 7 dias."
+  ],
+  [
+   "Cogumelo Termal (3d)",
+   "Desbloqueia o estilo de Marcha Cogumelo Termal por 3 dias."
+  ],
+  [
+   "Cogumelo Termal (1d)",
+   "Desbloqueia o estilo de Marcha Cogumelo Termal por 1 dia."
+  ],
+  [
+   "Banho Relaxante",
+   "Desbloqueia o adesivo \"Banho Relaxante\""
+  ],
+  [
+   "Chef do Peru",
+   "Desbloqueia o adesivo \"Chef do Peru\""
+  ],
+  [
+   "Cornucópia",
+   "Abóboras douradas e milho perfumado! A Cornucópia está transbordando com a fartura do outono, levando a alegria da colheita direto para sua casa!"
+  ],
+  [
+   "A Grande Viagem do Peru",
+   "Penas douradas ao vento, enquanto as rodas levam o outono adiante. As canções da colheita ecoam dos campos até as nuvens."
+  ],
+  [
+   "Maré de Pérolas (Permanente)",
+   "Desbloqueia permanentemente a Moldura Maré de Pérolas."
+  ],
+  [
+   "Maré de Pérolas (30d)",
+   "Desbloqueia a Moldura Maré de Pérolas por 30 dias."
+  ],
+  [
+   "Maré de Pérolas (14d)",
+   "Desbloqueia a Moldura Maré de Pérolas por 14 dias."
+  ],
+  [
+   "Maré de Pérolas (3d)",
+   "Desbloqueia a Moldura Maré de Pérolas por 3 dias."
+  ],
+  [
+   "Maré de Pérolas (1d)",
+   "Desbloqueia a Moldura Maré de Pérolas por 1 dia."
+  ],
+  [
+   "Contribuinte da Comunidade (3 dias)",
+   "Desbloqueia a moldura de Contribuinte da Comunidade por 3 dias."
+  ],
+  [
+   "Contribuinte da Comunidade (1 dia)",
+   "Desbloqueia a moldura de Contribuinte da Comunidade por 1 dia."
+  ],
+  [
+   "Frank: Tesouro!",
+   "Desbloqueia o adesivo \"Frank: Tesouro!\""
+  ],
+  [
+   "Frank: Brinquedo!",
+   "Desbloqueia o adesivo \"Frank: Brinquedo!\""
+  ],
+  [
+   "Frank: Tonto",
+   "Desbloqueia o adesivo \"Frank: Tonto\""
+  ],
+  [
+   "Frank: Cheguei!",
+   "Desbloqueia o adesivo \"Frank: Cheguei!\""
+  ],
+  [
+   "Frank: Controle Pifou",
+   "Desbloqueia o adesivo \"Frank: Controle Pifou\""
+  ],
+  [
+   "Ração para tartaruga-mordedora",
+   "Temporada · Temporada"
+  ],
+  [
+   "EXP de Certificação",
+   "Ganhe EXP de Certificação para melhorar o Nível de Certificação."
+  ],
+  [
+   "Cupom 1+1 / Cupom Compre 1, Leve 2 de Pacote de Bolas de Neve",
+   "Item · Loja • Use este cupom para resgatar uma recompensa extra na compra de um Pacote de Bolas de Neve elegível. • 🎄 Eventos · Loja • Guardiões da Colheita · Loja"
+  ],
+  [
+   "Cupom 1+3",
+   "Item · Loja"
+  ],
+  [
+   "Cupom de Presentes do Preparativo do Banquete",
+   "Use este cupom para obter um desconto especial em Presentes do Preparativo do Banquete e ganhar recompensas ótimas! Só é possível resgatar um cupom durante o evento. Após o fim do evento, cupons não usados serão convertidos."
+  ],
+  [
+   "Caixa Personalizada do Expresso da Colheita",
+   "Escolha qualquer um dos seguintes itens como recompensa. Esta caixa será convertida quando o evento terminar:"
+  ],
+  [
+   "Adesivo de Mapa: Fugir",
+   "Use para desbloquear o Adesivo de Mapa \"Fugir\". (Não é possível usar no bate-papo.)"
+  ],
+  [
+   "Adesivo de Mapa: Nervosismo",
+   "Use para desbloquear o Adesivo de Mapa \"Nervosismo\". (Não é possível usar no bate-papo.)"
+  ],
+  [
+   "Caixa de Título Personalizado",
+   "Escolha um Título ou Bilhete de Estilo:"
+  ],
+  [
+   "Caixa de Estilo Personalizado de Marcha",
+   "Escolha um Estilo de Marcha ou Bilhete de Estilo:"
+  ],
+  [
+   "Planeta Patástico (Permanente)",
+   "Desbloqueia permanentemente a Moldura Planeta Patástico."
+  ],
+  [
+   "Planeta Patástico (30d)",
+   "Desbloqueia a Moldura Planeta Patástico por 30 dias."
+  ],
+  [
+   "Planeta Patástico (14d)",
+   "Desbloqueia a Moldura Planeta Patástico por 14 dias."
+  ],
+  [
+   "Planeta Patástico (7d)",
+   "Desbloqueia a Moldura Planeta Patástico por 7 dias."
+  ],
+  [
+   "Planeta Patástico (3d)",
+   "Desbloqueia a Moldura Planeta Patástico por 3 dias."
+  ],
+  [
+   "Planeta Patástico (1d)",
+   "Desbloqueia a Moldura Planeta Patástico por 1 dia."
+  ],
+  [
+   "Jogador de Elite (Permanente)",
+   "Desbloqueia permanentemente o título de Jogador de Elite."
+  ],
+  [
+   "Jogador de Elite (30d)",
+   "Desbloqueia o título de Jogador de Elite por 30 dias."
+  ],
+  [
+   "Jogador de Elite (14d)",
+   "Desbloqueia o título de Jogador de Elite por 14 dias."
+  ],
+  [
+   "Jogador de Elite (7d)",
+   "Desbloqueia o título de Jogador de Elite por 7 dias."
+  ],
+  [
+   "Jogador de Elite (3d)",
+   "Desbloqueia o título de Jogador de Elite por 3 dias."
+  ],
+  [
+   "Jogador de Elite (1d)",
+   "Desbloqueia o título de Jogador de Elite por 1 dia."
+  ],
+  [
+   "Lorde da Civilização T3 (Permanente)",
+   "Desbloqueia permanentemente o título da Lenda em Ascensão T3: Lorde da Civilização T3."
+  ],
+  [
+   "Pioneiro Destemido T3 (Permanente)",
+   "Desbloqueia permanentemente o título da Lenda em Ascensão T3: Pioneiro Destemido T3."
+  ],
+  [
+   "Estrela em Ascensão T3 (Permanente)",
+   "Desbloqueia permanentemente o título da Lenda em Ascensão T3: Estrela em Ascensão T3."
+  ],
+  [
+   "Versos de Glória T3 (Permanente)",
+   "Desbloqueia permanentemente o balão de bate-papo da Lenda em Ascensão T3: Versos de Glória T3."
+  ],
+  [
+   "Coroa da Glória T3 (Permanente)",
+   "Desbloqueia permanentemente a moldura da Lenda em Ascensão T3: Coroa da Glória T3."
+  ],
+  [
+   "Coroa Primordial (60d)",
+   "Desbloqueia por 60 dias a moldura da Lenda em Ascensão: Coroa Primordial."
+  ],
+  [
+   "Soberano da Aurora Gélida",
+   "Nascido nas profundezas de uma geleira ancestral, este Beemote poderoso absorveu a energia da aurora ao longo de incontáveis noites polares. Como soberano absoluto dos céus polares, um simples bater de suas asas evoca uma tempestade que escurece os céus, enquanto uma saraivada de penas de gelo afiadas como navalhas atravessa as fileiras inimigas. Somente aqueles fortes o bastante para conquistar as cem novas etapas da Expedição de Honra poderão conquistar a lealdade e lutar ao lado dele para virar o rumo da batalha."
+  ],
+  [
+   "Caixa de Decoração Personalizada",
+   "Use para escolher uma das seguintes recompensas."
+  ],
+  [
+   "Caixa de Adesivos I da Brinquedolândia Patástica",
+   "Use para escolher um dos seguintes itens."
+  ],
+  [
+   "Caixa de Adesivos II da Brinquedolândia Patástica",
+   "Use para escolher um dos seguintes itens."
+  ],
+  [
+   "Bengala Doce",
+   "🎄 Eventos · Eventos"
+  ],
+  [
+   "1 de Água Fresca",
+   "Concede à sua Colônia 1 de Água Fresca"
+  ],
+  [
+   "10 de Água fresca",
+   "Concede à sua Colônia 10 de Água fresca."
+  ],
+  [
+   "100 de Água fresca",
+   "Concede à sua Colônia 100 de Água fresca."
+  ],
+  [
+   "1.000 de Água fresca",
+   "Concede à sua Colônia 1.000 de Água fresca."
+  ],
+  [
+   "10.000 de Água fresca",
+   "Concede à sua Colônia 10.000 de Água fresca."
+  ],
+  [
+   "100.000 de Água fresca",
+   "Concede à sua Colônia 100.000 de Água fresca."
+  ],
+  [
+   "1 milhão de Água fresca",
+   "Concede à sua Colônia 1 milhão de Água fresca."
+  ],
+  [
+   "1 de Combustível",
+   "Concede à sua Colônia 1 de Combustível"
+  ],
+  [
+   "10 de Combustível",
+   "Concede à sua Colônia 10 de Combustível."
+  ],
+  [
+   "100 de Combustível",
+   "Concede à sua Colônia 100 de Combustível."
+  ],
+  [
+   "1.000 de Combustível",
+   "Concede à sua Colônia 1.000 de Combustível."
+  ],
+  [
+   "10.000 de Combustível",
+   "Concede à sua Colônia 10.000 de Combustível."
+  ],
+  [
+   "100.000 de Combustível",
+   "Concede à sua Colônia 100.000 de Combustível."
+  ],
+  [
+   "1 milhão de Combustível",
+   "Concede à sua Colônia 1 milhão de Combustível."
+  ],
+  [
+   "Ovo de Ouro da Ilha",
+   "Ovo de ouro especial concedido aos Comandantes que se tornam o JMV da sua Força durante o evento atual de Confronto das Pérolas. Ele será compartilhado no bate-papo do Estado."
+  ],
+  [
+   "Refrigerante de neve",
+   "🎄 Eventos · Eventos"
+  ],
+  [
+   "Reforço Duplo",
+   "Ativa automaticamente ao ser obtido, dobrando a distância percorrida por tempo limitado."
+  ],
+  [
+   "Caixa de escolha do Expresso de Natal",
+   "Escolha qualquer um dos seguintes itens como recompensa. Esta caixa será convertida quando o evento terminar:"
+  ],
+  [
+   "Marca (Unicórnio)",
+   "Usada para treinar o Unicórnio."
+  ],
+  [
+   "Ovo de Mascote (Unicórnio)",
+   "Incuba o Mascote designado: Unicórnio."
+  ],
+  [
+   "Bola de Neve",
+   "Lance bolas de neve nos Nevados no Confronto de Bolas de Neve para ganhar recompensas do evento."
+  ],
+  [
+   "Cupom do Pacote de Bolas de Neve",
+   "Use este cupom para receber um desconto na compra de Pacotes de Bolas de Neve elegíveis."
+  ],
+  [
+   "Moeda de Cristal",
+   "Obtido no Confronto de Bolas de Neve. Pode ser trocado por recompensas no Mercado do Cristal."
+  ],
+  [
+   "Ofertas personalizadas",
+   "Selecione uma das seguintes Recompensas:"
+  ],
+  [
+   "Central de presentes do boneco de neve (Permanente)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Central de presentes do boneco de neve (30 d)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Central de presentes do boneco de neve (14 d)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Central de presentes do boneco de neve (7 d)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Central de presentes do boneco de neve (3 d)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Central de presentes do boneco de neve (1 d)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Rena de neve (Permanente)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Rena de neve (30 d)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Rena de neve (14 d)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Rena de neve (7 d)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Rena de neve (3 d)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Rena de neve (1 d)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Guirlanda de Natal (Permanente)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Guirlanda de Natal (30 d)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Guirlanda de Natal (14 d)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Guirlanda de Natal (7 d)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Guirlanda de Natal (3 d)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Guirlanda de Natal (1 d)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Sinos de Natal (Permanente)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Estrela da festa de Natal (Permanente)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Saudação da rena (Permanente)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Natal aconchegante (Permanente)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Central de presentes do boneco de neve · Rei da Neve (Permanente)",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Coroa do Rei da Neve",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Que delícia!",
+   "🎄 Eventos · Eventos • 🎄 Eventos · Estilo"
+  ],
+  [
+   "Ops!",
+   "🎄 Eventos · Eventos • 🎄 Eventos · Estilo"
+  ],
+  [
+   "Cinema do tempo (Permanente)",
+   "Decoração · Estilo"
+  ],
+  [
+   "Cinema do tempo (30 d)",
+   "Decoração · Estilo"
+  ],
+  [
+   "Cinema do tempo (14 d)",
+   "Decoração · Estilo"
+  ],
+  [
+   "Cinema do tempo (7 d)",
+   "Decoração · Estilo"
+  ],
+  [
+   "Cinema do tempo (3 d)",
+   "Decoração · Estilo"
+  ],
+  [
+   "Cinema do tempo (1 d)",
+   "Decoração · Estilo"
+  ],
+  [
+   "Cruzador de pipoca (Permanente)",
+   "Decoração · Estilo"
+  ],
+  [
+   "Cruzador de pipoca (30 d)",
+   "Decoração · Estilo"
+  ],
+  [
+   "Cruzador de pipoca (14 d)",
+   "Decoração · Estilo"
+  ],
+  [
+   "Cruzador de pipoca (7 d)",
+   "Decoração · Estilo"
+  ],
+  [
+   "Cruzador de pipoca (3 d)",
+   "Decoração · Estilo"
+  ],
+  [
+   "Cruzador de pipoca (1 d)",
+   "Decoração · Estilo"
+  ],
+  [
+   "A ascensão do rei de gengibre",
+   "🎄 Eventos · Decoração"
+  ],
+  [
+   "Rena em disparada",
+   "🎄 Eventos · Decoração"
+  ],
+  [
+   "Coração de concha furta-cor (Permanente)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Coração de concha furta-cor (45 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Coração de concha furta-cor (30 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Coração de concha furta-cor (14 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Coração de concha furta-cor (7 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Coração de concha furta-cor (3 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Coração de concha furta-cor (1 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Festa de surfe furta-cor (Permanente)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Festa de surfe furta-cor (45 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Festa de surfe furta-cor (30 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Festa de surfe furta-cor (14 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Festa de surfe furta-cor (7 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Festa de surfe furta-cor (3 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Festa de surfe furta-cor (1 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Partida lendária (Permanente)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Partida lendária (45 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Partida lendária (30 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Partida lendária (14 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Partida lendária (7 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Partida lendária (3 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Partida lendária (1 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Chamado do navegador (Permanente)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Chamado do navegador (45 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Chamado do navegador (30 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Chamado do navegador (14 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Chamado do navegador (7 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Chamado do navegador (3 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "Chamado do navegador (1 d)",
+   "Temporada · Temporada"
+  ],
+  [
+   "S5 · Viagem dourada",
+   "Temporada · Temporada"
+  ],
+  [
+   "Gale",
+   "Item · Heróis"
+  ],
+  [
+   "Fragmento de Gale",
+   "Item · Heróis"
+  ],
+  [
+   "Fragmento do paraquedas de retorno",
+   "Heróis · Gale · Equipamento Característico"
+  ],
+  [
+   "Caixa de Balão de Bate-papo Personalizado",
+   "Escolha um Balão de Bate-papo ou Bilhete de Estilo:"
+  ],
+  [
+   "Adesivo de mapa · Escorregão",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Adesivo de mapa · Surto",
+   "🎄 Eventos · Estilo"
+  ],
+  [
+   "Petróleo do Fundo do Mar",
+   "Temporada · Temporada"
+  ],
+  [
+   "Fragmentos de Violão do Apocalipse",
+   "Fortalece o Equipamento Característico de Rosie -- Violão do Apocalipse"
+  ],
+  [
+   "Fragmentos de Besta da Tempestade",
+   "Fortalece o Equipamento Característico de Maddie -- Besta da Tempestade"
+  ],
+  [
+   "Fragmentos de Granada de Obsidiana",
+   "Fortalece o Equipamento Característico de Ray -- Granada de Obsidiana"
+  ],
+  [
+   "Fragmentos de Chicote da Ressurreição",
+   "Fortalece o Equipamento Característico de Layla -- Chicote da Ressurreição"
+  ],
+  [
+   "Voltstorm (Fragmento)",
+   "Usado para melhorar o equipamento assinatura de Nikola, o Voltstorm."
+  ],
+  [
+   "Horizon Hunter (Fragmento)",
+   "Usado para aprimorar o equipamento assinatura de Becca, o Horizon Hunter."
+  ],
+  [
+   "Estrela de Fogo (Fragmento)",
+   "Usado para aprimorar o equipamento assinatura do Tony, o Starfire."
+  ],
+  [
+   "Fragmento de Égide do Trovão",
+   "Use para aprimorar o Equipamento Característico de Mike: Égide do Trovão."
+  ],
+  [
+   "Ripple (Fragmento)",
+   "Usado para aprimorar o equipamento exclusivo da Candy, o Ripple."
+  ],
+  [
+   "Fragmento de Perfurador da Tempestade",
+   "Usado para fortalecer o equipamento característico de Wright, o Perfurador da Tempestade."
+  ],
+  [
+   "Fragmento do Detonador Mordida de Tubarão",
+   "Use para melhorar o equipamento característico de Kiki, o Detonador Mordida de Tubarão."
+  ],
+  [
+   "Fragmento do Martelo de Fenrir",
+   "Usado para fortalecer o equipamento característico de Tara, o Martelo de Fenrir."
+  ],
+  [
+   "Fragmento de Arma Risonha",
+   "Usado para fortalecer o equipamento característico de Jacob, a Arma Risonha."
+  ],
+  [
+   "Fragmento de Punho de Trovão",
+   "Usado para fortalecer o equipamento característico de Tarzan, o Punho de Trovão."
+  ],
+  [
+   "Fragmento de Perfurador Divino",
+   "Usado para fortalecer o equipamento característico de Chiron, o Perfurador Divino."
+  ],
+  [
+   "Fortaleza de Gelo",
+   "Um eterno castelo congelado que permanece frio mesmo durante os verões mais quentes."
+  ],
+  [
+   "Árvore dos Espíritos Grandiosa",
+   "As raízes se conectam às memórias da terra enquanto as folhas registram todas as histórias que ocorreram aqui."
+  ],
+  [
+   "Portal Sagrado",
+   "Uma misteriosa pedra divisória que parece separar dois mundos diferentes."
+  ],
+  [
+   "Fragmento de Âncora Abissal",
+   "Serve para fortalecer o equipamento característico de Tubarão: Âncora Abissal."
+  ],
+  [
+   "Fragmento de Lâmina de Água",
+   "Serve para fortalecer o equipamento característico de Ragnar: Lâmina de Água"
+  ],
+  [
+   "Fragmento do Lançador de Fogo",
+   "Use para aprimorar o Equipamento Característico de Knotty: Lançador de Fogo."
+  ],
+  [
+   "Voz do Oceano (Fragmento)",
+   "Use para melhorar o Equipamento Característico de Undine: Voz do Oceano"
+  ],
+  [
+   "Coroa da Glória I (Permanente)",
+   "Desbloqueia permanentemente a moldura Coroa da Glória I."
+  ],
+  [
+   "Versos de Glória I (Permanente)",
+   "Desbloqueia permanentemente o balão de bate-papo Versos de Glória I."
+  ],
+  [
+   "Lavadora de Pressão (Fragmento)",
+   "Use para fortalecer o Equipamento Característico de Dave: Lavadora de Pressão."
+  ],
+  [
+   "Caixas de Escolha",
+   "Escolha um item como recompensa. Só é possível escolher cada recompensa uma vez. O estilo Ceifador Trovejante só poderá ser selecionado se você já tiver o Ceifador Flamejante."
+  ],
+  [
+   "Coroa da Glória II (Permanente)",
+   "Desbloqueia permanentemente a moldura Coroa da Glória II."
+  ],
+  [
+   "Versos de Glória II (Permanente)",
+   "Desbloqueia permanentemente o balão de bate-papo Versos de Glória II."
+  ],
+  [
+   "Fragmento de Garras de Lava",
+   "Use para fortalecer o Equipamento Característico de Lava: Garras de Lava."
+  ],
+  [
+   "Ovo de Mascote (Come-Come)",
+   "Incuba o Mascote designado: Come-Come."
+  ],
+  [
+   "Ovo de Mascote (Pula-Pula)",
+   "Incuba o Mascote designado: Pula-Pula."
+  ],
+  [
+   "Fragmento de Chifre da Fúria",
+   "Use para elevar o Equipamento Característico de Furiosa, Chifre da Fúria."
+  ],
+  [
+   "Festa do Surf (7 d)",
+   "Decoração · Estilo"
+  ],
+  [
+   "Festa do Surf (3 d)",
+   "Decoração · Estilo"
+  ],
+  [
+   "Contribuinte da Contribuinte (30 dias)",
+   "Desbloqueia a moldura de Contribuinte da Contribuinte por 30 dias."
+  ],
+  [
+   "Ovo de Mascote (Bambu)",
+   "Incuba o Mascote designado: Bambu."
+  ],
+  [
+   "Coelho Mau Mk. I (Fragmento)",
+   "Use para melhorar o Equipamento Característico da Alita, Coelho Mau Mk. I."
+  ],
+  [
+   "Quebra-Onda (Fragmento)",
+   "Use para aprimorar o Equipamento Característico do Mitch, Quebra-Ondas."
+  ],
+  [
+   "Teste do Passe Semanal de Combustível Nuclear",
+   "Use para desbloquear os benefícios do Passe Semanal de Combustível Nuclear por 7 dias."
+  ]
+ ],
+ "reward": [
+  "Bola de Neve",
+  "Caixa personalizada de recursos de Nv. 2",
+  "1h de Aceleração",
+  "Manual de Habilidade de Herói",
+  "Cupom de Tiragem",
+  "Bomba de Abóbora",
+  "100 de Combustível",
+  "100 de Água fresca",
+  "Freja (Fragmento)",
+  "Ficha de Recrutamento Avançado",
+  "Medalha de Promoção",
+  "Cupom de mudança de classe",
+  "Planta de Precisão",
+  "Medalha de Confronto",
+  "Martelo da Reforja",
+  "Coração de concha furta-cor (45 d)",
+  "Festa de surfe furta-cor (45 d)",
+  "Chamado do navegador (45 d)",
+  "Ficha de Equipamento Característico",
+  "Células de Beemote",
+  "500 de Prata da Aliança",
+  "Caixa personalizada de recursos de Nv. 1",
+  "Coração de concha furta-cor (30 d)",
+  "Festa de surfe furta-cor (30 d)",
+  "Coração de concha furta-cor (14 d)",
+  "Festa de surfe furta-cor (14 d)",
+  "Chamado do navegador (30 d)",
+  "Chamado do navegador (14 d)",
+  "Chamado do navegador (7 d)",
+  "Fragmento de Herói Lendário",
+  "Moeda da Glória",
+  "Gema",
+  "Relocator Avançado",
+  "Acelerador de Marcha I",
+  "Pontos de Calor"
+ ]
+}

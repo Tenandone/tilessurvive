@@ -44,6 +44,11 @@ function inspect(html,label='HTML'){
 // Keep route protection when a form is mounted by JS, and detect the same
 // widgets on newly published routes before an Auto ads loader can run.
 const calculatorRoutes=new Set([
+  // Full PC calculator pages inherit the same exclusions. Existing catalogue
+  // pages retain their placements when a supplementary widget is embedded.
+  'calculators/ocean-enhancement','events/winter-festival',
+  'database/pet-system/pinchy','database/pet-system/puffy','database/pet-system/stellar',
+  'behemoths/frostlight-sovereign','behemoths/blazing-reaper',
   'tools/speedup-calculator','tools/event-helper','event-helper','calculators',
   'events','events/calendar','eras/nuclear-age','heroes/alita','heroes/furiosa','heroes/lava',
   'database/pet-system/chompy','database/pet-system/hopper','database/pet-system/snowy'

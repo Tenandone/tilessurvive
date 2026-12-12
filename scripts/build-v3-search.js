@@ -7,6 +7,7 @@ const L=require('./lib/global-localization'),S=require('../js/v3-search-core');
 const {atlasRoutes}=require('./build-hero-atlas-search');
 const ROOT=path.resolve(__dirname,'..'),Updates=require('./build-game-updates');
 function updateAliases(locale,route){
+ if(route==='/'+locale+'/database/items/')return require('./build-seasonal-content').copy(locale).items.map(([value])=>({value,language:locale,source:'site-update'}));
  if(route!=='/'+locale+'/updates/')return [];
  return Updates.model.sections.flatMap(section=>Updates.copy(locale).sections[section.id]).map(value=>({value,language:locale,source:'site-update'}));
 }
@@ -62,7 +63,7 @@ function collect({root=ROOT}={}){
   }
   for(const [id,rows] of entities){
     const aliases=new Map();
-    function add(value,language,source,termKey){if(typeof value!=='string'||!value.trim())return;value=value.trim();const key=language+'|'+S.normalize(value),prior=aliases.get(key),rank={'retained-client':4,'official-announcement':3,'retained-english-fallback':2,'official-english-fallback':2};if(!prior||(rank[source]||0)>(rank[prior.source]||0)||source==='retained-client')aliases.set(key,{value,language,source,...(termKey?{termKey}:{})});}
+    function add(value,language,source,termKey){if(typeof value!=='string'||!value.trim())return;value=value.trim();const key=language+'|'+S.normalize(value),prior=aliases.get(key),rank={'retained-client':4,'official-announcement':3,'site-editorial':3,'retained-english-fallback':2,'official-english-fallback':2};if(!prior||(rank[source]||0)>(rank[prior.source]||0)||source==='retained-client')aliases.set(key,{value,language,source,...(termKey?{termKey}:{})});}
     for(const row of rows){add(row.primaryName,row.lang,'site-label');add(row.item.aliases,row.lang,'site-alias');}
     // Preserve historical site spellings by explicit route. They remain site
     // aliases, even when the new client layer intentionally falls back to English.
@@ -70,7 +71,7 @@ function collect({root=ROOT}={}){
     const hero=rows.find(r=>r.hero)?.hero;
     if(hero){
       assert(rows.every(r=>r.hero?.id===hero.id&&r.hero?.clientId===hero.clientId),'Atlas route group must identify one reviewed identity');
-      for(const [language,name]of Object.entries(hero.names))if(name.value){const source=hero.catalogKind==='official-introduction'?(name.status==='client-official'?'retained-client':name.status==='english-fallback'?'official-english-fallback':'official-announcement'):(name.status==='client-official'?'retained-client':'retained-english-fallback');add(name.value,language,source,hero.nameKey);}
+      for(const [language,name]of Object.entries(hero.names))if(name.value){const source=['authored-localization','authored-proper-name'].includes(name.status)?'site-editorial':hero.catalogKind==='official-introduction'?(name.status==='client-official'?'retained-client':name.status==='english-fallback'?'official-english-fallback':'official-announcement'):(name.status==='client-official'?'retained-client':'retained-english-fallback');add(name.value,language,source,hero.nameKey);}
       officialLinks++;
     }
     // Names alone never merge entities. Two retained language labels must agree

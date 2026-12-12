@@ -164,6 +164,11 @@ function localizePage(source, locale, group, groups, translator) {
   // dictionary. Reject altered blocks before removing the complete owner.
   source=require('./build-game-updates').validateAndStrip(source,'en',group.routes.en);
   source=require('./answer-guide-content').validateAndStrip(source,'en',group.routes.en);
+  // Companion tables have their own 21-language vocabulary and source model.
+  // Validate the English owner before translating only the surrounding article.
+  const companions=require('./build-companions-266');
+  if(companions.modeFor(group.routes.en)&&source.includes('data-companions-266'))companions.validateOwnership(source,'en',group.routes.en);
+  source=companions.validateAndStrip(source,'en',group.routes.en);
   const nuclearGuide=group.id==='eras/nuclear-age/';
   if(nuclearGuide)Nuclear.validateOwnership(source,'en',group.routes.en);
   // Validate English cards before removing them. The V4 owner validates native
@@ -180,6 +185,13 @@ function localizePage(source, locale, group, groups, translator) {
   if(source.includes('data-hero-atlas-owned'))require('./build-hero-atlas').validateOwnership(source,'en',group.routes.en);
   if(source.includes('data-v3-platform'))require('./build-v3-platform').validateOwnership(source,'en',group.routes.en);
   const {document}=parseHTML(source), info=L.byCode.get(locale), t=contextualTranslator(locale,group,translator);
+  // Translate the retained equipment cards normally. Their version label is
+  // supplied by the same native star-gear vocabulary as the public renderer.
+  for(const summary of document.querySelectorAll('details[data-gear266-historical] > summary')){
+    const label=code=>{const c=require('./gear-266-copy').copy(code);return c.gear+' · '+c.legacyLevel+' · 2.6.200';};
+    if(summary.textContent!==label('en'))throw Error('Unexpected historical gear heading on '+group.routes.en);
+    summary.textContent=label(locale);
+  }
   const powerOwner=unifiedBuildingOwner(document,group);
   // These inherited top-up links remain in place when the TEN owner is
   // regenerated. Validate the English owner above, then localize only their
@@ -195,7 +207,7 @@ function localizePage(source, locale, group, groups, translator) {
   document.documentElement.setAttribute('data-lang',locale);
   document.documentElement.setAttribute('dir',info.dir);
   const walker=document.createTreeWalker(document,4); const nodes=[]; let node;
-  while((node=walker.nextNode())) if(!node.parentElement?.closest('script,style,template,.ts3-language nav,.language-switcher,[data-v3-owned],[data-hero-atlas-owned],[data-hero-pet-owned],[data-v4-owned],[data-v5-owned],[data-gift-owned],[data-nuclear-owned]') && !(nuclearGuide&&node.parentElement?.tagName==='TITLE') && !powerOwner?.host.contains(node)) nodes.push(node);
+  while((node=walker.nextNode())) if(!node.parentElement?.closest('script,style,template,details[data-gear266-historical] > summary,.ts3-language nav,.language-switcher,[data-v3-owned],[data-hero-atlas-owned],[data-hero-pet-owned],[data-v4-owned],[data-v5-owned],[data-gift-owned],[data-nuclear-owned]') && !(nuclearGuide&&node.parentElement?.tagName==='TITLE') && !powerOwner?.host.contains(node)) nodes.push(node);
   for (const n of nodes) n.data=t(n.data,group.file+':text:'+n.parentElement?.tagName);
   for (const el of document.querySelectorAll('*')) {
     if(el.closest('[data-v3-owned],[data-hero-atlas-owned],[data-hero-pet-owned],[data-v4-owned],[data-v5-owned],[data-gift-owned],[data-nuclear-owned]'))continue;
@@ -329,6 +341,8 @@ function enhance(document, locale, group, available, ui, {preview=false}={}) {
   if(group.id==='eras/nuclear-age/')projected=Nuclear.project(projected,locale,group.routes[locale]);
   if(Nuclear.linkRoutes(locale).includes(group.routes[locale]))projected=Nuclear.projectLinks(projected,locale,group.routes[locale]);
   projected=require('./answer-guide-content').project(projected,locale,group.routes[locale]);
+  const companionOwner=require('./build-companions-266');
+  if(companionOwner.modeFor(group.routes[locale]))projected=companionOwner.project(projected,locale,group.routes[locale]);
   if(parseHTML(projected).document.querySelector('main h1'))projected=require('./build-game-updates').project(projected,locale,group.routes[locale]);
   if(preview){const staged=parseHTML(projected).document;let robots=staged.querySelector('meta[name="robots"]');if(!robots){robots=staged.createElement('meta');robots.name='robots';staged.head.append(robots);}robots.content='noindex,nofollow';projected='<!doctype html>\n'+staged.documentElement.outerHTML+'\n';}
   // Older feature owners append their assets. Finalize presentation last so

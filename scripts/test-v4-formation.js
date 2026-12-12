@@ -6,9 +6,9 @@ function filled(){const s=math.emptyInput(model);s.front=['rusty','kiron'];s.bac
 function dom(locale='en'){const {document,window}=parseHTML('<html><body><div id="host"></div></body></html>');const host=document.querySelector('#host');let changes=0;const api=ui.mount({host,model,copy:copy.locales[locale],locale,numberLocale:locale,onChange:()=>changes++});return {document,window,host,api,changes:()=>changes};}
 function choose(d,select,value){for(const o of select.options)o.selected=false;select.querySelector('option[value="'+value+'"]').selected=true;select.dispatchEvent(new d.window.Event('change'));}
 test('retained model still reproduces from original CFG, APK constants and prefab bytes alongside explicit new client additions',()=>{
- const result=builder.collect(CORPUS),retained=clone(model),supplement=require('./sync-xssr-formation').additions(model),details=require('../data/xssr-details.json');delete retained.supplementalSources;retained.heroes=retained.heroes.filter(h=>!supplement.heroes.some(x=>x.id===h.id));retained.rules=retained.rules.filter(r=>r.origin!==require('./sync-xssr-formation').ORIGIN);assert.deepEqual(result.model,retained);assert.deepEqual(model.heroes.slice(-supplement.heroes.length),supplement.heroes);assert.deepEqual(model.rules.slice(-supplement.rules.length),supplement.rules);assert.deepEqual(supplement.heroes.map(h=>({id:h.id,clientId:h.clientId,sourceVersion:h.sourceVersion})),X.verifiedHeroes().map(h=>({id:h.id,clientId:h.clientId,sourceVersion:details.heroes[h.id].version||details.version})));assert.equal(result.audit.original.constants['MarchConstant.SURVIVOR_SLOT_MAX'].value,5);
+ const result=builder.collect(CORPUS),S=require('./sync-xssr-formation'),supplement=S.additions(model),details=require('../data/xssr-details.json');assert.deepEqual(S.project(result.model),model,'Exact indexed PC hero and combat-pet overlay on independently re-extracted original model');for(const r of result.model.rules)assert.deepEqual(model.rules.find(x=>x.id===r.id),r);assert.deepEqual(model.pets.slice(0,10),result.model.pets);assert(require('./pc-combat-pets').validate(model));assert.equal(result.audit.original.constants['MarchConstant.SURVIVOR_SLOT_MAX'].value,5);
  assert.equal(result.audit.original.positions.length,5);assert.equal(result.audit.summary.rules,70);assert.equal(result.audit.summary.uniqueHeroPetPairs,69);
- for(const file of ['data/hero-pet-relations.json','data/hero-atlas-client.json','data/hero-pet-copy.json'])assert.equal(fs.readFileSync(path.join(ROOT,file),'utf8'),cp.execFileSync('git',['show','fe4d8d394b5f4e0624ac8e8be15864e5de5e00b8:'+file],{cwd:ROOT,encoding:'utf8',maxBuffer:16*1024*1024}));
+ for(const file of ['data/hero-pet-relations.json','data/hero-pet-copy.json'])assert.equal(fs.readFileSync(path.join(ROOT,file),'utf8'),cp.execFileSync('git',['show','fe4d8d394b5f4e0624ac8e8be15864e5de5e00b8:'+file],{cwd:ROOT,encoding:'utf8',maxBuffer:16*1024*1024}));
 });
 test('formation state enforces five fixed slots, base identities, one owned pet, explicit unknowns and safe finite values',()=>{
  const empty=math.emptyInput(model);assert.equal(math.validateInput(empty,model).valid,true);assert.equal(math.analyze(empty,model).complete,false);
@@ -65,4 +65,40 @@ test('DOM pet ownership gates deployment; state changes are reflected without ac
 test('DOM grouping, source-safe text, localized detail URLs and whole-stage calculator remain reviewable',()=>{
  for(const locale of Object.keys(copy.locales)){const d=dom(locale);assert(d.api.restore(filled()));assert.equal(d.host.querySelectorAll('[data-v4-candidate="rusty|starhorn"]').length,1);for(const a of d.host.querySelectorAll('a')){assert(a.getAttribute('href').startsWith('/'+locale+'/'));assert(fs.existsSync(path.join(ROOT,a.getAttribute('href'),'index.html')));}assert(!d.host.textContent.includes('undefined'));assert(!d.host.querySelector('script'));assert(d.host.querySelector('[data-v4-pet-growth-result]').textContent.includes(copy.locales[locale].ui.experience));}
  const {document}=parseHTML('<div id="x"></div>'),tampered=clone(model);tampered.heroes[0].names.en.value='<img src=x onerror=alert(1)>';ui.mount({host:document.querySelector('#x'),model:tampered,copy:copy.locales.en,locale:'en'});assert(!document.querySelector('img'));
+});
+test('120 editorial pet skill labels bind exact locale catalog entries while retaining English fallback evidence',()=>{
+ const Display=require('./pet-display-labels'),before=JSON.stringify(model),workbench=require('./v4-workbench-content');let count=0;
+ for(const locale of Object.keys(copy.locales)){
+  const config=JSON.parse(parseHTML(workbench.render(locale)).document.querySelector('[data-v4-config]').textContent);
+  if(!Display.locales.includes(locale)){assert.deepEqual(Display.dictionary(locale),{});assert(!Object.hasOwn(config.formationCopy,'petSkillDisplayNames'));continue;}
+  const exact=require('../data/i18n/messages/'+locale+'.json').exact;
+  assert.equal(Object.keys(Display.dictionary(locale)).length,40);assert.deepEqual(config.formationCopy.petSkillDisplayNames,Display.dictionary(locale));
+  for(const pet of model.pets.slice(0,10))for(const skill of pet.skills){
+   const binding=Display.bindings[locale][skill.clientId],label=Display.name(skill,locale);
+   assert.equal(binding.petId,pet.id);assert([skill.names.en.value,pet.names.en.value+' · '+skill.names.en.value].includes(binding.sourceKey));
+   assert.equal(label,binding.sourceKey===skill.names.en.value?exact[binding.sourceKey]:exact[binding.sourceKey].split(' · ').at(-1));
+   assert.notEqual(label,skill.names.en.value);assert.deepEqual(skill.names[locale],{value:skill.names.en.value,status:'english-fallback'});count++;
+  }
+  for(const pet of model.pets.slice(10))for(const skill of pet.skills)assert.equal(Display.name(skill,locale),undefined,'Current client additions use their own localized names');
+ }
+ assert.equal(count,120);assert.equal(JSON.stringify(model),before,'Display projection never mutates original evidence or calculations');
+});
+test('120 localized pet labels appear in formation, directory, hero cards and answer tables without changing numeric state',()=>{
+ const Display=require('./pet-display-labels'),Cards=require('./hero-guide-pet-cards'),Answers=require('./answer-guides/pet'),workbench=require('./v4-workbench-content'),before=JSON.stringify(model);let count=0;
+ for(const locale of Display.locales){
+  const config=JSON.parse(parseHTML(workbench.render(locale)).document.querySelector('[data-v4-config]').textContent),{document}=parseHTML('<div id="host"></div>'),host=document.querySelector('#host');
+  const api=ui.mount({host,model,copy:config.formationCopy,locale}),directory=parseHTML(Cards.renderPets(locale)).document,answers=Answers.guides(locale);
+  for(const pet of model.pets.slice(0,10)){
+   const state=filled();state.petId=pet.id;const numeric=math.analyze(state,model);api.restore(state);assert.deepEqual(api.read(),state);assert.deepEqual(math.analyze(api.read(),model),numeric);
+   const headings=[...host.querySelectorAll('.v4-skill h4')].map(n=>n.textContent),answer=answers.find(g=>g.targetId===pet.id).answers[0];
+   for(const [i,skill]of pet.skills.entries()){
+    const label=Display.name(skill,locale),node=directory.querySelector('.hp-skill-details [data-hp-skill-id="'+skill.clientId+'"]');
+    assert.equal(headings[i],label);assert.equal(node.textContent,label+' · '+Cards.copy(locale).ui.unlockStage+' '+new Intl.NumberFormat(locale).format(skill.unlockStage));assert.equal(answer.table.rows[i][0],label);count++;
+   }
+  }
+  for(const id of ['gale','vulcan','mitch'])for(const node of parseHTML(Cards.renderHero(id,locale)).document.querySelectorAll('[data-hp-skill-id]')){
+   const label=Display.dictionary(locale)[node.dataset.hpSkillId];if(label)assert(node.textContent.startsWith(label+' '));
+  }
+ }
+ assert.equal(count,120);assert.equal(JSON.stringify(model),before);
 });

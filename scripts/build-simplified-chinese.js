@@ -273,6 +273,8 @@ function localizePage(source,group,groups,{converter=createConverter(),router=ma
   source=require('./build-v6-system').strip(source);
   source=require('./build-game-updates').validateAndStrip(source,'zh-tw',group.routes['zh-tw']);
   source=require('./answer-guide-content').validateAndStrip(source,'zh-tw',group.routes['zh-tw']);
+  const Companions=require('./build-companions-266');
+  source=Companions.validateAndStrip(source,'zh-tw',group.routes['zh-tw']);
   const buildingMatch=group.id?.match(/^buildings\/([^/]+)\/$/),buildingOwner=require('./build-buildings-unified');
   const buildingSlug=buildingMatch&&buildingOwner.slugs.includes(buildingMatch[1])?buildingMatch[1]:null;
   if(buildingSlug){const sourceModel=parseHTML(source).document.querySelector('[data-building-system-model]');if(sourceModel&&JSON.parse(sourceModel.textContent).buildings.every(b=>b.profiles.length===1&&b.profiles[0].id==='unified'))buildingOwner.validateOwnership(source,'zh-tw',buildingSlug);}
@@ -287,9 +289,13 @@ function localizePage(source,group,groups,{converter=createConverter(),router=ma
     if(source.includes('data-hero-atlas-owned'))require('./build-hero-atlas').validateOwnership(source,'zh-tw',group.routes['zh-tw']);
     let numericJSONLeaves=0;
     const {document}=parseHTML(source),beforeIds=[...document.querySelectorAll('[id]')].map(e=>e.id),beforeMedia=[...document.querySelectorAll('img,iframe,video,source')].map(e=>e.getAttribute('src'));
+    for(const summary of document.querySelectorAll('details[data-gear266-historical] > summary')){
+      const label=code=>{const c=require('./gear-266-copy').copy(code);return c.gear+' · '+c.legacyLevel+' · 2.6.200';};
+      assert.equal(summary.textContent,label('zh-tw'),'Unexpected historical gear heading '+sourceRoute);summary.textContent=label(TARGET);
+    }
     const protectedExternal=[...document.querySelectorAll('[href],[src]')].flatMap(e=>['href','src'].filter(a=>/^https?:/.test(e.getAttribute(a)||'')&&!e.getAttribute(a).startsWith(L.publicOrigin)).map(a=>[e.tagName,a,e.getAttribute(a)]));
     const convert=(v,where)=>converter.convert(v,sourceFile+':'+where),walker=document.createTreeWalker(document,4),nodes=[];let node;
-    while((node=walker.nextNode()))if(!node.parentElement?.closest('script,style,.ts3-language nav,.language-switcher,[data-hero-atlas-owned],[data-hero-pet-owned],[data-v4-owned],[data-v5-owned],[data-gift-owned],[data-nuclear-owned]'))nodes.push(node);
+    while((node=walker.nextNode()))if(!node.parentElement?.closest('script,style,details[data-gear266-historical] > summary,.ts3-language nav,.language-switcher,[data-hero-atlas-owned],[data-hero-pet-owned],[data-v4-owned],[data-v5-owned],[data-gift-owned],[data-nuclear-owned]'))nodes.push(node);
     for(const n of nodes)n.data=convert(n.data,'text:'+n.parentElement?.tagName);
     document.documentElement.lang='zh-Hans';document.documentElement.setAttribute('data-lang',TARGET);document.documentElement.dir='ltr';
     for(const el of document.querySelectorAll('*')) {
@@ -338,6 +344,7 @@ function localizePage(source,group,groups,{converter=createConverter(),router=ma
     let native=nuclearGuide?Nuclear.project(enhanced,TARGET,targetRoute):nuclearLink?Nuclear.projectLinks(enhanced,TARGET,targetRoute):enhanced;
     if(buildingSlug)native=buildingOwner.project(require('./build-v6-system').strip(native),TARGET,buildingSlug);
     native=require('./answer-guide-content').project(native,TARGET,targetRoute);
+    if(Companions.modeFor(targetRoute))native=Companions.project(native,TARGET,targetRoute);
     native=require('./build-game-updates').project(native,TARGET,targetRoute);
     const html=require('./build-v6-system').project(native,TARGET,targetRoute);
     return {html,sourceFile,numericJSONLeaves,protectedPrograms,localizedPrograms,ids:beforeIds.length,media:beforeMedia.length,featureCopies:Object.keys(features)};

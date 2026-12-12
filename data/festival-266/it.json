@@ -1,0 +1,1552 @@
+{
+ "t": {
+  "rewards": "Ricompense",
+  "day": "Giorno {0}",
+  "state": "Stato",
+  "store": "Negozio",
+  "reset": "Riavvia",
+  "personal": "Individuale",
+  "event": "Eventi",
+  "all": "Tutto",
+  "items": "Oggetto",
+  "hero": "Eroi",
+  "beast": "Behemoth",
+  "decoration": "Decorazione",
+  "duration": "{0} g",
+  "permanent": "Permanente",
+  "stock": "In possesso",
+  "rank": "Num.",
+  "box": "Casse",
+  "skin": "Skin",
+  "need": "Requisiti",
+  "season": "Stagione",
+  "pet": "Animali",
+  "goals": "Bersaglio",
+  "gear": "Equipaggiamento speciale",
+  "points": "Punti",
+  "alliance": "Alleanza",
+  "attack": "Attacca",
+  "main": "Meravinverno",
+  "winter": "7 giorni d’inverno",
+  "rules": "7 giorni d'inverno dura 7 giorni; ogni giorno vengono sbloccati 3 set di ordini. Completa gli ordini giornalieri per ottenere Punti Calore, che faranno salire la mongolfiera e ti permetteranno di sbloccare ricompense avanzamento. Gli ordini si azzerano quotidianamente; le ricompense per gli ordini giornalieri non riscosse non verranno inviate. Le ricompense avanzamento non riscosse verranno invece inviate tramite posta al termine dell'evento.",
+  "harvest": "Custodi del raccolto",
+  "snow": "Resa dei conti a palle di neve",
+  "personDesc": "Potenzia la tua nave stagione per aumentare la resistenza corrosione.",
+  "allyDesc": "Partecipa agli eventi stagionali per riscattare Greggio degli abissi",
+  "progress": "Avanzamento:",
+  "resource": "Risorse",
+  "toy": "Paese degli Zampabalocchi",
+  "ranks": [
+   "Leggenda",
+   "Maestro",
+   "Jade",
+   "Diamante",
+   "Platino",
+   "Oro",
+   "Argento",
+   "Bronzo"
+  ],
+  "task": [
+   "Usa palle di neve x{0}",
+   "Completa informazioni x{0}",
+   "Completa l’assalto Mostro Infetto x{0}",
+   "Riscatta la cassa ordine giornaliero x{0}",
+   "Usa {0} min di acceleratori",
+   "Addestra {0} truppe di qualsiasi livello",
+   "Usa Cellula Behemoth x{0} per il potenziamento Behemoth",
+   "Riscatta la cassa ordine giornaliero x{0}",
+   "Effettua un reclutamento avanzato o estrazione mirata x{0}",
+   "Completa l’assalto Mostro Infetto x{0}",
+   "Usa {0} min di acceleratori",
+   "Riscatta la cassa ordine giornaliero x{0}",
+   "Sfida altri capi nell’Arena x{0}"
+  ]
+ },
+ "items": [
+  [
+   "Marchio (Pinzapinza)",
+   "Permette di addestrare Pinzapinza."
+  ],
+  [
+   "Uovo animale (Pinzapinza)",
+   "Fa schiudere l'animale designato: Pinzapinza."
+  ],
+  [
+   "Fusto energetico",
+   "Utilizzalo durante lo Scontro arraffaperle per potenziare la tua squadra. Scade al termine dell'evento."
+  ],
+  [
+   "Moneta del raccolto",
+   "Valuta esclusiva ottenibile durante l'evento del Banchetto del Ringraziamento. Può essere scambiata con ricompense nel Mercato del Raccolto."
+  ],
+  [
+   "Zuccabomba",
+   "Usa la Zuccabomba durante l'evento Custodi del raccolto per attaccare gli infetti e ottenere ricompense dell'evento."
+  ],
+  [
+   "Forziere del raccolto",
+   "Un forziere ottenuto partecipando agli eventi. Aprilo per ricevere ricompense."
+  ],
+  [
+   "Carburante del raccolto",
+   "Mantiene il camion rifornito e in movimento, con un carico completo di prodotti appena raccolti!"
+  ],
+  [
+   "Rifornimenti freschi",
+   "Questa scintillante cassa dorata è colma di leccornie festive! Usala per dare una spinta al tuo camion e sfrecciare in avanti con un carico completo di prodotti del raccolto."
+  ],
+  [
+   "Wrap al pomodoro",
+   "Tortillas ripiene di pomodori, verdure e condimenti. Un caposaldo del commercio."
+  ],
+  [
+   "Punti calore",
+   "Utilizzalo durante l'evento Ascesa 7 giorni per aiutare la mongolfiera a salire più in alto."
+  ],
+  [
+   "Punto supporto",
+   "Completa gli ordini supporto per guadagnare Punti Supporto. Raggiungi le soglie di Punti Supporto a livello statale per sbloccare i Bonus Supporto."
+  ],
+  [
+   "Forziere di carnevale",
+   "Un forziere ottenibile dall’evento Sorpresa di carnevale. Aprilo per ottenere ricompense a sorpresa e bevande energetiche."
+  ],
+  [
+   "Moneta cucciolo",
+   "Valuta dell'evento utilizzata per far girare la Ruota della Fortuna. Il tuo record più alto di Monete cucciolo determina la tua posizione in classifica. Le monete cucciolo non utilizzate verranno convertite al termine dell'evento Paese degli Zampabalocchi."
+  ],
+  [
+   "Barra energetica",
+   "Una barretta energetica a forma di osso che fornisce resistenza. Usane una all'inizio di ogni round. Le barrette energetiche non utilizzate verranno rimosse al termine dell'evento Paese degli Zampabalocchi."
+  ],
+  [
+   "Anatra giocattolo",
+   "Se lo mordi, subito da QUAC! Il tuo cucciolo adorerà portarselo in giro."
+  ],
+  [
+   "Osso traballante",
+   "Un osso che il tuo cucciolo potrà rosicchiare a volontà!"
+  ],
+  [
+   "Marchio (Paffuto)",
+   "Permette di addestrare Paffuto."
+  ],
+  [
+   "Uovo animale (Paffuto)",
+   "Fa schiudere l'animale designato: Paffuto."
+  ],
+  [
+   "Pietra radiosa (Paffuto)",
+   "Un materiale raro utilizzato per sbloccare la Forma radiosa di Paffuto."
+  ],
+  [
+   "Biglietto del raccolto",
+   "Si utilizza per partecipare a Spingi e raccogli. Ogni tentativo consuma un certo numero di Biglietti del raccolto."
+  ],
+  [
+   "Coupon pacchetto biglietto raccolto",
+   "Offre uno sconto sull'acquisto di un pacchetto di biglietti del raccolto. È possibile utilizzare un solo coupon durante l'evento, quindi scegli il pacchetto con attenzione. Al termine dell'evento, questo coupon verrà convertito."
+  ],
+  [
+   "Vassoio extra",
+   "Aggiunge un vassoio extra al nastro trasportatore."
+  ],
+  [
+   "Mescola",
+   "Mescola i lanciatori nella coda."
+  ],
+  [
+   "Selettore lanciatori",
+   "Ti permette di scegliere un qualsiasi lanciatore presente nella coda."
+  ],
+  [
+   "Super lanciatore",
+   "Seleziona un colore per evocare un Super lanciatore ed eliminare tutti i pixel di quel colore."
+  ],
+  [
+   "Rianimazione",
+   "Rianimati e ribalta la situazione per continuare a giocare!"
+  ],
+  [
+   "Cesto del raccolto",
+   "Dona Cesti del Raccolto per dimostrare affetto alla tua Alleanza e far avanzare i preparativi al Banchetto."
+  ],
+  [
+   "Vulcan",
+   "Si usa per reclutare e migliorare l’eroe Vulcan."
+  ],
+  [
+   "Vulcan (Frammento)",
+   "Si usa per reclutare e migliorare l’eroe Vulcan."
+  ],
+  [
+   "Bruciacielo (Frammento)",
+   "Permette di potenziare l’arma distintiva di Vulcan, Bruciacielo."
+  ],
+  [
+   "Razziatore Tuonoala",
+   "Ottenibile dal Leggenda nascente."
+  ],
+  [
+   "Globo di neve natalizio",
+   "🎄 Eventi · Eventi"
+  ],
+  [
+   "Calze di Natale",
+   "🎄 Eventi · Eventi"
+  ],
+  [
+   "Candela dei desideri",
+   "🎄 Eventi · Eventi"
+  ],
+  [
+   "Leggendario · Casse 🎄",
+   "🎄 Eventi · Casse"
+  ],
+  [
+   "Epico · Casse 🎄",
+   "🎄 Eventi · Casse"
+  ],
+  [
+   "Raro · Casse 🎄",
+   "🎄 Eventi · Casse"
+  ],
+  [
+   "Coupon scatola misteriosa",
+   "Si usa per ottenere uno sconto speciale sui pacchetti Scatola misteriosa, ottenendo grandiose ricompense! Verrà convertito al termine dell’evento."
+  ],
+  [
+   "Anello da masticare",
+   "Mastica, rotola, insegui! Il divertimento non finisce mai."
+  ],
+  [
+   "Pallina deliziosa",
+   "Un morsetto ed escono sorprese a non finire!"
+  ],
+  [
+   "Borsa stropicciata",
+   "Quel rumore stuzzica proprio la voglia di un balzo giocoso!"
+  ],
+  [
+   "Corda da tirare",
+   "Afferra un'estremità e lascia che il tuo cucciolo prenda l'altra. Che il gioco del tiro alla fune abbia inizio!"
+  ],
+  [
+   "Rana saltellante",
+   "Questa ranocchia saltella in giro, e il tuo cucciolo le salta dietro!"
+  ],
+  [
+   "Macchinina giocattolo",
+   "Guarda la macchinina sfrecciare in avanti, con il tuo cucciolo che le corre dietro!"
+  ],
+  [
+   "Mini palla da tennis",
+   "Una pallina da tennis vivace, perfetta da far recuperare al tuo cucciolotto."
+  ],
+  [
+   "Mini pallone da calcio",
+   "Una spinta col naso, un tocco con la zampa. È l'ora del calcio per cuccioli!"
+  ],
+  [
+   "Mini palla da basket",
+   "La palla da basket rimbalza e il tuo cucciolo gli salta dietro!"
+  ],
+  [
+   "Mini palla da baseball",
+   "Lancia la palla da baseball e aspetta che il tuo cucciolotto te la riporti."
+  ],
+  [
+   "Palla da rugby",
+   "Rotola di qua e di là, spingendo il tuo cucciolo a un inseguimento giocoso!"
+  ],
+  [
+   "Palla puntuta",
+   "Le punte morbide e arrotondate rendono questa palla divertente da masticare e con cui giocare."
+  ],
+  [
+   "Frisbee osso",
+   "Lancia il frisbee a forma di osso e guarda il tuo cucciolo acchiapparlo e riportartelo!"
+  ],
+  [
+   "Frisbee a tre buchi",
+   "Grazie a tre comode aperture, per il tuo cucciolotto sarà un gioco da ragazzi afferrare questo frisbee!"
+  ],
+  [
+   "Ombrellone da spiaggia per cuccioli",
+   "Un angolino ombreggiato dove il tuo cucciolo può rilassarsi vicino alla spiaggia."
+  ],
+  [
+   "Ciambella paperella",
+   "Fai salire il tuo cucciolotto sul fantastico gonfiabile a forma di papera e lasciatelo trasportare dalla corrente!"
+  ],
+  [
+   "Occhiali da snorkeling",
+   "Occhialini indossati, boccaglio pronto! Un intero mondo sottomarino attende il tuo cucciolotto!"
+  ],
+  [
+   "Vasca fenicottero galleggiante",
+   "Lascia che il tuo cucciolo si rilassi sul gonfiabile a forma di fenicottero, cullato dolcemente dalle onde."
+  ],
+  [
+   "Tavola da zampasurf",
+   "Guarda il tuo cucciolotto cavalcare le onde su una tavola da surf decorata con impronte di zampe!"
+  ],
+  [
+   "Secchiello ossosabbia",
+   "Raccogli la sabbia, seppellisci tesori e scava per trovare sorprese insieme al tuo cucciolo!"
+  ],
+  [
+   "Snowboardosso",
+   "Guarda il tuo cucciolotto scivolare lungo un pendio innevato su uno snowboard!"
+  ],
+  [
+   "Occhiali cucciolosi",
+   "Occhialini indossati! Il tuo cucciolo è pronto a divertirsi sulla neve, vento o non vento!"
+  ],
+  [
+   "Slitta zampimpronta",
+   "Tutti a bordo! Porta il tuo cucciolo a fare un giro in slitta sulla neve."
+  ],
+  [
+   "Bob",
+   "Guarda il tuo cucciolotto sfrecciare lungo un pendio innevato a bordo di un bob gonfiabile da neve!"
+  ],
+  [
+   "Berretta invernale",
+   "Un comodo cappellino per tenere al caldo le orecchie del tuo cucciolo durante le avventure sulla neve."
+  ],
+  [
+   "Stivali da neve",
+   "Infila questi stivaletti al tuo cucciolotto e lascia che le avventure sulla neve abbiano inizio!"
+  ],
+  [
+   "Ostacolo da salto",
+   "Un piccolo saltello, e il tuo cucciolo supera l'ostacolo!"
+  ],
+  [
+   "Ponte da equilibrismo",
+   "Una zampa alla volta! Il tuo cucciolo riuscirà ad attraversare senza barcollare?"
+  ],
+  [
+   "Tunnel agilità",
+   "Entra il tuo cucciolo, ed ecco che spunta fuori una faccina felice!"
+  ],
+  [
+   "Cerchio da salto",
+   "Guarda il tuo cucciolo saltare proprio attraverso il cerchio!"
+  ],
+  [
+   "Pali slalom",
+   "Sfreccia tra i pali a destra e a sinistra con manovre rapide e intelligenti!"
+  ],
+  [
+   "Altalena osso",
+   "Passo dopo passo, il tuo cucciolo riesce a far inclinare e ribaltare l'altalena a forma di osso!"
+  ],
+  [
+   "Tapis roulant",
+   "Fai muovere le zampette! Lasciate che il tuo cucciolo si diverta a correre in casa."
+  ],
+  [
+   "Palestra",
+   "Pieno di giocattoli pendenti su cui il tuo cucciolo potrà saltare e che potrà mordere!"
+  ],
+  [
+   "Supporto bilanciere",
+   "Tre file di pesi a forma di osso! Quale sceglierà per primo il tuo cucciolo?"
+  ],
+  [
+   "Oscillatore cosciotto",
+   "Afferra la coscia di pollo e guardala barcollare all'indietro!"
+  ],
+  [
+   "Scivolo castellosso",
+   "Scala il castello di ossa e lanciati giù dallo scivolo!"
+  ],
+  [
+   "Capitan zampona",
+   "Tutti a bordo della Captain Paws! Il tuo cucciolotto è il capitano di questa barchetta dondolante!"
+  ],
+  [
+   "Altalena palloncino",
+   "Lascia che il tuo cucciolo si dondoli in aria e sogni di volare!"
+  ],
+  [
+   "Trampolino reale",
+   "Un piccolo trampolino a forma di corona per far saltare e divertire il tuo cucciolo!"
+  ],
+  [
+   "Parco da skateboard",
+   "Pronto per lo skateboard! Guarda il tuo cucciolo sfrecciare giù per le rampe!"
+  ],
+  [
+   "Paracacucciolo",
+   "Lascia che il tuo cucciolo catturi la brezza e si libri in cielo!"
+  ],
+  [
+   "Barca a vela",
+   "Salpa con il tuo cucciolo ed esplora ogni angolo guidato dal vento!"
+  ],
+  [
+   "Muta da immersione",
+   "Casco da sub indossato! Il tuo cucciolo è pronto ad esplorare le meraviglie degli abissi!"
+  ],
+  [
+   "Occhiolinolo",
+   "Un coniglietto dispettoso ma adorabile che ama decorare ogni cosa con i fiori."
+  ],
+  [
+   "Ricciolo",
+   "La sua salopette ha due tasche: una per le pigne, e l’altra per le pigne troppo preziose per essere mangiate."
+  ],
+  [
+   "Guanciottolo",
+   "Un cricetino che si sorprende facilmente e tende a reagire in modo esagerato praticamente a tutto."
+  ],
+  [
+   "Spungolo",
+   "Un piccolo riccio affettuoso e cordiale che, di tanto in tanto, ammorbidisce i propri aculei proprio per poter regalare ai suoi amici un bell'abbraccio."
+  ],
+  [
+   "Sorciolo",
+   "Qual è il modo più equo per dividere un dolcetto? Basta spingere un po' quegli occhiali, e la risposta appare subito chiara!"
+  ],
+  [
+   "Scricciolo",
+   "Un passerotto che adora i pettegolezzi e trasforma ogni notizia succulenta in una rima orecchiabile."
+  ],
+  [
+   "Gracidolo",
+   "Una ranocchia che ama apparire graziosa. Prima di servire il tè, si assicura sempre che il suo colletto floreale sia perfettamente dritto."
+  ],
+  [
+   "Ronfolo",
+   "A questo gatto interessano solo due cose: se i suoi croccantini sono abbastanza croccanti e se il suo cuscino è abbastanza soleggiato."
+  ],
+  [
+   "Muuuccolo",
+   "Svegliare l'intera fattoria con un unico, potente muggito è ciò che MooMoo sa fare meglio."
+  ],
+  [
+   "Bretellolo",
+   "A questo maialino piace infilare di tutto nelle tasche della sua veste, specialmente quei bottoni rotondi che proprio non riesce a buttare via."
+  ],
+  [
+   "Morbidolo",
+   "Una pecorella soffice che ama raggomitolarsi e crogiolarsi al sole."
+  ],
+  [
+   "Cornutolo",
+   "Questa capretta ci vede poco. Anche con gli occhiali, deve comunque avvicinarsi molto per vedere le cose chiaramente."
+  ],
+  [
+   "Galoppolo",
+   "Un pony vivace che ama saltellare in giro e che sembra perdere sempre il suo cappello per strada."
+  ],
+  [
+   "Ragliolo",
+   "Un asinello testardo che non vuole separarsi dalla sua amata carota, nemmeno quando è ora di dormire."
+  ],
+  [
+   "Pigolo",
+   "Nel momento in cui indossa il grembiule, è pronta a preparare la colazione. E quando la colazione è pronta, lo annuncia con tre chiocciate piene di entusiasmo!"
+  ],
+  [
+   "Quaccolo",
+   "Un fiero piccolo marinaio con un berretto decorato da un'ancora, che guida le foglie cadute verso l'approdo, lungo il bordo dello stagno."
+  ],
+  [
+   "Cravattinolo",
+   "Questo piccolo pipistrello tiene sempre il suo papillon giallo perfettamente dritto. Ama in modo particolare seguire le lezioni stando a testa in giù."
+  ],
+  [
+   "Letargolo",
+   "Questo orso si sente al sicuro solo quando indossa la sua berretta da notte. È bravissimo a fingere di ascoltare, pur tenendo gli occhi chiusi."
+  ],
+  [
+   "Tassolo",
+   "Questo piccolo tasso tiene sempre del gesso nella tasca della sua tuta. Il suo passatempo preferito è trasformare i tunnel sotterranei in labirinti ingannevoli."
+  ],
+  [
+   "Birbolo",
+   "Più questa volpe si abbottona il gilet in modo ordinato, più è probabile che stia già architettando il suo prossimo scherzo."
+  ],
+  [
+   "Tracollolo",
+   "I libri di testo occupano solo un angolo della borsa di questo procione. Il resto è riservato esclusivamente agli spuntini notturni."
+  ],
+  [
+   "Occhialutolo",
+   "Questo gufo ama insegnare con un occhio aperto e l'altro chiuso, eppure, chissà come, non gli sfugge mai nemmeno uno studente che si appisola."
+  ],
+  [
+   "Fiorellolo",
+   "Solitamente sempre sorridente, questo leone diventa improvvisamente così nervoso mentre si avvicina all'ippopotamo con un mazzo di fiori che non può far altro che sorridere."
+  ],
+  [
+   "Borbottolo",
+   "Questa piccola zebra gelosa tira il proprio fazzoletto da collo e borbotta che il mazzo di fiori non è nemmeno un granché."
+  ],
+  [
+   "Stiracchiolo",
+   "Questa giraffa non disdegna un po' di pettegolezzo. Allungando il collo, è riuscita a sentire l'intera confessione!"
+  ],
+  [
+   "Probosciolo",
+   "Questo elefante è bravissimo a mantenere i segreti. Segna silenziosamente la data della confessione su un bigliettino e lo infila nella tasca del suo gilet."
+  ],
+  [
+   "Azzurrolo",
+   "Il cappello blu era, un tempo, il bene più prezioso di questo ippopotamo. Ma, dopo aver ricevuto dei fiori, non si accorge nemmeno che il cappello è storto."
+  ],
+  [
+   "Cappuccettolo",
+   "Questo lupo non riesce a nascondere il suo sorrisetto compiaciuto sotto il cappuccio rosso. Dopotutto, è stato proprio lui a scegliere il posto per l'ippopotamo."
+  ],
+  [
+   "Cuffiolo",
+   "Le cuffie sono praticamente incollate alla testa di questo gorilla. Ama ascoltare le gocce di pioggia che tamburellano sulle larghe foglie."
+  ],
+  [
+   "Pigrottolo",
+   "Questo bradipo prende molto sul serio l'ora del coprifuoco, ma anche durante i controlli nelle stanze non riesce proprio a separarsi dal suo cuscino decorato con una mezzaluna."
+  ],
+  [
+   "Perlustrolo",
+   "Questo piccolo tucano ama fare da apripista, con il suo cappello di paglia in testa. Conosce ogni bivio, ma non sa resistere alla tentazione di fare una deviazione per godersi il panorama."
+  ],
+  [
+   "Nascondolo",
+   "I suoi occhialoni sono quasi sempre appoggiati sulla fronte. Ha l'abitudine di seguire due indizi contemporaneamente, uno con ciascun occhio."
+  ],
+  [
+   "Croccolo",
+   "Questo piccolo coccodrillo tiene sempre degli attrezzi nelle tasche della sua tuta. Ogni volta che sente scricchiolare una tavola del pavimento, non riesce proprio a resistere alla tentazione di ripararla."
+  ],
+  [
+   "Aranciolo",
+   "Questo capibara ha un talento particolare nello scegliere le arance più dolci e adora tenere in equilibrio sulla testa quella più dolce di tutte."
+  ],
+  [
+   "Pennacchiolo",
+   "I suoi bottoni dorati sono sempre tirati a lucido. Cerca in ogni modo di apparire severo e dignitoso, ma finisce sempre per sorridere per primo ai visitatori."
+  ],
+  [
+   "Berrettolo",
+   "Questo pinguino imperatore ama accogliere gli ospiti indossando il suo mantello rosso ed è in grado di ricordare il nome di ogni visitatore."
+  ],
+  [
+   "Medagliolo",
+   "Questo tricheco non viaggia mai senza la sua bussola d'oro. Anche lungo il percorso più familiare, sente comunque il bisogno di abbassare lo sguardo per controllarla."
+  ],
+  [
+   "Bollicinolo",
+   "Questa piccola foca ama portare il suo cilindro inclinato in modo disinvolto, ma, quando deve presentare il numero successivo, articola ogni parola con assoluta chiarezza."
+  ],
+  [
+   "Metallolo",
+   "Quando questo mammut si annoda al collo la sua bandana rossa, tutti capiscono che è pronto a suonare il basso. Adora far scatenare il pubblico in prima fila al ritmo delle sue linee di basso."
+  ],
+  [
+   "Incavolo",
+   "Questo rinoceronte adora i giubbotti di pelle con le borchie e le chitarre distorte. Per quanto il volume sia alto, desidera sempre poterlo alzare ancora di più."
+  ],
+  [
+   "Sbadigliolo",
+   "Con la sua chioma a punta color verde acqua, questa tigre dai denti a sciabola ama intonare il ritornello a voce così alta che persino le grotte di ghiaccio ne rimandano l'eco."
+  ],
+  [
+   "Rocknrollolo",
+   "Di solito, questo bradipo si muove così lentamente che persino la cerniera del suo giubbotto di pelle non emette quasi alcun rumore. Ma quando si tratta di raggiungere le note alte, è sempre pronto a mettersi in mostra."
+  ],
+  [
+   "Reucciolo",
+   "Questo re è molto attento a ogni dettaglio della sua veste rossa e della sua corona d'oro. Nulla gli fa più piacere che sentirsi dire quanto appaia maestoso quando sorride."
+  ],
+  [
+   "Reginettola",
+   "La sua corona è sempre ben dritta, e non c’è nulla che la infastidisca più di un tovagliolo storto sulla tavola del banchetto."
+  ],
+  [
+   "Principessola",
+   "Ama ballare con il suo vestito stellato e non dimentica mai di chinarsi per salutare i suoi amici più bassi."
+  ],
+  [
+   "Scattolo",
+   "Il suo elmo dalle piume rosse non è mai storto. Ama stare in prima fila, ma quando è di guardia dimostra una pazienza straordinaria."
+  ],
+  [
+   "Contributore della community (7 giorni)",
+   "Sblocca la cornice Contributore della community per 7 giorni."
+  ],
+  [
+   "Contributore della community (14 giorni)",
+   "Sblocca la cornice Contributore della community per 14 giorni."
+  ],
+  [
+   "Contributore della community (90 giorni)",
+   "Sblocca la cornice Contributore della community per 90 giorni."
+  ],
+  [
+   "Perlamarea (7 giorni)",
+   "Sblocca la cornice Perlamarea per 7 giorni."
+  ],
+  [
+   "Flipper di Natale",
+   "🎄 Eventi · Eventi"
+  ],
+  [
+   "Coupon sconto pacchetto pallina",
+   "🎄 Eventi · Negozio"
+  ],
+  [
+   "Cuore di pan di zenzero",
+   "🎄 Eventi · Eventi"
+  ],
+  [
+   "Vite della benedizione",
+   "🎄 Eventi · Eventi"
+  ],
+  [
+   "Forziere del raccolto",
+   "Probabilità di ricevere le seguenti ricompense:"
+  ],
+  [
+   "Punti individuali",
+   "Ottieni abbastanza Punti individuali in Scontro arraffaperle per riscattare le ricompense avanzamento."
+  ],
+  [
+   "Martello festivo",
+   "🎄 Eventi · Eventi"
+  ],
+  [
+   "Chiave stellare",
+   "🎄 Eventi · Eventi"
+  ],
+  [
+   "Città del banchettacchino (Permanente)",
+   "Sblocca la skin Città del banchettacchino per l’impianto di alimentazione in modo permanente."
+  ],
+  [
+   "Città del banchettacchino (30 giorni)",
+   "Sblocca la skin impianto di alimentazione Città del banchettacchino per 30 giorni."
+  ],
+  [
+   "Città del banchettacchino (14 giorni)",
+   "Sblocca la skin impianto di alimentazione Città del banchettacchino per 14 giorni."
+  ],
+  [
+   "Città del banchettacchino (7 giorni)",
+   "Sblocca la skin impianto di alimentazione Città del banchettacchino per 7 giorni."
+  ],
+  [
+   "Città del banchettacchino (3 giorni)",
+   "Sblocca la skin impianto di alimentazione Città del banchettacchino per 3 giorni."
+  ],
+  [
+   "Città del banchettacchino (1 giorno)",
+   "Sblocca la skin impianto di alimentazione Città del banchettacchino per 1 giorno."
+  ],
+  [
+   "Magnate dei tacchini (Permanente)",
+   "Sblocca la Skin marcia Magnate dei tacchini in modo permanente."
+  ],
+  [
+   "Magnate dei tacchini (30 giorni)",
+   "Sblocca la Skin marcia Magnate dei tacchini per 30 giorni."
+  ],
+  [
+   "Magnate dei tacchini (14 giorni)",
+   "Sblocca la Skin marcia Magnate dei tacchini per 14 giorni."
+  ],
+  [
+   "Magnate dei tacchini (7 giorni)",
+   "Sblocca la Skin marcia Magnate dei tacchini per 7 giorni."
+  ],
+  [
+   "Magnate dei tacchini (3 giorni)",
+   "Sblocca la Skin marcia Magnate dei tacchini per 3 giorni."
+  ],
+  [
+   "Magnate dei tacchini (1 giorno)",
+   "Sblocca la Skin marcia Magnate dei tacchini per 1 giorno."
+  ],
+  [
+   "Banchetto dall’alto (Permanente)",
+   "Sblocca l’effetto Banchetto dall’alto per l’impianto di alimentazione in modo permanente."
+  ],
+  [
+   "Banchetto dall’alto (30 giorni)",
+   "Sblocca l’effetto Banchetto dall’alto per l’impianto di alimentazione per 30 giorni."
+  ],
+  [
+   "Banchetto dall’alto (14 giorni)",
+   "Sblocca l’effetto Banchetto dall’alto per l’impianto di alimentazione per 14 giorni."
+  ],
+  [
+   "Banchetto dall’alto (7 giorni)",
+   "Sblocca l’effetto Banchetto dall’alto per l’impianto di alimentazione per 7 giorni."
+  ],
+  [
+   "Banchetto dall’alto (3 giorni)",
+   "Sblocca l’effetto Banchetto dall’alto per l’impianto di alimentazione per 3 giorni."
+  ],
+  [
+   "Banchetto dall’alto (1 giorno)",
+   "Sblocca l’effetto Banchetto dall’alto per l’impianto di alimentazione per 1 giorno."
+  ],
+  [
+   "Buongustaio d’autunno (Permanente)",
+   "Sblocca la cornice Buongustaio d’autunno in modo permanente."
+  ],
+  [
+   "Magnate del raccolto (Permanente)",
+   "Sblocca in modo permanente il titolo Magnate del raccolto."
+  ],
+  [
+   "Chiamata del raccolto (Permanente)",
+   "Sblocca la bolla chat Chiamata del raccolto in modo permanente."
+  ],
+  [
+   "Salone del raccolto (Permanente)",
+   "Sblocca la carta nome Salone del raccolto in modo permanente."
+  ],
+  [
+   "Sorgenti fungali (Permanente)",
+   "Sblocca la skin Sorgenti fungali per l’impianto di alimentazione in modo permanente."
+  ],
+  [
+   "Sorgenti fungali (30 giorni)",
+   "Sblocca la skin Sorgenti fungali per l’impianto di alimentazione per 30 giorni."
+  ],
+  [
+   "Sorgenti fungali (14 giorni)",
+   "Sblocca la skin Sorgenti fungali per l’impianto di alimentazione per 14 giorni."
+  ],
+  [
+   "Sorgenti fungali (7 giorni)",
+   "Sblocca la skin Sorgenti fungali per l’impianto di alimentazione per 7 giorni."
+  ],
+  [
+   "Sorgenti fungali (3 giorni)",
+   "Sblocca la skin Sorgenti fungali per l’impianto di alimentazione per 3 giorni."
+  ],
+  [
+   "Sorgenti fungali (1 giorno)",
+   "Sblocca la skin Sorgenti fungali per l’impianto di alimentazione per 1 giorno."
+  ],
+  [
+   "Saunafungo (Permanente)",
+   "Sblocca la Skin marcia Saunafungo in modo permanente."
+  ],
+  [
+   "Saunafungo (30 giorni)",
+   "Sblocca la Skin marcia Saunafungo per 30 giorni."
+  ],
+  [
+   "Saunafungo (14 giorni)",
+   "Sblocca la Skin marcia Saunafungo per 14 giorni."
+  ],
+  [
+   "Saunafungo (7 giorni)",
+   "Sblocca la Skin marcia Saunafungo per 7 giorni."
+  ],
+  [
+   "Saunafungo (3 giorni)",
+   "Sblocca la Skin marcia Saunafungo per 3 giorni."
+  ],
+  [
+   "Saunafungo (1 giorno)",
+   "Sblocca la Skin marcia Saunafungo per 1 giorno."
+  ],
+  [
+   "Inzuppo confortevole",
+   "Sblocca l’adesivo: Inzuppo confortevole"
+  ],
+  [
+   "Tacchincuoco",
+   "Sblocca l’adesivo: Tacchincuoco"
+  ],
+  [
+   "Cornucopia",
+   "Zucche dorate e mais profumato! La cornucopia è colma dei doni dell'autunno e porta la gioia del raccolto direttamente a casa tua!"
+  ],
+  [
+   "Gran Tacchintour",
+   "Piume dorate colgono la brezza, mentre le ruote trasportano l'autunno. Canti del raccolto echeggiano dai campi fin su verso le nuvole."
+  ],
+  [
+   "Perlamarea (Permanente)",
+   "Sblocca la cornice Perlamarea in modo permanente."
+  ],
+  [
+   "Perlamarea (30 giorni)",
+   "Sblocca la cornice Perlamarea per 30 giorni."
+  ],
+  [
+   "Perlamarea (14 giorni)",
+   "Sblocca la cornice Perlamarea per 14 giorni."
+  ],
+  [
+   "Perlamarea (3 giorni)",
+   "Sblocca la cornice Perlamarea per 3 giorni."
+  ],
+  [
+   "Perlamarea (1 giorno)",
+   "Sblocca la cornice Perlamarea per 1 giorno."
+  ],
+  [
+   "Contributore della community (3 giorni)",
+   "Sblocca la cornice Contributore della community per 3 giorni."
+  ],
+  [
+   "Contributore della community (1 giorno)",
+   "Sblocca la cornice Contributore della community per 1 giorno."
+  ],
+  [
+   "Frank: Oro!",
+   "Sblocca l'adesivo: Frank: Oro!"
+  ],
+  [
+   "Frank: Giocattolo!",
+   "Sblocca l'adesivo: Frank: Giocattolo!"
+  ],
+  [
+   "Frank: Stordito",
+   "Sblocca l'adesivo: Frank: Stordito"
+  ],
+  [
+   "Frank: Ecco che arrivo",
+   "Sblocca l'adesivo \"Frank: Ecco che arrivo\""
+  ],
+  [
+   "Frank: Telecomarachella",
+   "Sblocca l’adesivo \"Frank: Telecomarachella\""
+  ],
+  [
+   "Cibo per tartaruga azzannatrice",
+   "Stagione · Stagione"
+  ],
+  [
+   "ESP di certificazione",
+   "Guadagna ESP di certificazione per migliorare il Livello di certificazione."
+  ],
+  [
+   "Buono 1+1 / Coupon pacchetto palla di neve prendi due paghi uno",
+   "Oggetto · Negozio • Utilizza questo coupon per ottenere una ricompensa extra all'acquisto di un pacchetto palla di neve idoneo. • 🎄 Eventi · Negozio • Custodi del raccolto · Negozio"
+  ],
+  [
+   "Buono 1+3",
+   "Oggetto · Negozio"
+  ],
+  [
+   "Coupon regali preparativi al banchetto",
+   "Utilizzalo per uno sconto speciale sui Regali preparativi al banchetto e ottenere fantastiche ricompense! È possibile utilizzare un solo coupon durante l'evento. Tutti i coupon non utilizzati verranno convertiti al termine dell'evento."
+  ],
+  [
+   "Cassa personalizzata Espresso del raccolto",
+   "Scegli uno dei seguenti oggetti come ricompensa. Questa cassa verrà convertita al termine dell'evento:"
+  ],
+  [
+   "Adesivo mappa: Scappa",
+   "Permette di sbloccare l’adesivo mappa: Scappa (non utilizzabile nella chat)."
+  ],
+  [
+   "Adesivo mappa: Nervoso",
+   "Permette di sbloccare l’adesivo mappa: Nervoso (non utilizzabile nella chat)."
+  ],
+  [
+   "Cassa titolo personalizzato",
+   "Scegli un titolo o biglietto skin:"
+  ],
+  [
+   "Cassa skin marcia personalizzata",
+   "Scegli una skin marcia o biglietto skin:"
+  ],
+  [
+   "Pianeta Zampaviglioso (Permanente)",
+   "Sblocca la cornice Pianeta Zampaviglioso in modo permanente."
+  ],
+  [
+   "Pianeta Zampaviglioso (30 giorni)",
+   "Sblocca la cornice Pianeta Zampaviglioso per 30 giorni."
+  ],
+  [
+   "Pianeta Zampaviglioso (14 giorni)",
+   "Sblocca la cornice Pianeta Zampaviglioso per 14 giorni."
+  ],
+  [
+   "Pianeta Zampaviglioso (7 giorni)",
+   "Sblocca la cornice Pianeta Zampaviglioso per 7 giorni."
+  ],
+  [
+   "Pianeta Zampaviglioso (3 giorni)",
+   "Sblocca la cornice Pianeta Zampaviglioso per 3 giorni."
+  ],
+  [
+   "Pianeta Zampaviglioso (1 giorno)",
+   "Sblocca la cornice Pianeta Zampaviglioso per 1 giorno."
+  ],
+  [
+   "Giocatore veterano (Permanente)",
+   "Sblocca il titolo Giocatore veterano in modo permanente."
+  ],
+  [
+   "Giocatore veterano (30 giorni)",
+   "Sblocca il titolo Giocatore veterano per 30 giorni."
+  ],
+  [
+   "Giocatore veterano (14 giorni)",
+   "Sblocca il titolo Giocatore veterano per 14 giorni."
+  ],
+  [
+   "Giocatore veterano (7 giorni)",
+   "Sblocca il titolo Giocatore veterano per 7 giorni."
+  ],
+  [
+   "Giocatore veterano (3 giorni)",
+   "Sblocca il titolo Giocatore veterano per 3 giorni."
+  ],
+  [
+   "Giocatore veterano (1 giorno)",
+   "Sblocca il titolo Giocatore veterano per 1 giorno."
+  ],
+  [
+   "Signore della civiltà S3 (Permanente)",
+   "Sblocca il titolo Leggenda nascente S3: Signore della civiltà S3 in modo permanente."
+  ],
+  [
+   "Pioniere indomito S3 (Permanente)",
+   "Sblocca il titolo Leggenda nascente S3: Pioniere indomito S3 in modo permanente."
+  ],
+  [
+   "Stella nascente S3 (Permanente)",
+   "Sblocca il titolo Leggenda nascente S3: Stella nascente S3 in modo permanente."
+  ],
+  [
+   "Parole gloriose S3 (Permanente)",
+   "Sblocca la bolla chat Leggenda nascente S3: Parole gloriose S3 in modo permanente."
+  ],
+  [
+   "Corona gloriosa S3 (Permanente)",
+   "Sblocca la cornice Leggenda nascente S3: Corona gloriosa S3 in modo permanente."
+  ],
+  [
+   "Corona definitiva (60 giorni)",
+   "Sblocca la cornice Leggenda nascente: Corona definitiva per 60 giorni."
+  ],
+  [
+   "Dominatore Geloluce",
+   "Nato nelle profondità di un antico ghiacciaio, questo possente Behemoth ha assorbito il potere dell'aurora nel corso di innumerevoli notti polari. Sovrano indiscusso dei cieli polari, con un solo battito d'ali scatena una tempesta che oscura il firmamento, mentre una raffica di piume di ghiaccio, affilate come lame, squarcia in un istante le fila nemiche. Solo chi sarà abbastanza forte da superare i cento livelli, appena aggiunti di Onore spedizione potrà guadagnarsi la sua lealtà e combattere al suo fianco per ribaltare le sorti della battaglia."
+  ],
+  [
+   "Cassa decorazione personalizzata",
+   "Utilizzalo per scegliere una delle seguenti ricompense."
+  ],
+  [
+   "Cassa adesivi Paese degli Zampabalocchi I",
+   "Utilizza per scegliere uno dei seguenti elementi."
+  ],
+  [
+   "Cassa adesivi Paese degli Zampabalocchi II",
+   "Utilizza per scegliere uno dei seguenti elementi."
+  ],
+  [
+   "Bastoncino di zucchero",
+   "🎄 Eventi · Eventi"
+  ],
+  [
+   "1 Acqua dolce",
+   "Conferisce al tuo insediamento 1 Acqua dolce"
+  ],
+  [
+   "10 acqua dolce",
+   "Assicura al tuo insediamento 10 di acqua dolce."
+  ],
+  [
+   "100 acqua dolce",
+   "Assicura al tuo insediamento 100 di acqua dolce."
+  ],
+  [
+   "1K acqua dolce",
+   "Assicura al tuo insediamento 1K di acqua dolce."
+  ],
+  [
+   "10K acqua dolce",
+   "Assicura al tuo insediamento 10K di acqua dolce."
+  ],
+  [
+   "100K acqua dolce",
+   "Assicura al tuo insediamento 100K di acqua dolce."
+  ],
+  [
+   "1M acqua dolce",
+   "Assicura al tuo insediamento 1M di acqua dolce."
+  ],
+  [
+   "1 Carburante",
+   "Conferisce al tuo insediamento 1 Carburante"
+  ],
+  [
+   "10 carburante",
+   "Assicura al tuo insediamento 10 di carburante."
+  ],
+  [
+   "100 carburante",
+   "Assicura al tuo insediamento 100 di carburante."
+  ],
+  [
+   "1K carburante",
+   "Assicura al tuo insediamento 1K di carburante."
+  ],
+  [
+   "10K carburante",
+   "Assicura al tuo insediamento 10K di carburante."
+  ],
+  [
+   "100K carburante",
+   "Assicura al tuo insediamento 100K di carburante."
+  ],
+  [
+   "1M carburante",
+   "Assicura al tuo insediamento 1M di carburante."
+  ],
+  [
+   "Uovo d’oro dell’isola",
+   "Uno speciale uovo d'oro assegnato ai Capi che diventano l'MVP della propria Forza durante l'attuale evento Scontro tra Regni. Verrà condiviso automaticamente nella chat dello Stato."
+  ],
+  [
+   "Gassosa di neve",
+   "🎄 Eventi · Eventi"
+  ],
+  [
+   "Doppio potenziamento",
+   "Si attiva automaticamente al momento dell'acquisizione, raddoppiando la distanza percorsa per un periodo di tempo limitato."
+  ],
+  [
+   "Cassa a scelta dell’Espresso di Natale",
+   "Scegli uno dei seguenti oggetti come ricompensa. Questa cassa verrà convertita al termine dell'evento:"
+  ],
+  [
+   "Marchio (unicorno)",
+   "Permette di addestrare Unicorno."
+  ],
+  [
+   "Uovo animale (Unicorno)",
+   "Fa schiudere l'animale designato: Unicorno."
+  ],
+  [
+   "Palla di neve",
+   "Lancia palle di neve contro gli Sgorbi della neve in Resa dei conti a palle di neve per ottenere ricompense dell'evento."
+  ],
+  [
+   "Coupon pacchetto palla di neve",
+   "Utilizza questo coupon per ottenere uno sconto sull'acquisto di Pacchetti palla di neve idonei."
+  ],
+  [
+   "Moneta di cristallo",
+   "Si ottiene in Resa dei conti a palle di neve. Può essere scambiato con ricompense nel Mercato di cristallo."
+  ],
+  [
+   "Offerte personalizzate",
+   "Scegli una delle seguenti ricompense:"
+  ],
+  [
+   "Centro regali del pupazzo di neve (Permanente)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Centro regali del pupazzo di neve (30 g)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Centro regali del pupazzo di neve (14 g)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Centro regali del pupazzo di neve (7 g)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Centro regali del pupazzo di neve (3 g)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Centro regali del pupazzo di neve (1 g)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Renna di neve (Permanente)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Renna di neve (30 g)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Renna di neve (14 g)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Renna di neve (7 g)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Renna di neve (3 g)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Renna di neve (1 g)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Ghirlanda di Natale (Permanente)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Ghirlanda di Natale (30 g)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Ghirlanda di Natale (14 g)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Ghirlanda di Natale (7 g)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Ghirlanda di Natale (3 g)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Ghirlanda di Natale (1 g)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Campanelle di Natale (Permanente)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Stella della festa di Natale (Permanente)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Saluto della renna (Permanente)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Caldo Natale (Permanente)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Centro regali del pupazzo di neve · Re della neve (Permanente)",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Corona del re delle nevi",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Gnam!",
+   "🎄 Eventi · Eventi • 🎄 Eventi · Skin"
+  ],
+  [
+   "Ops!",
+   "🎄 Eventi · Eventi • 🎄 Eventi · Skin"
+  ],
+  [
+   "Cinema del tempo (Permanente)",
+   "Decorazione · Skin"
+  ],
+  [
+   "Cinema del tempo (30 g)",
+   "Decorazione · Skin"
+  ],
+  [
+   "Cinema del tempo (14 g)",
+   "Decorazione · Skin"
+  ],
+  [
+   "Cinema del tempo (7 g)",
+   "Decorazione · Skin"
+  ],
+  [
+   "Cinema del tempo (3 g)",
+   "Decorazione · Skin"
+  ],
+  [
+   "Cinema del tempo (1 g)",
+   "Decorazione · Skin"
+  ],
+  [
+   "Incrociatore di popcorn (Permanente)",
+   "Decorazione · Skin"
+  ],
+  [
+   "Incrociatore di popcorn (30 g)",
+   "Decorazione · Skin"
+  ],
+  [
+   "Incrociatore di popcorn (14 g)",
+   "Decorazione · Skin"
+  ],
+  [
+   "Incrociatore di popcorn (7 g)",
+   "Decorazione · Skin"
+  ],
+  [
+   "Incrociatore di popcorn (3 g)",
+   "Decorazione · Skin"
+  ],
+  [
+   "Incrociatore di popcorn (1 g)",
+   "Decorazione · Skin"
+  ],
+  [
+   "L’ascesa del re di pan di zenzero",
+   "🎄 Eventi · Decorazione"
+  ],
+  [
+   "Renna impazzita",
+   "🎄 Eventi · Decorazione"
+  ],
+  [
+   "Cuore di conchiglia iridescente (Permanente)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Cuore di conchiglia iridescente (45 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Cuore di conchiglia iridescente (30 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Cuore di conchiglia iridescente (14 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Cuore di conchiglia iridescente (7 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Cuore di conchiglia iridescente (3 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Cuore di conchiglia iridescente (1 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Festa del surf iridescente (Permanente)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Festa del surf iridescente (45 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Festa del surf iridescente (30 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Festa del surf iridescente (14 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Festa del surf iridescente (7 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Festa del surf iridescente (3 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Festa del surf iridescente (1 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Partenza leggendaria (Permanente)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Partenza leggendaria (45 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Partenza leggendaria (30 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Partenza leggendaria (14 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Partenza leggendaria (7 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Partenza leggendaria (3 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Partenza leggendaria (1 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Richiamo del navigatore (Permanente)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Richiamo del navigatore (45 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Richiamo del navigatore (30 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Richiamo del navigatore (14 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Richiamo del navigatore (7 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Richiamo del navigatore (3 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "Richiamo del navigatore (1 g)",
+   "Stagione · Stagione"
+  ],
+  [
+   "S5 · Viaggio dorato",
+   "Stagione · Stagione"
+  ],
+  [
+   "Gale",
+   "Oggetto · Eroi"
+  ],
+  [
+   "Frammento di Gale",
+   "Oggetto · Eroi"
+  ],
+  [
+   "Frammento del paracadute del ritorno",
+   "Eroi · Gale · Equipaggiamento speciale"
+  ],
+  [
+   "Cassa bolla chat personalizzata",
+   "Scegli una bolla chat o biglietto skin:"
+  ],
+  [
+   "Adesivo mappa · Scivolone",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Adesivo mappa · Crisi",
+   "🎄 Eventi · Skin"
+  ],
+  [
+   "Greggio degli abissi",
+   "Stagione · Stagione"
+  ],
+  [
+   "Frammenti di Chitarra dell'apocalisse",
+   "Migliora l'equipaggiamento speciale di Rosie: Chitarra dell'apocalisse"
+  ],
+  [
+   "Frammenti di Balestra della tempesta",
+   "Migliora l'equipaggiamento speciale di Maddie: Balestra della tempesta"
+  ],
+  [
+   "Frammenti di Granata d'ossidiana",
+   "Migliora l'equipaggiamento speciale di Ray: Granata d'ossidiana"
+  ],
+  [
+   "Frammenti di Frusta della rinascita",
+   "Migliora l'equipaggiamento speciale di Layla: Frusta della rinascita"
+  ],
+  [
+   "Voltstorm (Frammento)",
+   "Utilizzato per migliorare l'equipaggiamento distintivo di Nikola, il Voltstorm."
+  ],
+  [
+   "Horizon Cacciatore (Frammento)",
+   "Utilizzato per potenziare l'equipaggiamento distintivo di Becca, il Horizon Cacciatore."
+  ],
+  [
+   "Starfire (Frammento)",
+   "Usato per migliorare l'attrezzatura distintiva di Tony, il Starfire."
+  ],
+  [
+   "Frammento Egida del tuono",
+   "Utilizzato per potenziare l'equipaggiamento distintivo di Mike, l’Egida del tuono."
+  ],
+  [
+   "Onda (Frammento)",
+   "Utilizzato per potenziare l'equipaggiamento distintivo di Candy, il Ripple."
+  ],
+  [
+   "Frammento Foratempesta",
+   "Si usa per migliorare l'equipaggiamento speciale di Wright, il Foratempesta."
+  ],
+  [
+   "Frammento demolitore mordisqualo",
+   "Si usa per migliorare l'equipaggiamento speciale di Kiki, Demolitore mordisqualo."
+  ],
+  [
+   "Frammento Martello di Fenrir",
+   "Si usa per migliorare l'equipaggiamento speciale di Tara, Martello di Fenrir."
+  ],
+  [
+   "Frammento pistola pazza ghignante",
+   "Utilizzato per migliorare l’equipaggiamento speciale di Jacob, la pistola pazza ghignante."
+  ],
+  [
+   "Frammento Pugno del tuono",
+   "Si usa per migliorare l'equipaggiamento speciale di Tarzan, Pugno del tuono."
+  ],
+  [
+   "Frammento Impala dei",
+   "Si usa per migliorare l'equipaggiamento speciale di Chiron, l’Impala dei."
+  ],
+  [
+   "Fortezza di ghiaccio",
+   "Un castello di gelo eterno che rimane fresco anche durante le estati più calde."
+  ],
+  [
+   "Spiriti del grande albero",
+   "Le radici si collegano ai ricordi della terra, mentre le foglie raccontano tutte le storie che qui si sono svolte."
+  ],
+  [
+   "Portale sacro",
+   "Una misterioso cippo di confine che sembra separare due mondi diversi."
+  ],
+  [
+   "Frammento Ancora abissale",
+   "Può essere utilizzato per migliorare l'equipaggiamento esclusivo di Shark, ancora abissale"
+  ],
+  [
+   "Frammento Lama d’Acqua",
+   "Si usa per migliorare l’equipaggiamento speciale di Ragnar, Lama d’Acqua"
+  ],
+  [
+   "Frammento Pirofionda",
+   "Si usa per migliorare l’equipaggiamento speciale di Knotty: Pirofionda."
+  ],
+  [
+   "Voce oceanica (Frammento)",
+   "Utilizzato per potenziare l’equipaggiamento speciale di Undine: Voce oceanica"
+  ],
+  [
+   "Corona gloriosa I (Permanente)",
+   "Sblocca la cornice Corona gloriosa I in modo permanente."
+  ],
+  [
+   "Parole gloriose I (Permanente)",
+   "Sblocca la bolla chat Parole gloriose I in modo permanente."
+  ],
+  [
+   "Idropulitrice (Frammento)",
+   "Usato per migliorare l'attrezzatura distintiva di Dave: Idropulitrice."
+  ],
+  [
+   "Casse selezionabili",
+   "Scegli un oggetto come ricompensa. Ogni ricompensa può essere selezionata una sola volta. Il modello Razziatore tuonoala può essere scelto solo se possiedi già Mietitore fiammeggiante."
+  ],
+  [
+   "Corona gloriosa II (Permanente)",
+   "Sblocca la cornice Corona gloriosa II in modo permanente."
+  ],
+  [
+   "Parole gloriose II (Permanente)",
+   "Sblocca la bolla chat Parole gloriose II in modo permanente."
+  ],
+  [
+   "Frammento Lavartigli",
+   "Utilizzato per potenziare l'equipaggiamento distintivo di Lava, Lavartigli."
+  ],
+  [
+   "Uovo animale (Mordimordi)",
+   "Fa schiudere l'animale designato: Mordimordi."
+  ],
+  [
+   "Uovo animale (Hopper)",
+   "Fa schiudere l'animale designato: Hopper."
+  ],
+  [
+   "Frammento Cornopazzo",
+   "Usato per potenziare l’equipaggiamento speciale di Furiosa, Cornopazzo."
+  ],
+  [
+   "Surf Party (7 g)",
+   "Decorazione · Skin"
+  ],
+  [
+   "Surf Party (3 g)",
+   "Decorazione · Skin"
+  ],
+  [
+   "Contributore della community (30 giorni)",
+   "Sblocca la cornice Contributore della community per 30 giorni."
+  ],
+  [
+   "Uovo animale (Bambù)",
+   "Fa schiudere l'animale designato: Bambù."
+  ],
+  [
+   "Bad Bunny Tipo I (Frammento)",
+   "Utilizzato per potenziare l'equipaggiamento speciale di Alita, Bad Bunny Tipo I."
+  ],
+  [
+   "Fendionde (Frammento)",
+   "Utilizzato per potenziare l'equipaggiamento speciale di Mitch, Fendionde."
+  ],
+  [
+   "Prova Pass settimanale combustibile nucleare",
+   "Utilizza per sbloccare i vantaggi del Pass settimanale Combustibile nucleare per 7 giorni."
+  ]
+ ],
+ "reward": [
+  "Palla di neve",
+  "Cassa personalizzata risorse Liv. 2",
+  "Acceleratore 1h",
+  "Manuale abilità Eroe",
+  "Coupon estrazione",
+  "Zuccabomba",
+  "100 carburante",
+  "100 acqua dolce",
+  "Freja (Frammento)",
+  "Gettone Reclutamento avanzato",
+  "Medaglia promozione",
+  "Coupon cambio classe",
+  "Progetto di precisione",
+  "Medaglia dello scontro",
+  "Martello da riforgiatura",
+  "Cuore di conchiglia iridescente (45 g)",
+  "Festa del surf iridescente (45 g)",
+  "Richiamo del navigatore (45 g)",
+  "Gettone equipaggiamento speciale",
+  "Cellule di Behemoth",
+  "500 Argento dell'Alleanza",
+  "Cassa personalizzata risorse Liv. 1",
+  "Cuore di conchiglia iridescente (30 g)",
+  "Festa del surf iridescente (30 g)",
+  "Cuore di conchiglia iridescente (14 g)",
+  "Festa del surf iridescente (14 g)",
+  "Richiamo del navigatore (30 g)",
+  "Richiamo del navigatore (14 g)",
+  "Richiamo del navigatore (7 g)",
+  "Frammento Eroe leggendario",
+  "Monete della gloria",
+  "Gemma",
+  "Trasportatore avanzato",
+  "Acceleratore Marcia I",
+  "Punti calore"
+ ]
+}

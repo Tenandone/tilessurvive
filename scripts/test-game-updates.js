@@ -20,8 +20,9 @@ test('Bamboo growth, handbook, icons and localized item references stay source b
   const route='/'+code+'/database/pet-system/',input=fs.readFileSync(path.join(U.ROOT,route,'index.html'),'utf8');
   const page=U.project(input,code,route),d=parseHTML(page).document,c=pet.locales[code];
   assert.equal(U.project(page,code,route),page);assert.equal(U.strip(page),U.strip(input));
-  assert.equal(d.querySelector('.ts3-directory-stats strong').textContent,'11');
-  assert.throws(()=>U.validateOwnership(page.replace('data-game-updates-count="">11','data-game-updates-count="">12'),code,route),/pet total/);
+  const petCount=require('./utility-pet').count();
+  assert.equal(d.querySelector('.ts3-directory-stats strong').textContent,String(petCount));
+  assert.throws(()=>U.validateOwnership(page.replace('data-game-updates-count="">'+petCount,'data-game-updates-count="">'+(petCount+1)),code,route),/pet total/);
   assert.equal(d.querySelectorAll('#bamboo [data-utility-skill]').length,4);
   assert.equal(d.querySelectorAll('#bamboo [data-pet-handbook] li').length,3);
   assert.equal(d.querySelectorAll('#bamboo tbody tr').length,105);
@@ -45,7 +46,8 @@ test('official update coverage separates reviewed facts from newly discovered no
 });
 test('all registered locales carry the same verified update facts without inventing missing costs',()=>{
  assert.deepEqual(U.validateModel(),{locales:21,sections:7});
- assert.equal(U.model.facts.gear.xssrAdditionalEffectStar,10);assert.equal(U.model.facts.gear.starCosts,null);
+ assert.equal(U.model.facts.gear.xssrAdditionalEffectStar,10);assert.equal(U.model.facts.gear.starCosts,null,'Not supplied by announcement');
+ const g=require('../data/exclusive-gear-266.json');assert.equal(g.profiles.length,26);assert.equal(g.profiles.filter(p=>p.maxStars===10).length,6);assert.equal(g.profiles.reduce((n,p)=>n+p.states.length,0),1346);
  assert.equal(U.model.facts.gear.levelToStarMapping,null);assert.equal(U.model.facts.gear.newSkillValues,null);
  assert.equal(U.model.facts.exploration.maximumStage,1100);assert.equal(U.model.facts.exploration.skillValues,null);
  assert.equal(U.model.facts.events.pointsPerFragment,null);
@@ -63,7 +65,7 @@ test('all update links stay in the matching locale or point to the reviewed offi
 });
 
 test('hero EXP notices distinguish the verified cap from the retained table without extending its numbers',()=>{
- const caps=require('../data/hero-growth-caps.json');assert.equal(caps.version.game,'2.6.400');assert.equal(caps.version.build,1546);assert(Object.values(caps.heroes).every(h=>h.maxLevel===165));
+ const caps=require('../data/hero-growth-caps.json');assert.equal(caps.version.game,'2.6.600');assert.equal(caps.version.build,347);assert(Object.values(caps.heroes).every(h=>h.maxLevel===165));
  const fixture='<html><head><title>EXP</title></head><body><main><h1>Hero EXP</h1><table><tr><td>1</td><td>150</td><td>43.32M</td></tr></table><script type="application/json">{"maximum":150,"total":43320000}</script></main></body></html>';
  for(const {code}of U.locales){const route='/'+code+'/database/hero-exp/',out=U.project(fixture,code,route),d=parseHTML(out).document,notice=d.querySelector('[data-game-update-kind="heroExp"]');assert(U.pages().includes(code+'/database/hero-exp/index.html'));assert.equal(U.kindFor(route),'heroExp');assert.equal(U.strip(out),fixture,'Existing EXP numbers and programs must remain exact');assert.equal(U.project(out,code,route),out);assert(U.validateOwnership(out,code,route,{required:true}));assert.equal(notice.parentElement.tagName,'MAIN');assert.equal(notice.nextElementSibling,null,'Scope notice stays at the end of main outside existing owners');assert.equal(d.querySelector('main h1').textContent,'Hero EXP');assert.equal(notice.querySelector('h2').textContent,U.copy(code).heroExp[0]);assert.equal(notice.querySelector('p').textContent,U.copy(code).heroExp[1]);assert.equal(notice.querySelector('a'),null,'An announcement must not be cited for a client-only cap');assert.throws(()=>U.validateOwnership(out.replace(U.copy(code).heroExp[1],U.copy(code).heroExp[1].replace('165','999')),code,route),/Unreviewed/);}
 });

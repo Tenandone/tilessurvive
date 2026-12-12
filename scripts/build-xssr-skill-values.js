@@ -7,7 +7,7 @@ const {createCapture,readLanguages}=require('./build-xssr-details');
 const CONSUMER_RANGES=[{"method":"SurvivorSquadSkillUtils.ParseSquadSkillDescParams","methodIndex":62065,"address":78273580,"fileOffset":78257196,"bytes":944,"sha256":"cd301c467c440d26381b3003f86e8afb8cc845ea142ea8483847895bac0907eb"},{"method":"SurvivorSquadSkillUtils.FormatContent","methodIndex":62066,"address":78275212,"fileOffset":78258828,"bytes":1784,"sha256":"2fe51ecd0e6f9368a12aa3440357cf9c72e762df5f3ffe3f6a3a12e17676eda9"},{"method":"SurvivorSquadSkillUtils.GetSquadSkillDescription","methodIndex":62068,"address":78270484,"fileOffset":78254100,"bytes":704,"sha256":"c4c900ae007e4ede3ed96a57a6c375216756ac9f5b25b02af5ec394a4aaef41b"},{"method":"SurvivorSkillMainConfigCell.get_RaidSkillLevelValues","methodIndex":84919,"address":83755008,"fileOffset":83738624,"bytes":168,"sha256":"387ec067f59fc11b40c19a37296f854e3625b2e356f249d47ae434ddfea76d83"},{"method":"RaidSkillLevelValue.GetFinalValue","methodIndex":84934,"address":83758860,"fileOffset":83742476,"bytes":2456,"sha256":"830a1edfca3ae3c2d033af8c6d026f4ac11e3f4457f589d2526c1f975fb9ad9e"},{"method":"RaidUtils.RaidParseSkillParams","methodIndex":137023,"address":95928036,"fileOffset":95911652,"bytes":828,"sha256":"abd53ee146560caacbed2489ec03b6ba32a846540e15eab339d1561443c9212f"},{"method":"RaidUtils.GetRaidSkillLevelValues","methodIndex":137022,"address":95927796,"fileOffset":95911412,"bytes":240,"sha256":"1ded62458db7c0e0e87e1112b8f1542cc5d78b2e54784fa7838b93bdab0f6678"},{"method":"RaidUtils.RaidUpdateSkillValues","methodIndex":137024,"address":95928864,"fileOffset":95912480,"bytes":844,"sha256":"c62c175f55c106cc8e8e8f71b109921c6e5b914c9bc3c8fc2ad1125db59ea1b5"}];
 const CONSUMER_MANIFEST_SHA256='21fc952d96831c5e8dc39657d01e9cbf71673e5dccffef3f808cb697008b5434';
 const TABLES={pve_effect:'pve_new_effect',pve_buff:'pve_new_buff'};
-const FIELDS={effect_param2:'EffectParam2',effect_param3:'EffectParam3',time:'Time',param1:'Param1',param2:'Param2',param3:'Param3'};
+const FIELDS={effect_param2:'EffectParam2',effect_param3:'EffectParam3',pve_effect:'PveEffect',time:'Time',param1:'Param1',param2:'Param2',param3:'Param3'};
 const decimal=n=>String(Number(n.toFixed(10)));
 function formatParameter(value,type){
  assert(Number.isFinite(value),'Unresolved parameter value');
@@ -55,7 +55,13 @@ function buildSkillValues(capture,languageInput,heroIds=require('../data/xssr-he
    for(const level of main.filter(r=>r.SkillType?.internalId===id).sort((a,b)=>a.Level-b.Level)){
     const modifiers=parseModifiers(level),params=[],numbers=[];
     for(const slot of slots){
-     const [mode,format,index,formula]=descriptors[slot];assert.equal(mode,'0');assert.equal(formula,'0','Context-dependent benefit formula must remain withheld');
+     const [mode,format,index,formula,sourceId]=descriptors[slot];
+     if(mode==='1'){
+      assert.equal(index,'PveEffect','Only the reviewed direct effect lookup is supported');assert.equal(formula,'EffectParam2');
+      const source=[...maps.pve_effect.values()].find(r=>r.Id===sourceId);assert(source,'Missing direct effect '+sourceId);const value=source.EffectParam2;assert(Number.isSafeInteger(value),'Direct effect must be an explicit scalar');
+      params.push(formatParameter(value,format));numbers.push({value,format});joins.push({heroId,skillId:id,level:level.Level,slot,levelRowId:level.InternalId,table:'pve_new_effect',rowId:source.InternalId,field:'EffectParam2',arrayIndex:null,base:value,multiplier:1,addend:0,format,source:'direct-PveEffect-scalar'});continue;
+     }
+     assert.equal(mode,'0');assert.equal(formula,'0','Context-dependent benefit formula must remain withheld');
      const modifier=modifiers[Number(index)];assert(modifier,'Missing required level modifier');
      const source=maps[modifier.table].get(modifier.id);assert(source,'Missing source row '+modifier.id);
      const field=FIELDS[modifier.field],raw=source[field];

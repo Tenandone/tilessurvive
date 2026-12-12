@@ -45,7 +45,10 @@ const protectedScripts = d => [...d.querySelectorAll('script')].filter(s => /ads
 // additions, missing required notices or changes inside the new owner.
 function inheritedArticle(html, file) {
   const locale = file.split('/')[0], route = '/' + file.replace(/index\.html$/, '');
-  return Updates.validateAndStrip(html, locale, route, { required: true });
+  const clean=Updates.validateAndStrip(html, locale, route, { required: true });
+  const companions=require('./build-companions-266');
+  if (companions.modeFor(route)) assert(companions.validateOwnership(clean,locale,route));
+  return companions.validateAndStrip(clean,locale,route);
 }
 
 test('German JSON localization handles regional English tags without rewriting other languages or IDs', () => {
@@ -161,6 +164,11 @@ test('all 26 owned pages preserve existing advertisement/analytics/consent scrip
     if(parts[1]==='codes')expected=require('./build-gift-codes').project(require('./build-v3-platform').project(expected,parts[0],'/'+parts[0]+'/codes/'),parts[0]);
     // Apply the existing publisher/exclusion contract only to the historical
     // expectation. The current page must already satisfy it without repairs.
+    if(parts[1]==='database'&&parts[2]==='exclusive-gear'){
+      const gear=require('./build-266-gear'),page='/'+parts[0]+'/'+gear.gearRoute;
+      gear.validateOwnership(read(file),parts[0],page);
+      expected=gear.project(expected,parts[0],page);
+    }
     expected=Ads.project(expected,file);
     const published=read(file);
     assert.equal(Ads.project(published,file),published,'published AdSense policy already satisfied: '+file);

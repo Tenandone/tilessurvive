@@ -2,7 +2,7 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('fs'),path=require('path'),{parseHTML}=require('linkedom');
 const D=require('../data/client-heroes-52.json'),source=require('../data/hero-refinement-51.json'),B=require('./build-client-heroes-52'),{calculate}=require('../js/database-22');
 const root=path.resolve(__dirname,'..'),expected=[5,10,20,25,30,30,30,30,30,30,30,40,40,40];
-const read=f=>fs.readFileSync(path.join(root,f),'utf8');
+const historical=new Map();const read=f=>{if(f.includes('/database/exclusive-gear/')){if(!historical.has(f))historical.set(f,require('node:child_process').execFileSync('git',['show','a52d7ff4386c37ffc5896bab334603fdeed067a4:'+f],{cwd:root,encoding:'utf8',maxBuffer:5e6}));return historical.get(f);}return fs.readFileSync(path.join(root,f),'utf8');};
 const doc=h=>parseHTML(h).document;
 test('all 19 independently identified gear profiles use retained destination-level costs',()=>{
  assert(B.validate());assert.deepEqual(D.transitions.map(r=>r.cost),expected);
@@ -26,7 +26,7 @@ test('canonical dataset update is pure and preserves every unrelated dataset and
  const clean=structuredClone(next);clean.datasets.exclusive=database.datasets.exclusive;clean.datasets.skillBook=database.datasets.skillBook;clean.conflicts=database.conflicts;for(const key of ['client-exclusive-52','client-skill-book-52'])if(database.sources[key])clean.sources[key]=database.sources[key];else delete clean.sources[key];assert.deepEqual(clean,database);
  assert.deepEqual(B.updateDatasets(next),next);
 });
-test('six localized hubs publish the same corrected table, summary and cumulative calculator',()=>{
+test('historical six localized hubs retain the corrected level table, summary and calculator',()=>{
  for(const l of B.langs){const f=`${l}/database/exclusive-gear/index.html`,out=B.project(read(f),f),d=doc(out),form=d.querySelector('form[data-growth-form="exclusive"]');assert.equal(B.project(out,f),out);
   const rows=[...d.querySelector('#tableTitle').closest('section').querySelectorAll('table tbody tr')];assert.deepEqual(rows.slice(0,14).map(r=>Number(r.children[1].textContent)),expected);assert.equal(Number(rows[14].children[1].textContent),390);
   assert.equal(d.querySelector('.quick-stats .quick-stat:nth-child(4) span').textContent,'390');assert.equal(d.querySelector('.hero-meta .meta-pill:nth-child(2)').textContent,B.copy[l].band);
@@ -79,3 +79,5 @@ test('skill-book top tables, complete rows, summaries and calculators agree in s
  for(let from=1;from<=40;from++)for(let to=from;to<=40;to++){const total=D.skillBook.rows.filter(r=>r.from>=from&&r.to<=to).reduce((s,r)=>s+r.cost,0);assert.deepEqual(calculate(D.skillBook.rows,from,to,50),{total,held:50,shortage:Math.max(0,total-50)});}
  assert.equal(calculate(D.skillBook.rows,29,30).total,735);assert.equal(calculate(D.skillBook.rows,1,40).total,23555);assert.equal(calculate(D.skillBook.rows,1,41).error,'invalid');
 });
+
+test('current21locale gear hubs use all26 exact266star profiles and preserve legacy numbers only in fixtures',()=>{const Gear=require('./build-266-gear'),Content=require('./xssr-gear-content'),data=require('../data/exclusive-gear-266.json');for(const l of require('../data/i18n/locales.json').locales){const route='/'+l.code+'/database/exclusive-gear/',html=fs.readFileSync(path.join(root,route,'index.html'),'utf8');assert(Gear.validateOwnership(html,l.code,route));const d=doc(html),profiles=d.querySelectorAll('[data-gear-profile]');assert.equal(profiles.length,26);assert.equal(d.querySelectorAll('form[data-growth-form="exclusive"]').length,0);for(const p of data.profiles){const table=d.querySelector('[data-gear-profile="'+p.heroId+'"]');assert.equal(table.outerHTML,doc(Content.table(Content.localized(p,l.code),l.code,true)).querySelector('table').outerHTML);}}});

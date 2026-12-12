@@ -52,10 +52,10 @@ function makeDetails(capture,languageInput,heroIds=require('../data/xssr-heroes.
   const rankProfileId=profile(rankProfiles,'rank-six-steps',{rankGroups,totalFragments:cumulative});
   const gear=allGears.find(x=>x.InternalId===h.ExclusiveGear?.internalId);assert.equal(gear?.Survivor?.internalId,h.InternalId,'Gear binding mismatch');
   let gearCumulative=0;
-  const gearLevels=allGearLevels.filter(x=>x.GearId?.internalId===gear.InternalId).sort((a,b)=>a.Level-b.Level).map(r=>{
+  const gearLevels=allGearLevels.filter(x=>x.GearId?.internalId===gear.InternalId).sort((a,b)=>(a.Rank??a.Level)-(b.Rank??b.Level)||(a.RankSmall??0)-(b.RankSmall??0)).map(r=>{
    const c=cost(r.ItemNeed);assert.equal(c.itemId,gear.ItemNeed.internalId);gearCumulative+=c.quantity;
    const stat=id=>{const v=r.BenefitSe?.find(x=>x.benefit_id===id)?.benefit_value;assert(Number.isSafeInteger(v),'Unresolved integer gear stat');return v;};
-   return {clientRowId:r.InternalId,level:r.Level,cost:c,cumulativeQuantity:gearCumulative,skillDisplayParameters:r.GearSkillParam,descriptionTemplates:text(r.GearSkillDes),attack:stat(301825),defense:stat(301826),health:stat(301827),power:r.Power,combatSkillRowId:r.GearSkillSlg?.internalId||null};
+   return {clientRowId:r.InternalId,level:r.Level,...(Number.isInteger(r.Rank)?{rank:r.Rank,step:r.RankSmall,secondDescriptionTemplates:r.GearSkill2Des?text(r.GearSkill2Des):null,secondParameters:r.GearSkill2Param||[]}:{}),cost:c,cumulativeQuantity:gearCumulative,skillDisplayParameters:r.GearSkillParam,descriptionTemplates:text(r.GearSkillDes),attack:stat(301825),defense:stat(301826),health:stat(301827),power:r.Power,combatSkillRowId:r.GearSkillSlg?.internalId||null};
   });
   const gearProfileId=profile(gearProfiles,'exclusive-gear-cost',{levels:gearLevels.map(x=>({level:x.level,quantity:x.cost.quantity,cumulativeQuantity:x.cumulativeQuantity})),totalFragments:gearCumulative});
   const skills=h.SkillConfig.map(({key:skillId},slot)=>{

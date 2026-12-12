@@ -1,0 +1,1552 @@
+{
+ "t": {
+  "rewards": "Rewards",
+  "day": "Day {0}",
+  "state": "State",
+  "store": "Store",
+  "reset": "Restart",
+  "personal": "Solo",
+  "event": "Events",
+  "all": "All",
+  "items": "Item",
+  "hero": "Heroes",
+  "beast": "Behemoth",
+  "decoration": "Decoration",
+  "duration": "{0}d",
+  "permanent": "Permanent",
+  "stock": "Owned",
+  "rank": "No.",
+  "box": "Crates",
+  "skin": "Skin",
+  "need": "Requirements",
+  "season": "Season",
+  "pet": "Pets",
+  "goals": "Target",
+  "gear": "Signature Gear",
+  "points": "Points",
+  "alliance": "Alliance",
+  "attack": "Attack",
+  "main": "Winter Wonderland",
+  "winter": "7 Days of Winter",
+  "rules": "7 Days of Winter lasts for 7 days, with 3 sets of tasks unlocked each day. Complete the day's tasks to earn Heat Points, sending the hot air balloon higher and unlocking progress rewards. Tasks reset daily, and unclaimed Daily Task rewards will not be sent to you. Unclaimed progress rewards will be sent via mail after the event ends.",
+  "harvest": "Harvest Guardians",
+  "snow": "Snowball Showdown",
+  "personDesc": "Upgrade your season ship to boost Corrosion Resistance.",
+  "allyDesc": "Participate in season events to claim Deepsea Crude",
+  "progress": "Progress: ",
+  "resource": "Resources",
+  "toy": "Pawsome Toyland",
+  "ranks": [
+   "Legend",
+   "Master",
+   "Jade",
+   "Diamond",
+   "Platinum",
+   "Gold",
+   "Silver",
+   "Bronze"
+  ],
+  "task": [
+   "Use snowball x{0}",
+   "Complete Intel x{0}",
+   "Complete Infected Fiend Rally x{0}",
+   "Claim Daily Task Crate x{0}",
+   "Use {0} min of Speedups",
+   "Train {0} Troops of any level",
+   "Use Behemoth Cell x{0} for Behemoth Enhancement",
+   "Claim Daily Task Crate x{0}",
+   "Perform Advanced Recruitment or Targeted Draft x{0}",
+   "Complete Infected Fiend Rally x{0}",
+   "Use {0} min of Speedups",
+   "Claim Daily Task Crate x{0}",
+   "Challenge other Chiefs in the Arena x{0}"
+  ]
+ },
+ "items": [
+  [
+   "Mark (Pinchy)",
+   "Used to train the Pinchy."
+  ],
+  [
+   "Pet Egg (Pinchy)",
+   "Hatches the designated Pet: Pinchy."
+  ],
+  [
+   "Energy Canister",
+   "Use during Pearl Clash to boost your team's power. Expires when the event ends."
+  ],
+  [
+   "Harvest Coin",
+   "Exclusive currency earned during the Thanksgiving Feast event. Can be exchanged for rewards in the Harvest Market."
+  ],
+  [
+   "Pumpkin Bomb",
+   "Use the Pumpkin Bomb during the Harvest Guardians event to attack Infected for event rewards."
+  ],
+  [
+   "Harvest Chest",
+   "A chest earned by participating in events. Open it to receive rewards."
+  ],
+  [
+   "Harvest Fuel",
+   "Keeps the truck fueled up and rolling, carrying a full load of freshly harvested crops!"
+  ],
+  [
+   "Fresh Supplies",
+   "This gleaming golden crate is packed with festive goodies! Use it to give your truck a speed boost and race ahead with a full load of harvest treats."
+  ],
+  [
+   "Tomato Wrap",
+   "Tortillas filled with tomatoes, vegetables, and toppings. A staple in trade."
+  ],
+  [
+   "Heat Points",
+   "Use this during the 7-Day Ascent event to help the hot air balloon rise higher."
+  ],
+  [
+   "Support Point",
+   "Complete Support Tasks to earn Support Points. Reach State-wide Support Point milestones to unlock Support Bonuses."
+  ],
+  [
+   "Carnival Chest",
+   "A chest dropped from the Carnival Surprise event. Open it to get surprise rewards and Energy Drinks."
+  ],
+  [
+   "Pup Coin",
+   "Event currency used to spin the Lucky Wheel. Your highest Pup Coin record determines your ranking. Unused Pup Coins will be converted when the Pawsome Toyland event ends."
+  ],
+  [
+   "Energy Bar",
+   "A bone-shaped Energy Bar that provides stamina. Use one to start each round. Unused Energy Bars will be cleared when the Pawsome Toyland event ends."
+  ],
+  [
+   "Squeaky Duck",
+   "Give it a bite and hear it quack! Your pup will love carrying it around."
+  ],
+  [
+   "Wiggly Bone",
+   "A wiggly little bone for your pup to chew to its heart's content!"
+  ],
+  [
+   "Mark (Puffy)",
+   "Used to train the Puffy."
+  ],
+  [
+   "Pet Egg (Puffy)",
+   "Hatches the designated Pet: Puffy."
+  ],
+  [
+   "Radiant Stone (Puffy)",
+   "A rare material used to unlock the Puffy's Radiant Form."
+  ],
+  [
+   "Harvest Ticket",
+   "Used to participate in Push & Harvest. Each attempt consumes a certain number of Harvest Tickets."
+  ],
+  [
+   "Harvest Ticket Pack Coupon",
+   "Grants discount when purchasing a Harvest Ticket Pack. Only one coupon can be used during the event, so choose your pack carefully. This coupon will be converted when the event ends."
+  ],
+  [
+   "Extra Tray",
+   "Adds an extra tray to the conveyor belt."
+  ],
+  [
+   "Shuffle",
+   "Shuffles the launchers in the queue."
+  ],
+  [
+   "Launcher Picker",
+   "Allows you to select any launcher in the queue."
+  ],
+  [
+   "Super Launcher",
+   "Select a color to summon a Super Launcher and clear all pixels of that color."
+  ],
+  [
+   "Revive",
+   "Revive and turn the tide to keep playing!"
+  ],
+  [
+   "Harvest Basket",
+   "Donate Harvest Baskets to show your Alliance some love and advance Feast preparations."
+  ],
+  [
+   "Vulcan",
+   "Used to recruit and upgrade the Hero, Vulcan"
+  ],
+  [
+   "Vulcan (Fragment)",
+   "Used to recruit and upgrade the Hero, Vulcan"
+  ],
+  [
+   "Skyburner (Fragment)",
+   "Used to enhance Vulcan's signature weapon, Skyburner."
+  ],
+  [
+   "Skin: Thunderwing Reaper",
+   "Obtained from Rising Legend."
+  ],
+  [
+   "Christmas Snow Globe",
+   "During Christmas Treasures, draw a Wishing Turtle to earn Christmas Snow Globes. Once you've collected the required amount, they'll automatically be exchanged for rewards. Any remaining collectibles will be cleared when the event ends."
+  ],
+  [
+   "Christmas Stocking",
+   "Use Christmas Stockings to open mystery boxes in the Christmas Mystery Box event."
+  ],
+  [
+   "Wish Candle",
+   "During Cozy Candlelight, draw a Wishing Turtle to earn Wish Candles. Once you've collected the required amount, they'll automatically be exchanged for rewards. Any remaining collectibles will be cleared when the event ends."
+  ],
+  [
+   "Legendary Christmas Crate",
+   "Obtained from Christmas Mystery Box. Open to claim the rewards inside."
+  ],
+  [
+   "Epic Christmas Crate",
+   "Obtained from Christmas Mystery Box. Open to claim the rewards inside."
+  ],
+  [
+   "Rare Christmas Crate",
+   "Obtained from Christmas Mystery Box. Open to claim the rewards inside."
+  ],
+  [
+   "Mystery Box Coupon",
+   "Used for a special discount on Mystery Box packs to get great rewards! It will be converted when the event ends."
+  ],
+  [
+   "Chew Ring",
+   "Chew it, roll it, chase it! Endless fun for your pup."
+  ],
+  [
+   "Treat Ball",
+   "One little nibble, and out tumble the treats!"
+  ],
+  [
+   "Crinkle Bag",
+   "Crinkle, crinkle! That rustling sound is just begging for a playful pounce!"
+  ],
+  [
+   "Tug Rope",
+   "Grab one end and let your pup grab the other. Let the tug-of-war begin!"
+  ],
+  [
+   "Bouncy Frog",
+   "This little frog hops around, and your pup leaps after it!"
+  ],
+  [
+   "Toy Car",
+   "Watch the little car zoom ahead with your pup racing after it!"
+  ],
+  [
+   "Mini Tennis Ball",
+   "A bouncy little tennis ball for your pup to fetch."
+  ],
+  [
+   "Mini Soccer Ball",
+   "A nudge of the nose, a tap of the paw. Time for puppy soccer!"
+  ],
+  [
+   "Mini Basketball",
+   "The little basketball bounces, and your pup jumps after it!"
+  ],
+  [
+   "Mini Baseball",
+   "Toss the little baseball and wait for your pup to bring it back."
+  ],
+  [
+   "Football",
+   "It rolls this way and that, sending your pup on a playful chase!"
+  ],
+  [
+   "Spiky Ball",
+   "Soft, rounded spikes make this ball fun to chew and play with."
+  ],
+  [
+   "Bone Flying Disc",
+   "Toss the bone-shaped flying disc and watch your pup catch it and bring it back!"
+  ],
+  [
+   "Tri-Grip Flying Disc",
+   "Three handy cutouts make this flying disc a breeze for your pup to pick up!"
+  ],
+  [
+   "Puppy Beach Umbrella",
+   "A shady little spot for your pup to relax by the beach."
+  ],
+  [
+   "Ducky Swim Ring",
+   "Let your pup hop aboard the cool duck float and drift along!"
+  ],
+  [
+   "Puppy Snorkel Set",
+   "Goggles on, snorkel ready! A whole underwater world awaits your pup!"
+  ],
+  [
+   "Flamingo Pool Float",
+   "Let your pup lounge on the flamingo float and gently bob with the waves."
+  ],
+  [
+   "Pawprint Surfboard",
+   "Watch your pup ride the waves on a pawprint surfboard!"
+  ],
+  [
+   "Bone Sand Bucket",
+   "Scoop up sand, bury treasures, and dig up surprises with your pup!"
+  ],
+  [
+   "Bone Snowboard",
+   "Watch your pup glide down a snowy slope on a snowboard!"
+  ],
+  [
+   "Puppy Ski Goggles",
+   "Goggles on! Your pup's ready for some snowy fun, wind and all!"
+  ],
+  [
+   "Pawprint Sled",
+   "All aboard! Take your pup on a snowy sled ride."
+  ],
+  [
+   "Puppy Snow Tube",
+   "Watch your pup spin down a snowy slope in a snow tube!"
+  ],
+  [
+   "Puppy Winter Hat",
+   "A cozy hat to keep your pup's ears warm during snowy adventures."
+  ],
+  [
+   "Puppy Snow Boots",
+   "Slip these little boots on your pup and let the snowy adventures begin!"
+  ],
+  [
+   "Puppy Hurdle",
+   "A little hop, and your pup clears the hurdle!"
+  ],
+  [
+   "Puppy Balance Bridge",
+   "One paw at a time! Can your pup make it across without a wobble?"
+  ],
+  [
+   "Puppy Agility Tunnel",
+   "In goes your pup, and out pops a happy little face!"
+  ],
+  [
+   "Puppy Jump Hoop",
+   "Watch your pup leap right through the tire hoop!"
+  ],
+  [
+   "Puppy Weave Poles",
+   "Weave left and right through the poles with quick, clever turns!"
+  ],
+  [
+   "Bone Seesaw",
+   "Step by step, your pup makes the bone-shaped seesaw tip and tilt!"
+  ],
+  [
+   "Puppy Treadmill",
+   "Get those paws moving! Let your pup enjoy a run indoors."
+  ],
+  [
+   "Puppy Play Gym",
+   "Loaded with dangling toys for your pup to pounce on and bite!"
+  ],
+  [
+   "Bone Barbell Rack",
+   "Three rows of bone-shaped weights! Which one will your pup pick first?"
+  ],
+  [
+   "Drumstick Wobbler",
+   "Pounce on the drumstick and watch it wobble right back!"
+  ],
+  [
+   "Bone Castle Slide",
+   "Climb up the bone castle and whoosh down the slide!"
+  ],
+  [
+   "Captain Paws",
+   "All aboard the Captain Paws! Your pup's the captain of this rocking little boat!"
+  ],
+  [
+   "Puppy Balloon Swing",
+   "Let your pup swing through the air and dream of flying!"
+  ],
+  [
+   "Royal Trampoline",
+   "A little crown-shaped trampoline for your pup to bounce with joy!"
+  ],
+  [
+   "Puppy Skate Park",
+   "Skateboard ready! Watch your pup roll down the ramps!"
+  ],
+  [
+   "Puprachute",
+   "Let your pup catch the breeze and soar through the sky!"
+  ],
+  [
+   "Puppy Sailboat",
+   "Set sail with your pup and explore wherever the wind takes you!"
+  ],
+  [
+   "Puppy Dive Pod",
+   "Diving helmet on! Your pup's off to explore the wonders of the deep!"
+  ],
+  [
+   "Bunbun",
+   "A mischievous and adorable little bunny who loves decorating everything with flowers."
+  ],
+  [
+   "Curly",
+   "Its overalls have two pockets: one for pinecones, and the other for pinecones too precious to eat."
+  ],
+  [
+   "Gaspy",
+   "A little hamster who's easily surprised and tends to overreact to just about everything."
+  ],
+  [
+   "Hugsy",
+   "A warm and friendly little hedgehog who regularly softens its prickles just so it can give its friends a proper hug."
+  ],
+  [
+   "Whizzy",
+   "What's the fairest way to share a treat? One push of those glasses, and the answer is clear!"
+  ],
+  [
+   "Chirpy",
+   "A little sparrow who loves gossip and turns every juicy bit of news into a catchy rhyme."
+  ],
+  [
+   "Ribbit",
+   "A little frog who loves looking pretty. Before every tea party, it makes sure its floral collar is perfectly straight."
+  ],
+  [
+   "Snoozy",
+   "This cat cares about only two things: whether its cat biscuits are crispy enough and whether its cushion gets enough sunshine."
+  ],
+  [
+   "MooMoo",
+   "Waking up the whole farm with one mighty moo is what MooMoo does best."
+  ],
+  [
+   "Pockets",
+   "This little pig loves stuffing everything into its overalls pockets, especially those round buttons it just can't bear to throw away."
+  ],
+  [
+   "Puffball",
+   "A fluffy little sheep who loves curling up into a ball and basking in the sunshine."
+  ],
+  [
+   "BaaBaa",
+   "This little goat has poor eyesight. Even with glasses on, it still has to get up close to see things clearly."
+  ],
+  [
+   "Hoppy",
+   "A bouncy little pony who loves hopping around and always seems to lose its hat along the way."
+  ],
+  [
+   "Stompy",
+   "A stubborn little donkey who refuses to let go of its beloved carrot, even when it's time to sleep."
+  ],
+  [
+   "Clucky",
+   "The moment it puts on its apron, it's ready to whip up breakfast. And when breakfast is ready, it'll announce it with three enthusiastic clucks!"
+  ],
+  [
+   "Quacky",
+   "A proud little sailor in an anchor hat, directing fallen leaves to dock at the edge of the pond."
+  ],
+  [
+   "Bowtie",
+   "This little bat always keeps its yellow bow tie perfectly straight. It especially loves attending class upside down."
+  ],
+  [
+   "Dozy",
+   "This bear feels safe only with its nightcap on. It's best at claiming to be listening while keeping its eyes shut."
+  ],
+  [
+   "Buttons",
+   "This little badger always keeps chalk in its overalls pocket. Its favorite pastime is turning underground tunnels into tricky mazes."
+  ],
+  [
+   "Rascal",
+   "The neater this fox buttons its vest, the more likely it is already plotting its next prank."
+  ],
+  [
+   "Satchel",
+   "Textbooks take up just one corner of this raccoon's satchel. The rest is strictly reserved for late-night snacks."
+  ],
+  [
+   "Prof. Hoot",
+   "This owl loves teaching with one eye open and the other closed, yet somehow never misses a single student dozing off."
+  ],
+  [
+   "Lovey",
+   "Usually all smiles, this lion suddenly gets so nervous when approaching the hippo with a bouquet that all it can do is smile."
+  ],
+  [
+   "Grumpy",
+   "This jealous little zebra tugs at its neckerchief and mutters that the bouquet isn't even that pretty."
+  ],
+  [
+   "Stretch",
+   "This giraffe loves a bit of gossip. With one stretch of its neck, it managed to hear the entire confession!"
+  ],
+  [
+   "Memo",
+   "This elephant is the best at keeping secrets. It quietly jots down the date of the confession on a note and slips it into its vest pocket."
+  ],
+  [
+   "Smitten",
+   "The blue hat used to be this hippo's most prized possession. But after receiving flowers, it doesn't even notice that its hat is crooked."
+  ],
+  [
+   "Shadow",
+   "This wolf can't hide its smug grin beneath its red hood. After all, it was the one who picked the spot for the hippo."
+  ],
+  [
+   "Groovy",
+   "Headphones are practically glued to this gorilla's head. It loves listening to raindrops drum against broad leaves."
+  ],
+  [
+   "Drowsy",
+   "This sloth takes lights-out time very seriously, but even during room checks, it can't bear to put down its pillow with a crescent moon design."
+  ],
+  [
+   "Scout",
+   "This little toucan loves leading the way in its straw hat. It knows every fork in the road, but can't resist taking a detour to enjoy the scenery."
+  ],
+  [
+   "Sleuth",
+   "Its goggles are almost always perched on its forehead. It has a habit of following two clues at once, one with each eye."
+  ],
+  [
+   "Crafty",
+   "This little croc always keeps tools in its overalls pockets. Whenever it hears a floorboard creak, it just can't resist fixing it."
+  ],
+  [
+   "Citrus",
+   "This capybara has a knack for picking the sweetest oranges and loves balancing the very sweetest one on its head."
+  ],
+  [
+   "Captain",
+   "Its golden buttons are always polished to a shine. It tries its best to look stern and dignified, but always ends up smiling at visitors first."
+  ],
+  [
+   "Waddles",
+   "This emperor penguin loves welcoming guests in its red cape and can remember every visitor's name."
+  ],
+  [
+   "Skipper",
+   "This walrus never travels without its golden compass. Even on the most familiar route, it still has to glance down and check it."
+  ],
+  [
+   "Bubbles",
+   "This little seal loves wearing its top hat at a jaunty angle, but when introducing the next act, it pronounces every word perfectly clearly."
+  ],
+  [
+   "Boomer",
+   "The moment this mammoth ties on its red bandana, it's ready to play bass. It loves getting the front row stomping along to the bassline."
+  ],
+  [
+   "Rumble",
+   "This rhino loves studded leather jackets and distorted guitars. No matter how loud the volume gets, it always wishes it could turn it up even more."
+  ],
+  [
+   "Screech",
+   "With its spiky teal hair, this sabertooth loves belting out the chorus so loudly that even the ice caves echo back."
+  ],
+  [
+   "Squeaky",
+   "Normally, this sloth moves so slowly that even its leather jacket zipper barely makes a sound. But when it comes to hitting high notes, it's always ready to show off."
+  ],
+  [
+   "Rexy",
+   "This king is particular about every detail of its red robe and golden crown. Nothing pleases it more than being told how majestic it looks when it smiles."
+  ],
+  [
+   "Queenie",
+   "Her crown is always perfectly straight, and nothing bothers her more than a crooked napkin at the banquet table."
+  ],
+  [
+   "Trixie",
+   "She loves dancing in her starry dress and never forgets to bend down to greet her shorter friends."
+  ],
+  [
+   "Dash",
+   "Its red-feathered helmet is never crooked. It loves being first in line, but when standing guard, it shows remarkable patience."
+  ],
+  [
+   "Community Contributor (7d)",
+   "Unlocks the Community Contributor Frame for 7 days."
+  ],
+  [
+   "Community Contributor (14d)",
+   "Unlocks the Community Contributor Frame for 14 days."
+  ],
+  [
+   "Community Contributor (90d)",
+   "Unlocks the Community Contributor Frame for 90 days."
+  ],
+  [
+   "Pearl Tide (7d)",
+   "Unlocks the Pearl Tide Frame for 7 days."
+  ],
+  [
+   "Christmas Pinball",
+   "Use Christmas Pinballs in the Candy Pinballs event to earn rewards."
+  ],
+  [
+   "Pinball Pack Discount Coupon",
+   "Use this coupon to purchase eligible Christmas Pinball Packs at a discounted price."
+  ],
+  [
+   "Gingerheart",
+   "During Holiday Baking, land Pinballs in slots marked with a Gingerheart to collect them. Once you've collected the required amount, they'll automatically be exchanged for rewards. Any remaining collectibles will be cleared when the event ends."
+  ],
+  [
+   "Christmas Wreath",
+   "During Wreath Celebration, land Pinballs in slots marked with a Christmas Wreath to collect them. Once you've collected the required amount, they'll automatically be exchanged for rewards. Any remaining collectibles will be cleared when the event ends."
+  ],
+  [
+   "Harvest Chest",
+   "Chance to receive the following rewards:"
+  ],
+  [
+   "Solo Points",
+   "Earn enough Solo Points in Pearl Clash to claim progress rewards."
+  ],
+  [
+   "Festive Hammer",
+   "Use Festive Hammers to spin the wheel in Christmas Village and work with your friends to advance construction."
+  ],
+  [
+   "Star Key",
+   "Complete buildings in Christmas Village to earn Star Keys. Collect 4 to manually open a Christmas Ally Chest."
+  ],
+  [
+   "Turkey Feast Town (Permanent)",
+   "Unlocks the Turkey Feast Town Power Plant skin permanently."
+  ],
+  [
+   "Turkey Feast Town (30d)",
+   "Unlocks the Turkey Feast Town Power Plant skin for 30 days."
+  ],
+  [
+   "Turkey Feast Town (14d)",
+   "Unlocks the Turkey Feast Town Power Plant skin for 14 days."
+  ],
+  [
+   "Turkey Feast Town (7d)",
+   "Unlocks the Turkey Feast Town Power Plant skin for 7 days."
+  ],
+  [
+   "Turkey Feast Town (3d)",
+   "Unlocks the Turkey Feast Town Power Plant skin for 3 days."
+  ],
+  [
+   "Turkey Feast Town (1d)",
+   "Unlocks the Turkey Feast Town Power Plant skin for 1 day."
+  ],
+  [
+   "Turkey Tycoon (Permanent)",
+   "Unlocks the Turkey Tycoon March skin permanently."
+  ],
+  [
+   "Turkey Tycoon (30d)",
+   "Unlocks the Turkey Tycoon March skin for 30 days."
+  ],
+  [
+   "Turkey Tycoon (14d)",
+   "Unlocks the Turkey Tycoon March skin for 14 days."
+  ],
+  [
+   "Turkey Tycoon (7d)",
+   "Unlocks the Turkey Tycoon March skin for 7 days."
+  ],
+  [
+   "Turkey Tycoon (3d)",
+   "Unlocks the Turkey Tycoon March skin for 3 days."
+  ],
+  [
+   "Turkey Tycoon (1d)",
+   "Unlocks the Turkey Tycoon March skin for 1 day."
+  ],
+  [
+   "Feast from Above (Permanent)",
+   "Unlocks the Feast from Above Power Plant Effect permanently."
+  ],
+  [
+   "Feast from Above (30d)",
+   "Unlocks the Feast from Above Power Plant Effect for 30 days."
+  ],
+  [
+   "Feast from Above (14d)",
+   "Unlocks the Feast from Above Power Plant Effect for 14 days."
+  ],
+  [
+   "Feast from Above (7d)",
+   "Unlocks the Feast from Above Power Plant Effect for 7 days."
+  ],
+  [
+   "Feast from Above (3d)",
+   "Unlocks the Feast from Above Power Plant Effect for 3 days."
+  ],
+  [
+   "Feast from Above (1d)",
+   "Unlocks the Feast from Above Power Plant Effect for 1 day."
+  ],
+  [
+   "Autumn Foodie (Permanent)",
+   "Unlocks the Autumn Foodie Frame permanently."
+  ],
+  [
+   "Harvest Tycoon (Permanent)",
+   "Unlocks the Harvest Tycoon title permanently."
+  ],
+  [
+   "Harvest Call (Permanent)",
+   "Unlocks the Harvest Call chat bubble permanently."
+  ],
+  [
+   "Harvest Lounge (Permanent)",
+   "Unlocks the Harvest Lounge name card permanently."
+  ],
+  [
+   "Mushroom Springs (Permanent)",
+   "Unlocks the Mushroom Springs Power Plant skin permanently."
+  ],
+  [
+   "Mushroom Springs (30d)",
+   "Unlocks the Mushroom Springs Power Plant skin for 30 days."
+  ],
+  [
+   "Mushroom Springs (14d)",
+   "Unlocks the Mushroom Springs Power Plant skin for 14 days."
+  ],
+  [
+   "Mushroom Springs (7d)",
+   "Unlocks the Mushroom Springs Power Plant skin for 7 days."
+  ],
+  [
+   "Mushroom Springs (3d)",
+   "Unlocks the Mushroom Springs Power Plant skin for 3 days."
+  ],
+  [
+   "Mushroom Springs (1d)",
+   "Unlocks the Mushroom Springs Power Plant skin for 1 day."
+  ],
+  [
+   "Sauna Shroom (Permanent)",
+   "Unlocks the Sauna Shroom March skin permanently."
+  ],
+  [
+   "Sauna Shroom (30d)",
+   "Unlocks the Sauna Shroom March skin for 30 days."
+  ],
+  [
+   "Sauna Shroom (14d)",
+   "Unlocks the Sauna Shroom March skin for 14 days."
+  ],
+  [
+   "Sauna Shroom (7d)",
+   "Unlocks the Sauna Shroom March skin for 7 days."
+  ],
+  [
+   "Sauna Shroom (3d)",
+   "Unlocks the Sauna Shroom March skin for 3 days."
+  ],
+  [
+   "Sauna Shroom (1d)",
+   "Unlocks the Sauna Shroom March skin for 1 day."
+  ],
+  [
+   "Cozy Soak",
+   "Unlocks the sticker: Cozy Soak"
+  ],
+  [
+   "Turkey Chef",
+   "Unlocks the sticker: Turkey Chef"
+  ],
+  [
+   "Cornucopia",
+   "Golden pumpkins and fragrant corn! The Cornucopia is brimming with autumn's bounty, bringing the joy of the harvest right home!"
+  ],
+  [
+   "Turkey's Grand Tour",
+   "Golden feathers catch the breeze as the wheels carry autumn along. Songs of the harvest echo from the fields all the way to the clouds."
+  ],
+  [
+   "Pearl Tide (Permanent)",
+   "Unlocks the Pearl Tide Frame permanently."
+  ],
+  [
+   "Pearl Tide (30d)",
+   "Unlocks the Pearl Tide Frame for 30 days."
+  ],
+  [
+   "Pearl Tide (14d)",
+   "Unlocks the Pearl Tide Frame for 14 days."
+  ],
+  [
+   "Pearl Tide (3d)",
+   "Unlocks the Pearl Tide Frame for 3 days."
+  ],
+  [
+   "Pearl Tide (1d)",
+   "Unlocks the Pearl Tide Frame for 1 day."
+  ],
+  [
+   "Community Contributor (3d)",
+   "Unlocks the Community Contributor Frame for 3 days."
+  ],
+  [
+   "Community Contributor (1d)",
+   "Unlocks the Community Contributor Frame for 1 day."
+  ],
+  [
+   "Frank: Gold!",
+   "Unlocks the sticker: Frank: Gold!"
+  ],
+  [
+   "Frank: Toy!",
+   "Unlocks the sticker: Frank: Toy!"
+  ],
+  [
+   "Frank: Dizzy",
+   "Unlocks the sticker: Frank: Dizzy"
+  ],
+  [
+   "Frank: Here I Come",
+   "Unlocks the sticker: Frank: Here I Come"
+  ],
+  [
+   "Frank: Remote Fail",
+   "Unlocks the sticker: Frank: Remote Fail"
+  ],
+  [
+   "Snapping Turtle Feed",
+   "Season · Season"
+  ],
+  [
+   "Certification EXP",
+   "Gain Certification EXP to improve the Certification Level."
+  ],
+  [
+   "Buy 1, Get 1 (Coupon) / Snowball Pack BOGO Coupon",
+   "Use this coupon when purchasing eligible packs to receive 1 extra reward. Gems issued separately from the pack's item rewards, as well as Alliance Rewards, are excluded from the bonus. • Use this coupon to claim an extra reward when purchasing an eligible Snowball Pack."
+  ],
+  [
+   "Buy 1, Get 3 (Coupon)",
+   "Use this coupon when purchasing eligible packs to receive 3 extra rewards. Gems issued separately from the pack's item rewards, as well as Alliance Rewards, are excluded from the bonus."
+  ],
+  [
+   "Feast Prep Gifts Coupon",
+   "Used for a special discount on Feast Prep Gifts to get great rewards! Only one coupon may be redeemed during the event. Any unused coupons will be converted after the event."
+  ],
+  [
+   "Custom Harvest Express Crate",
+   "Choose any one of the following items as your reward. This crate will be converted when the event ends:"
+  ],
+  [
+   "Map Sticker: Flee",
+   "Use to unlock the Map Sticker: Flee. (Cannot be used in chat.)"
+  ],
+  [
+   "Map Sticker: Nervous",
+   "Use to unlock the Map Sticker: Nervous. (Cannot be used in chat.)"
+  ],
+  [
+   "Custom Title Crate",
+   "Choose one Title or Skin Ticket:"
+  ],
+  [
+   "Custom March Skin Crate",
+   "Choose one March Skin or Skin Ticket:"
+  ],
+  [
+   "Pawsome Planet (Permanent)",
+   "Unlocks the Pawsome Planet Frame permanently."
+  ],
+  [
+   "Pawsome Planet (30d)",
+   "Unlocks the Pawsome Planet Frame for 30 days."
+  ],
+  [
+   "Pawsome Planet (14d)",
+   "Unlocks the Pawsome Planet Frame for 14 days."
+  ],
+  [
+   "Pawsome Planet (7d)",
+   "Unlocks the Pawsome Planet Frame for 7 days."
+  ],
+  [
+   "Pawsome Planet (3d)",
+   "Unlocks the Pawsome Planet Frame for 3 days."
+  ],
+  [
+   "Pawsome Planet (1d)",
+   "Unlocks the Pawsome Planet Frame for 1 day."
+  ],
+  [
+   "Ace Player (Permanent)",
+   "Unlocks the Ace Player title permanently."
+  ],
+  [
+   "Ace Player (30d)",
+   "Unlocks the Ace Player title for 30 days."
+  ],
+  [
+   "Ace Player (14d)",
+   "Unlocks the Ace Player title for 14 days."
+  ],
+  [
+   "Ace Player (7d)",
+   "Unlocks the Ace Player title for 7 days."
+  ],
+  [
+   "Ace Player (3d)",
+   "Unlocks the Ace Player title for 3 days."
+  ],
+  [
+   "Ace Player (1d)",
+   "Unlocks the Ace Player title for 1 day."
+  ],
+  [
+   "Lord of Civilization S3 (Permanent)",
+   "Unlocks the Rising Legend S3 title: Lord of Civilization S3 permanently."
+  ],
+  [
+   "Dauntless Pioneer S3 (Permanent)",
+   "Unlocks the Rising Legend S3 title: Dauntless Pioneer S3 permanently."
+  ],
+  [
+   "Rising Star S3 (Permanent)",
+   "Unlocks the Rising Legend S3 title: Rising Star S3 permanently."
+  ],
+  [
+   "Words of Glory S3 (Permanent)",
+   "Unlocks the Rising Legend S3 chat bubble: Words of Glory S3 permanently."
+  ],
+  [
+   "Crown of Glory S3 (Permanent)",
+   "Unlocks the Rising Legend S3 frame: Crown of Glory S3 permanently."
+  ],
+  [
+   "Ultimate Crown (60d)",
+   "Unlocks the Rising Legend frame: Ultimate Crown for 60 days."
+  ],
+  [
+   "Frostlight Sovereign",
+   "Born in the depths of an ancient glacier, this mighty Behemoth has absorbed the power of the aurora over countless polar nights. As the undisputed ruler of the polar skies, a single beat of its wings summons a tempest that darkens the heavens, while a barrage of razor-sharp ice feathers tears through enemy ranks in an instant. Only those strong enough to conquer the hundred newly opened stages of Honor Expedition can earn its allegiance and fight alongside it to turn the tide of battle."
+  ],
+  [
+   "Custom Decoration Crate",
+   "Use to choose one of the following rewards."
+  ],
+  [
+   "Pawsome Toyland Sticker Crate I",
+   "Use to choose one of the following item."
+  ],
+  [
+   "Pawsome Toyland Sticker Crate II",
+   "Use to choose one of the following item."
+  ],
+  [
+   "Candy Cane",
+   "Exchange for rewards in the Cedar Market."
+  ],
+  [
+   "1 Freshwater",
+   "Grants your Settlement 1 Freshwater"
+  ],
+  [
+   "10 Freshwater",
+   "Grants your Settlement 10 Freshwater."
+  ],
+  [
+   "100 Freshwater",
+   "Grants your Settlement 100 Freshwater."
+  ],
+  [
+   "1K Freshwater",
+   "Grants your Settlement 1K Freshwater."
+  ],
+  [
+   "10K Freshwater",
+   "Grants your Settlement 10K Freshwater."
+  ],
+  [
+   "100K Freshwater",
+   "Grants your Settlement 100K Freshwater."
+  ],
+  [
+   "1M Freshwater",
+   "Grants your Settlement 1M Freshwater."
+  ],
+  [
+   "1 Fuel",
+   "Grants your Settlement 1 Fuel"
+  ],
+  [
+   "10 Fuel",
+   "Grants your Settlement 10 Fuel."
+  ],
+  [
+   "100 Fuel",
+   "Grants your Settlement 100 Fuel."
+  ],
+  [
+   "1K Fuel",
+   "Grants your Settlement 1K Fuel."
+  ],
+  [
+   "10K Fuel",
+   "Grants your Settlement 10K Fuel."
+  ],
+  [
+   "100K Fuel",
+   "Grants your Settlement 100K Fuel."
+  ],
+  [
+   "1M Fuel",
+   "Grants your Settlement 1M Fuel."
+  ],
+  [
+   "Island Golden Egg",
+   "A special golden egg awarded to Chiefs who become their Force's MVP during the current Pearl Clash event. It will be automatically shared in the State chat."
+  ],
+  [
+   "Snowflake Soda",
+   "Use Snowflake Soda in Christmas Express to move the Gift Train forward and accumulate Solo Mileage."
+  ],
+  [
+   "Double Boost",
+   "Automatically activates when obtained, doubling the distance traveled for a limited time."
+  ],
+  [
+   "Custom Christmas Express Crate",
+   "Choose any one of the following items as your reward. This crate will be converted when the event ends:"
+  ],
+  [
+   "Mark (Stellar)",
+   "Used to train Stellar."
+  ],
+  [
+   "Pet Egg (Stellar)",
+   "Hatches the designated Pet: Stellar."
+  ],
+  [
+   "Snowball",
+   "Throw snowballs at snowmites in Snowball Showdown to earn event rewards."
+  ],
+  [
+   "Snowball Pack Coupon",
+   "Use this coupon to receive a discount when purchasing eligible Snowball Packs."
+  ],
+  [
+   "Crystal Coin",
+   "Earned in Snowball Showdown. Can be exchanged for rewards in the Crystal Market."
+  ],
+  [
+   "Customized Deals",
+   "Select one of the following Rewards:"
+  ],
+  [
+   "Snowman Gift Center (Permanent)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Snowman Gift Center (30d)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Snowman Gift Center (14d)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Snowman Gift Center (7d)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Snowman Gift Center (3d)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Snowman Gift Center (1d)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Snowman Reindeer (Permanent)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Snowman Reindeer (30d)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Snowman Reindeer (14d)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Snowman Reindeer (7d)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Snowman Reindeer (3d)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Snowman Reindeer (1d)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Christmas Garland (Permanent)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Christmas Garland (30d)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Christmas Garland (14d)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Christmas Garland (7d)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Christmas Garland (3d)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Christmas Garland (1d)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Jingle Bells (Permanent)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Christmas Party Star (Permanent)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Reindeer Greeting (Permanent)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Cozy Christmas (Permanent)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Snowman Gift Center · Snow King (Permanent)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Snow King's Crown",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Yum!",
+   "🎄 Events · Events • 🎄 Events · Skin"
+  ],
+  [
+   "Oops!",
+   "🎄 Events · Events • 🎄 Events · Skin"
+  ],
+  [
+   "Cinema in Time (Permanent)",
+   "Decoration · Skin"
+  ],
+  [
+   "Cinema in Time (30d)",
+   "Decoration · Skin"
+  ],
+  [
+   "Cinema in Time (14d)",
+   "Decoration · Skin"
+  ],
+  [
+   "Cinema in Time (7d)",
+   "Decoration · Skin"
+  ],
+  [
+   "Cinema in Time (3d)",
+   "Decoration · Skin"
+  ],
+  [
+   "Cinema in Time (1d)",
+   "Decoration · Skin"
+  ],
+  [
+   "Popcorn Cruiser (Permanent)",
+   "Decoration · Skin"
+  ],
+  [
+   "Popcorn Cruiser (30d)",
+   "Decoration · Skin"
+  ],
+  [
+   "Popcorn Cruiser (14d)",
+   "Decoration · Skin"
+  ],
+  [
+   "Popcorn Cruiser (7d)",
+   "Decoration · Skin"
+  ],
+  [
+   "Popcorn Cruiser (3d)",
+   "Decoration · Skin"
+  ],
+  [
+   "Popcorn Cruiser (1d)",
+   "Decoration · Skin"
+  ],
+  [
+   "Rise of the Gingerbread King",
+   "🎄 Events · Decoration"
+  ],
+  [
+   "Runaway Reindeer",
+   "🎄 Events · Decoration"
+  ],
+  [
+   "Prismatic Shell Heart (Permanent)",
+   "Season · Season"
+  ],
+  [
+   "Prismatic Shell Heart (45d)",
+   "Season · Season"
+  ],
+  [
+   "Prismatic Shell Heart (30d)",
+   "Season · Season"
+  ],
+  [
+   "Prismatic Shell Heart (14d)",
+   "Season · Season"
+  ],
+  [
+   "Prismatic Shell Heart (7d)",
+   "Season · Season"
+  ],
+  [
+   "Prismatic Shell Heart (3d)",
+   "Season · Season"
+  ],
+  [
+   "Prismatic Shell Heart (1d)",
+   "Season · Season"
+  ],
+  [
+   "Prismatic Surf Party (Permanent)",
+   "Season · Season"
+  ],
+  [
+   "Prismatic Surf Party (45d)",
+   "Season · Season"
+  ],
+  [
+   "Prismatic Surf Party (30d)",
+   "Season · Season"
+  ],
+  [
+   "Prismatic Surf Party (14d)",
+   "Season · Season"
+  ],
+  [
+   "Prismatic Surf Party (7d)",
+   "Season · Season"
+  ],
+  [
+   "Prismatic Surf Party (3d)",
+   "Season · Season"
+  ],
+  [
+   "Prismatic Surf Party (1d)",
+   "Season · Season"
+  ],
+  [
+   "Legendary Voyage (Permanent)",
+   "Season · Season"
+  ],
+  [
+   "Legendary Voyage (45d)",
+   "Season · Season"
+  ],
+  [
+   "Legendary Voyage (30d)",
+   "Season · Season"
+  ],
+  [
+   "Legendary Voyage (14d)",
+   "Season · Season"
+  ],
+  [
+   "Legendary Voyage (7d)",
+   "Season · Season"
+  ],
+  [
+   "Legendary Voyage (3d)",
+   "Season · Season"
+  ],
+  [
+   "Legendary Voyage (1d)",
+   "Season · Season"
+  ],
+  [
+   "Navigator's Call (Permanent)",
+   "Season · Season"
+  ],
+  [
+   "Navigator's Call (45d)",
+   "Season · Season"
+  ],
+  [
+   "Navigator's Call (30d)",
+   "Season · Season"
+  ],
+  [
+   "Navigator's Call (14d)",
+   "Season · Season"
+  ],
+  [
+   "Navigator's Call (7d)",
+   "Season · Season"
+  ],
+  [
+   "Navigator's Call (3d)",
+   "Season · Season"
+  ],
+  [
+   "Navigator's Call (1d)",
+   "Season · Season"
+  ],
+  [
+   "S5 · Golden Voyage",
+   "Season · Season"
+  ],
+  [
+   "Gale",
+   "Used to recruit and promote Hero: Gale"
+  ],
+  [
+   "Gale (Fragment)",
+   "Used to recruit and promote Hero: Gale"
+  ],
+  [
+   "Homeward Parachute (Fragment)",
+   "Used to enhance Gale's Signature Gear, Homeward Parachute."
+  ],
+  [
+   "Custom Chat Bubble Crate",
+   "Choose one Chat Bubble or Skin Ticket:"
+  ],
+  [
+   "Map Sticker: Slip",
+   "Use to unlock the Map Sticker: Slip. (Cannot be used in chat.)"
+  ],
+  [
+   "Map Sticker: Meltdown",
+   "Use to unlock the Map Sticker: Meltdown. (Cannot be used in chat.)"
+  ],
+  [
+   "Deepsea Crude",
+   "Season · Season"
+  ],
+  [
+   "Apocalypse Guitar Fragments",
+   "Enhance Rosie's Signature Gear -- Apocalypse Guitar"
+  ],
+  [
+   "Tempest Crossbow Fragments",
+   "Enhance Maddie's Signature Gear -- Tempest Crossbow"
+  ],
+  [
+   "Obsidian Grenade Fragments",
+   "Enhance Ray's Signature Gear -- Obsidian Grenade"
+  ],
+  [
+   "Whip of Revival Fragments",
+   "Enhance Layla's Signature Gear -- Whip of Revival"
+  ],
+  [
+   "Voltstorm (Fragment)",
+   "Used to enhance Nikola's signature gear, the Voltstorm."
+  ],
+  [
+   "Horizon Hunter (Fragment)",
+   "Used to enhance Becca's signature gear, the Horizon Hunter."
+  ],
+  [
+   "Starfire (Fragment)",
+   "Used to enhance Tony's signature gear, the Starfire."
+  ],
+  [
+   "Aegis of Thunder Fragment",
+   "Used to enhance Mike's Signature Gear: Aegis of Thunder."
+  ],
+  [
+   "Ripple (Fragment)",
+   "Used to enhance Candy's signature gear, the Ripple."
+  ],
+  [
+   "Stormpiercer Fragment",
+   "Used to enhance Wright's signature gear, the Stormpiercer."
+  ],
+  [
+   "Sharkbite Blaster Fragment",
+   "Used to enhance Kiki's Signature Gear, the Sharkbite Blaster."
+  ],
+  [
+   "Fenrir Hammer Fragment",
+   "Used to enhance Tara's signature gear, the Fenrir Hammer."
+  ],
+  [
+   "Laughing Madgun Fragment",
+   "Used to enhance Jacob's signature gear, the Laughing Madgun."
+  ],
+  [
+   "Thunderfist Fragment",
+   "Used to enhance Tarzan's signature gear, the Thunderfist."
+  ],
+  [
+   "Godpiercer Fragment",
+   "Used to enhance Chiron's signature gear, the Godpiercer."
+  ],
+  [
+   "Ice Fortress",
+   "An eternal frost castle that stays cool even during the hottest summers."
+  ],
+  [
+   "Great Tree of Spirits",
+   "The roots connect to the earth's memories while the leaves chronicle all stories that unfolded here."
+  ],
+  [
+   "Sacred Portal",
+   "A mysterious boundary stone that seems to separate two different worlds."
+  ],
+  [
+   "Abyssal Anchor Fragment",
+   "Can be used to enhance Shark's Signature Gear Abyssal Anchor"
+  ],
+  [
+   "Water Blade Fragment",
+   "Can be used to enhance Ragnar's Signature Gear Water Blade"
+  ],
+  [
+   "Pyro Sling Fragment",
+   "Used to enhance Knotty's Signature Gear: Pyro Sling."
+  ],
+  [
+   "Ocean Vox (Fragment)",
+   "Used to enhance Undine's Signature Gear: Ocean Vox"
+  ],
+  [
+   "Crown of Glory I (Permanent)",
+   "Unlocks the Crown of Glory I Frame permanently."
+  ],
+  [
+   "Words of Glory I (Permanent)",
+   "Unlocks the Words of Glory I chat bubble permanently."
+  ],
+  [
+   "Pressure Washer (Fragment)",
+   "Used to enhance Dave's Signature Gear: Pressure Washer."
+  ],
+  [
+   "Crates of Choice",
+   "Choose one item as your reward. Each reward can only be selected once. The Thunderwing Reaper skin can only be selected if you already own Blazing Reaper."
+  ],
+  [
+   "Crown of Glory II (Permanent)",
+   "Unlocks the Crown of Glory II Frame permanently."
+  ],
+  [
+   "Words of Glory II (Permanent)",
+   "Unlocks the Words of Glory II chat bubble permanently."
+  ],
+  [
+   "Lava Claws Fragment",
+   "Used to enhance Lava's Signature Gear, Lava Claws."
+  ],
+  [
+   "Pet Egg (Chompy)",
+   "Hatches the designated Pet: Chompy."
+  ],
+  [
+   "Pet Egg (Hopper)",
+   "Hatches the designated Pet: Hopper."
+  ],
+  [
+   "Ragehorn Fragment",
+   "Used to upgrade Furiosa's Signature Gear, Ragehorn."
+  ],
+  [
+   "Surf Party (7d)",
+   "Decoration · Skin"
+  ],
+  [
+   "Surf Party (3d)",
+   "Decoration · Skin"
+  ],
+  [
+   "Community Contributor (30d)",
+   "Unlocks the Community Contributor Frame for 30 days."
+  ],
+  [
+   "Pet Egg (Bamboo)",
+   "Hatches the designated Pet: Bamboo."
+  ],
+  [
+   "Bad Bunny Mk. I (Fragment)",
+   "Used to enhance Alita's Signature Gear, Bad Bunny Mk. I."
+  ],
+  [
+   "Wavebreaker (Fragment)",
+   "Used to enhance Mitch's Signature Gear, Wavebreaker."
+  ],
+  [
+   "Nuclear Fuel Weekly Pass Trial",
+   "Use to unlock Nuclear Fuel Weekly Pass benefits for 7 days."
+  ]
+ ],
+ "reward": [
+  "Snowball",
+  "Lv. 2 Resources Custom Crate",
+  "1h Speedup",
+  "Hero Skill Manual",
+  "Draft Voucher",
+  "Pumpkin Bomb",
+  "100 Fuel",
+  "100 Freshwater",
+  "Freja (Fragment)",
+  "Advanced Recruitment Token",
+  "Promotion Medal",
+  "Class Change Voucher",
+  "Precision Blueprint",
+  "Clash Medal",
+  "Reforge Hammer",
+  "Prismatic Shell Heart (45d)",
+  "Prismatic Surf Party (45d)",
+  "Navigator's Call (45d)",
+  "Signature Gear Token",
+  "Behemoth Cells",
+  "500 Alliance Silver",
+  "Lv. 1 Resources Custom Crate",
+  "Prismatic Shell Heart (30d)",
+  "Prismatic Surf Party (30d)",
+  "Prismatic Shell Heart (14d)",
+  "Prismatic Surf Party (14d)",
+  "Navigator's Call (30d)",
+  "Navigator's Call (14d)",
+  "Navigator's Call (7d)",
+  "Legendary Hero Fragment",
+  "Glory Coin",
+  "Gem",
+  "Advanced Relocator",
+  "March Accelerator I",
+  "Heat Points"
+ ]
+}

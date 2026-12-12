@@ -1,0 +1,1552 @@
+{
+ "t": {
+  "rewards": "Nagrody",
+  "day": "Dzień {0}",
+  "state": "Państwo",
+  "store": "Sklep",
+  "reset": "Resetuj",
+  "personal": "Solo",
+  "event": "Wydarzenia",
+  "all": "Wszystko",
+  "items": "Przedmiot",
+  "hero": "Bohaterowie",
+  "beast": "Behemot",
+  "decoration": "Dekoracja",
+  "duration": "{0} d.",
+  "permanent": "Stałe",
+  "stock": "W posiadaniu",
+  "rank": "Nr",
+  "box": "Skrzynie",
+  "skin": "Skórka",
+  "need": "Wymagania",
+  "season": "Sezon",
+  "pet": "Zwierzątka",
+  "goals": "Cel",
+  "gear": "Sprzęt rozpoznawczy",
+  "points": "Punkty",
+  "alliance": "Sojusz",
+  "attack": "Atak",
+  "main": "Zimowa Kraina Czarów",
+  "winter": "7 Dni Zimy",
+  "rules": "Wydarzenie 7 Dni Zimy trwa przez siedem dni. Każdego dnia odblokowywane są 3 zestawy zadań. Ukończ zadania danego dnia, by zdobyć punkty ciepła, dzięki którym balon wzniesie się wyżej i odblokuje nagrody za postęp. Zadania odnawiają się codziennie, a nieodebrane nagrody za zadania codzienne nie będą wysłane później. Nieodebrane nagrody za postęp wyślemy pocztą po zakończeniu wydarzenia.",
+  "harvest": "Strażnicy Żniw",
+  "snow": "Śnieżkowy Pojedynek",
+  "personDesc": "Ulepsz statek sezonowy, by zwiększyć odporność na korozję.",
+  "allyDesc": "Weź udział w wydarzeniach sezonowych, by odebrać podmorską ropę.",
+  "progress": "Postępy:",
+  "resource": "Surowce",
+  "toy": "Miautastyczna Kraina Zabawek",
+  "ranks": [
+   "Legenda",
+   "Mistrz",
+   "Jadeit",
+   "Diament",
+   "Platyna",
+   "Złoto",
+   "Srebro",
+   "Brąz"
+  ],
+  "task": [
+   "Użyj śnieżki ×{0}",
+   "Ukończ wywiad ×{0}",
+   "Ukończ szturm na zakażonego demona ×{0}",
+   "Odbierz skrzynię za codzienne zadanie ×{0}",
+   "Użyj {0} min przyśpieszeń",
+   "Wyszkol {0} żołnierzy dowolnego poziomu",
+   "Użyj komórek behemota ×{0} do udoskonalenia behemota",
+   "Odbierz skrzynię za codzienne zadanie ×{0}",
+   "Dokonaj zaawansowanego werbunku lub poboru celowego ×{0}",
+   "Ukończ szturm na zakażonego demona ×{0}",
+   "Użyj {0} min przyśpieszeń",
+   "Odbierz skrzynię za codzienne zadanie ×{0}",
+   "Rzuć wyzwanie innym naczelnikom na arenie ×{0}"
+  ]
+ },
+ "items": [
+  [
+   "Oznaczenie: Szczypek",
+   "Używane do szkolenia Szczypka."
+  ],
+  [
+   "Jajko zwierzątka (Szczypek)",
+   "Wykluwa wskazane zwierzątko: Szczypek."
+  ],
+  [
+   "Kanister z energią",
+   "Użyj podczas wydarzenia Starcie o Perłę, by zwiększyć moc swojej drużyny. Wygasa po zakończeniu wydarzenia."
+  ],
+  [
+   "Moneta Żniw",
+   "Ekskluzywna waluta zdobywana podczas wydarzenia Uczta z okazji Święta Dziękczynienia. Można ją wymienić na nagrody w targu żniw."
+  ],
+  [
+   "Dyniowa bomba",
+   "Użyj bomby dyniowej podczas wydarzenia Strażnicy Żniw, by atakować zakażonych i zdobywać nagrody wydarzenia."
+  ],
+  [
+   "Skrzynia Żniw",
+   "Skrzynia zdobyta za udział w wydarzeniach. Otwórz ją, by otrzymać nagrody."
+  ],
+  [
+   "Paliwo Żniw",
+   "Zapewnia ciężarówce paliwo i utrzymuje ją w ruchu, wioząc pełny ładunek świeżo zebranych plonów!"
+  ],
+  [
+   "Świeże zaopatrzenie",
+   "Ta lśniąca złota skrzynia pełna jest świątecznych smakołyków! Użyj jej, by przyspieszyć ciężarówkę i wyprzedzić innych z pełnym ładunkiem żniwnych przysmaków."
+  ],
+  [
+   "Wrap pomidorowy",
+   "Tortille wypełnione pomidorami, warzywami i sosami. Podstawa w handlu."
+  ],
+  [
+   "Punkty ciepła",
+   "Użyj tego podczas wydarzenia 7-dniowy Wzlot, by pomóc balonowi na gorące powietrze wznieść się wyżej."
+  ],
+  [
+   "Punkt wsparcia",
+   "Wykonuj zadania wsparcia, by zdobywać punkty wsparcia. Osiągaj kamienie milowe punktów wsparcia całego serwera, by odblokować premie wsparcia."
+  ],
+  [
+   "Skrzynia karnawału",
+   "Skrzynia z wydarzenia Karnawałowa Niespodzianka. Otwórz ją, aby otrzymać niespodziewane nagrody i napoje kibica."
+  ],
+  [
+   "Moneta pieska",
+   "Waluta wydarzenia używana do obracania Kołem Fortuny. Miejsce w rankingu zależne jest od najwyższej liczby posiadanych pieskowych monet. Te niewykorzystane zostaną przekonwertowane po zakończeniu wydarzenia Miautastyczna Kraina Zabawek."
+  ],
+  [
+   "Baton energetyczny",
+   "Baton energetyczny w kształcie kości, który zapewnia kondycję. Użyj go na początku każdej rundy. Niewykorzystane batony energetyczne zostaną usunięte po zakończeniu wydarzenia Miautastyczna Kraina Zabawek."
+  ],
+  [
+   "Piszcząca kaczuszka",
+   "Ugryź, a usłyszysz kwaknięcie! Twój piesek pokocha nosić tę zabawkę."
+  ],
+  [
+   "Falista kość",
+   "Powyginana mała kość, by twój piesek mógł gryźć do woli!"
+  ],
+  [
+   "Oznaczenie: Puszek",
+   "Używane do szkolenia Puchatka."
+  ],
+  [
+   "Jajko zwierzątka (Puszek)",
+   "Wykluwa wskazane zwierzątko: Puchatek."
+  ],
+  [
+   "Świetlisty kamień (Puszek)",
+   "Rzadki materiał używany do odblokowania rozświetlonej formy Puchatka."
+  ],
+  [
+   "Bilet żniw",
+   "Umożliwia udział w wydarzeniu Pchaj i Graj. Każda próba zużywa określoną liczbę biletów żniw."
+  ],
+  [
+   "Kupon na pakiet biletów Żniw",
+   "Daje zniżkę przy zakupie pakietu biletów żniwnych. Podczas wydarzenia można użyć tylko jednego kuponu, więc wybierz pakiet rozważnie. Ten kupon zostanie zamieniony po zakończeniu wydarzenia."
+  ],
+  [
+   "Dodatkowa taca",
+   "Dodaje dodatkową tacę na taśmie przenośnika."
+  ],
+  [
+   "Tasowanie",
+   "Tasuje wyrzutnie w kolejce."
+  ],
+  [
+   "Wybierak wyrzutni",
+   "Pozwala wybrać dowolną wyrzutnię w kolejce."
+  ],
+  [
+   "Superwyrzutnia",
+   "Wybierz kolor, by przywołać superwyrzutnię i usunąć wszystkie piksele w tym kolorze."
+  ],
+  [
+   "Ożyw",
+   "Ożyw i odwróć losy rozgrywki, by grać dalej!"
+  ],
+  [
+   "Kosz zbiorów",
+   "Podaruj swojemu sojuszowi kosze żniw, by okazać mu wsparcie i przyspieszyć przygotowania do uczty."
+  ],
+  [
+   "Vulcan",
+   "Używany do rekrutacji i ulepszenia bohatera: Vulcan"
+  ],
+  [
+   "Vulcan (fragment)",
+   "Używany do rekrutacji i ulepszenia bohatera: Vulcan"
+  ],
+  [
+   "Niebopalacz (fragment)",
+   "Służy do udoskonalania rozpoznawczego sprzętu Vulcana – Niebopalacza."
+  ],
+  [
+   "Piorunoskrzydły Żniwiarz",
+   "Uzyskano w wydarzeniu Wschodząca Legenda."
+  ],
+  [
+   "Świąteczna Kula Śnieżna",
+   "🎄 Wydarzenia · Wydarzenia"
+  ],
+  [
+   "Świąteczna skarpeta",
+   "🎄 Wydarzenia · Wydarzenia"
+  ],
+  [
+   "Świeca życzeń",
+   "🎄 Wydarzenia · Wydarzenia"
+  ],
+  [
+   "Legendarna · Skrzynie 🎄",
+   "🎄 Wydarzenia · Skrzynie"
+  ],
+  [
+   "Niesamowita · Skrzynie 🎄",
+   "🎄 Wydarzenia · Skrzynie"
+  ],
+  [
+   "Rzadkie · Skrzynie 🎄",
+   "🎄 Wydarzenia · Skrzynie"
+  ],
+  [
+   "Kupon tajemniczej skrzynki",
+   "Służy do uzyskania specjalnej zniżki na pakiety tajemniczych skrzynek, dzięki którym otrzymasz świetne nagrody! Zostanie przekształcony po zakończeniu wydarzenia."
+  ],
+  [
+   "Gryzak obręczowy",
+   "Gryź, tocz, goń! Niekończąca się zabawa dla twojego pieska."
+  ],
+  [
+   "Smakowita piłka",
+   "Jedno małe gryzienie, i smakołyki wysypują się same!"
+  ],
+  [
+   "Szeleszcząca torba",
+   "Szur, szur! Ten szeleszczący dźwięk aż prosi się o zabawowy atak łapką!"
+  ],
+  [
+   "Lina do przeciągania",
+   "Chwyć jeden koniec, a piesek niech chwyci drugi. Niech zacznie się przeciąganie liny!"
+  ],
+  [
+   "Skacząca żaba",
+   "Ta mała żabka skacze dookoła, a twój piesek goni ją w podskokach!"
+  ],
+  [
+   "Mały samochodzik",
+   "Patrz, jak mały samochodzik pędzi do przodu, a twój piesek goni za nim!"
+  ],
+  [
+   "Mała piłka tenisowa",
+   "Skoczna mała piłka tenisowa, którą przyniesie twój piesek."
+  ],
+  [
+   "Mała piłka do piłki nożnej",
+   "Trącenie nosem, stuknięcie łapką. Czas na psi mecz piłki nożnej!"
+  ],
+  [
+   "Mała piłka do koszykówki",
+   "Mała piłka do koszykówki odbija się, a twój piesek skacze za nią!"
+  ],
+  [
+   "Mała piłka do baseballu",
+   "Rzuć małą piłeczkę baseballową i poczekaj, aż twój piesek ją przyniesie."
+  ],
+  [
+   "Piłka do futbolu amerykańskiego",
+   "Toczy się raz tu, raz tam, wysyłając twojego pieska w wesoły pościg!"
+  ],
+  [
+   "Kolczasta piłka",
+   "Miękkie, zaokrąglone kolce sprawiają, że ta piłka świetnie nadaje się do gryzienia i zabawy."
+  ],
+  [
+   "Kościany latający dysk",
+   "Rzuć frisbee w kształcie kości i patrz, jak twój piesek je łapie i przynosi z powrotem!"
+  ],
+  [
+   "Trójpłatkowy latający dysk",
+   "Trzy wygodne wycięcia sprawiają, że twój piesek z łatwością podniesie ten frisbee!"
+  ],
+  [
+   "Parasol plażowy pieska",
+   "Cienisty kącik, w którym twój piesek odpocznie nad brzegiem morza."
+  ],
+  [
+   "Dmuchane koło dla kaczuszki",
+   "Niech twój piesek wskoczy na fajne kółko do pływania w kształcie kaczki i popływa sobie!"
+  ],
+  [
+   "Maska do nurkowania pieska",
+   "Załóż okularki, przygotuj fajkę do nurkowania! Cały podwodny świat czeka na twojego pieska!"
+  ],
+  [
+   "Dmuchany flaming",
+   "Niech twój piesek rozłoży się na dmuchanym flamingu i kołysze się łagodnie na falach."
+  ],
+  [
+   "Deska surfingowa z łapką",
+   "Patrz, jak twój piesek łapie fale na desce surfingowej z łapką!"
+  ],
+  [
+   "Kościane wiaderko na piasek",
+   "Nabieraj piasek, zakopuj skarby i odkrywaj niespodzianki razem ze swoim pieskiem!"
+  ],
+  [
+   "Deska snowboardowa z kości",
+   "Patrz, jak twój piesek zjeżdża po śnieżnym stoku na desce snowboardowej!"
+  ],
+  [
+   "Gogle narciarskie pieska",
+   "Załóż gogle! Twój piesek jest gotowy na śnieżną zabawę, nawet przy silnym wietrze!"
+  ],
+  [
+   "Sanki z łapką",
+   "Wszyscy na pokład! Zabierz swojego pieska na przejażdżkę saniami po śniegu."
+  ],
+  [
+   "Dmuchane koło pieska",
+   "Patrz, jak twój piesek kręci się w dół śnieżnego stoku na dmuchanej oponie śnieżnej!"
+  ],
+  [
+   "Zimowa czapka pieska",
+   "Przytulna czapka, która ogrzeje uszy twojego pieska podczas śnieżnych przygód."
+  ],
+  [
+   "Śniegowce pieska",
+   "Załóż te małe buciki swojemu pieskowi i zacznijcie śnieżną przygodę!"
+  ],
+  [
+   "Płotek pieska",
+   "Mały skok, a twój piesek pokonuje przeszkodę!"
+  ],
+  [
+   "Balansowy most pieska",
+   "Łapka za łapką! Czy twój piesek przejdzie przez most bez zachwiania?"
+  ],
+  [
+   "Tunel zwinności dla pieska",
+   "Piesek wchodzi z jednej strony, a z drugiej wychodzi uśmiechnięta mordka!"
+  ],
+  [
+   "Obręcz pieska",
+   "Patrz, jak twój piesek skacze prosto przez oponową obręcz!"
+  ],
+  [
+   "Tyczki pieska",
+   "Zręczne skręty w lewo i w prawo między tyczkami!"
+  ],
+  [
+   "Kościana huśtawka",
+   "Krok po kroku piesek przechyla huśtawkę w kształcie kości!"
+  ],
+  [
+   "Bieżnia pieska",
+   "Niech łapki ruszają! Pozwól swojemu pieskowi pobiegać w domu."
+  ],
+  [
+   "Plac zabaw pieska",
+   "Pełno zwisających zabawek, które piesek może dopadać i gryźć!"
+  ],
+  [
+   "Kościany stojak na sztangę",
+   "Trzy rzędy kościanych ciężarków! Który z nich piesek wybierze jako pierwszy?"
+  ],
+  [
+   "Chwiejący się kurczak",
+   "Skocz na pałeczkę, a ona zaraz odbije się z powrotem!"
+  ],
+  [
+   "Zjeżdżalnia z kości",
+   "Wspinaj się po kościanym zamku i zjeżdżaj ze zjeżdżalni!"
+  ],
+  [
+   "Kapitan Łapka",
+   "Wszyscy na pokład Kapitana Łapki! Twój piesek dowodzi tą kołyszącą się łódką!"
+  ],
+  [
+   "Huśtawka na balonie pieska",
+   "Niech twój piesek huśta się w powietrzu i marzy o lataniu!"
+  ],
+  [
+   "Królewska trampolina",
+   "Mała trampolina w kształcie korony, na której twój piesek radośnie poskacze!"
+  ],
+  [
+   "Skatepark pieska",
+   "Deskorolka gotowa! Patrz, jak twój piesek zjeżdża po rampach!"
+  ],
+  [
+   "Piesek na spadochronie",
+   "Niech twój piesek złapie wiatr i wzbije się w niebo!"
+  ],
+  [
+   "Żaglówka pieska",
+   "Wypłyń w rejs ze swoim pieskiem i odkrywaj, dokąd zaniesie was wiatr!"
+  ],
+  [
+   "Kapsuła nurkowa pieska",
+   "Załóż hełm do nurkowania! Twój piesek wyrusza odkrywać cuda głębin!"
+  ],
+  [
+   "Bunbun",
+   "Psotny i uroczy króliczek, który uwielbia ozdabiać wszystko kwiatami."
+  ],
+  [
+   "Kręciuch",
+   "Jego ogrodniczki mają dwie kieszenie: jedna na szyszki, a druga na szyszki, których szkoda zjeść."
+  ],
+  [
+   "Zdziwek",
+   "Mały chomik, który łatwo się przestraszy i reaguje przesadnie niemal na wszystko."
+  ],
+  [
+   "Kulka-jeżyk",
+   "Ciepły i przyjacielski jeżyk, który regularnie zmiękcza swoje kolce, by móc porządnie przytulić przyjaciół."
+  ],
+  [
+   "Chytrek",
+   "Jak najsprawiedliwiej podzielić się przysmakiem? Wystarczy poprawić okulary, a odpowiedź sama się znajdzie!"
+  ],
+  [
+   "Ćwir",
+   "Mała wróbelka, która uwielbia plotki i zamienia każdą ciekawostkę w chwytliwą rymowankę."
+  ],
+  [
+   "Rechot",
+   "Mała żabka, która uwielbia ładnie wyglądać. Przed każdym podwieczorkiem sprawdza, czy jej kwiecisty kołnierzyk jest idealnie prosty."
+  ],
+  [
+   "Śpioszek",
+   "Ten kotek przejmuje się tylko dwiema sprawami: czy jego herbatniki są wystarczająco chrupiące i czy jego poduszka ma dość słońca."
+  ],
+  [
+   "Muu",
+   "Budzenie całej farmy jednym potężnym muczeniem to specjalność Muu Muu."
+  ],
+  [
+   "Kieszonkowiec",
+   "Ta mała świnka uwielbia wpychać wszystko do kieszeni swoich ogrodniczek, a zwłaszcza nie może się rozstać z okrągłymi guzikami."
+  ],
+  [
+   "Puszek",
+   "Puszysta mała owieczka, która uwielbia zwijać się w kłębek i wygrzewać się w słońcu."
+  ],
+  [
+   "Bee",
+   "Ta mała kózka ma słaby wzrok. Nawet w okularach musi podejść bardzo blisko, by cokolwiek dojrzeć."
+  ],
+  [
+   "Skoczek",
+   "Skoczny mały kucyk, który uwielbia hasać dookoła i zawsze gdzieś po drodze gubi swój kapelusz."
+  ],
+  [
+   "Uparciuch",
+   "Uparty osiołek, który nie chce wypuścić z rączek swojej ukochanej marchewki, nawet gdy przychodzi pora snu."
+  ],
+  [
+   "Kudłatek",
+   "Gdy tylko zakłada fartuszek, jest gotowa szykować śniadanie. A kiedy śniadanie jest gotowe, ogłasza to trzema entuzjastycznymi gdakaniami!"
+  ],
+  [
+   "Kaczorek Marynarz",
+   "Dumny mały żeglarz w czapce z kotwicą, kierujący opadłymi liśćmi, by dobiły do brzegu stawu."
+  ],
+  [
+   "Muszka",
+   "Ten mały nietoperz zawsze nosi idealnie prostą żółtą muszkę. Najbardziej lubi uczestniczyć w lekcjach, wisząc głową w dół."
+  ],
+  [
+   "Śpioch",
+   "Ten miś czuje się bezpiecznie tylko w swojej szlafmycy. Najlepiej wychodzi mu udawanie, że słucha, mając zamknięte oczy."
+  ],
+  [
+   "Buttons",
+   "Ten mały borsuk zawsze trzyma kredę w kieszeni swoich ogrodniczek. Jego ulubionym zajęciem jest zamienianie podziemnych tuneli w zawiłe labirynty."
+  ],
+  [
+   "Psotnik",
+   "Im staranniej ten lis zapina swoją kamizelkę, tym bardziej prawdopodobne, że już planuje kolejnego psikusa."
+  ],
+  [
+   "Sakwa",
+   "Podręczniki zajmują tylko jeden kącik tornistra tego szopa. Reszta miejsca jest zarezerwowana wyłącznie na nocne przekąski."
+  ],
+  [
+   "Profesor Puchacz",
+   "Ta sowa uwielbia uczyć z jednym okiem otwartym, a drugim zamkniętym, a mimo to nigdy nie przegapi ucznia, który przysnął."
+  ],
+  [
+   "Zakochany",
+   "Zwykle uśmiechnięty od ucha do ucha, ten lew nagle tak się denerwuje, podchodząc do hipopotama z bukietem, że potrafi już tylko się uśmiechać."
+  ],
+  [
+   "Zazdrosna zebra",
+   "Ta zazdrosna mała zebra ciągnie za swoją chustkę i mamrocze, że ten bukiet wcale nie jest taki ładny."
+  ],
+  [
+   "Rozciąganie",
+   "Ta żyrafa uwielbia plotki. Wystarczyło jedno wyciągnięcie szyi, a usłyszała całe wyznanie miłosne!"
+  ],
+  [
+   "Pamiątka",
+   "Ten słoń najlepiej potrafi dochować tajemnicy. Po cichu zapisuje datę wyznania na karteczce i chowa ją do kieszeni kamizelki."
+  ],
+  [
+   "Zmiecenie z nóg",
+   "Niebieski kapelusz był kiedyś największym skarbem tego hipopotama. Ale odkąd dostał kwiaty, nawet nie zauważa, że ma go przekrzywionego."
+  ],
+  [
+   "Shadow",
+   "Ten wilk nie potrafi ukryć zadowolonego uśmiechu pod czerwonym kapturem. W końcu to on wybrał miejsce dla hipopotama."
+  ],
+  [
+   "Odlot",
+   "Słuchawki niemal nie schodzą z głowy tego goryla. Uwielbia słuchać, jak krople deszczu bębnią o szerokie liście."
+  ],
+  [
+   "Śpiący",
+   "Ten leniwiec bardzo poważnie traktuje porę gaszenia świateł, ale nawet podczas kontroli pokoju nie potrafi rozstać się ze swoją poduszką z wzorem półksiężyca."
+  ],
+  [
+   "Zwiad",
+   "Ten mały tukan uwielbia prowadzić drogę w swoim słomkowym kapeluszu. Zna każde rozwidlenie ścieżki, ale nie może się oprzeć, by nie zboczyć z trasy i nacieszyć się widokami."
+  ],
+  [
+   "Tropiciel",
+   "Jego gogle niemal zawsze spoczywają na czole. Ma zwyczaj śledzić dwa tropy naraz, po jednym każdym okiem."
+  ],
+  [
+   "Majsterkowicz",
+   "Ten mały krokodyl zawsze trzyma narzędzia w kieszeniach swoich ogrodniczek. Gdy tylko usłyszy skrzypiącą deskę, nie może się powstrzymać, by jej nie naprawić."
+  ],
+  [
+   "Plantator",
+   "Ta kapibara ma talent do wybierania najsłodszych pomarańczy i uwielbia balansować tą najsłodszą na swojej głowie."
+  ],
+  [
+   "Kapitan",
+   "Jego złote guziki zawsze lśnią wypolerowane. Stara się wyglądać surowo i dostojnie, ale zawsze pierwszy uśmiecha się do gości."
+  ],
+  [
+   "Gospodarz",
+   "Ten pingwin cesarski uwielbia witać gości w swojej czerwonej pelerynie i potrafi zapamiętać imię każdego z nich."
+  ],
+  [
+   "Kapitan Morsik",
+   "Ten mors nigdy nie wyrusza bez swojego złotego kompasu. Nawet na najbardziej znanej trasie musi spojrzeć w dół, by się upewnić."
+  ],
+  [
+   "Bubbles",
+   "Ta mała foka uwielbia nosić cylinder przekrzywiony na bakier, ale podczas zapowiadania kolejnego występu wymawia każde słowo z idealną wyrazistością."
+  ],
+  [
+   "Basista",
+   "Gdy tylko ten mamut zawiąże czerwoną bandanę, jest gotowy grać na basie. Uwielbia, gdy pierwszy rząd tupie w rytm basowej linii."
+  ],
+  [
+   "Hałaśnik",
+   "Ten nosorożec uwielbia skórzane kurtki z ćwiekami i zniekształcone brzmienie gitary. Bez względu na to, jak głośno gra, zawsze chciałby jeszcze bardziej podkręcić głośność."
+  ],
+  [
+   "Wrzask",
+   "Z kolczastymi turkusowymi włosami, ten tygrys szablozębny uwielbia wyśpiewywać refren tak głośno, że echo niesie się nawet w lodowych jaskiniach."
+  ],
+  [
+   "Piszczący leniwiec",
+   "Zwykle ten leniwiec porusza się tak wolno, że nawet zamek jego skórzanej kurtki ledwo wydaje dźwięk. Ale kiedy przychodzi do śpiewania wysokich nut, zawsze jest gotów się popisać."
+  ],
+  [
+   "Król T-Rex",
+   "Ten król przywiązuje wagę do każdego szczegółu swojej czerwonej szaty i złotej korony. Nic nie cieszy go bardziej niż usłyszenie, jak majestatycznie wygląda, gdy się uśmiecha."
+  ],
+  [
+   "Królowa Trike",
+   "Jej korona jest zawsze idealnie prosta, a nic nie irytuje jej bardziej niż przekrzywiona serwetka na bankietowym stole."
+  ],
+  [
+   "Księżniczka Żyrafozaur",
+   "Uwielbia tańczyć w swojej gwiaździstej sukience i nigdy nie zapomina pochylić się, by przywitać się z niższymi przyjaciółmi."
+  ],
+  [
+   "Rycerz raptor",
+   "Jego hełm z czerwonymi piórami nigdy nie jest przekrzywiony. Uwielbia być pierwszy w kolejce, ale podczas pełnienia straży wykazuje niezwykłą cierpliwość."
+  ],
+  [
+   "Współtwórca Społeczności (7 dni)",
+   "Odblokowuje ramkę Współtwórca Społeczności na 7 dni."
+  ],
+  [
+   "Współtwórca Społeczności (14 dni)",
+   "Odblokowuje ramkę Współtwórca Społeczności na 14 dni."
+  ],
+  [
+   "Współtwórca Społeczności (90 dni)",
+   "Odblokowuje ramkę Współtwórca Społeczności na 90 dni."
+  ],
+  [
+   "Perłowy przypływ (7 d.)",
+   "Odblokowuje ramkę Perłowy Przypływ na 7 dni."
+  ],
+  [
+   "Świąteczny flipper",
+   "🎄 Wydarzenia · Wydarzenia"
+  ],
+  [
+   "Kupon zniżkowy pakietu flipperów",
+   "🎄 Wydarzenia · Sklep"
+  ],
+  [
+   "Piernikowe serce",
+   "🎄 Wydarzenia · Wydarzenia"
+  ],
+  [
+   "Winorośl Błogosławieństwa",
+   "🎄 Wydarzenia · Wydarzenia"
+  ],
+  [
+   "Skrzynia Żniw",
+   "Szansa na otrzymanie następujących nagród:"
+  ],
+  [
+   "Punkty solo",
+   "Zdobądź wystarczającą liczbę punktów solo w wydarzeniu Starcie o perły, by odebrać nagrody za postępy."
+  ],
+  [
+   "Świąteczny młot",
+   "🎄 Wydarzenia · Wydarzenia"
+  ],
+  [
+   "Gwiezdny klucz",
+   "🎄 Wydarzenia · Wydarzenia"
+  ],
+  [
+   "Indycza uczta w miasteczku (na stałe)",
+   "Odblokowuje skórkę elektrowni Indycza uczta w miasteczku bezterminowo."
+  ],
+  [
+   "Indycza uczta w miasteczku (30 dni)",
+   "Odblokowuje skórkę elektrowni Indycza uczta w miasteczku na 30 dni."
+  ],
+  [
+   "Indycza uczta w miasteczku (14 d.)",
+   "Odblokowuje skórkę elektrowni Indycza uczta w miasteczku na 14 dni."
+  ],
+  [
+   "Indycza uczta w miasteczku (7 dni)",
+   "Odblokowuje skórkę elektrowni Indycza uczta w miasteczku na 7 dni."
+  ],
+  [
+   "Indycza uczta w miasteczku (3 d.)",
+   "Odblokowuje skórkę elektrowni Indycza uczta w miasteczku na 3 dni."
+  ],
+  [
+   "Indycza uczta w miasteczku (1 d.)",
+   "Odblokowuje skórkę elektrowni Indycza uczta w miasteczku na 1 dzień."
+  ],
+  [
+   "Indyczy magnat (na stałe)",
+   "Odblokowuje skórkę marszu Indyczy magnat bezterminowo."
+  ],
+  [
+   "Indyczy magnat (30 dni)",
+   "Odblokowuje skórkę marszu Indyczy magnat na 30 dni."
+  ],
+  [
+   "Indyczy magnat (14 d.)",
+   "Odblokowuje skórkę marszu Indyczy magnat na 14 dni."
+  ],
+  [
+   "Indyczy magnat (7 dni)",
+   "Odblokowuje skórkę marszu Indyczy magnat na 7 dni."
+  ],
+  [
+   "Indyczy magnat (3 d.)",
+   "Odblokowuje skórkę marszu Indyczy magnat na 3 dni."
+  ],
+  [
+   "Indyczy magnat (1 d.)",
+   "Odblokowuje skórkę marszu Indyczy magnat na 1 dzień."
+  ],
+  [
+   "Uczta z niebios (na stałe)",
+   "Odblokowuje efekt elektrowni Uczta z niebios bezterminowo."
+  ],
+  [
+   "Uczta z niebios (30 d.)",
+   "Odblokowuje efekt elektrowni Uczta z niebios na 30 dni."
+  ],
+  [
+   "Uczta z niebios (14 d.)",
+   "Odblokowuje efekt elektrowni Uczta z niebios na 14 dni."
+  ],
+  [
+   "Uczta z niebios (7 d.)",
+   "Odblokowuje efekt elektrowni Uczta z niebios na 7 dni."
+  ],
+  [
+   "Uczta z niebios (3 d.)",
+   "Odblokowuje efekt elektrowni Uczta z niebios na 3 dni."
+  ],
+  [
+   "Uczta z niebios (1 d.)",
+   "Odblokowuje efekt elektrowni Uczta z niebios na 1 dzień."
+  ],
+  [
+   "Jesienny Smakosz (na stałe)",
+   "Odblokowuje ramkę Jesienny Smakosz bezterminowo."
+  ],
+  [
+   "Potentat Żniw (na stałe)",
+   "Odblokowuje tytuł Potentat Żniw bezterminowo."
+  ],
+  [
+   "Zew Żniw (na stałe)",
+   "Odblokowuje dymek czatu Zew Żniw bezterminowo."
+  ],
+  [
+   "Salon Żniw (na stałe)",
+   "Odblokowuje wizytówkę Salon Żniw bezterminowo."
+  ],
+  [
+   "Grzybowe źródła (na stałe)",
+   "Odblokowuje skórkę elektrowni Grzybowe źródła bezterminowo."
+  ],
+  [
+   "Grzybowe źródła (30 d.)",
+   "Odblokowuje skórkę elektrowni Grzybowe źródła na 30 dni."
+  ],
+  [
+   "Grzybowe źródła (14 d.)",
+   "Odblokowuje skórkę elektrowni Grzybowe źródła na 14 dni."
+  ],
+  [
+   "Grzybowe źródła (7 d.)",
+   "Odblokowuje skórkę elektrowni Grzybowe źródła na 7 dni."
+  ],
+  [
+   "Grzybowe źródła (3 d.)",
+   "Odblokowuje skórkę elektrowni Grzybowe źródła na 3 dni."
+  ],
+  [
+   "Grzybowe źródła (1 d.)",
+   "Odblokowuje skórkę elektrowni Grzybowe źródła na 1 dzień."
+  ],
+  [
+   "Grzybek z sauny (na stałe)",
+   "Odblokowuje skórkę marszu Grzybek z sauny bezterminowo."
+  ],
+  [
+   "Grzybek z sauny (30 dni)",
+   "Odblokowuje skórkę marszu Grzybek z sauny na 30 dni."
+  ],
+  [
+   "Grzybek z sauny (14 d.)",
+   "Odblokowuje skórkę marszu Grzybek z sauny na 14 dni."
+  ],
+  [
+   "Grzybek z sauny (7 d.)",
+   "Odblokowuje skórkę marszu Grzybek z sauny na 7 dni."
+  ],
+  [
+   "Grzybek z sauny (3 dni)",
+   "Odblokowuje skórkę marszu Grzybek z sauny na 3 dni."
+  ],
+  [
+   "Grzybek z sauny (1 d.)",
+   "Odblokowuje skórkę marszu Grzybek z sauny na 1 dzień."
+  ],
+  [
+   "Relaksująca kąpiel",
+   "Odblokowuje naklejkę: Kąpiel w gorącym źródle"
+  ],
+  [
+   "Szef kuchni indyk",
+   "Odblokowuje naklejkę: indyczy kucharz"
+  ],
+  [
+   "Róg obfitości",
+   "Złote dynie i pachnąca kukurydza! Róg obfitości pęka w szwach od jesiennych plonów, przynosząc radość żniw prosto do domu!"
+  ],
+  [
+   "Wielka podróż indyka",
+   "Złote pióra łapią powiew wiatru, gdy koła niosą jesień ze sobą. Pieśni żniw niosą się znad pól aż po chmury."
+  ],
+  [
+   "Perłowy Przypływ (na stałe)",
+   "Odblokowuje ramkę Perłowy Przypływ bezterminowo."
+  ],
+  [
+   "Perłowy przypływ (30 d.)",
+   "Odblokowuje ramkę Perłowy Przypływ na 30 dni."
+  ],
+  [
+   "Perłowy przypływ (14 d.)",
+   "Odblokowuje ramkę Perłowy Przypływ na 14 dni."
+  ],
+  [
+   "Perłowy przypływ (3 d.)",
+   "Odblokowuje ramkę Perłowy Przypływ na 3 dni."
+  ],
+  [
+   "Perłowy przypływ (1 d.)",
+   "Odblokowuje ramkę Perłowy Przypływ na 1 dzień."
+  ],
+  [
+   "Współtwórca Społeczności (3 dni)",
+   "Odblokowuje ramkę Współtwórca Społeczności na 3 dni."
+  ],
+  [
+   "Współtwórca Społeczności (1 dzień)",
+   "Odblokowuje ramkę Współtwórca Społeczności na 1 dzień."
+  ],
+  [
+   "Frank: Złoto!",
+   "Odblokowuje naklejkę: Frank—Skarb!"
+  ],
+  [
+   "Frank: Zabawka!",
+   "Odblokowuje naklejkę: Frank—Zabawka!"
+  ],
+  [
+   "Frank: Zawroty głowy",
+   "Odblokowuje naklejkę: Frank—zawroty głowy"
+  ],
+  [
+   "Frank: Oto i ja",
+   "Odblokowuje naklejkę: Frank—Oto jestem"
+  ],
+  [
+   "Frank: Awaria pilota",
+   "Odblokowuje naklejkę: Frank—awaria pilota"
+  ],
+  [
+   "Karma dla żółwia jaszczurowatego",
+   "Sezon · Sezon"
+  ],
+  [
+   "PD certyfikatu",
+   "Zdobądź PD certyfikatu, by podnieść jego Gwiazdka."
+  ],
+  [
+   "Kupon 1+1 / Kupon 1+1 na pakiet śnieżek",
+   "Przedmiot · Sklep • Użyj tego kuponu, aby otrzymać dodatkową nagrodę przy zakupie wybranego pakietu śnieżek. • 🎄 Wydarzenia · Sklep • Strażnicy Żniw · Sklep"
+  ],
+  [
+   "Kupon 1+3",
+   "Przedmiot · Sklep"
+  ],
+  [
+   "Kupon na prezenty przygotowania do uczty",
+   "Zapewnia specjalną zniżkę na prezenty związane z przygotowaniem do uczty, a tym samym pozwala zdobyć wspaniałe nagrody! W trakcie wydarzenia zrealizować można tylko jeden kupon. Wszelkie niewykorzystane kupony zostaną przekonwertowane po zakończeniu wydarzenia."
+  ],
+  [
+   "Niestandardowa skrzynia ekspresu żniw",
+   "Wybierz jeden z poniższych przedmiotów jako nagrodę. Ta skrzynka zostanie przekonwertowana po zakończeniu wydarzenia:"
+  ],
+  [
+   "Naklejka na mapę: Ucieczka",
+   "Użyj tego, by odblokować naklejkę na mapę: Ucieczka. (Nie można użyć na czacie)."
+  ],
+  [
+   "Naklejka na mapę: Zdenerwowanie",
+   "Użyj tego, by odblokować naklejkę na mapę: Zdenerwowanie. (Nie można użyć na czacie)."
+  ],
+  [
+   "Niestandardowa skrzynia tytułów",
+   "Wybierz tytuł lub bilet skórki:"
+  ],
+  [
+   "Niestandardowa skrzynia skórek marszu",
+   "Wybierz skórkę marszu lub bilet skórki:"
+  ],
+  [
+   "Miautastyczna Planeta (na stałe)",
+   "Odblokowuje ramkę Miautastyczna Planeta bezterminowo."
+  ],
+  [
+   "Miautastyczna Planeta (30 dni)",
+   "Odblokowuje ramkę Miautastyczna Planeta na 30 dni."
+  ],
+  [
+   "Miautastyczna Planeta (14 dni)",
+   "Odblokowuje ramkę Miautastyczna Planeta na 14 dni."
+  ],
+  [
+   "Miautastyczna Planeta (7 dni)",
+   "Odblokowuje ramkę Miautastyczna Planeta na 7 dni."
+  ],
+  [
+   "Miautastyczna Planeta (3 dni)",
+   "Odblokowuje ramkę Miautastyczna Planeta na 3 dni."
+  ],
+  [
+   "Miautastyczna Planeta (1 dzień)",
+   "Odblokowuje ramkę Miautastyczna Planeta na 1 dzień."
+  ],
+  [
+   "As (na stałe)",
+   "Odblokowuje na stałe tytuł As."
+  ],
+  [
+   "As (30 dni)",
+   "Odblokowuje tytuł As na 30 dni."
+  ],
+  [
+   "As (14 dni)",
+   "Odblokowuje tytuł As na 14 dni."
+  ],
+  [
+   "As (7 dni)",
+   "Odblokowuje tytuł As na 7 dni."
+  ],
+  [
+   "As (3 dni)",
+   "Odblokowuje tytuł As na 3 dni."
+  ],
+  [
+   "As gracz (1 dzień)",
+   "Odblokowuje tytuł As na 1 dzień."
+  ],
+  [
+   "Władca Cywilizacji S3 (na stałe)",
+   "Odblokowuje na stałe tytuł z wydarzenia Wschodząca Legenda S3: Władca Cywilizacji S3."
+  ],
+  [
+   "Nieustraszony Pionier S3 (na stałe)",
+   "Odblokowuje na stałe tytuł z wydarzenia Wschodząca Legenda S3: Nieustraszony Pionier S3."
+  ],
+  [
+   "Wschodząca Gwiazda S3 (na stałe)",
+   "Odblokowuje na stałe tytuł z wydarzenia Wschodząca Legenda S3: Wschodząca Gwiazda S3."
+  ],
+  [
+   "Słowa Chwały S3 (na stałe)",
+   "Odblokowuje na stałe dymek czatu z wydarzenia Wschodząca Legenda S3: Słowa Chwały S3."
+  ],
+  [
+   "Korona Chwały S3 (na stałe)",
+   "Odblokowuje na stałe ramkę z wydarzenia Wschodząca Legenda S3: Korona Chwały S3."
+  ],
+  [
+   "Ostateczna korona (60 dni)",
+   "Odblokowuje ramkę Wschodzącej Legendy: Ostateczna Korona na 60 dni."
+  ],
+  [
+   "Władca Mroźnego Światła",
+   "Ten potężny, zrodzony w głębinach pradawnego lodowca behemot przez niezliczone noce polarne pochłaniał moc zorzy. Jako niekwestionowany władca biegunowego nieba jednym uderzeniem skrzydeł potrafi wezwać burzę zaciemniającą nieboskłon i przywołać ogień zaporowy z ostrych jak brzytwa piór, które w okamgnieniu przebijają się przez zastępy wroga. Jedyne śmiałkowie wystarczająco silni, by sprostać wyzwaniom setek nowo otwartych etapów Ekspedycji Honorowej, zdobędą lojalność tego behemota i będą mogli wezwać go do swojego boku, by odwrócić losy bitwy."
+  ],
+  [
+   "Niestandardowa skrzynia dekoracji",
+   "Użyj tego, by wybrać jedną z poniższych nagród."
+  ],
+  [
+   "Skrzynia naklejek wydarzenia Miautastyczna Kraina Zabawek I",
+   "Użyj tego, by wybrać jeden z poniższych przedmiotów."
+  ],
+  [
+   "Skrzynia naklejek wydarzenia Miautastyczna Kraina Zabawek II",
+   "Użyj tego, by wybrać jeden z poniższych przedmiotów."
+  ],
+  [
+   "Laska cukrowa",
+   "🎄 Wydarzenia · Wydarzenia"
+  ],
+  [
+   "1 jedn. wody pitnej",
+   "Daje twojej osadzie 1 jednostkę wody pitnej."
+  ],
+  [
+   "10 jedn. wody pitnej",
+   "Daje twojej osadzie 10 jednostek wody pitnej."
+  ],
+  [
+   "100 jedn. wody pitnej",
+   "Daje twojej osadzie 100 jednostek wody pitnej."
+  ],
+  [
+   "1000 jedn. wody pitnej",
+   "Daje twojej osadzie 1000 jednostek wody pitnej."
+  ],
+  [
+   "10000 jedn. wody pitnej",
+   "Daje twojej osadzie 10000 jednostek wody pitnej."
+  ],
+  [
+   "100000 jedn. wody pitnej",
+   "Daje twojej osadzie 100000 jednostek wody pitnej."
+  ],
+  [
+   "1000000 jedn. wody pitnej",
+   "Daje twojej osadzie 1000000 jednostek wody pitnej."
+  ],
+  [
+   "1 jedn. paliwa",
+   "Daje twojej osadzie 1 jednostkę paliwa."
+  ],
+  [
+   "10 jedn. paliwa",
+   "Daje twojej osadzie 10 jednostek paliwa."
+  ],
+  [
+   "100 jedn. paliwa",
+   "Daje twojej osadzie 100 jednostek paliwa."
+  ],
+  [
+   "1000 jedn. paliwa",
+   "Daje twojej osadzie 1000 jednostek paliwa."
+  ],
+  [
+   "10000 jedn. paliwa",
+   "Daje twojej osadzie 10000 jednostek paliwa."
+  ],
+  [
+   "100000 jedn. paliwa",
+   "Daje twojej osadzie 100000 jednostek paliwa."
+  ],
+  [
+   "1000000 jedn. paliwa",
+   "Daje twojej osadzie 1000000 jednostek paliwa."
+  ],
+  [
+   "Złote jajko z wyspy",
+   "Specjalne złote jajko przyznawane naczelnikom, którzy otrzymali tytuł najlepszego zawodnika swoich sił podczas aktualnego Starcia o Perły. Przedmiot ten zostanie automatycznie udostępniony na czacie państwa."
+  ],
+  [
+   "Śnieżna oranżada",
+   "🎄 Wydarzenia · Wydarzenia"
+  ],
+  [
+   "Podwójne przyspieszenie",
+   "Aktywuje się automatycznie po otrzymaniu, podwajając pokonywany dystans przez ograniczony czas."
+  ],
+  [
+   "Skrzynia wyboru świątecznego ekspresu",
+   "Wybierz jeden z poniższych przedmiotów jako nagrodę. Ta skrzynka zostanie przekonwertowana po zakończeniu wydarzenia:"
+  ],
+  [
+   "Oznaczenie: Jednorożec",
+   "Używane do szkolenia jednorożca."
+  ],
+  [
+   "Jajko zwierzątka (Jednorożec)",
+   "Wykluwa wskazane zwierzątko: jednorożec."
+  ],
+  [
+   "Śnieżka",
+   "Rzucaj śnieżkami w śnieżyska podczas Śnieżkowego Pojedynku, by zdobywać nagrody wydarzenia."
+  ],
+  [
+   "Kupon na pakiet śnieżek",
+   "Użyj tego kuponu, aby otrzymać zniżkę przy zakupie wybranych pakietów śnieżek."
+  ],
+  [
+   "Moneta kryształowa",
+   "Zdobywane w Śnieżkowym Pojedynku. Można je wymienić na nagrody na kryształowym targu."
+  ],
+  [
+   "Oferty Specjalne",
+   "Wybierz jedną z następujących nagród:"
+  ],
+  [
+   "Centrum prezentów bałwana (Stałe)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Centrum prezentów bałwana (30 d.)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Centrum prezentów bałwana (14 d.)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Centrum prezentów bałwana (7 d.)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Centrum prezentów bałwana (3 d.)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Centrum prezentów bałwana (1 d.)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Śnieżny renifer (Stałe)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Śnieżny renifer (30 d.)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Śnieżny renifer (14 d.)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Śnieżny renifer (7 d.)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Śnieżny renifer (3 d.)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Śnieżny renifer (1 d.)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Świąteczny wieniec (Stałe)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Świąteczny wieniec (30 d.)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Świąteczny wieniec (14 d.)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Świąteczny wieniec (7 d.)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Świąteczny wieniec (3 d.)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Świąteczny wieniec (1 d.)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Świąteczne dzwonki (Stałe)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Gwiazda świątecznej imprezy (Stałe)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Pozdrowienie renifera (Stałe)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Ciepłe święta (Stałe)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Centrum prezentów bałwana · Król śniegu (Stałe)",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Korona Króla Śniegu",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Mniam!",
+   "🎄 Wydarzenia · Wydarzenia • 🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Ups!",
+   "🎄 Wydarzenia · Wydarzenia • 🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Kino czasu (Stałe)",
+   "Dekoracja · Skórka"
+  ],
+  [
+   "Kino czasu (30 d.)",
+   "Dekoracja · Skórka"
+  ],
+  [
+   "Kino czasu (14 d.)",
+   "Dekoracja · Skórka"
+  ],
+  [
+   "Kino czasu (7 d.)",
+   "Dekoracja · Skórka"
+  ],
+  [
+   "Kino czasu (3 d.)",
+   "Dekoracja · Skórka"
+  ],
+  [
+   "Kino czasu (1 d.)",
+   "Dekoracja · Skórka"
+  ],
+  [
+   "Krążownik z popcornu (Stałe)",
+   "Dekoracja · Skórka"
+  ],
+  [
+   "Krążownik z popcornu (30 d.)",
+   "Dekoracja · Skórka"
+  ],
+  [
+   "Krążownik z popcornu (14 d.)",
+   "Dekoracja · Skórka"
+  ],
+  [
+   "Krążownik z popcornu (7 d.)",
+   "Dekoracja · Skórka"
+  ],
+  [
+   "Krążownik z popcornu (3 d.)",
+   "Dekoracja · Skórka"
+  ],
+  [
+   "Krążownik z popcornu (1 d.)",
+   "Dekoracja · Skórka"
+  ],
+  [
+   "Droga króla pierników",
+   "🎄 Wydarzenia · Dekoracja"
+  ],
+  [
+   "Rozpędzony renifer",
+   "🎄 Wydarzenia · Dekoracja"
+  ],
+  [
+   "Tęczowe serce muszli (Stałe)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Tęczowe serce muszli (45 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Tęczowe serce muszli (30 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Tęczowe serce muszli (14 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Tęczowe serce muszli (7 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Tęczowe serce muszli (3 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Tęczowe serce muszli (1 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Tęczowa impreza surfingowa (Stałe)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Tęczowa impreza surfingowa (45 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Tęczowa impreza surfingowa (30 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Tęczowa impreza surfingowa (14 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Tęczowa impreza surfingowa (7 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Tęczowa impreza surfingowa (3 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Tęczowa impreza surfingowa (1 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Legendarny rejs (Stałe)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Legendarny rejs (45 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Legendarny rejs (30 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Legendarny rejs (14 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Legendarny rejs (7 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Legendarny rejs (3 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Legendarny rejs (1 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Zew nawigatora (Stałe)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Zew nawigatora (45 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Zew nawigatora (30 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Zew nawigatora (14 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Zew nawigatora (7 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Zew nawigatora (3 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Zew nawigatora (1 d.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "S5 · Złoty rejs",
+   "Sezon · Sezon"
+  ],
+  [
+   "Gale",
+   "Przedmiot · Bohaterowie"
+  ],
+  [
+   "Fragment Gale’a",
+   "Przedmiot · Bohaterowie"
+  ],
+  [
+   "Fragment spadochronu powrotnego",
+   "Bohaterowie · Gale · Sprzęt rozpoznawczy"
+  ],
+  [
+   "Niestandardowa skrzynia dymków czatu",
+   "Wybierz dymek czatu lub bilet skórki:"
+  ],
+  [
+   "Naklejka na mapę · Poślizg",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Naklejka na mapę · Panika",
+   "🎄 Wydarzenia · Skórka"
+  ],
+  [
+   "Podmorska ropa",
+   "Sezon · Sezon"
+  ],
+  [
+   "Gitara apokalipsy (fragmenty)",
+   "Udoskonala rozpoznawczy sprzęt Rosie – Gitarę apokalipsy"
+  ],
+  [
+   "Kusza burzy (fragmenty)",
+   "Udoskonal rozpoznawczy sprzęt Maddie – Kuszę burzy"
+  ],
+  [
+   "Obsydianowy granat (fragmenty)",
+   "Udoskonal rozpoznawczy sprzęt Raya – Obsydianowy granat"
+  ],
+  [
+   "Bicz odrodzenia (fragmenty)",
+   "Udoskonal rozpoznawczy sprzęt Layli – Bicz odrodzenia"
+  ],
+  [
+   "Piorunująca burza (fragment)",
+   "Służy do udoskonalania rozpoznawczego sprzętu Nikoli – Piorunującej burzy."
+  ],
+  [
+   "Łowca horyzontu (fragment)",
+   "Służy do udoskonalania rozpoznawczego sprzętu Becci – Łowcy horyzontu."
+  ],
+  [
+   "Gwiezdny ogień (fragment)",
+   "Służy do udoskonalania rozpoznawczego sprzętu Tony'ego – Gwiezdnego ognia."
+  ],
+  [
+   "Fragment Tarczy Gromu",
+   "Służy do udoskonalania sprzętu rozpoznawczego Mike'a – Tarczy Gromu."
+  ],
+  [
+   "Zmarszczka (fragment)",
+   "Służy do udoskonalania rozpoznawczego sprzętu Candy – Zmarszczki."
+  ],
+  [
+   "Fragment Przebijacza Gromu",
+   "Służy do udoskonalania rozpoznawczego sprzętu Wrighta – Przebijacza Gromu."
+  ],
+  [
+   "Fragment Rekina-Niszczyciela",
+   "Służy do udoskonalania sprzętu rozpoznawczego Kiki – Rekina-Niszczyciela."
+  ],
+  [
+   "Fragment Młota Fenrira",
+   "Służy do udoskonalania rozpoznawczego sprzętu Tary – Młota Fenrira."
+  ],
+  [
+   "Fragment Roześmianego Obłąkańca",
+   "Służy do udoskonalania rozpoznawczego sprzętu Jacoba – Roześmianego Obłąkańca."
+  ],
+  [
+   "Fragment Grzmiącej pięści",
+   "Służy do udoskonalania rozpoznawczego sprzętu Tarzana – Grzmiącej pięści."
+  ],
+  [
+   "Fragment Bogobójcy",
+   "Służy do udoskonalania rozpoznawczego sprzętu Chirona – Bogobójcy."
+  ],
+  [
+   "Lodowa forteca",
+   "Wieczny, mroźny zamek, który nie ogrzewa się nawet podczas najgorętszych lat."
+  ],
+  [
+   "Wielkie drzewo duchów",
+   "Korzenie łączą się ze wspomnieniami ziemi, a liście służą za kroniki wszystkiego, co się tu zdarzyło."
+  ],
+  [
+   "Święty portal",
+   "Tajemniczy kamień graniczny, który oddziela różne światy."
+  ],
+  [
+   "Fragment Kotwicy z Czeluści",
+   "Może być używany do udoskonalania sprzętu rozpoznawczego Rekina – Kotwicy z Czeluści"
+  ],
+  [
+   "Fragment Wodnej Klingi",
+   "Może być używany do udoskonalania sprzętu rozpoznawczego Ragnara – Wodnej Klingi"
+  ],
+  [
+   "Fragment Ognistej Procy",
+   "Służy do udoskonalania sprzętu rozpoznawczego Sękatego – Ognistej Procy."
+  ],
+  [
+   "Głos oceanu (fragment)",
+   "Służy do udoskonalenia sprzętu rozpoznawczego Undine: Głos Oceanu"
+  ],
+  [
+   "Korona Chwały I (na stałe)",
+   "Odblokowuje ramkę Korona Chwały I bezterminowo."
+  ],
+  [
+   "Słowa Chwały I (na stałe)",
+   "Odblokowuje dymek czatu Słowa Chwały I bezterminowo."
+  ],
+  [
+   "Myjka ciśnieniowa (fragment)",
+   "Służy do udoskonalania sprzętu rozpoznawczego Dave'a – Myjki Ciśnieniowej."
+  ],
+  [
+   "Skrzynie do wyboru",
+   "Wybierz jeden przedmiot jako swoją nagrodę. Każdą nagrodę można wybrać tylko raz. Skórkę Płonący Żniwiarz można wybrać tylko wtedy, gdy posiadasz już Płonącego Żniwiarza."
+  ],
+  [
+   "Korona Chwały II (na stałe)",
+   "Odblokowuje ramkę Korona Chwały II bezterminowo."
+  ],
+  [
+   "Słowa Chwały II (na stałe)",
+   "Odblokowuje dymek czatu Słowa Chwały II bezterminowo."
+  ],
+  [
+   "Fragment lawowych pazurów",
+   "Służy do udoskonalania sprzętu rozpoznawczego Lavy – lawowych pazurów."
+  ],
+  [
+   "Jajko zwierzątka (Żarłoczek)",
+   "Wykluwa wskazane zwierzątko: Żarłoczek."
+  ],
+  [
+   "Jajko zwierzątka (Kicuś)",
+   "Wykluwa wskazane zwierzątko: Kicuś."
+  ],
+  [
+   "Róg Gniewu (fragment)",
+   "Służy do udoskonalania sprzętu rozpoznawczego Furiosy – Rogu Gniewu."
+  ],
+  [
+   "Impreza Surfingowa (7 d.)",
+   "Dekoracja · Skórka"
+  ],
+  [
+   "Impreza Surfingowa (3 d.)",
+   "Dekoracja · Skórka"
+  ],
+  [
+   "Współtwórca społeczności (30 d.)",
+   "Odblokowuje ramkę Współtwórca społeczności na 30 dni."
+  ],
+  [
+   "Jajko zwierzątka (Bambus)",
+   "Wykluwa wskazane zwierzątko: Bambusek."
+  ],
+  [
+   "Zły Królik Mk. I (Fragment)",
+   "Służy do udoskonalania sprzętu rozpoznawczego Ality – Złego Króliczka Mk. I."
+  ],
+  [
+   "Falołamacz (fragment)",
+   "Służy do udoskonalania sprzętu rozpoznawczego Mitcha – Falołamacza."
+  ],
+  [
+   "Kupon próbny tygodniowej przepustki paliwa jądrowego",
+   "Użyj, by odblokować korzyści tygodniowej przepustki paliwa jądrowego na 7 dni."
+  ]
+ ],
+ "reward": [
+  "Śnieżka",
+  "Niestandardowa skrzynia surowców Gwiazdkau 2",
+  "Przysp. o 1 godz.",
+  "Poradnik umiejętności bohatera",
+  "Karta rekrutacyjna",
+  "Dyniowa bomba",
+  "100 jedn. paliwa",
+  "100 jedn. wody pitnej",
+  "Freja (fragment)",
+  "Zaawansowany żeton rekrutacyjny",
+  "Medal awansu",
+  "Bon na Zmianę Klasy",
+  "Schemat precyzji",
+  "Medal ze starcia",
+  "Młot do przekuwania",
+  "Tęczowe serce muszli (45 d.)",
+  "Tęczowa impreza surfingowa (45 d.)",
+  "Zew nawigatora (45 d.)",
+  "Żeton sprzętu rozpoznawczego",
+  "Komórki Behemota",
+  "500 srebra sojuszu",
+  "Niestandardowa skrzynia surowców Gwiazdkau 1",
+  "Tęczowe serce muszli (30 d.)",
+  "Tęczowa impreza surfingowa (30 d.)",
+  "Tęczowe serce muszli (14 d.)",
+  "Tęczowa impreza surfingowa (14 d.)",
+  "Zew nawigatora (30 d.)",
+  "Zew nawigatora (14 d.)",
+  "Zew nawigatora (7 d.)",
+  "Fragment legendarnego bohatera",
+  "Moneta chwały",
+  "Diament",
+  "Zaawansowane przeniesienie",
+  "Przyspieszacz Marszu I",
+  "Punkty ciepła"
+ ]
+}

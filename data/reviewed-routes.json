@@ -8,6 +8,70 @@
       "model": "data/nuclear-age.json",
       "clientVersion": "2.6.400",
       "clientBuild": 1546
+    },
+    {
+      "id": "ocean-enhancement",
+      "path": "calculators/ocean-enhancement/",
+      "owner": "scripts/build-266-gear.js",
+      "model": "data/ocean-enhancement.json",
+      "clientVersion": "2.6.600",
+      "clientBuild": 347
+    },
+    {
+      "id": "pinchy",
+      "path": "database/pet-system/pinchy/",
+      "owner": "scripts/build-companions-266.js",
+      "model": "data/companions-266.json",
+      "clientVersion": "2.6.600",
+      "clientBuild": 347
+    },
+    {
+      "id": "puffy",
+      "path": "database/pet-system/puffy/",
+      "owner": "scripts/build-companions-266.js",
+      "model": "data/companions-266.json",
+      "clientVersion": "2.6.600",
+      "clientBuild": 347
+    },
+    {
+      "id": "stellar",
+      "path": "database/pet-system/stellar/",
+      "owner": "scripts/build-companions-266.js",
+      "model": "data/companions-266.json",
+      "clientVersion": "2.6.600",
+      "clientBuild": 347
+    },
+    {
+      "id": "blazing-reaper",
+      "path": "behemoths/blazing-reaper/",
+      "owner": "scripts/build-companions-266.js",
+      "model": "data/companions-266.json",
+      "clientVersion": "2.6.600",
+      "clientBuild": 347
+    },
+    {
+      "id": "frostlight-sovereign",
+      "path": "behemoths/frostlight-sovereign/",
+      "owner": "scripts/build-companions-266.js",
+      "model": "data/companions-266.json",
+      "clientVersion": "2.6.600",
+      "clientBuild": 347
+    },
+    {
+      "id": "winter-festival",
+      "path": "events/winter-festival/",
+      "owner": "scripts/build-seasonal-content.js",
+      "model": "data/festival-266.json",
+      "clientVersion": "2.6.600",
+      "clientBuild": 347
+    },
+    {
+      "id": "golden-voyage",
+      "path": "seasons/golden-voyage/",
+      "owner": "scripts/build-seasonal-content.js",
+      "model": "data/festival-266.json",
+      "clientVersion": "2.6.600",
+      "clientBuild": 347
     }
   ]
 }

@@ -167,19 +167,28 @@
     {
       "id": "vulcan",
       "sourceName": "Vulcan",
-      "status": "official-data",
-      "clientId": null,
+      "status": "verified-client-data",
+      "clientId": 25300246,
       "sources": [
         "https://tilesurvivegame.com/en/blog/1283",
         "https://tilesurvivegame.com/ko/blog/1288"
-      ]
+      ],
+      "clientData": "data/xssr-details.json"
+    },
+    {
+      "id": "gale",
+      "sourceName": "Gale",
+      "sources": [],
+      "status": "verified-client-data",
+      "clientId": 25300248,
+      "clientData": "data/xssr-details.json"
     }
   ],
   "imagePolicy": "Retained authentic Lava, Furiosa and Alita assets retain their own 2.6.300 source provenance; Mitch portrait and icon are verified 2.6.400 assets. Native keys and hashes are bound per asset in data/xssr-presentation.json. Vulcan has no verified character image and uses no substitute hero art.",
   "officialCatalog": "data/xssr-heroes.json",
   "supplementalClient": {
-    "game": "2.6.400",
-    "build": 1546,
+    "game": "2.6.600",
+    "build": 347,
     "reviewedOn": "2026-12-12",
     "data": "data/xssr-details.json",
     "growthProfiles": "data/hero-growth-profiles.json",

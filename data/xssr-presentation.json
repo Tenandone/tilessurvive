@@ -196,32 +196,34 @@
       "extractedSourceSHA256": "708f29a391b3d889d2a07cbbf2ad91ae7bc2b1dda701b0b6773328e09f0cf594"
     },
     "sp_avatar_survivor_squad_mitch": {
-      "src": "/img/game-26400/heroes/mitch-squad.png",
+      "src": "/img/game-26600/heroes/sp_avatar_survivor_squad_mitch.png",
       "width": 360,
       "height": 492,
-      "sha256": "3392aa895daa0c0afd593bec16770a53f892edd9ad606b8e51794d1deca7aeac",
+      "sha256": "bf6fb90c237792fe9fa2b8283e8017b1d37c8211132c952890508c90c9abb54f",
       "nativeKey": "sp_avatar_survivor_squad_mitch",
+      "extractedSourceSHA256": "bf6fb90c237792fe9fa2b8283e8017b1d37c8211132c952890508c90c9abb54f",
       "retainedExisting": false,
-      "extractedSourceSHA256": "3392aa895daa0c0afd593bec16770a53f892edd9ad606b8e51794d1deca7aeac",
       "version": {
-        "game": "2.6.400",
-        "build": 1546,
+        "game": "2.6.600",
+        "build": 347,
         "reviewedOn": "2026-12-12"
-      }
+      },
+      "sourceBundleSHA256": "561eb1496b2541c5ee521b87e40ed0c92b9f0711f12829057b2cd932dbeb6f99"
     },
     "sp_avatar_skill_survivor_mitch": {
-      "src": "/img/game-26400/heroes/mitch-icon.png",
+      "src": "/img/game-26600/heroes/sp_avatar_skill_survivor_mitch.png",
       "width": 128,
       "height": 128,
-      "sha256": "aa0cfc8f247e630ecd3bd2bea1168d479effae86d342ca53e623793ce8382bad",
+      "sha256": "aec3cfffe28580f8961a5eea86f426ffc04c03f574289557fe5aef550b027783",
       "nativeKey": "sp_avatar_skill_survivor_mitch",
+      "extractedSourceSHA256": "aec3cfffe28580f8961a5eea86f426ffc04c03f574289557fe5aef550b027783",
       "retainedExisting": false,
-      "extractedSourceSHA256": "aa0cfc8f247e630ecd3bd2bea1168d479effae86d342ca53e623793ce8382bad",
       "version": {
-        "game": "2.6.400",
-        "build": 1546,
+        "game": "2.6.600",
+        "build": 347,
         "reviewedOn": "2026-12-12"
-      }
+      },
+      "sourceBundleSHA256": "e39fd4f82dd08f073a5b1ef345dd53825249e22b4473e759684bba1bc0cb5dbc"
     },
     "sp_avatar_skill_survivor_alita": {
       "src": "/img/game-26400/heroes/alita-icon.png",
@@ -250,10 +252,435 @@
         "build": 1546,
         "reviewedOn": "2026-12-12"
       }
+    },
+    "sp_avatar_survivor_full_vulcan": {
+      "src": "/img/game-26600/heroes/sp_avatar_survivor_full_vulcan.png",
+      "width": 520,
+      "height": 712,
+      "sha256": "a4b8f457d3354844bd8718ff6700ae0f5b2096fc48812ff22752879370320e94",
+      "nativeKey": "sp_avatar_survivor_full_vulcan",
+      "extractedSourceSHA256": "a4b8f457d3354844bd8718ff6700ae0f5b2096fc48812ff22752879370320e94",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "7d97f76c991bdfca467ff4c92a0b8de6a8080c07bf00e86e4fa726d3c6a8fd43"
+    },
+    "sp_avatar_skill_survivor_vulcan": {
+      "src": "/img/game-26600/heroes/sp_avatar_skill_survivor_vulcan.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "ca91e9f39dbff589b2df1fc88375a77ec9a8d1930f94ff5eda4be234cf9974f5",
+      "nativeKey": "sp_avatar_skill_survivor_vulcan",
+      "extractedSourceSHA256": "ca91e9f39dbff589b2df1fc88375a77ec9a8d1930f94ff5eda4be234cf9974f5",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "8a5ba5118190908c1a1a7873a5e9d9b8ca49337467b9d68dbbe0c4dc0d5e9d61"
+    },
+    "sp_icon_survivor_skill_vulcan_1": {
+      "src": "/img/game-26600/heroes/sp_icon_survivor_skill_vulcan_1.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "afce8ce839a585bad3210adaec2a1f8f6df3a83116d69c4d5b4109983cfeaf49",
+      "nativeKey": "sp_icon_survivor_skill_vulcan_1",
+      "extractedSourceSHA256": "afce8ce839a585bad3210adaec2a1f8f6df3a83116d69c4d5b4109983cfeaf49",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+    },
+    "sp_icon_survivor_skill_vulcan_2": {
+      "src": "/img/game-26600/heroes/sp_icon_survivor_skill_vulcan_2.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "aa2c695dc24d8979e81905fe46f46a7f778beb9358ae487a72d1377199014337",
+      "nativeKey": "sp_icon_survivor_skill_vulcan_2",
+      "extractedSourceSHA256": "aa2c695dc24d8979e81905fe46f46a7f778beb9358ae487a72d1377199014337",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+    },
+    "sp_icon_survivor_skill_vulcan_3": {
+      "src": "/img/game-26600/heroes/sp_icon_survivor_skill_vulcan_3.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "3705c67c2ebdec4da936b7fe8cfad20fe5c2484a7a9e05e4129308da8960ed35",
+      "nativeKey": "sp_icon_survivor_skill_vulcan_3",
+      "extractedSourceSHA256": "3705c67c2ebdec4da936b7fe8cfad20fe5c2484a7a9e05e4129308da8960ed35",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+    },
+    "sp_icon_survivor_skill_vulcan_4": {
+      "src": "/img/game-26600/heroes/sp_icon_survivor_skill_vulcan_4.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "efefb73a991b295e375f3fc2b08ec44fb7f669c67ed12695f24e57247de004c0",
+      "nativeKey": "sp_icon_survivor_skill_vulcan_4",
+      "extractedSourceSHA256": "efefb73a991b295e375f3fc2b08ec44fb7f669c67ed12695f24e57247de004c0",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+    },
+    "sp_icon_exclusive_gear_vulcan": {
+      "src": "/img/game-26600/heroes/sp_icon_exclusive_gear_vulcan.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "45d02f619a34fc5a8475565d509406277cba793ed1c3f5765bfbcfdefbec30c9",
+      "nativeKey": "sp_icon_exclusive_gear_vulcan",
+      "extractedSourceSHA256": "45d02f619a34fc5a8475565d509406277cba793ed1c3f5765bfbcfdefbec30c9",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "cfc793e33bc1678094112b4ea2cbcca88dc0d58312cc50771589a55dff57dae6"
+    },
+    "sp_icon_exclusive_gear_skill_vulcan": {
+      "src": "/img/game-26600/heroes/sp_icon_exclusive_gear_skill_vulcan.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "94ebdb4fce3797ae2c6766453cc3b3573549a7ba27ff62f993399c3973f2a0f6",
+      "nativeKey": "sp_icon_exclusive_gear_skill_vulcan",
+      "extractedSourceSHA256": "94ebdb4fce3797ae2c6766453cc3b3573549a7ba27ff62f993399c3973f2a0f6",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+    },
+    "sp_avatar_survivor_squad_vulcan": {
+      "src": "/img/game-26600/heroes/sp_avatar_survivor_squad_vulcan.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "26b1f1559304c4685c6970bc9aeee28267af2c720eb7410da9165de54c57c266",
+      "nativeKey": "sp_avatar_survivor_squad_vulcan",
+      "extractedSourceSHA256": "26b1f1559304c4685c6970bc9aeee28267af2c720eb7410da9165de54c57c266",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "7d97f76c991bdfca467ff4c92a0b8de6a8080c07bf00e86e4fa726d3c6a8fd43"
+    },
+    "sp_avatar_survivor_full_gale": {
+      "src": "/img/game-26600/heroes/sp_avatar_survivor_full_gale.png",
+      "width": 520,
+      "height": 712,
+      "sha256": "2a74c9c92e379643c48bc178d4e71293950327ac61a3d538667c991d358320fd",
+      "nativeKey": "sp_avatar_survivor_full_gale",
+      "extractedSourceSHA256": "2a74c9c92e379643c48bc178d4e71293950327ac61a3d538667c991d358320fd",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "7d97f76c991bdfca467ff4c92a0b8de6a8080c07bf00e86e4fa726d3c6a8fd43"
+    },
+    "sp_avatar_skill_survivor_gale": {
+      "src": "/img/game-26600/heroes/sp_avatar_skill_survivor_gale.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "924043956798a50b9b28dac9fb5c02d281450cfd6b8e56b954206a4e6d962832",
+      "nativeKey": "sp_avatar_skill_survivor_gale",
+      "extractedSourceSHA256": "924043956798a50b9b28dac9fb5c02d281450cfd6b8e56b954206a4e6d962832",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "8a5ba5118190908c1a1a7873a5e9d9b8ca49337467b9d68dbbe0c4dc0d5e9d61"
+    },
+    "sp_icon_survivor_skill_gale_1": {
+      "src": "/img/game-26600/heroes/sp_icon_survivor_skill_gale_1.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "ba5511dbb9a0694f49d17ff8cbb647119d62a76ed4f4959aa301bde6da557189",
+      "nativeKey": "sp_icon_survivor_skill_gale_1",
+      "extractedSourceSHA256": "ba5511dbb9a0694f49d17ff8cbb647119d62a76ed4f4959aa301bde6da557189",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+    },
+    "sp_icon_survivor_skill_gale_2": {
+      "src": "/img/game-26600/heroes/sp_icon_survivor_skill_gale_2.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "930ab88d6a7343a2ea50a0ba92635a8b440247f88d71096b68f99cd667e9b05a",
+      "nativeKey": "sp_icon_survivor_skill_gale_2",
+      "extractedSourceSHA256": "930ab88d6a7343a2ea50a0ba92635a8b440247f88d71096b68f99cd667e9b05a",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+    },
+    "sp_icon_survivor_skill_gale_3": {
+      "src": "/img/game-26600/heroes/sp_icon_survivor_skill_gale_3.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "518d7f19c66968077ed6a3e63e463e794f52ff135a2e8f3d5bf1df900927d01d",
+      "nativeKey": "sp_icon_survivor_skill_gale_3",
+      "extractedSourceSHA256": "518d7f19c66968077ed6a3e63e463e794f52ff135a2e8f3d5bf1df900927d01d",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+    },
+    "sp_icon_survivor_skill_gale_4": {
+      "src": "/img/game-26600/heroes/sp_icon_survivor_skill_gale_4.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "0a877444207ffbdd12357087145d6d626d35d83bc113db49d6081a98ea126710",
+      "nativeKey": "sp_icon_survivor_skill_gale_4",
+      "extractedSourceSHA256": "0a877444207ffbdd12357087145d6d626d35d83bc113db49d6081a98ea126710",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+    },
+    "sp_icon_exclusive_gear_gale": {
+      "src": "/img/game-26600/heroes/sp_icon_exclusive_gear_gale.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "4403f926fc613ddafffda8747d3bfd073bab0ee63392eeb81b7bcc1056240536",
+      "nativeKey": "sp_icon_exclusive_gear_gale",
+      "extractedSourceSHA256": "4403f926fc613ddafffda8747d3bfd073bab0ee63392eeb81b7bcc1056240536",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "cfc793e33bc1678094112b4ea2cbcca88dc0d58312cc50771589a55dff57dae6"
+    },
+    "sp_icon_exclusive_gear_skill_gale": {
+      "src": "/img/game-26600/heroes/sp_icon_exclusive_gear_skill_gale.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "08ad3c9727c93837c124bc0011e87a30d89fffa87da3fa584bc5c30745f3b152",
+      "nativeKey": "sp_icon_exclusive_gear_skill_gale",
+      "extractedSourceSHA256": "08ad3c9727c93837c124bc0011e87a30d89fffa87da3fa584bc5c30745f3b152",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+    },
+    "sp_avatar_survivor_squad_gale": {
+      "src": "/img/game-26600/heroes/sp_avatar_survivor_squad_gale.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "a2413308c265afa2994a647cb20fc0a8db317b534223966b479945b191c5410f",
+      "nativeKey": "sp_avatar_survivor_squad_gale",
+      "extractedSourceSHA256": "a2413308c265afa2994a647cb20fc0a8db317b534223966b479945b191c5410f",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "7d97f76c991bdfca467ff4c92a0b8de6a8080c07bf00e86e4fa726d3c6a8fd43"
+    },
+    "sp_avatar_survivor_full_mitch": {
+      "src": "/img/game-26600/heroes/sp_avatar_survivor_full_mitch.png",
+      "width": 520,
+      "height": 712,
+      "sha256": "2cc62645c93d8812b6e4a45b4ee1bc9ab742c7ff2320859a0198520733c4c74e",
+      "nativeKey": "sp_avatar_survivor_full_mitch",
+      "extractedSourceSHA256": "2cc62645c93d8812b6e4a45b4ee1bc9ab742c7ff2320859a0198520733c4c74e",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "7d97f76c991bdfca467ff4c92a0b8de6a8080c07bf00e86e4fa726d3c6a8fd43"
+    },
+    "sp_icon_survivor_skill_mitch_1": {
+      "src": "/img/game-26600/heroes/sp_icon_survivor_skill_mitch_1.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "e8e72bd13a03f40b3fd9f3c14a4e43f00e6478cb61652c8674cfbfe0aafe18cf",
+      "nativeKey": "sp_icon_survivor_skill_mitch_1",
+      "extractedSourceSHA256": "e8e72bd13a03f40b3fd9f3c14a4e43f00e6478cb61652c8674cfbfe0aafe18cf",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+    },
+    "sp_icon_survivor_skill_mitch_2": {
+      "src": "/img/game-26600/heroes/sp_icon_survivor_skill_mitch_2.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "e377aaa1362e2d4aed305042dbc7be9f4f5f5175e39d7a7c5764969bce7f1410",
+      "nativeKey": "sp_icon_survivor_skill_mitch_2",
+      "extractedSourceSHA256": "e377aaa1362e2d4aed305042dbc7be9f4f5f5175e39d7a7c5764969bce7f1410",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+    },
+    "sp_icon_survivor_skill_mitch_3": {
+      "src": "/img/game-26600/heroes/sp_icon_survivor_skill_mitch_3.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "36047ae2b0e48de7012ceaadf9dd0db70f849e2ea4473cebe0321c4807c22898",
+      "nativeKey": "sp_icon_survivor_skill_mitch_3",
+      "extractedSourceSHA256": "36047ae2b0e48de7012ceaadf9dd0db70f849e2ea4473cebe0321c4807c22898",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+    },
+    "sp_icon_survivor_skill_mitch_4": {
+      "src": "/img/game-26600/heroes/sp_icon_survivor_skill_mitch_4.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "6e6c795c581a59a08a14fb343142b19e35a9e187a4f093461a4ea2540892da22",
+      "nativeKey": "sp_icon_survivor_skill_mitch_4",
+      "extractedSourceSHA256": "6e6c795c581a59a08a14fb343142b19e35a9e187a4f093461a4ea2540892da22",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+    },
+    "sp_icon_exclusive_gear_mitch": {
+      "src": "/img/game-26600/heroes/sp_icon_exclusive_gear_mitch.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "ca6168f06e9f3acb85ddbf055df8f321594e640906d53b370c8d032f23051966",
+      "nativeKey": "sp_icon_exclusive_gear_mitch",
+      "extractedSourceSHA256": "ca6168f06e9f3acb85ddbf055df8f321594e640906d53b370c8d032f23051966",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "cfc793e33bc1678094112b4ea2cbcca88dc0d58312cc50771589a55dff57dae6"
+    },
+    "sp_icon_exclusive_gear_skill_mitch": {
+      "src": "/img/game-26600/heroes/sp_icon_exclusive_gear_skill_mitch.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "e16f6c744fbebaf59c4d10653afad6fa7e438005799b4048de43d704a9bbe732",
+      "nativeKey": "sp_icon_exclusive_gear_skill_mitch",
+      "extractedSourceSHA256": "e16f6c744fbebaf59c4d10653afad6fa7e438005799b4048de43d704a9bbe732",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+    },
+    "sp_avatar_survivor_mitch_debris": {
+      "src": "/img/game-26600/heroes/sp_avatar_survivor_mitch_debris.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "22eda681361d4352c4a2cda4211f7d624fa994f640499c207f1cb6bf15be4cad",
+      "nativeKey": "sp_avatar_survivor_mitch_debris",
+      "extractedSourceSHA256": "22eda681361d4352c4a2cda4211f7d624fa994f640499c207f1cb6bf15be4cad",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "6ee75215994455e82ba70258349dab767eb21e58bf9269624cf7d505eca44bd7"
+    },
+    "sp_avatar_survivor_vulcan_debris": {
+      "src": "/img/game-26600/heroes/sp_avatar_survivor_vulcan_debris.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "01cd9b2cd04647c13b623b0a4f39db72a07872dca11919c9d8bfc00ffce55973",
+      "nativeKey": "sp_avatar_survivor_vulcan_debris",
+      "extractedSourceSHA256": "01cd9b2cd04647c13b623b0a4f39db72a07872dca11919c9d8bfc00ffce55973",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "5c20f2daeb6e77c0e80faf06803ec7f793678b48accc756aca927f1518b2b1ab"
+    },
+    "sp_avatar_survivor_gale_debris": {
+      "src": "/img/game-26600/heroes/sp_avatar_survivor_gale_debris.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "d38ebffd9c44c9617d94fb84aea5e55ea1b983842622a70ff8ebd6c2e577af22",
+      "nativeKey": "sp_avatar_survivor_gale_debris",
+      "extractedSourceSHA256": "d38ebffd9c44c9617d94fb84aea5e55ea1b983842622a70ff8ebd6c2e577af22",
+      "retainedExisting": false,
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "sourceBundleSHA256": "5c20f2daeb6e77c0e80faf06803ec7f793678b48accc756aca927f1518b2b1ab"
     }
   },
   "heroes": {
     "lava": {
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
       "portrait": {
         "src": "/img/game-41/heroes/lava.png",
         "width": 840,
@@ -264,6 +691,15 @@
         "extractedSourceSHA256": "bee07232e2d8419294186d535633e6dc0ca493fb7b04988ddfc836b386b63ee2"
       },
       "squadPortrait": {
+        "src": "/img/game-26300/heroes/lava-squad.png",
+        "width": 360,
+        "height": 492,
+        "sha256": "f4f72b9ea45a52cced8ae6e88ba27bb66dbf1b5af9769ee94494125cbbec96b4",
+        "nativeKey": "sp_avatar_survivor_squad_lava",
+        "retainedExisting": false,
+        "extractedSourceSHA256": "f4f72b9ea45a52cced8ae6e88ba27bb66dbf1b5af9769ee94494125cbbec96b4"
+      },
+      "thumbnail": {
         "src": "/img/game-26300/heroes/lava-squad.png",
         "width": 360,
         "height": 492,
@@ -310,6 +746,7 @@
           "extractedSourceSHA256": "33c6821556355f37dc2ea243515bd5de2aa098ef951dc9e1f936a852e953447a"
         }
       },
+      "gearIcon": null,
       "gearSkillIcon": {
         "src": "/img/game-26300/hero-skills/lava-gear.png",
         "width": 128,
@@ -318,9 +755,15 @@
         "nativeKey": "sp_icon_exclusive_gear_skill_lava",
         "retainedExisting": false,
         "extractedSourceSHA256": "d61f1312f3eb33e36b009fda41b7a5d638df0a4b6dad7f394cfa069feeef3812"
-      }
+      },
+      "fragmentIcon": null
     },
     "furiosa": {
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
       "portrait": {
         "src": "/img/game-26300/heroes/furiosa.png",
         "width": 520,
@@ -338,6 +781,20 @@
         "nativeKey": "sp_avatar_survivor_squad_furiosa",
         "retainedExisting": false,
         "extractedSourceSHA256": "03afa105cc9b9ab1b115ca54bd54475dd1f2999aab24f93c5e52207a3dc388e7"
+      },
+      "thumbnail": {
+        "src": "/img/game-26400/heroes/furiosa-icon.png",
+        "width": 128,
+        "height": 128,
+        "sha256": "4e0379ef3767fb4c81feb133cf579b8438a1384e55828096581e9b4f21116294",
+        "nativeKey": "sp_avatar_skill_survivor_furiosa",
+        "retainedExisting": false,
+        "extractedSourceSHA256": "4e0379ef3767fb4c81feb133cf579b8438a1384e55828096581e9b4f21116294",
+        "version": {
+          "game": "2.6.400",
+          "build": 1546,
+          "reviewedOn": "2026-12-12"
+        }
       },
       "skills": {
         "25401397": {
@@ -377,6 +834,7 @@
           "extractedSourceSHA256": "988e73c6279125f3b832ce18a7af98539b4a5c399f17331118a38c983085517e"
         }
       },
+      "gearIcon": null,
       "gearSkillIcon": {
         "src": "/img/game-26300/hero-skills/furiosa-gear.png",
         "width": 128,
@@ -386,22 +844,14 @@
         "retainedExisting": false,
         "extractedSourceSHA256": "b7435925ffc3632287d4ba050e4ed079c9d91368f806cd60f09d948ff2088bf6"
       },
-      "thumbnail": {
-        "src": "/img/game-26400/heroes/furiosa-icon.png",
-        "width": 128,
-        "height": 128,
-        "sha256": "4e0379ef3767fb4c81feb133cf579b8438a1384e55828096581e9b4f21116294",
-        "nativeKey": "sp_avatar_skill_survivor_furiosa",
-        "retainedExisting": false,
-        "extractedSourceSHA256": "4e0379ef3767fb4c81feb133cf579b8438a1384e55828096581e9b4f21116294",
-        "version": {
-          "game": "2.6.400",
-          "build": 1546,
-          "reviewedOn": "2026-12-12"
-        }
-      }
+      "fragmentIcon": null
     },
     "alita": {
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
       "portrait": {
         "src": "/img/game-26300/heroes/alita.png",
         "width": 628,
@@ -419,6 +869,20 @@
         "nativeKey": "sp_avatar_survivor_squad_alita",
         "retainedExisting": false,
         "extractedSourceSHA256": "d5e1de4f519cb46b0c28255aa180f23ffaf568475bdd4b8da641cbff2914e1ae"
+      },
+      "thumbnail": {
+        "src": "/img/game-26400/heroes/alita-icon.png",
+        "width": 128,
+        "height": 128,
+        "sha256": "01dcd9065db27e6805b528fbfef610c8cca63d45bdab2638252f6670d3f998d8",
+        "nativeKey": "sp_avatar_skill_survivor_alita",
+        "retainedExisting": false,
+        "extractedSourceSHA256": "01dcd9065db27e6805b528fbfef610c8cca63d45bdab2638252f6670d3f998d8",
+        "version": {
+          "game": "2.6.400",
+          "build": 1546,
+          "reviewedOn": "2026-12-12"
+        }
       },
       "skills": {
         "25401405": {
@@ -458,6 +922,7 @@
           "extractedSourceSHA256": "4ef8292bd10c1056e23f0f45f21ada1a8eff4b7d6d995edea01a252c9d5eacae"
         }
       },
+      "gearIcon": null,
       "gearSkillIcon": {
         "src": "/img/game-26300/hero-skills/alita-gear.png",
         "width": 128,
@@ -467,71 +932,484 @@
         "retainedExisting": false,
         "extractedSourceSHA256": "56545c3cf009ac736e3a1b88f63d05e24b99f9d939cdf8c9eef5843708388d17"
       },
-      "thumbnail": {
-        "src": "/img/game-26400/heroes/alita-icon.png",
-        "width": 128,
-        "height": 128,
-        "sha256": "01dcd9065db27e6805b528fbfef610c8cca63d45bdab2638252f6670d3f998d8",
-        "nativeKey": "sp_avatar_skill_survivor_alita",
-        "retainedExisting": false,
-        "extractedSourceSHA256": "01dcd9065db27e6805b528fbfef610c8cca63d45bdab2638252f6670d3f998d8",
-        "version": {
-          "game": "2.6.400",
-          "build": 1546,
-          "reviewedOn": "2026-12-12"
-        }
-      }
+      "fragmentIcon": null
     },
     "mitch": {
       "version": {
-        "game": "2.6.400",
-        "build": 1546,
+        "game": "2.6.600",
+        "build": 347,
         "reviewedOn": "2026-12-12"
       },
       "portrait": {
-        "src": "/img/game-26400/heroes/mitch-squad.png",
-        "width": 360,
-        "height": 492,
-        "sha256": "3392aa895daa0c0afd593bec16770a53f892edd9ad606b8e51794d1deca7aeac",
-        "nativeKey": "sp_avatar_survivor_squad_mitch",
+        "src": "/img/game-26600/heroes/sp_avatar_survivor_full_mitch.png",
+        "width": 520,
+        "height": 712,
+        "sha256": "2cc62645c93d8812b6e4a45b4ee1bc9ab742c7ff2320859a0198520733c4c74e",
+        "nativeKey": "sp_avatar_survivor_full_mitch",
+        "extractedSourceSHA256": "2cc62645c93d8812b6e4a45b4ee1bc9ab742c7ff2320859a0198520733c4c74e",
         "retainedExisting": false,
-        "extractedSourceSHA256": "3392aa895daa0c0afd593bec16770a53f892edd9ad606b8e51794d1deca7aeac",
         "version": {
-          "game": "2.6.400",
-          "build": 1546,
+          "game": "2.6.600",
+          "build": 347,
           "reviewedOn": "2026-12-12"
-        }
+        },
+        "sourceBundleSHA256": "7d97f76c991bdfca467ff4c92a0b8de6a8080c07bf00e86e4fa726d3c6a8fd43"
       },
       "squadPortrait": {
-        "src": "/img/game-26400/heroes/mitch-squad.png",
+        "src": "/img/game-26600/heroes/sp_avatar_survivor_squad_mitch.png",
         "width": 360,
         "height": 492,
-        "sha256": "3392aa895daa0c0afd593bec16770a53f892edd9ad606b8e51794d1deca7aeac",
+        "sha256": "bf6fb90c237792fe9fa2b8283e8017b1d37c8211132c952890508c90c9abb54f",
         "nativeKey": "sp_avatar_survivor_squad_mitch",
+        "extractedSourceSHA256": "bf6fb90c237792fe9fa2b8283e8017b1d37c8211132c952890508c90c9abb54f",
         "retainedExisting": false,
-        "extractedSourceSHA256": "3392aa895daa0c0afd593bec16770a53f892edd9ad606b8e51794d1deca7aeac",
         "version": {
-          "game": "2.6.400",
-          "build": 1546,
+          "game": "2.6.600",
+          "build": 347,
           "reviewedOn": "2026-12-12"
-        }
+        },
+        "sourceBundleSHA256": "561eb1496b2541c5ee521b87e40ed0c92b9f0711f12829057b2cd932dbeb6f99"
       },
       "thumbnail": {
-        "src": "/img/game-26400/heroes/mitch-icon.png",
+        "src": "/img/game-26600/heroes/sp_avatar_skill_survivor_mitch.png",
         "width": 128,
         "height": 128,
-        "sha256": "aa0cfc8f247e630ecd3bd2bea1168d479effae86d342ca53e623793ce8382bad",
+        "sha256": "aec3cfffe28580f8961a5eea86f426ffc04c03f574289557fe5aef550b027783",
         "nativeKey": "sp_avatar_skill_survivor_mitch",
+        "extractedSourceSHA256": "aec3cfffe28580f8961a5eea86f426ffc04c03f574289557fe5aef550b027783",
         "retainedExisting": false,
-        "extractedSourceSHA256": "aa0cfc8f247e630ecd3bd2bea1168d479effae86d342ca53e623793ce8382bad",
         "version": {
-          "game": "2.6.400",
-          "build": 1546,
+          "game": "2.6.600",
+          "build": 347,
           "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "e39fd4f82dd08f073a5b1ef345dd53825249e22b4473e759684bba1bc0cb5dbc"
+      },
+      "skills": {
+        "25401414": {
+          "src": "/img/game-26600/heroes/sp_icon_survivor_skill_mitch_1.png",
+          "width": 128,
+          "height": 128,
+          "sha256": "e8e72bd13a03f40b3fd9f3c14a4e43f00e6478cb61652c8674cfbfe0aafe18cf",
+          "nativeKey": "sp_icon_survivor_skill_mitch_1",
+          "extractedSourceSHA256": "e8e72bd13a03f40b3fd9f3c14a4e43f00e6478cb61652c8674cfbfe0aafe18cf",
+          "retainedExisting": false,
+          "version": {
+            "game": "2.6.600",
+            "build": 347,
+            "reviewedOn": "2026-12-12"
+          },
+          "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+        },
+        "25401415": {
+          "src": "/img/game-26600/heroes/sp_icon_survivor_skill_mitch_2.png",
+          "width": 128,
+          "height": 128,
+          "sha256": "e377aaa1362e2d4aed305042dbc7be9f4f5f5175e39d7a7c5764969bce7f1410",
+          "nativeKey": "sp_icon_survivor_skill_mitch_2",
+          "extractedSourceSHA256": "e377aaa1362e2d4aed305042dbc7be9f4f5f5175e39d7a7c5764969bce7f1410",
+          "retainedExisting": false,
+          "version": {
+            "game": "2.6.600",
+            "build": 347,
+            "reviewedOn": "2026-12-12"
+          },
+          "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+        },
+        "25401416": {
+          "src": "/img/game-26600/heroes/sp_icon_survivor_skill_mitch_3.png",
+          "width": 128,
+          "height": 128,
+          "sha256": "36047ae2b0e48de7012ceaadf9dd0db70f849e2ea4473cebe0321c4807c22898",
+          "nativeKey": "sp_icon_survivor_skill_mitch_3",
+          "extractedSourceSHA256": "36047ae2b0e48de7012ceaadf9dd0db70f849e2ea4473cebe0321c4807c22898",
+          "retainedExisting": false,
+          "version": {
+            "game": "2.6.600",
+            "build": 347,
+            "reviewedOn": "2026-12-12"
+          },
+          "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+        },
+        "25401417": {
+          "src": "/img/game-26600/heroes/sp_icon_survivor_skill_mitch_4.png",
+          "width": 128,
+          "height": 128,
+          "sha256": "6e6c795c581a59a08a14fb343142b19e35a9e187a4f093461a4ea2540892da22",
+          "nativeKey": "sp_icon_survivor_skill_mitch_4",
+          "extractedSourceSHA256": "6e6c795c581a59a08a14fb343142b19e35a9e187a4f093461a4ea2540892da22",
+          "retainedExisting": false,
+          "version": {
+            "game": "2.6.600",
+            "build": 347,
+            "reviewedOn": "2026-12-12"
+          },
+          "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
         }
       },
-      "skills": {},
-      "gearSkillIcon": null
+      "gearIcon": {
+        "src": "/img/game-26600/heroes/sp_icon_exclusive_gear_mitch.png",
+        "width": 128,
+        "height": 128,
+        "sha256": "ca6168f06e9f3acb85ddbf055df8f321594e640906d53b370c8d032f23051966",
+        "nativeKey": "sp_icon_exclusive_gear_mitch",
+        "extractedSourceSHA256": "ca6168f06e9f3acb85ddbf055df8f321594e640906d53b370c8d032f23051966",
+        "retainedExisting": false,
+        "version": {
+          "game": "2.6.600",
+          "build": 347,
+          "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "cfc793e33bc1678094112b4ea2cbcca88dc0d58312cc50771589a55dff57dae6"
+      },
+      "gearSkillIcon": {
+        "src": "/img/game-26600/heroes/sp_icon_exclusive_gear_skill_mitch.png",
+        "width": 128,
+        "height": 128,
+        "sha256": "e16f6c744fbebaf59c4d10653afad6fa7e438005799b4048de43d704a9bbe732",
+        "nativeKey": "sp_icon_exclusive_gear_skill_mitch",
+        "extractedSourceSHA256": "e16f6c744fbebaf59c4d10653afad6fa7e438005799b4048de43d704a9bbe732",
+        "retainedExisting": false,
+        "version": {
+          "game": "2.6.600",
+          "build": 347,
+          "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+      },
+      "fragmentIcon": {
+        "src": "/img/game-26600/heroes/sp_avatar_survivor_mitch_debris.png",
+        "width": 256,
+        "height": 256,
+        "sha256": "22eda681361d4352c4a2cda4211f7d624fa994f640499c207f1cb6bf15be4cad",
+        "nativeKey": "sp_avatar_survivor_mitch_debris",
+        "extractedSourceSHA256": "22eda681361d4352c4a2cda4211f7d624fa994f640499c207f1cb6bf15be4cad",
+        "retainedExisting": false,
+        "version": {
+          "game": "2.6.600",
+          "build": 347,
+          "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "6ee75215994455e82ba70258349dab767eb21e58bf9269624cf7d505eca44bd7"
+      }
+    },
+    "vulcan": {
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "portrait": {
+        "src": "/img/game-26600/heroes/sp_avatar_survivor_full_vulcan.png",
+        "width": 520,
+        "height": 712,
+        "sha256": "a4b8f457d3354844bd8718ff6700ae0f5b2096fc48812ff22752879370320e94",
+        "nativeKey": "sp_avatar_survivor_full_vulcan",
+        "extractedSourceSHA256": "a4b8f457d3354844bd8718ff6700ae0f5b2096fc48812ff22752879370320e94",
+        "retainedExisting": false,
+        "version": {
+          "game": "2.6.600",
+          "build": 347,
+          "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "7d97f76c991bdfca467ff4c92a0b8de6a8080c07bf00e86e4fa726d3c6a8fd43"
+      },
+      "squadPortrait": {
+        "src": "/img/game-26600/heroes/sp_avatar_survivor_squad_vulcan.png",
+        "width": 360,
+        "height": 492,
+        "sha256": "26b1f1559304c4685c6970bc9aeee28267af2c720eb7410da9165de54c57c266",
+        "nativeKey": "sp_avatar_survivor_squad_vulcan",
+        "extractedSourceSHA256": "26b1f1559304c4685c6970bc9aeee28267af2c720eb7410da9165de54c57c266",
+        "retainedExisting": false,
+        "version": {
+          "game": "2.6.600",
+          "build": 347,
+          "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "7d97f76c991bdfca467ff4c92a0b8de6a8080c07bf00e86e4fa726d3c6a8fd43"
+      },
+      "thumbnail": {
+        "src": "/img/game-26600/heroes/sp_avatar_skill_survivor_vulcan.png",
+        "width": 128,
+        "height": 128,
+        "sha256": "ca91e9f39dbff589b2df1fc88375a77ec9a8d1930f94ff5eda4be234cf9974f5",
+        "nativeKey": "sp_avatar_skill_survivor_vulcan",
+        "extractedSourceSHA256": "ca91e9f39dbff589b2df1fc88375a77ec9a8d1930f94ff5eda4be234cf9974f5",
+        "retainedExisting": false,
+        "version": {
+          "game": "2.6.600",
+          "build": 347,
+          "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "8a5ba5118190908c1a1a7873a5e9d9b8ca49337467b9d68dbbe0c4dc0d5e9d61"
+      },
+      "skills": {
+        "25401428": {
+          "src": "/img/game-26600/heroes/sp_icon_survivor_skill_vulcan_1.png",
+          "width": 128,
+          "height": 128,
+          "sha256": "afce8ce839a585bad3210adaec2a1f8f6df3a83116d69c4d5b4109983cfeaf49",
+          "nativeKey": "sp_icon_survivor_skill_vulcan_1",
+          "extractedSourceSHA256": "afce8ce839a585bad3210adaec2a1f8f6df3a83116d69c4d5b4109983cfeaf49",
+          "retainedExisting": false,
+          "version": {
+            "game": "2.6.600",
+            "build": 347,
+            "reviewedOn": "2026-12-12"
+          },
+          "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+        },
+        "25401429": {
+          "src": "/img/game-26600/heroes/sp_icon_survivor_skill_vulcan_2.png",
+          "width": 128,
+          "height": 128,
+          "sha256": "aa2c695dc24d8979e81905fe46f46a7f778beb9358ae487a72d1377199014337",
+          "nativeKey": "sp_icon_survivor_skill_vulcan_2",
+          "extractedSourceSHA256": "aa2c695dc24d8979e81905fe46f46a7f778beb9358ae487a72d1377199014337",
+          "retainedExisting": false,
+          "version": {
+            "game": "2.6.600",
+            "build": 347,
+            "reviewedOn": "2026-12-12"
+          },
+          "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+        },
+        "25401430": {
+          "src": "/img/game-26600/heroes/sp_icon_survivor_skill_vulcan_3.png",
+          "width": 128,
+          "height": 128,
+          "sha256": "3705c67c2ebdec4da936b7fe8cfad20fe5c2484a7a9e05e4129308da8960ed35",
+          "nativeKey": "sp_icon_survivor_skill_vulcan_3",
+          "extractedSourceSHA256": "3705c67c2ebdec4da936b7fe8cfad20fe5c2484a7a9e05e4129308da8960ed35",
+          "retainedExisting": false,
+          "version": {
+            "game": "2.6.600",
+            "build": 347,
+            "reviewedOn": "2026-12-12"
+          },
+          "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+        },
+        "25401431": {
+          "src": "/img/game-26600/heroes/sp_icon_survivor_skill_vulcan_4.png",
+          "width": 128,
+          "height": 128,
+          "sha256": "efefb73a991b295e375f3fc2b08ec44fb7f669c67ed12695f24e57247de004c0",
+          "nativeKey": "sp_icon_survivor_skill_vulcan_4",
+          "extractedSourceSHA256": "efefb73a991b295e375f3fc2b08ec44fb7f669c67ed12695f24e57247de004c0",
+          "retainedExisting": false,
+          "version": {
+            "game": "2.6.600",
+            "build": 347,
+            "reviewedOn": "2026-12-12"
+          },
+          "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+        }
+      },
+      "gearIcon": {
+        "src": "/img/game-26600/heroes/sp_icon_exclusive_gear_vulcan.png",
+        "width": 128,
+        "height": 128,
+        "sha256": "45d02f619a34fc5a8475565d509406277cba793ed1c3f5765bfbcfdefbec30c9",
+        "nativeKey": "sp_icon_exclusive_gear_vulcan",
+        "extractedSourceSHA256": "45d02f619a34fc5a8475565d509406277cba793ed1c3f5765bfbcfdefbec30c9",
+        "retainedExisting": false,
+        "version": {
+          "game": "2.6.600",
+          "build": 347,
+          "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "cfc793e33bc1678094112b4ea2cbcca88dc0d58312cc50771589a55dff57dae6"
+      },
+      "gearSkillIcon": {
+        "src": "/img/game-26600/heroes/sp_icon_exclusive_gear_skill_vulcan.png",
+        "width": 128,
+        "height": 128,
+        "sha256": "94ebdb4fce3797ae2c6766453cc3b3573549a7ba27ff62f993399c3973f2a0f6",
+        "nativeKey": "sp_icon_exclusive_gear_skill_vulcan",
+        "extractedSourceSHA256": "94ebdb4fce3797ae2c6766453cc3b3573549a7ba27ff62f993399c3973f2a0f6",
+        "retainedExisting": false,
+        "version": {
+          "game": "2.6.600",
+          "build": 347,
+          "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+      },
+      "fragmentIcon": {
+        "src": "/img/game-26600/heroes/sp_avatar_survivor_vulcan_debris.png",
+        "width": 256,
+        "height": 256,
+        "sha256": "01cd9b2cd04647c13b623b0a4f39db72a07872dca11919c9d8bfc00ffce55973",
+        "nativeKey": "sp_avatar_survivor_vulcan_debris",
+        "extractedSourceSHA256": "01cd9b2cd04647c13b623b0a4f39db72a07872dca11919c9d8bfc00ffce55973",
+        "retainedExisting": false,
+        "version": {
+          "game": "2.6.600",
+          "build": 347,
+          "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "5c20f2daeb6e77c0e80faf06803ec7f793678b48accc756aca927f1518b2b1ab"
+      }
+    },
+    "gale": {
+      "version": {
+        "game": "2.6.600",
+        "build": 347,
+        "reviewedOn": "2026-12-12"
+      },
+      "portrait": {
+        "src": "/img/game-26600/heroes/sp_avatar_survivor_full_gale.png",
+        "width": 520,
+        "height": 712,
+        "sha256": "2a74c9c92e379643c48bc178d4e71293950327ac61a3d538667c991d358320fd",
+        "nativeKey": "sp_avatar_survivor_full_gale",
+        "extractedSourceSHA256": "2a74c9c92e379643c48bc178d4e71293950327ac61a3d538667c991d358320fd",
+        "retainedExisting": false,
+        "version": {
+          "game": "2.6.600",
+          "build": 347,
+          "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "7d97f76c991bdfca467ff4c92a0b8de6a8080c07bf00e86e4fa726d3c6a8fd43"
+      },
+      "squadPortrait": {
+        "src": "/img/game-26600/heroes/sp_avatar_survivor_squad_gale.png",
+        "width": 360,
+        "height": 492,
+        "sha256": "a2413308c265afa2994a647cb20fc0a8db317b534223966b479945b191c5410f",
+        "nativeKey": "sp_avatar_survivor_squad_gale",
+        "extractedSourceSHA256": "a2413308c265afa2994a647cb20fc0a8db317b534223966b479945b191c5410f",
+        "retainedExisting": false,
+        "version": {
+          "game": "2.6.600",
+          "build": 347,
+          "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "7d97f76c991bdfca467ff4c92a0b8de6a8080c07bf00e86e4fa726d3c6a8fd43"
+      },
+      "thumbnail": {
+        "src": "/img/game-26600/heroes/sp_avatar_skill_survivor_gale.png",
+        "width": 128,
+        "height": 128,
+        "sha256": "924043956798a50b9b28dac9fb5c02d281450cfd6b8e56b954206a4e6d962832",
+        "nativeKey": "sp_avatar_skill_survivor_gale",
+        "extractedSourceSHA256": "924043956798a50b9b28dac9fb5c02d281450cfd6b8e56b954206a4e6d962832",
+        "retainedExisting": false,
+        "version": {
+          "game": "2.6.600",
+          "build": 347,
+          "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "8a5ba5118190908c1a1a7873a5e9d9b8ca49337467b9d68dbbe0c4dc0d5e9d61"
+      },
+      "skills": {
+        "25401447": {
+          "src": "/img/game-26600/heroes/sp_icon_survivor_skill_gale_1.png",
+          "width": 128,
+          "height": 128,
+          "sha256": "ba5511dbb9a0694f49d17ff8cbb647119d62a76ed4f4959aa301bde6da557189",
+          "nativeKey": "sp_icon_survivor_skill_gale_1",
+          "extractedSourceSHA256": "ba5511dbb9a0694f49d17ff8cbb647119d62a76ed4f4959aa301bde6da557189",
+          "retainedExisting": false,
+          "version": {
+            "game": "2.6.600",
+            "build": 347,
+            "reviewedOn": "2026-12-12"
+          },
+          "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+        },
+        "25401448": {
+          "src": "/img/game-26600/heroes/sp_icon_survivor_skill_gale_2.png",
+          "width": 128,
+          "height": 128,
+          "sha256": "930ab88d6a7343a2ea50a0ba92635a8b440247f88d71096b68f99cd667e9b05a",
+          "nativeKey": "sp_icon_survivor_skill_gale_2",
+          "extractedSourceSHA256": "930ab88d6a7343a2ea50a0ba92635a8b440247f88d71096b68f99cd667e9b05a",
+          "retainedExisting": false,
+          "version": {
+            "game": "2.6.600",
+            "build": 347,
+            "reviewedOn": "2026-12-12"
+          },
+          "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+        },
+        "25401449": {
+          "src": "/img/game-26600/heroes/sp_icon_survivor_skill_gale_3.png",
+          "width": 128,
+          "height": 128,
+          "sha256": "518d7f19c66968077ed6a3e63e463e794f52ff135a2e8f3d5bf1df900927d01d",
+          "nativeKey": "sp_icon_survivor_skill_gale_3",
+          "extractedSourceSHA256": "518d7f19c66968077ed6a3e63e463e794f52ff135a2e8f3d5bf1df900927d01d",
+          "retainedExisting": false,
+          "version": {
+            "game": "2.6.600",
+            "build": 347,
+            "reviewedOn": "2026-12-12"
+          },
+          "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+        },
+        "25401450": {
+          "src": "/img/game-26600/heroes/sp_icon_survivor_skill_gale_4.png",
+          "width": 128,
+          "height": 128,
+          "sha256": "0a877444207ffbdd12357087145d6d626d35d83bc113db49d6081a98ea126710",
+          "nativeKey": "sp_icon_survivor_skill_gale_4",
+          "extractedSourceSHA256": "0a877444207ffbdd12357087145d6d626d35d83bc113db49d6081a98ea126710",
+          "retainedExisting": false,
+          "version": {
+            "game": "2.6.600",
+            "build": 347,
+            "reviewedOn": "2026-12-12"
+          },
+          "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+        }
+      },
+      "gearIcon": {
+        "src": "/img/game-26600/heroes/sp_icon_exclusive_gear_gale.png",
+        "width": 128,
+        "height": 128,
+        "sha256": "4403f926fc613ddafffda8747d3bfd073bab0ee63392eeb81b7bcc1056240536",
+        "nativeKey": "sp_icon_exclusive_gear_gale",
+        "extractedSourceSHA256": "4403f926fc613ddafffda8747d3bfd073bab0ee63392eeb81b7bcc1056240536",
+        "retainedExisting": false,
+        "version": {
+          "game": "2.6.600",
+          "build": 347,
+          "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "cfc793e33bc1678094112b4ea2cbcca88dc0d58312cc50771589a55dff57dae6"
+      },
+      "gearSkillIcon": {
+        "src": "/img/game-26600/heroes/sp_icon_exclusive_gear_skill_gale.png",
+        "width": 128,
+        "height": 128,
+        "sha256": "08ad3c9727c93837c124bc0011e87a30d89fffa87da3fa584bc5c30745f3b152",
+        "nativeKey": "sp_icon_exclusive_gear_skill_gale",
+        "extractedSourceSHA256": "08ad3c9727c93837c124bc0011e87a30d89fffa87da3fa584bc5c30745f3b152",
+        "retainedExisting": false,
+        "version": {
+          "game": "2.6.600",
+          "build": 347,
+          "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "fca0157ba26813722a614d83874afc69d4cd3a7f727a3c5179a4306fc5648316"
+      },
+      "fragmentIcon": {
+        "src": "/img/game-26600/heroes/sp_avatar_survivor_gale_debris.png",
+        "width": 256,
+        "height": 256,
+        "sha256": "d38ebffd9c44c9617d94fb84aea5e55ea1b983842622a70ff8ebd6c2e577af22",
+        "nativeKey": "sp_avatar_survivor_gale_debris",
+        "extractedSourceSHA256": "d38ebffd9c44c9617d94fb84aea5e55ea1b983842622a70ff8ebd6c2e577af22",
+        "retainedExisting": false,
+        "version": {
+          "game": "2.6.600",
+          "build": 347,
+          "reviewedOn": "2026-12-12"
+        },
+        "sourceBundleSHA256": "5c20f2daeb6e77c0e80faf06803ec7f793678b48accc756aca927f1518b2b1ab"
+      }
     }
   }
 }

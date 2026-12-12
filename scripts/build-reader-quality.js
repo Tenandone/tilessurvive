@@ -16,7 +16,8 @@ const text=n=>{
 };
 const ui=l=>require('../data/i18n/ui/'+l+'.json').copy;
 const vs=id=>['events/calendar','#vs-'+id+'-base-points table',[1,2,3]];
-const gear=['database/exclusive-gear','#ts3-data-table-3',[1,2,3,14]];
+// Named star boundaries from the hero-specific model, never legacy table rows.
+const gear=['database/exclusive-gear','gear266:lava',[0,1,8,10]];
 const guides={
  'hero-upgrade-plan':[['database/skill-book','#ts3-data-table-1',[9,10,11]],gear],
  'equipment-material-plan':[['database/gear-exp','#ts3-data-table-0',[1,2,3,4]],gear],
@@ -31,6 +32,12 @@ const guides={
 };
 const cache=new Map();
 function excerpt(l,[route,selector,indices,cols]){
+ if(selector.startsWith('gear266:')){
+  const G=require('./xssr-gear-content'),c=require('./gear-266-copy').copy(l),p=G.data.profiles.find(p=>p.heroId===selector.slice(8));assert(p,'Unknown guide gear profile');
+  const nf=new Intl.NumberFormat(l),label=G.name(p,l)+' · '+p.names[l],rows=indices.map(rank=>{const r=p.stars.find(r=>r.rank===rank);assert(r,'Invalid guide star boundary');return [rank===0?c.activation:nf.format(rank)+' ★',nf.format(r.cost),nf.format(r.cumulative)];});
+  const render=(values,head)=>'<tr>'+values.map((s,i)=>'<'+(head||i===0?'th':'td')+'>'+esc(s)+'</'+(head||i===0?'th':'td')+'>').join('')+'</tr>';
+  return '<div class="ts-table-wrap" style="max-width:100%;overflow-x:auto;margin-block:1em"><table data-reader-gear266="'+p.heroId+'"><caption><a href="/'+l+'/database/exclusive-gear/#gear-profile-'+p.heroId+'">'+esc(label)+' ↗</a></caption><thead>'+render([c.rank,c.quantity,c.cumulative],true)+'</thead><tbody>'+rows.map(r=>render(r,false)).join('')+'</tbody></table></div>';
+ }
  const key=l+'/'+route+'/'+selector+'/'+indices+'/'+cols;
  if(cache.has(key))return cache.get(key);
  const file=l+'/'+route+'/index.html',d=parseHTML(read(file)).document;

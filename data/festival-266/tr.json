@@ -1,0 +1,1552 @@
+{
+ "t": {
+  "rewards": "Ödüller",
+  "day": "{0}. Gün",
+  "state": "Eyalet",
+  "store": "Dükkân",
+  "reset": "Yeniden Başlat",
+  "personal": "Bireysel",
+  "event": "Etkinlikler",
+  "all": "Tümü",
+  "items": "Eşya",
+  "hero": "Kahramanlar",
+  "beast": "Behemot",
+  "decoration": "Dekorasyon",
+  "duration": "{0} g.",
+  "permanent": "Kalıcı",
+  "stock": "Sahipsin",
+  "rank": "No.",
+  "box": "Sandıklar",
+  "skin": "Görünüm",
+  "need": "Gereksinimler",
+  "season": "Sezon",
+  "pet": "Evcil Hayvanlar",
+  "goals": "Hedef",
+  "gear": "İmza Teçhizat",
+  "points": "Puan",
+  "alliance": "İttifak",
+  "attack": "Saldırı",
+  "main": "Kış Harikalar Diyarı",
+  "winter": "7 Günlük Kış",
+  "rules": "7 Günlük Kış etkinliği 7 gün sürer ve her gün 3 görev setinin kilidi açılır. Günün görevlerini tamamlayarak Isı Puanı kazan, sıcak hava balonunu yükselt ve ilerleme ödüllerinin kilidini aç. Görevler her gün sıfırlanır ve alınmayan Günlük Görev ödülleri sana gönderilmez. Alınmayan ilerleme ödülleri ise etkinlik bittikten sonra posta yoluyla gönderilir.",
+  "harvest": "Hasat Muhafızları",
+  "snow": "Kar Topu Karşılaşması",
+  "personDesc": "Korozyon Direncini güçlendirmek için sezon gemini yükselt!",
+  "allyDesc": "Derin Deniz Ham Petrolü almak için sezon etkinliklerine katıl",
+  "progress": "İlerleme: ",
+  "resource": "Kaynaklar",
+  "toy": "Pati-htişamlı Oyuncak Diyarı",
+  "ranks": [
+   "Efsane",
+   "Usta",
+   "Yeşim",
+   "Elmas",
+   "Platin",
+   "Altın",
+   "Gümüş",
+   "Bronz"
+  ],
+  "task": [
+   "Kar topu x{0} kullan",
+   "İstihbarat x{0} tamamla",
+   "Enfekte Canavar Akını x{0} tamamla",
+   "Günlük Görev Sandığı x{0} al",
+   "{0} dakikalık Hızlandırma kullan",
+   "Herhangi bir seviyeden {0} Birlik eğit",
+   "Behemot Geliştirme için Behemot Hücresi x{0} kullan",
+   "Günlük Görev Sandığı x{0} al",
+   "Gelişmiş Takıma Alım veya Hedefli Alım x{0} gerçekleştir",
+   "Enfekte Canavar Akını x{0} tamamla",
+   "{0} dakikalık Hızlandırma kullan",
+   "Günlük Görev Sandığı x{0} al",
+   "Arenada diğer Şeflere x{0} meydan oku"
+  ]
+ },
+ "items": [
+  [
+   "İşaret (Kıstırgaç)",
+   "Kıstırgaç'ı eğitmek için kullanılır."
+  ],
+  [
+   "Evcil Hayvan Yumurtası (Kıstırgaç)",
+   "Belirlenen Evcil Hayvanı yumurtadan çıkarır: Kıstırgaç."
+  ],
+  [
+   "Enerji Kabı",
+   "İnci Çarpışması sırasında takımının gücünü artırmak için kullan. Etkinlik bittiğinde süresi dolar."
+  ],
+  [
+   "Hasat Sikkesi",
+   "Şükran Günü Ziyafeti etkinliği sırasında kazanılan özel para birimi. Hasat Pazarındaki ödüllerle takas edilebilir."
+  ],
+  [
+   "Bal Kabağı Bombası",
+   "Hasat Muhafızları etkinliğinde Enfektelere saldırıp etkinlik ödüllerini kazanmak için Bal Kabağı Bombasını kullan."
+  ],
+  [
+   "Hasat Sandığı",
+   "Etkinliklere katılarak kazanılan bir sandık. Ödül almak için sandığı aç."
+  ],
+  [
+   "Hasat Yakıtı",
+   "Kamyonun yakıt deposunu dolu tutarak taze hasat edilmiş mahsulle tamamen yüklü bir hâlde yoluna devam etmesini sağlar!"
+  ],
+  [
+   "Taze Malzemeler",
+   "Bu parıldayan altın sandık, şenlik ürünleriyle tıka basa dolu! Kamyonuna hız güçlendirici sağlamak ve hasat ikramlarıyla dolu bir yükle yarışta öne geçmek için bunu kullan!"
+  ],
+  [
+   "Domatesli Dürüm",
+   "Domates, sebze ve sosla dolu lavaşlar. Önemli bir ticaret ürünü."
+  ],
+  [
+   "Isı Puanı",
+   "Bunu 7 Günlük Yükseliş etkinliği sırasında sıcak hava balonunun daha yükseğe çıkmasına yardımcı olmak için kullan."
+  ],
+  [
+   "Destek Puanı",
+   "Destek Puanı kazanmak için Destek Görevlerini tamamla. Destek Bonuslarının kilidini açmak için Eyalet Çapında Destek Puanı dönüm noktalarına ulaş."
+  ],
+  [
+   "Karnaval Sandığı",
+   "Karnaval Sürprizi etkinliğinden düşen bir sandık. Onu açarak sürpriz ödüller ve Enerji İçecekleri kazan."
+  ],
+  [
+   "Yavru Köpek Sikkesi",
+   "Şanslı Çarkı çevirmek için kullanılan etkinlik para birimi. En yüksek Yavru Köpek Sikkesi rekorun, sıralamanı belirler. Kullanılmayan Yavru Köpek Sikkeleri, Pati-htişamlı Oyuncak Diyarı etkinliği sona erdiğinde dönüştürülür."
+  ],
+  [
+   "Enerji Barı",
+   "Dayanıklılık sağlayan kemik şeklinde bir Enerji Barı. Her tura başlamak için bir tane kullan. Kullanılmayan Enerji Barları, Pati-ihtişamlı Oyuncak Diyarı etkinliği sona erdiğinde silinir."
+  ],
+  [
+   "Ciyaklayan Ördek",
+   "Bir ısırıkta vaklasın! Yavru köpeğin onu etrafta taşımaya bayılacak."
+  ],
+  [
+   "Burgu Kemik",
+   "Yavru köpeğinin doya doya çiğnemesi için küçük ve burgulu bir kemik!"
+  ],
+  [
+   "İşaret (Tombiş)",
+   "Tombiş'i eğitmek için kullanılır."
+  ],
+  [
+   "Evcil Hayvan Yumurtası (Tombiş)",
+   "Belirlenen Evcil Hayvanı yumurtadan çıkarır: Tombiş."
+  ],
+  [
+   "Parlak Taş (Tombiş)",
+   "Tombiş'in Parlak Formunun kilidini açmak için kullanılan nadir bir malzeme."
+  ],
+  [
+   "Hasat Bileti",
+   "İt ve Hasat Et etkinliğine katılmak için kullanılır. Her deneme belirli sayıda Hasat Bileti tüketir."
+  ],
+  [
+   "Hasat Bileti Paketi Kuponu",
+   "Hasat Bileti Paketi satın alırken indirim sağlar. Etkinlik boyunca sadece bir kupon kullanılabilir bu yüzden paketini dikkatlice seç. Bu kupon, etkinlik sona erdiğinde dönüştürülür."
+  ],
+  [
+   "Ekstra Tepsi",
+   "Taşıma bandına ekstra bir tepsi ekler."
+  ],
+  [
+   "Karıştır",
+   "Sıradaki fırlatıcıları karıştırır."
+  ],
+  [
+   "Fırlatıcı Seçici",
+   "Sıradaki fırlatıcılardan istediğini seçmene imkân sağlar."
+  ],
+  [
+   "Süper Fırlatıcı",
+   "Bir renk seçerek Süper Fırlatıcı çağır ve o renkteki tüm pikselleri temizle."
+  ],
+  [
+   "Canlandır",
+   "Canlandır ve durumu tersine çevirerek oynamaya devam et!"
+  ],
+  [
+   "Hasat Sepeti",
+   "İttifakına sevgi göstermek ve Ziyafet hazırlıklarını ilerletmek için Hasat Sepeti bağışla."
+  ],
+  [
+   "Vulcan",
+   "Kahraman Vulcan'ı takıma almak ve yükseltmek için kullanılır"
+  ],
+  [
+   "Vulcan (Parçacık)",
+   "Kahraman Vulcan'ı takıma almak ve yükseltmek için kullanılır"
+  ],
+  [
+   "Gökyakan (Parçacık)",
+   "Vulcan'ın imza silahı olan Gökyakanı geliştirmek için kullanılır."
+  ],
+  [
+   "Fırtına Kanat Biçicisi",
+   "Yükselen Efsaneden elde edilir."
+  ],
+  [
+   "Noel Kar Küresi",
+   "🎄 Etkinlikler · Etkinlikler"
+  ],
+  [
+   "Noel Çorabı",
+   "🎄 Etkinlikler · Etkinlikler"
+  ],
+  [
+   "Dilek mumu",
+   "🎄 Etkinlikler · Etkinlikler"
+  ],
+  [
+   "Efsanevi · Sandıklar 🎄",
+   "🎄 Etkinlikler · Sandıklar"
+  ],
+  [
+   "Destansı · Sandıklar 🎄",
+   "🎄 Etkinlikler · Sandıklar"
+  ],
+  [
+   "Nadir · Sandıklar 🎄",
+   "🎄 Etkinlikler · Sandıklar"
+  ],
+  [
+   "Gizemli Kutu Kuponu",
+   "Gizemli Kutu paketlerindeki özel indirimden yararlanarak harika ödüller almak için kullanılır! Etkinlik sona erdiğinde dönüştürülür."
+  ],
+  [
+   "Çiğneme Halkası",
+   "Çiğne, yuvarla, kovala! Yavru köpeğin için sonsuz eğlence."
+  ],
+  [
+   "Ödül Maması Topu",
+   "Tek bir minik ısırıkla ödül mamaları dışarı dökülür!"
+  ],
+  [
+   "Hışırtılı Paket",
+   "Hışır hışır! Bu hışırtılı ses, oyunbaz bir atılmaya davetiye çıkarıyor!"
+  ],
+  [
+   "Çekme Halatı",
+   "Bir ucundan sen tut, diğer ucundan yavru köpeğin tutsun. Halat çekme yarışı başlasın!"
+  ],
+  [
+   "Zıplayan Kurbağa",
+   "Bu küçük kurbağa zıplayıp durur ve yavru köpeğin de onun peşinden sıçrar!"
+  ],
+  [
+   "Oyuncak Araba",
+   "Küçük araba hızla ilerlerken yavru köpeğinin peşinden koşuşunu izle!"
+  ],
+  [
+   "Mini Tenis Topu",
+   "Yavru köpeğinin yakalayıp getirmesi için zıplayan küçük bir tenis topu."
+  ],
+  [
+   "Mini Futbol Topu",
+   "Hafif bir burun dürtmesi ve bir pati dokunuşu. Yavru köpek futbolu zamanı!"
+  ],
+  [
+   "Mini Basketbol Topu",
+   "Küçük basketbol topu zıplıyor, yavru köpeğin de peşinden zıplıyor!"
+  ],
+  [
+   "Mini Beyzbol Topu",
+   "Küçük beyzbol topunu fırlat ve yavru köpeğinin topu geri getirmesini bekle."
+  ],
+  [
+   "Amerikan Futbolu Topu",
+   "Bir o yana bir bu yana yuvarlanarak yavru köpeğini eğlenceli bir kovalamacanın içine sürükler!"
+  ],
+  [
+   "Dikenli Top",
+   "Yumuşak, yuvarlak dikenleri sayesinde bu topu ısırmak ve bu topla oynamak çok eğlenceli olur."
+  ],
+  [
+   "Kemik Şeklinde Frizbi",
+   "Kemik şeklindeki frizbiyi fırlat ve yavru köpeğinin onu havada yakalayıp sana geri getirmesini izle!"
+  ],
+  [
+   "Üç Tutma Boşluklu Frizbi",
+   "Üç kullanışlı tutma boşluğu sayesinde yavru köpeğin bu frizbiyi yerden kolayca alabilir!"
+  ],
+  [
+   "Yavru Köpek Plaj Şemsiyesi",
+   "Yavru köpeğinin plajda dinlenmesi için gölgeli, küçük bir köşe."
+  ],
+  [
+   "Ördekli Yüzme Simidi",
+   "Yavru köpeğin havalı ördek simidine atlasın ve kendini akışa bıraksın!"
+  ],
+  [
+   "Yavru Köpek Şnorkel Seti",
+   "Gözlük takıldı, şnorkel hazır! Yavru köpeğini koskoca bir su altı dünyası bekliyor!"
+  ],
+  [
+   "Flamingo Deniz Yatağı",
+   "Yavru köpeğin, flamingo deniz yatağının üzerine uzansın ve dalgalarla hafifçe sallansın."
+  ],
+  [
+   "Pati İzli Sörf Tahtası",
+   "Yavru köpeğinin pati desenli sörf tahtasının üzerinde dalgalarla yüzmesini izle!"
+  ],
+  [
+   "Kemikli Kum Kovası",
+   "Yavru köpeğinle birlikte kumları eşele, hazineleri göm ve kazarak sürprizleri ortaya çıkar!"
+  ],
+  [
+   "Kemikli Snowboard",
+   "Yavru köpeğinin snowboard ile karlı yamaçtan kayarak inişini seyret!"
+  ],
+  [
+   "Yavru Köpek Kayak Gözlüğü",
+   "Gözlük takıldı! Yavru köpeğin rüzgâr olsa da olmasa da kar eğlencesine hazır!"
+  ],
+  [
+   "Pati İzli Kızak",
+   "Herkes yerini alsın! Yavru köpeğini karlı bir kızak turuna çıkar."
+  ],
+  [
+   "Yavru Köpek Şişme Kar Kızağı",
+   "Yavru köpeğinin şişme kar kızağı ile karlı yamaçtan dönerek inişini seyret!"
+  ],
+  [
+   "Yavru Köpek Kışlık Beresi",
+   "Karlı maceralarda yavru köpeğinin kulaklarını soğuktan koruyacak sıcacık bir bere."
+  ],
+  [
+   "Yavru Köpek Kar Botu",
+   "Bu küçük botları yavru köpeğinin patilerine giydir ve karlı maceralar başlasın!"
+  ],
+  [
+   "Yavru Köpek Engeli",
+   "Küçük bir atlamayla yavru köpeğin engeli kolayca aşar!"
+  ],
+  [
+   "Yavru Köpek Denge Köprüsü",
+   "Pati pati ilerliyoruz! Yavru köpeğin yalpalamadan karşıya geçebilir mi?"
+  ],
+  [
+   "Yavru Köpek Çeviklik Tüneli",
+   "Yavru köpeğin bir uçtan girer ve mutlu bir yüzle diğer taraftan çıkıverir!"
+  ],
+  [
+   "Yavru Köpek Zıplama Çemberi",
+   "Yavru köpeğinin lastik çemberin içinden nasıl atladığını izle!"
+  ],
+  [
+   "Yavru Köpek Slalom Çubukları",
+   "Hızlı ve kıvrak dönüşlerle direklerin arasından sağa sola zikzaklar çizerek ilerle!"
+  ],
+  [
+   "Kemikli Tahterevalli",
+   "Yavru köpeğin adım adım ilerledikçe kemik şeklindeki tahterevalliyi bir aşağı bir yukarı hareket ettirir!"
+  ],
+  [
+   "Yavru Köpek Koşu Bandı",
+   "Patileri hareketlendiriyoruz! Yavru köpeğin iç mekânda koşmanın keyfini çıkarsın."
+  ],
+  [
+   "Yavru Köpek Oyun Spor Salonu",
+   "Yavru köpeğinin patileriyle yakalayıp dişlemeye bayılacağı, sarkıtılmış oyuncaklarla dolu!"
+  ],
+  [
+   "Kemik Halter Sehpası",
+   "Üç sıra kemik şeklinde ağırlık! Sence yavru köpeğin önce hangisini alacak?"
+  ],
+  [
+   "Ayaklı Baget Kum Torbası",
+   "Bagetin üzerine atıl ve sallanıp tekrar doğrulmasını izle!"
+  ],
+  [
+   "Kemikli Kale Kaydırağı",
+   "Kemik kalesine tırman ve kaydıraktan aşağı vın diye kay!"
+  ],
+  [
+   "Kaptan Pati",
+   "Kaptan Patinin gemisi kalkıyor! Sallanan bu küçük teknenin kaptanı senin yavru köpeğin!"
+  ],
+  [
+   "Yavru Köpek Balon Salıncağı",
+   "Yavru köpeğin havada sallansın ve uçmanın hayalini kursun!"
+  ],
+  [
+   "Kraliyet Trambolini",
+   "Yavru köpeğinin neşeyle zıplaması için taç şeklinde küçük bir trambolin!"
+  ],
+  [
+   "Yavru Köpek Kaykay Parkı",
+   "Kaykay hazır! Yavru köpeğinin rampalardan aşağı inişini izle!"
+  ],
+  [
+   "Patişüt",
+   "Yavru köpeğin rüzgârı arkasına alıp göklerde süzülsün!"
+  ],
+  [
+   "Yavru Köpek Yelkenlisi",
+   "Yavru köpeğinle yelken aç ve rüzgârın seni götürdüğü yerleri keşfet!"
+  ],
+  [
+   "Yavru Köpek Dalış Kapsülü",
+   "Dalış başlığını tak! Yavru köpeğin derinliklerdeki harikaları keşfe çıkıyor!"
+  ],
+  [
+   "Ponpon",
+   "Her yeri çiçeklerle süslemeye bayılan yaramaz ve sevimli bir minik tavşan."
+  ],
+  [
+   "Kıvırcık",
+   "Tulumunun iki cebi var: Biri kozalaklar için diğeri ise yemeye kıyamadığı çok özel kozalaklar için."
+  ],
+  [
+   "Şaşkın",
+   "Kolayca şaşıran ve neredeyse her şeye aşırı tepki vermeye meyilli küçük bir hamster."
+  ],
+  [
+   "Sarılgan",
+   "Arkadaşlarına doya doya sarılabilmek için dikenlerini düzenli olarak yumuşatan, sıcakkanlı ve dost canlısı küçük bir kirpi."
+  ],
+  [
+   "Deha",
+   "Bir ikramı paylaşmanın en adil yolu nedir? Gözlüklerini şöyle bir ittirince cevap hemen ortaya çıkar!"
+  ],
+  [
+   "Neşeli",
+   "Dedikoduyu çok seven ve duyduğu her ilginç haberi akılda kalıcı bir tekerlemeye dönüştüren küçük bir serçe."
+  ],
+  [
+   "Vırak",
+   "Güzel görünmeye bayılan küçük bir kurbağa. Her çay partisinden önce çiçekli yakasının mükemmel bir şekilde düz durduğundan emin olur."
+  ],
+  [
+   "Uykucu",
+   "Bu kedinin umurunda olan sadece iki şey var: Kedi bisküvilerinin yeterince çıtır olup olmadığı ve minderinin yeterli güneş ışığı alıp almadığı."
+  ],
+  [
+   "MööMöö",
+   "Tek bir kuvvetli möö sesiyle tüm çiftliği uyandırmak, MööMöö'nün en iyi yaptığı şeydir."
+  ],
+  [
+   "Tontiş",
+   "Bu küçük domuz, tulumunun ceplerine her şeyi tıkıştırmayı çok sever; özellikle de atmaya bir türlü kıyamadığı o yuvarlak düğmeleri."
+  ],
+  [
+   "Pofik",
+   "Top gibi kıvrılıp güneşin tadını çıkarmaya bayılan pofuduk, küçük bir koyun."
+  ],
+  [
+   "MeeMee",
+   "Bu küçük keçinin gözleri pek iyi görmüyor. Gözlük taksa bile etrafı net görebilmek için iyice yaklaşması gerekir."
+  ],
+  [
+   "Zıpzıp",
+   "Oradan oraya hoplamaya bayılan ve yol boyunca sürekli şapkasını düşüren zıpır, küçük bir midilli."
+  ],
+  [
+   "Tepik",
+   "Uyku vakti geldiğinde bile çok sevdiği havucundan ayrılmayı reddeden inatçı, küçük bir eşek."
+  ],
+  [
+   "Gıdak",
+   "Önlüğünü takar takmaz kahvaltıyı hazırlamaya koyulur. Kahvaltı hazır olduğunda ise bunu üç coşkulu gıdaklama sesiyle duyurur!"
+  ],
+  [
+   "Vakvak",
+   "Çapa şapkalı, gururlu küçük bir denizci; dökülen yaprakların gölet kıyısına yanaşmasını sağlar."
+  ],
+  [
+   "Papyon",
+   "Bu küçük yarasanın sarı papyonu her zaman dümdüz durur. Özellikle derslere baş aşağı katılmaya bayılır."
+  ],
+  [
+   "Miskin",
+   "Bu ayı sadece uyku şapkasını taktığında kendini güvende hissediyor. Gözleri kapalıyken dinliyormuş gibi yapmakta üstüne yoktur."
+  ],
+  [
+   "Düğmeli",
+   "Bu küçük porsuk, tulumunun cebinde her zaman tebeşir taşır. En sevdiği hobi, yer altı tünellerini karmaşık labirentlere dönüştürmektir."
+  ],
+  [
+   "Afacan",
+   "Bu tilki, yeleğinin düğmelerini ne kadar özenli ilikliyorsa sıradaki eşek şakasını planlıyor olma ihtimali de o kadar yüksektir."
+  ],
+  [
+   "Obur",
+   "Ders kitapları bu rakunun çantasının yalnızca bir köşesini kaplıyor. Geri kalan kısmı tamamen gece atıştırmalıklarına ayrılmış durumda."
+  ],
+  [
+   "Prof. Huhu",
+   "Bu baykuş bir gözü açık hâlde ders anlatmaya bayılır ama yine de uyuklayan tek bir öğrenciyi bile gözden kaçırmaz."
+  ],
+  [
+   "Sevgi Pıtırcığı",
+   "Genelde yüzü hep gülen bu aslan, elinde bir buketle su aygırına yaklaşırken birdenbire o kadar gergin olur ki tek yapabildiği şey gülümsemektir."
+  ],
+  [
+   "Somurtkan",
+   "Bu kıskanç küçük zebra, boynundaki fuları çekiştirip buketin o kadar da güzel olmadığı konusunda söylenir."
+  ],
+  [
+   "Uzunboyun",
+   "Bu zürafa dedikoduyu çok sever. Boynunu bir kez uzatıp tüm itirafı duymayı başardı bile!"
+  ],
+  [
+   "Ajanda",
+   "Sır tutmada bu filin üstüne yoktur. İtirafın tarihini sessizce bir kâğıda yazıp yeleğinin cebine sıkıştırıverir."
+  ],
+  [
+   "Sevdalı",
+   "Mavi şapka, eskiden bu su aygırının en değerli eşyasıydı. Ama çiçekleri aldıktan sonra şapkasının yamulduğunu fark etmez bile."
+  ],
+  [
+   "Gölge",
+   "Bu kurt, kırmızı başlığının altındaki o kendini beğenmiş sırıtışı gizleyemiyor. Ne de olsa su aygırı için buluşma yerini seçen oydu."
+  ],
+  [
+   "Keyifçi",
+   "Kulaklıklar bu gorilin kafasına resmen yapışmış hâlde. Geniş yapraklara vuran yağmur damlalarının sesini dinlemeye bayılır."
+  ],
+  [
+   "Uykulu",
+   "Bu tembel hayvan yatma saatini çok ciddiye alıyor ama odanın kontrol edildiği sırada bile hilal tasarımlı yastığını elinden bırakmaya kıyamaz."
+  ],
+  [
+   "İzci",
+   "Hasır şapkalı bu küçük tukan yol göstermeye bayılır. Yoldaki her ayrımı bilse de manzaranın tadını çıkarmak için yolu uzatmaktan kendini alamaz."
+  ],
+  [
+   "Dedektif",
+   "Gözlükleri neredeyse hep alnında durur. Her bir gözüyle aynı anda iki farklı ipucunu takip etme alışkanlığı vardır."
+  ],
+  [
+   "Hünerli",
+   "Bu küçük timsah, tulumunun ceplerinde her zaman alet taşır. Ne zaman gıcırdayan bir döşeme tahtası duysa onu tamir etmeden duramaz."
+  ],
+  [
+   "Narenciye",
+   "Bu kapibara en tatlı portakalları seçmekte ustadır ve en tatlı olanını kafasında dengede tutmayı çok sever."
+  ],
+  [
+   "Kaptan",
+   "Altın düğmeleri her zaman pırıl pırıl parlar. Ciddi ve asil görünmek için elinden geleni yaparsa da sonunda ziyaretçilere ilk gülümseyen hep o olur."
+  ],
+  [
+   "Paytak",
+   "Bu imparator penguen, kırmızı peleriniyle misafirleri karşılamaya bayılır ve her ziyaretçinin adını hatırlayabilir."
+  ],
+  [
+   "Reis",
+   "Bu denizaygırı, altın pusulası olmadan asla yola çıkmaz. En iyi bildiği rotada bile göz ucuyla aşağı bakıp pusulayı kontrol etmeden duramaz."
+  ],
+  [
+   "Baloncuk",
+   "Bu küçük fok, silindir şapkasını havalı bir açıyla yana eğik takmayı çok sever ama sıradaki gösteriyi sunarken her kelimeyi son derece net bir şekilde telaffuz eder."
+  ],
+  [
+   "Gümbürtü",
+   "Bu mamut, kırmızı bandanasını taktığı an bas gitar çalmaya hazır olur. Ön sıradakilerin bas ritmine ayak uydurmasına bayılır."
+  ],
+  [
+   "Patırtı",
+   "Bu gergedan, çivili deri ceketlere ve orijinali değiştirilmiş gitar seslerine bayılır. Ses ne kadar yüksek olursa olsun her zaman sesi daha da yükseltmeyi ister."
+  ],
+  [
+   "Ciyak",
+   "Diken diken turkuaz saçlarıyla bu kılıç dişli, nakaratı buz mağaralarını bile inletip yankı oluşturacak kadar yüksek sesle söylemeye bayılır."
+  ],
+  [
+   "Cırtlak",
+   "Normalde bu tembel hayvan o kadar yavaş hareket eder ki deri ceketinin fermuarı bile neredeyse hiç ses çıkarmaz. Ama iş tiz notalara çıkmak söz konusu olduğunda hünerini sergilemeye her zaman hazırdır."
+  ],
+  [
+   "Kral",
+   "Bu kral, kırmızı kaftanının ve altın tacının her ayrıntısına büyük önem verir. Hiçbir şey onu gülümsediğinde ne kadar görkemli göründüğünün söylenmesi kadar memnun etmez."
+  ],
+  [
+   "Kraliçe",
+   "Tacı her zaman kusursuz bir şekilde dümdüz durur ve onu ziyafet masasındaki yamuk bir peçeteden daha çok rahatsız eden hiçbir şey yoktur."
+  ],
+  [
+   "Peri",
+   "Yıldızlı elbisesinin içinde dans etmeye bayılır ve kendisinden kısa olan arkadaşlarına selam vermek için eğilmeyi asla unutmaz."
+  ],
+  [
+   "Atılgan",
+   "Kırmızı tüylü miğferi asla eğri durmaz. Sırada en önde olmaya bayılır ama nöbet tutarken olağanüstü bir sabır gösterir."
+  ],
+  [
+   "Topluluk Katkıda Bulunanı (7 g.)",
+   "Topluluk Katkıda Bulunanı Çerçevesinin kilidini 7 günlüğüne açar."
+  ],
+  [
+   "Topluluk Katkıda Bulunanı (14 g.)",
+   "Topluluk Katkıda Bulunanı Çerçevesinin kilidini 14 günlüğüne açar."
+  ],
+  [
+   "Topluluk Katkıda Bulunanı (90 g.)",
+   "Topluluk Katkıda Bulunanı Çerçevesinin kilidini 90 günlüğüne açar."
+  ],
+  [
+   "İnci Gelgiti (7 g.)",
+   "İnci Gelgiti Çerçevesinin kilidini 7 günlüğüne açar."
+  ],
+  [
+   "Noel langırtı",
+   "🎄 Etkinlikler · Etkinlikler"
+  ],
+  [
+   "Tilt Topu Paketi İndirim Kuponu",
+   "🎄 Etkinlikler · Dükkân"
+  ],
+  [
+   "Zencefilli kalp",
+   "🎄 Etkinlikler · Etkinlikler"
+  ],
+  [
+   "Neşeli Çelenk",
+   "🎄 Etkinlikler · Etkinlikler"
+  ],
+  [
+   "Hasat Sandığı",
+   "Aşağıdaki Ödülleri alma şansı:"
+  ],
+  [
+   "Bireysel Puan",
+   "İlerleme ödüllerini almak için İnci Çarpışmasında yeterli Bireysel Puanı kazan."
+  ],
+  [
+   "Şenlik çekici",
+   "🎄 Etkinlikler · Etkinlikler"
+  ],
+  [
+   "Yıldız anahtarı",
+   "🎄 Etkinlikler · Etkinlikler"
+  ],
+  [
+   "Hindi Ziyafeti Kasabası (Kalıcı)",
+   "Hindi Ziyafeti Kasabası Elektrik Santrali görünümünün kilidini kalıcı olarak açar."
+  ],
+  [
+   "Hindi Ziyafeti Kasabası (30 g.)",
+   "Hindi Ziyafeti Kasabası Elektrik Santrali görünümünün kilidini 30 günlüğüne açar."
+  ],
+  [
+   "Hindi Ziyafeti Kasabası (14 g.)",
+   "Hindi Ziyafeti Kasabası Elektrik Santrali görünümünün kilidini 14 günlüğüne açar."
+  ],
+  [
+   "Hindi Ziyafeti Kasabası (7 g.)",
+   "Hindi Ziyafeti Kasabası Elektrik Santrali görünümünün kilidini 7 günlüğüne açar."
+  ],
+  [
+   "Hindi Ziyafeti Kasabası (3 g.)",
+   "Hindi Ziyafeti Kasabası Elektrik Santrali görünümünün kilidini 3 günlüğüne açar."
+  ],
+  [
+   "Hindi Ziyafeti Kasabası (1 g.)",
+   "Hindi Ziyafeti Kasabası Elektrik Santrali görünümünün kilidini 1 günlüğüne açar."
+  ],
+  [
+   "Hindi Kodamanı (Kalıcı)",
+   "Hindi Kodamanı Yürüyüş görünümünün kilidini kalıcı olarak açar."
+  ],
+  [
+   "Hindi Kodamanı (30 g.)",
+   "Hindi Kodamanı Yürüyüş görünümünün kilidini 30 günlüğüne açar."
+  ],
+  [
+   "Hindi Kodamanı (14 g.)",
+   "Hindi Kodamanı Yürüyüş görünümünün kilidini 14 günlüğüne açar."
+  ],
+  [
+   "Hindi Kodamanı (7 g.)",
+   "Hindi Kodamanı Yürüyüş görünümünün kilidini 7 günlüğüne açar."
+  ],
+  [
+   "Hindi Kodamanı (3 g.)",
+   "Hindi Kodamanı Yürüyüş görünümünün kilidini 3 günlüğüne açar."
+  ],
+  [
+   "Hindi Kodamanı (1 g.)",
+   "Hindi Kodamanı Yürüyüş görünümünün kilidini 1 günlüğüne açar."
+  ],
+  [
+   "Gökten Gelen Ziyafet (Kalıcı)",
+   "Gökten Gelen Ziyafet Elektrik Santrali Etkisinin kilidini kalıcı olarak açar."
+  ],
+  [
+   "Gökten Gelen Ziyafet (30 g.)",
+   "Gökten Gelen Ziyafet Elektrik Santrali Etkisinin kilidini 30 günlüğüne açar."
+  ],
+  [
+   "Gökten Gelen Ziyafet (14 g.)",
+   "Gökten Gelen Ziyafet Elektrik Santrali Etkisinin kilidini 14 günlüğüne açar."
+  ],
+  [
+   "Gökten Gelen Ziyafet (7 g.)",
+   "Gökten Gelen Ziyafet Elektrik Santrali Etkisinin kilidini 7 günlüğüne açar."
+  ],
+  [
+   "Gökten Gelen Ziyafet (3 g.)",
+   "Gökten Gelen Ziyafet Elektrik Santrali Etkisinin kilidini 3 günlüğüne açar."
+  ],
+  [
+   "Gökten Gelen Ziyafet (1 g.)",
+   "Gökten Gelen Ziyafet Elektrik Santrali Etkisinin kilidini 1 günlüğüne açar."
+  ],
+  [
+   "Sonbahar Gurmesi (Kalıcı)",
+   "Sonbahar Gurmesi Çerçevesinin kilidini kalıcı olarak açar."
+  ],
+  [
+   "Hasat Kodamanı (Kalıcı)",
+   "Hasat Kodamanı ünvanının kilidini kalıcı olarak açar."
+  ],
+  [
+   "Hasat Çağrısı (Kalıcı)",
+   "Hasat Çağrısı sohbet baloncuğunun kilidini kalıcı olarak açar."
+  ],
+  [
+   "Hasat Dinlenme Salonu (Kalıcı)",
+   "Hasat Dinlenme Salonu isim kartının kilidini kalıcı olarak açar."
+  ],
+  [
+   "Mantar Kaplıcaları (Kalıcı)",
+   "Mantar Kaplıcaları Elektrik Santrali görünümünün kilidini kalıcı olarak açar."
+  ],
+  [
+   "Mantar Kaplıcaları (30 g.)",
+   "Mantar Kaplıcaları Elektrik Santrali görünümünün kilidini 30 günlüğüne açar."
+  ],
+  [
+   "Mantar Kaplıcaları (14 g.)",
+   "Mantar Kaplıcaları Elektrik Santrali görünümünün kilidini 14 günlüğüne açar."
+  ],
+  [
+   "Mantar Kaplıcaları (7 g.)",
+   "Mantar Kaplıcaları Elektrik Santrali görünümünün kilidini 7 günlüğüne açar."
+  ],
+  [
+   "Mantar Kaplıcaları (3 g.)",
+   "Mantar Kaplıcaları Elektrik Santrali görünümünün kilidini 3 günlüğüne açar."
+  ],
+  [
+   "Mantar Kaplıcaları (1 g.)",
+   "Mantar Kaplıcaları Elektrik Santrali görünümünün kilidini 1 günlüğüne açar."
+  ],
+  [
+   "Sauna Mantarı (Kalıcı)",
+   "Sauna Mantarı Yürüyüş görünümünün kilidini kalıcı olarak açar."
+  ],
+  [
+   "Sauna Mantarı (30 g.)",
+   "Sauna Mantarı Yürüyüş görünümünün kilidini 30 günlüğüne açar."
+  ],
+  [
+   "Sauna Mantarı (14 g.)",
+   "Sauna Mantarı Yürüyüş görünümünün kilidini 14 günlüğüne açar."
+  ],
+  [
+   "Sauna Mantarı (7 g.)",
+   "Sauna Mantarı Yürüyüş görünümünün kilidini 7 günlüğüne açar."
+  ],
+  [
+   "Sauna Mantarı (3 g.)",
+   "Sauna Mantarı Yürüyüş görünümünün kilidini 3 günlüğüne açar."
+  ],
+  [
+   "Sauna Mantarı (1 g.)",
+   "Sauna Mantarı Yürüyüş görünümünün kilidini 1 günlüğüne açar."
+  ],
+  [
+   "Sıcacık Kaplıca",
+   "Sıcacık Kaplıca çıkartmasının kilidini açar"
+  ],
+  [
+   "Hindi Şef",
+   "Hindi Şef çıkartmasının kilidini açar"
+  ],
+  [
+   "Bereket Boynuzu",
+   "Altın bal kabakları ve mis kokulu mısır! Sonbaharın bereketiyle dolu Bereket Boynuzu, hasat neşesini doğrudan evine getiriyor!"
+  ],
+  [
+   "Hindinin Büyük Turu",
+   "Tekerlekler sonbaharı taşırken altın tüyler esintiyle dalgalanıyor. Hasat şarkıları tarlalardan bulutlara kadar ulaşıyor."
+  ],
+  [
+   "İnci Gelgiti (Kalıcı)",
+   "İnci Gelgiti Çerçevesinin kilidini kalıcı olarak açar."
+  ],
+  [
+   "İnci Gelgiti (30 g.)",
+   "İnci Gelgiti Çerçevesinin kilidini 30 günlüğüne açar."
+  ],
+  [
+   "İnci Gelgiti (14 g.)",
+   "İnci Gelgiti Çerçevesinin kilidini 14 günlüğüne açar."
+  ],
+  [
+   "İnci Gelgiti (3 g.)",
+   "İnci Gelgiti Çerçevesinin kilidini 3 günlüğüne açar."
+  ],
+  [
+   "İnci Gelgiti (1 g.)",
+   "İnci Gelgiti Çerçevesinin kilidini 1 günlüğüne açar."
+  ],
+  [
+   "Topluluk Katkıda Bulunanı (3 g.)",
+   "Topluluk Katkıda Bulunanı Çerçevesinin kilidini 3 günlüğüne açar."
+  ],
+  [
+   "Topluluk Katkıda Bulunanı (1 g.)",
+   "Topluluk Katkıda Bulunanı Çerçevesinin kilidini 1 günlüğüne açar."
+  ],
+  [
+   "Frank: Altın!",
+   "Frank: Altın! çıkartmasının kilidini açar"
+  ],
+  [
+   "Frank: Oyuncak!",
+   "Frank: Oyuncak! çıkartmasının kilidini açar"
+  ],
+  [
+   "Frank: Baş Dönmesi",
+   "Frank: Baş Dönmesi çıkartmasının kilidini açar"
+  ],
+  [
+   "Frank: İşte Geldim",
+   "Frank: İşte Geldim çıkartmasının kilidini açar"
+  ],
+  [
+   "Frank: Uzaktan Bağlantı Hatası",
+   "Frank: Uzaktan Bağlantı Hatası çıkartmasının kilidini açar"
+  ],
+  [
+   "Isırgan kaplumbağa yemi",
+   "Sezon · Sezon"
+  ],
+  [
+   "Sertifika TP",
+   "Sertifika Seviyesini yükseltmek için Sertifika TP kazan."
+  ],
+  [
+   "1+1 kuponu / Kar Topu Paketi Bir Alana Bir Bedava Kuponu",
+   "Eşya · Dükkân • Uygun bir Kar Topu Paketi satın alırken ekstra ödül almak için bu kuponu kullan. • 🎄 Etkinlikler · Dükkân • Hasat Muhafızları · Dükkân"
+  ],
+  [
+   "1+3 kuponu",
+   "Eşya · Dükkân"
+  ],
+  [
+   "Ziyafet Hazırlığı Hediyeleri Kuponu",
+   "Harika ödüller almak için Ziyafet Hazırlığı Hediyelerindeki özel indirimde kullanılır! Etkinlik sırasında sadece bir kupon alınabilir. Kullanılmayan kuponlar etkinlikten sonra dönüştürülür."
+  ],
+  [
+   "Özel Hasat Ekspresi Sandığı",
+   "Aşağıdaki eşyalardan herhangi birini ödülün olarak seç. Bu sandık, etkinlik sona erdiğinde dönüştürülür:"
+  ],
+  [
+   "Harita Çıkartması: Kaç",
+   "\"Kaç\" Harita Çıkartmasının kilidini açmak için kullan. (Sohbette kullanılamaz.)"
+  ],
+  [
+   "Harita Çıkartması: Gergin",
+   "\"Gergin\" Harita Çıkartmasının kilidini açmak için kullan. (Sohbette kullanılamaz.)"
+  ],
+  [
+   "Özel Ünvan Sandığı",
+   "Bir Ünvan veya Görünüm Bileti seç:"
+  ],
+  [
+   "Özel Yürüyüş Görünümü Sandığı",
+   "Bir Yürüyüş Görünümü veya Görünüm Bileti seç:"
+  ],
+  [
+   "Pati-htişamlı Gezegen (Kalıcı)",
+   "Pati-htişamlı Gezegen Çerçevesinin kilidini kalıcı olarak açar."
+  ],
+  [
+   "Pati-htişamlı Gezegen (30 g.)",
+   "Pati-htişamlı Gezegen Çerçevesinin kilidini 30 günlüğüne açar."
+  ],
+  [
+   "Pati-htişamlı Gezegen (14 g.)",
+   "Pati-htişamlı Gezegen Çerçevesinin kilidini 14 günlüğüne açar."
+  ],
+  [
+   "Pati-htişamlı Gezegen (7 g.)",
+   "Pati-htişamlı Gezegen Çerçevesinin kilidini 7 günlüğüne açar."
+  ],
+  [
+   "Pati-htişamlı Gezegen (3 g.)",
+   "Pati-htişamlı Gezegen Çerçevesinin kilidini 3 günlüğüne açar."
+  ],
+  [
+   "Pati-htişamlı Gezegen (1 g.)",
+   "Pati-htişamlı Gezegen Çerçevesinin kilidini 1 günlüğüne açar."
+  ],
+  [
+   "As Oyuncu (Kalıcı)",
+   "As Oyuncu ünvanının kilidini kalıcı olarak açar."
+  ],
+  [
+   "As Oyuncu (30 g.)",
+   "As Oyuncu ünvanının kilidini 30 günlüğüne açar."
+  ],
+  [
+   "As Oyuncu (14 g.)",
+   "As Oyuncu ünvanının kilidini 14 günlüğüne açar."
+  ],
+  [
+   "As Oyuncu (7 g.)",
+   "As Oyuncu ünvanının kilidini 7 günlüğüne açar."
+  ],
+  [
+   "As Oyuncu (3 g.)",
+   "As Oyuncu ünvanının kilidini 3 günlüğüne açar."
+  ],
+  [
+   "As Oyuncu (1 g.)",
+   "As Oyuncu ünvanının kilidini 1 günlüğüne açar."
+  ],
+  [
+   "Medeniyet Lordu S3 (Kalıcı)",
+   "Yükselen Efsane S3 ünvanı olan Medeniyet Lordu S3'ün kilidini kalıcı olarak açar."
+  ],
+  [
+   "Korkusuz Öncü S3 (Kalıcı)",
+   "Yükselen Efsane S3 ünvanı olan Korkusuz Öncü S3'ün kilidini kalıcı olarak açar."
+  ],
+  [
+   "Yükselen Yıldız S3 (Kalıcı)",
+   "Yükselen Efsane S3 ünvanı olan Yükselen Yıldız S3'ün kilidini kalıcı olarak açar."
+  ],
+  [
+   "Görkem Sözcükleri S3 (Kalıcı)",
+   "Yükselen Efsane S3 sohbet baloncuğu olan Görkem Sözcükleri S3'ün kilidini kalıcı olarak açar."
+  ],
+  [
+   "Görkem Tacı S3 (Kalıcı)",
+   "Yükselen Efsane S3 çerçevesi olan Görkem Tacı S3'ün kilidini kalıcı olarak açar."
+  ],
+  [
+   "Nihai Taç (60 g.)",
+   "Yükselen Efsane çerçevesi olan Nihai Tacın kilidini 60 günlüğüne açar."
+  ],
+  [
+   "Ayaz Işığı Hükümdar",
+   "Kadim bir buzulun derinliklerinde doğan bu kudretli Behemot, sayısız kutup gecesi boyunca auroranın gücünü emdi. Kutuplarda gökyüzünün tartışmasız hükümdarı olan bu Behemot, tek bir kanat çırpışıyla gökyüzünü karartan bir bora başlatırken jilet keskinliğindeki buz tüylerinden oluşan yaylım ateşiyle düşman saflarını bir anda paramparça eder. Sadece Onur Keşif Gezisinin yeni açılan yüz aşamasını geçebilecek kadar güçlü olanlar onun bağlılığını kazanabilir ve muharebenin gidişatını değiştirmek için yanında savaşabilir."
+  ],
+  [
+   "Özel Dekorasyon Sandığı",
+   "Aşağıdaki ödüllerden birini seçmek için kullan."
+  ],
+  [
+   "Pati-htişamlı Oyuncak Diyarı Çıkartma Sandığı I",
+   "Aşağıdaki eşyalardan birini seçmek için kullan."
+  ],
+  [
+   "Pati-htişamlı Oyuncak Diyarı Çıkartma Sandığı II",
+   "Aşağıdaki eşyalardan birini seçmek için kullan."
+  ],
+  [
+   "Baston Şeker",
+   "🎄 Etkinlikler · Etkinlikler"
+  ],
+  [
+   "1 Tatlı Su",
+   "Yerleşim Yerine 1 Tatlı Su verir"
+  ],
+  [
+   "10 Tatlı Su",
+   "Yerleşim Yerine 10 Tatlı Su verir."
+  ],
+  [
+   "100 Tatlı Su",
+   "Yerleşim Yerine 100 Tatlı Su verir."
+  ],
+  [
+   "1K Tatlı Su",
+   "Yerleşim Yerine 1K Tatlı Su verir."
+  ],
+  [
+   "10K Tatlı Su",
+   "Yerleşim Yerine 10K Tatlı Su verir."
+  ],
+  [
+   "100K Tatlı Su",
+   "Yerleşim Yerine 100K Tatlı Su verir."
+  ],
+  [
+   "1M Tatlı Su",
+   "Yerleşim Yerine 1M Tatlı Su verir."
+  ],
+  [
+   "1 Yakıt",
+   "Yerleşim Yerine 1 Yakıt verir"
+  ],
+  [
+   "10 Yakıt",
+   "Yerleşim Yerine 10 Yakıt verir."
+  ],
+  [
+   "100 Yakıt",
+   "Yerleşim Yerine 100 Yakıt verir."
+  ],
+  [
+   "1K Yakıt",
+   "Yerleşim Yerine 1K Yakıt verir."
+  ],
+  [
+   "10K Yakıt",
+   "Yerleşim Yerine 10K Yakıt verir."
+  ],
+  [
+   "100K Yakıt",
+   "Yerleşim Yerine 100K Yakıt verir."
+  ],
+  [
+   "1M Yakıt",
+   "Yerleşim Yerine 1M Yakıt verir."
+  ],
+  [
+   "Ada Altın Yumurtası",
+   "Mevcut İnci Çarpışması etkinliği sırasında Kuvvetinin MVP'si olan Şeflere verilen özel bir altın yumurta. Eyalet sohbetinde otomatik olarak paylaşılır."
+  ],
+  [
+   "Kar tanesi gazozu",
+   "🎄 Etkinlikler · Etkinlikler"
+  ],
+  [
+   "İki Kat Güçlendirici",
+   "Elde edildiğinde otomatik olarak devreye girerek sınırlı bir süre boyunca gidilen mesafeyi iki katına çıkarır."
+  ],
+  [
+   "Noel Ekspresi seçim sandığı",
+   "Aşağıdaki eşyalardan herhangi birini ödülün olarak seç. Bu sandık, etkinlik sona erdiğinde dönüştürülür:"
+  ],
+  [
+   "İşaret (Tek Boynuzlu)",
+   "Tek Boynuzlu'yu eğitmek için kullanılır."
+  ],
+  [
+   "Evcil Hayvan Yumurtası (Tek Boynuzlu)",
+   "Belirlenen Evcil Hayvanı yumurtadan çıkarır: Tek Boynuzlu."
+  ],
+  [
+   "Kar Topu",
+   "Etkinlik ödülü kazanmak için Kar Topu Karşılaşmasında kar yaratıklarına kar topu fırlat."
+  ],
+  [
+   "Kar Topu Paketi Kuponu",
+   "Uygun Kar Topu Paketlerini satın alırken indirim kazanmak için bu kuponu kullan."
+  ],
+  [
+   "Kristal Sikke",
+   "Kar Topu Karşılaşmasında kazanılır. Kristal Pazarındaki ödüllerle takas edilebilir."
+  ],
+  [
+   "Özelleştirilmiş Kampanyalar",
+   "Aşağıdaki Ödüllerden birini seç:"
+  ],
+  [
+   "Kardan adam hediye merkezi (Kalıcı)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Kardan adam hediye merkezi (30 g.)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Kardan adam hediye merkezi (14 g.)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Kardan adam hediye merkezi (7 g.)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Kardan adam hediye merkezi (3 g.)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Kardan adam hediye merkezi (1 g.)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Kardan ren geyiği (Kalıcı)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Kardan ren geyiği (30 g.)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Kardan ren geyiği (14 g.)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Kardan ren geyiği (7 g.)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Kardan ren geyiği (3 g.)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Kardan ren geyiği (1 g.)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Noel çelengi (Kalıcı)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Noel çelengi (30 g.)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Noel çelengi (14 g.)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Noel çelengi (7 g.)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Noel çelengi (3 g.)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Noel çelengi (1 g.)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Noel çanları (Kalıcı)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Noel partisinin yıldızı (Kalıcı)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Ren geyiğinin selamı (Kalıcı)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Sıcacık Noel (Kalıcı)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Kardan adam hediye merkezi · Kar Kralı (Kalıcı)",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Kar Kralı’nın tacı",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Nefis!",
+   "🎄 Etkinlikler · Etkinlikler • 🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Eyvah!",
+   "🎄 Etkinlikler · Etkinlikler • 🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Zaman sineması (Kalıcı)",
+   "Dekorasyon · Görünüm"
+  ],
+  [
+   "Zaman sineması (30 g.)",
+   "Dekorasyon · Görünüm"
+  ],
+  [
+   "Zaman sineması (14 g.)",
+   "Dekorasyon · Görünüm"
+  ],
+  [
+   "Zaman sineması (7 g.)",
+   "Dekorasyon · Görünüm"
+  ],
+  [
+   "Zaman sineması (3 g.)",
+   "Dekorasyon · Görünüm"
+  ],
+  [
+   "Zaman sineması (1 g.)",
+   "Dekorasyon · Görünüm"
+  ],
+  [
+   "Patlamış mısır kruvazörü (Kalıcı)",
+   "Dekorasyon · Görünüm"
+  ],
+  [
+   "Patlamış mısır kruvazörü (30 g.)",
+   "Dekorasyon · Görünüm"
+  ],
+  [
+   "Patlamış mısır kruvazörü (14 g.)",
+   "Dekorasyon · Görünüm"
+  ],
+  [
+   "Patlamış mısır kruvazörü (7 g.)",
+   "Dekorasyon · Görünüm"
+  ],
+  [
+   "Patlamış mısır kruvazörü (3 g.)",
+   "Dekorasyon · Görünüm"
+  ],
+  [
+   "Patlamış mısır kruvazörü (1 g.)",
+   "Dekorasyon · Görünüm"
+  ],
+  [
+   "Zencefilli Kurabiye Kralı’nın yükselişi",
+   "🎄 Etkinlikler · Dekorasyon"
+  ],
+  [
+   "Kontrolden çıkan ren geyiği",
+   "🎄 Etkinlikler · Dekorasyon"
+  ],
+  [
+   "Gökkuşağı deniz kabuğu kalbi (Kalıcı)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Gökkuşağı deniz kabuğu kalbi (45 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Gökkuşağı deniz kabuğu kalbi (30 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Gökkuşağı deniz kabuğu kalbi (14 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Gökkuşağı deniz kabuğu kalbi (7 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Gökkuşağı deniz kabuğu kalbi (3 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Gökkuşağı deniz kabuğu kalbi (1 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Rengârenk sörf partisi (Kalıcı)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Rengârenk sörf partisi (45 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Rengârenk sörf partisi (30 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Rengârenk sörf partisi (14 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Rengârenk sörf partisi (7 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Rengârenk sörf partisi (3 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Rengârenk sörf partisi (1 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Efsanevi yolculuk (Kalıcı)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Efsanevi yolculuk (45 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Efsanevi yolculuk (30 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Efsanevi yolculuk (14 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Efsanevi yolculuk (7 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Efsanevi yolculuk (3 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Efsanevi yolculuk (1 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Denizcinin çağrısı (Kalıcı)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Denizcinin çağrısı (45 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Denizcinin çağrısı (30 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Denizcinin çağrısı (14 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Denizcinin çağrısı (7 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Denizcinin çağrısı (3 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "Denizcinin çağrısı (1 g.)",
+   "Sezon · Sezon"
+  ],
+  [
+   "S5 · Altın yolculuk",
+   "Sezon · Sezon"
+  ],
+  [
+   "Gale",
+   "Eşya · Kahramanlar"
+  ],
+  [
+   "Gale parçası",
+   "Eşya · Kahramanlar"
+  ],
+  [
+   "Eve dönüş paraşütü parçası",
+   "Kahramanlar · Gale · İmza Teçhizat"
+  ],
+  [
+   "Özel Sohbet Baloncuğu Sandığı",
+   "Bir Sohbet Baloncuğu veya Görünüm Bileti seç:"
+  ],
+  [
+   "Harita çıkartması · Kayma",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Harita çıkartması · Kriz",
+   "🎄 Etkinlikler · Görünüm"
+  ],
+  [
+   "Derin Deniz Ham Petrolü",
+   "Sezon · Sezon"
+  ],
+  [
+   "Kıyamet Gitarı Parçacıkları",
+   "Rosie'nin İmza Teçhizatını Geliştir -- Kıyamet Gitarı Parçacıkları"
+  ],
+  [
+   "Bora Arbaleti Parçacıkları",
+   "Maddie'nın İmza Teçhizatını Geliştir -- Bora Arbaleti"
+  ],
+  [
+   "Obsidyen El Bombası Parçacıkları",
+   "Ray'in İmza Teçhizatını Geliştir -- Obsidyen El Bombası"
+  ],
+  [
+   "Canlandırıcı Kırbaç Parçacıkları",
+   "Layla'nın İmza Teçhizatını Geliştir -- Canlandırıcı Kırbaç"
+  ],
+  [
+   "Volt Fırtınası (Parçacık)",
+   "Nikola'nın imza teçhizatı Volt Fırtınası'nı geliştirmek için kullanılır."
+  ],
+  [
+   "Ufuk Avcısı (Parçacık)",
+   "Becca'nın imza teçhizatı Ufuk Avcısı'nı geliştirmek için kullanılır."
+  ],
+  [
+   "Yıldız Ateşi (Parçacık)",
+   "Tony'nin imza teçhizatı Yıldız Ateşi'ni geliştirmek için kullanılır."
+  ],
+  [
+   "Yıldırım Kalkanı Parçacığı",
+   "Mike'ın İmza Teçhizatı olan Yıldırım Kalkanı'nı geliştirmek için kullanılır."
+  ],
+  [
+   "Dalgalanma (Parçacık)",
+   "Candy'nin imza teçhizatı Dalgalanma'yı geliştirmek için kullanılır."
+  ],
+  [
+   "Fırtına Delici (Parçacık)",
+   "Wright'ın imza teçhizatı Fırtına Delici'yi geliştirmek için kullanılır."
+  ],
+  [
+   "Köpek Balığı Isırığı Patlatıcısı Parçacığı",
+   "Kiki'nin İmza Teçhizatı olan Köpek Balığı Isırığı Patlatıcısı'nı geliştirmek için kullanılır."
+  ],
+  [
+   "Fenrir Çekici (Parçacık)",
+   "Tara'nın imza teçhizatı Fenrir Çekici'ni geliştirmek için kullanılır."
+  ],
+  [
+   "Gülen Çılgın Silah (Parçacık)",
+   "Jacob'ın imza teçhizatı Gülen Çılgın Silah'ı geliştirmek için kullanılır."
+  ],
+  [
+   "Yıldırım Yumruğu (Parçacık)",
+   "Tarzan'ın imza teçhizatı Yıldırım Yumruğu'nu geliştirmek için kullanılır."
+  ],
+  [
+   "Tanrı Delici (Parçacık)",
+   "Chiron'un imza teçhizatı Tanrı Delici'yi geliştirmek için kullanılır."
+  ],
+  [
+   "Buz Kalesi",
+   "En sıcak yazlarda bile serin kalan, sonsuz bir buz kalesi."
+  ],
+  [
+   "Ruhların Büyük Ağacı",
+   "Kökler, yeryüzünün anılarına bağlanırken, yapraklar burada yaşanmış tüm hikayeleri nakış gibi işler."
+  ],
+  [
+   "Kutsal Portal",
+   "İki farklı dünyayı ayırıyor gibi görünen esrarengiz bir sınır taşı."
+  ],
+  [
+   "Derin Deniz Çapası Parçacığı",
+   "Shark'ın İmza Ekipmanı Derin Deniz Çapasını geliştirmek için kullanılabilir"
+  ],
+  [
+   "Su Bıçağı Parçacığı",
+   "Ragnar'ın İmza Teçhizatı Su Bıçağını geliştirmek için kullanılabilir"
+  ],
+  [
+   "Ateş Sapanı Parçacığı",
+   "Knotty'nin İmza Teçhizatı olan Ateş Sapanını geliştirmek için kullanılır."
+  ],
+  [
+   "Okyanus Sesi (Parçacık)",
+   "Undine'in İmza Teçhizatı: Okyanus Sesini güçlendirmek için kullanılır"
+  ],
+  [
+   "Görkem Tacı I (Kalıcı)",
+   "Görkem Tacı I Çerçevesinin kilidini kalıcı olarak açar."
+  ],
+  [
+   "Görkem Sözcükleri I (Kalıcı)",
+   "Görkem Sözcükleri I sohbet baloncuğunun kilidini kalıcı olarak açar."
+  ],
+  [
+   "Basınçlı Yıkama Makinesi (Parçacık)",
+   "Dave'in İmza Ekipmanı olan Basınçlı Yıkama Makinesini geliştirmek için kullanılır."
+  ],
+  [
+   "Seçim Sandıkları",
+   "Ödül olarak bir eşya seç. Her ödül sadece bir kez seçilebilir. Fırtına Kanat Biçicisi görünümü sadece Alevli Biçicin varken seçilebilir."
+  ],
+  [
+   "Görkem Tacı II (Kalıcı)",
+   "Görkem Tacı II Çerçevesinin kilidini kalıcı olarak açar."
+  ],
+  [
+   "Görkem Sözcükleri II (Kalıcı)",
+   "Görkem Sözcükleri II sohbet baloncuğunun kilidini kalıcı olarak açar."
+  ],
+  [
+   "Lava Pençeleri Parçacığı",
+   "Lava'nın İmza Ekipmanı olan Lava Pençelerini geliştirmek için kullanılır."
+  ],
+  [
+   "Evcil Hayvan Yumurtası (Nomnom)",
+   "Belirlenen Evcil Hayvanı yumurtadan çıkarır: Nomnom."
+  ],
+  [
+   "Evcil Hayvan Yumurtası (Zıpzıp)",
+   "Belirlenen Evcil Hayvanı yumurtadan çıkarır: Zıpzıp."
+  ],
+  [
+   "Hiddetli Boynuz Parçacığı",
+   "Furiosa'nın İmza Teçhizatı olan Hiddetli Boynuz'u yükseltmek için kullanılır."
+  ],
+  [
+   "Sörf Partisi (7 g.)",
+   "Dekorasyon · Görünüm"
+  ],
+  [
+   "Sörf Partisi (3 g.)",
+   "Dekorasyon · Görünüm"
+  ],
+  [
+   "Topluluk Katkıda Bulunanı (30 g.)",
+   "Topluluk Katkıda Bulunanı Çerçevesinin kilidini 30 günlüğüne açar."
+  ],
+  [
+   "Evcil Hayvan Yumurtası (Bambu)",
+   "Belirlenen Evcil Hayvanı yumurtadan çıkarır: Bambu."
+  ],
+  [
+   "Kötü Tavşan No. I (Parçacık)",
+   "Alita'nın İmza Teçhizatı Kötü Tavşan No. I'i geliştirmek için kullanılır."
+  ],
+  [
+   "Dalgakıran (Parçacık)",
+   "Mitch'in İmza Teçhizatı olan Dalgakıranı geliştirmek için kullanılır."
+  ],
+  [
+   "Nükleer Yakıt Haftalık Bilet Denemesi",
+   "Nükleer Yakıt Haftalık Bileti avantajlarının kilidini 7 günlüğüne açmak için kullan."
+  ]
+ ],
+ "reward": [
+  "Kar Topu",
+  "2. Sv. Kaynak Özel Sandığı",
+  "1 sa. Hızlandırıcı",
+  "Kahraman Beceri Kılavuzu",
+  "Alım Kuponu",
+  "Bal Kabağı Bombası",
+  "100 Yakıt",
+  "100 Tatlı Su",
+  "Freja (Parçacık)",
+  "Gelişmiş İşe Alım Jetonu",
+  "Terfi Madalyası",
+  "Sınıf Değiştirme Kuponu",
+  "Ayrıntılı Plan",
+  "Çarpışma Madalyası",
+  "Yeniden Dövme Çekici",
+  "Gökkuşağı deniz kabuğu kalbi (45 g.)",
+  "Rengârenk sörf partisi (45 g.)",
+  "Denizcinin çağrısı (45 g.)",
+  "İmza Teçhizat Jetonu",
+  "Behemot Hücreleri",
+  "500 İttifak Gümüşü",
+  "1. Sv. Kaynak Özel Sandığı",
+  "Gökkuşağı deniz kabuğu kalbi (30 g.)",
+  "Rengârenk sörf partisi (30 g.)",
+  "Gökkuşağı deniz kabuğu kalbi (14 g.)",
+  "Rengârenk sörf partisi (14 g.)",
+  "Denizcinin çağrısı (30 g.)",
+  "Denizcinin çağrısı (14 g.)",
+  "Denizcinin çağrısı (7 g.)",
+  "Efsanevi Kahraman Parçacığı",
+  "Görkem Sikkesi",
+  "Değerli Taş",
+  "Gelişmiş Taşıyıcı",
+  "Yürüyüş Hızlandırıcı I",
+  "Isı Puanı"
+ ]
+}

@@ -11,7 +11,11 @@ const V4=require('./v4-workbench-content');
 const System=require('./build-v6-system'),Privacy=require('./build-analytics-privacy'),Analytics=require('./analytics-invariants'),Reviewed=require('./reviewed-routes');
 const Quality=require('./build-reader-quality');
 const Updates=require('./build-game-updates'),Answers=require('./answer-guide-content'),X=require('./lib/xssr-catalog');
-const petRoutes=new Set(codes.flatMap(locale=>[null,...require('../data/hero-pet-relations.json').pets.map(p=>p.id)].map(id=>`/${locale}/database/pet-system/${id?id+'/':''}`)));
+const Gear266=require('./build-266-gear'),Companions=require('./build-companions-266'),Seasonal=require('./build-seasonal-content');
+const petRoutes=new Set(codes.flatMap(locale=>[null,...require('../data/v4-formation.json').pets.map(p=>p.id)].map(id=>`/${locale}/database/pet-system/${id?id+'/':''}`)));
+// Exact overlay scope from the companion builder. Fresh pages have separate
+// reviewed routes and never authorize replacing an unrelated historical page.
+const companionOverlays=new Set(codes.flatMap(locale=>['database/pet-system/','behemoths/','guides/pet-training-plan/',...Companions.model.pets.filter(p=>!Companions.newPetIds.includes(p.id)&&p.id!=='bamboo').map(p=>'database/pet-system/'+p.id+'/'),'behemoths/legend-griffin/','behemoths/marine-drake/','behemoths/tidal-drake/'].map(relative=>'/'+locale+'/'+relative)));
 const read=file=>fs.readFileSync(path.join(ROOT,file),'utf8'),lf=value=>value.replaceAll('\r\n','\n'),sha=value=>crypto.createHash('sha256').update(value).digest('hex');
 const git=(args,options={})=>execFileSync('git',args,{cwd:ROOT,maxBuffer:150e6,...options});
 const filesAt=commit=>git(['ls-tree','-r','--name-only',commit],{encoding:'utf8'}).trim().split('\n');
@@ -80,6 +84,9 @@ function reviewedProjection(before,locale,route){
   if(V4.kindFor(route))before=V4.project(before,locale,route);
   if(route==='/'+locale+'/')before=require('./build-v5-landing').project(before,locale);
   before=Answers.project(before,locale,route);
+  before=Gear266.project(before,locale,route);
+  if(companionOverlays.has(route))before=Companions.project(before,locale,route);
+  if([Seasonal.items,Seasonal.winter,Seasonal.season].some(relative=>route==='/'+locale+'/'+relative))before=Seasonal.project(before,locale,route);
   before=Updates.project(before,locale,route);
   return Quality.project(before,locale,route);
 }
@@ -88,6 +95,9 @@ function sameContent(before,after,file,locale,projected){
   // Each later owner is validated independently of the V6 marker; builders
   // may temporarily strip presentation while retaining these content blocks.
   Updates.validateAndStrip(after,locale,route,{required:true});Answers.validateAndStrip(after,locale,route);
+  Gear266.validateOwnership(after,locale,route);
+  if(companionOverlays.has(route))Companions.validateOwnership(after,locale,route);
+  Seasonal.validateOwnership(after,locale,route);
   if(file===locale+'/privacy/index.html')Privacy.validateOwnership(after,locale);
   before=projected||reviewedProjection(before,locale,route);
   P.validateOwnership(System.strip(after),locale,route);
@@ -201,8 +211,8 @@ if(require.main===module){
     for(const locale of codes){const original=JSON.parse(read('data/search/'+locale+'.json')),derived=JSON.parse(read('data/v3-search/'+locale+'.json'));assert.deepEqual(derived.items.map(({search,...record})=>record),original.items);
       const retained=JSON.parse(taskStartShards.get('data/search/'+locale+'.json')),priorUrls=new Set(retained.items.map(row=>row.url));SearchGate.verifyOriginalSearchRows(retained.items,original.items,locale,{root:ROOT,atlas:mainHeroRoutes});
       const {items:currentRows,itemCount:currentCount,...currentHeader}=original,{items:priorRows,itemCount:priorCount,...priorHeader}=retained;assert.deepEqual(currentHeader,priorHeader,locale+' retained search header');assert.equal(currentCount,currentRows.length);assert.equal(priorCount,priorRows.length);
-      const introduced=[...mainHeroRoutes].filter(([url,{locale:lang,hero}])=>lang===locale&&hero.catalogKind==='official-introduction'&&!priorUrls.has(url)).map(([url])=>{const doc=parseHTML(read(url.slice(1)+'index.html')).document,clean=value=>value.replace(/\s+/g,' ').trim();return {language:locale,type:'heroe',title:clean(doc.querySelector('title').textContent),description:clean(doc.querySelector('meta[name="description"]').getAttribute('content')),url};});
-      assert.deepEqual(original.items.filter(row=>!priorUrls.has(row.url)),introduced,locale+' exact new official hero rows');reviewedCount+=retained.items.length+introduced.length;
+      const introduced=[...mainHeroRoutes].filter(([url,{locale:lang,hero}])=>lang===locale&&!priorUrls.has(url)).map(([url])=>{const doc=parseHTML(read(url.slice(1)+'index.html')).document,clean=value=>value.replace(/\s+/g,' ').trim();return {language:locale,type:'heroe',title:clean(doc.querySelector('title').textContent),description:clean(doc.querySelector('meta[name="description"]').getAttribute('content')),url};});
+      introduced.push(...Reviewed.searchRecords(locale).filter(row=>!priorUrls.has(row.url)));const byRoute=(a,b)=>a.url.localeCompare(b.url);assert.equal(new Set(introduced.map(r=>r.url)).size,introduced.length);assert.deepEqual(original.items.filter(row=>!priorUrls.has(row.url)).sort(byRoute),introduced.sort(byRoute),locale+' exact reviewed new hero and category rows');reviewedCount+=retained.items.length+introduced.length;
       const baseline=JSON.parse(oldShards.get('data/search/'+locale+'.json')).items,byUrl=new Map(original.items.map(item=>[item.url,item]));
       assert.equal(byUrl.size,original.items.length,locale+' unique search records');
       const baselineUrls=new Set(baseline.map(item=>item.url));assert.deepEqual(original.items.filter(item=>baselineUrls.has(item.url)).map(item=>item.url),baseline.map(item=>item.url),locale+' every prior record and relative order retained');
@@ -211,7 +221,7 @@ if(require.main===module){
       }
       assert.deepEqual(original.items.filter(item=>!baselineUrls.has(item.url)).map(item=>item.url).sort(),[...require('../data/xssr-heroes.json').heroes.map(({id})=>'/'+locale+'/heroes/'+id+'/'),'/'+locale+'/heroes/lava/#lava-skills','/'+locale+'/heroes/lava/#lava-growth',...require('./build-v4-search').records(locale).map(r=>r.url),...Reviewed.searchRecords(locale).map(r=>r.url)].sort(),locale+' exact reviewed atlas, V4 and Nuclear Age additions');
       for(const item of derived.items){const u=new URL(item.url,'https://tilessurvive.net');assert.equal(u.origin,'https://tilessurvive.net');assert(u.pathname.startsWith('/'+locale+'/'));const file=u.pathname.slice(1)+'index.html';if(!pages.has(file))pages.set(file,read(file));if(u.hash){const id=decodeURIComponent(u.hash.slice(1));assert(new RegExp('\\bid=["\\\']'+id.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'["\\\']').test(pages.get(file)),item.url+' real fragment');}
-        for(const a of item.search.aliases){assert(codes.includes(a.language));assert.equal(typeof a.value,'string');if(a.source==='site-update'){assert.equal(item.url,'/'+locale+'/updates/');assert.equal(a.language,locale);assert.deepEqual(Object.keys(a).sort(),['language','source','value']);const U=require('./build-game-updates');assert(U.model.sections.some(section=>U.copy(locale).sections[section.id].includes(a.value)));continue;}if(a.source==='site-question'){assert.equal(a.language,locale);assert(require('./answer-guide-content').guide(locale,item.url)?.answers.some(x=>x.question===a.value));continue;}assert(['site-label','site-alias','retained-client','retained-english-fallback','official-announcement','official-english-fallback'].includes(a.source));if(['ar','vi','nb'].includes(a.language))assert.notEqual(a.source,'retained-client');
+        for(const a of item.search.aliases){assert(codes.includes(a.language));assert.equal(typeof a.value,'string');if(a.source==='site-update'&&item.url==='/'+locale+'/database/items/'){assert.equal(a.language,locale);assert.deepEqual(Object.keys(a).sort(),['language','source','value']);assert(require('./build-seasonal-content').copy(locale).items.some(([name])=>a.value===name));continue;}if(a.source==='site-update'){assert.equal(item.url,'/'+locale+'/updates/');assert.equal(a.language,locale);assert.deepEqual(Object.keys(a).sort(),['language','source','value']);const U=require('./build-game-updates');assert(U.model.sections.some(section=>U.copy(locale).sections[section.id].includes(a.value)));continue;}if(a.source==='site-editorial'){const h=require('./build-hero-atlas-search').atlasRoutes(ROOT).get(item.url)?.hero;assert(h);const name=h.names[a.language];assert(['authored-localization','authored-proper-name'].includes(name?.status));assert.equal(a.value,name.value);assert.equal(a.termKey,h.nameKey);assert.deepEqual(item.search.clientIds,[{kind:'hero',id:h.clientId}]);continue;}if(a.source==='site-question'){assert.equal(a.language,locale);assert(require('./answer-guide-content').guide(locale,item.url)?.answers.some(x=>x.question===a.value));continue;}assert(['site-label','site-alias','retained-client','retained-english-fallback','official-announcement','official-english-fallback'].includes(a.source));if(['ar','vi','nb'].includes(a.language))assert.notEqual(a.source,'retained-client');
           if(a.source==='retained-english-fallback'){assert(['ar','vi','nb'].includes(a.language));assert(item.search.hero,'Fallback is tied to an explicit client hero');const hero=require('./lib/xssr-catalog').heroes().find(h=>h.id===item.search.hero.formId);assert(hero);assert.equal(a.termKey,hero.nameKey);assert.equal(hero.names[a.language].status,'english-fallback');assert.equal(a.value,hero.names.en.value,'English fallback never claims a verified local client name');}
         }count++;
       }

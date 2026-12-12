@@ -11,12 +11,17 @@ const languageMap={'zh-cn':'zh-CN','zh-tw':'zh-TW',ms:'my'};
 const missingLocales=new Set(['ar','vi','nb']);
 const ref=x=>x?.internalId||0;
 const take=(obj,fields)=>Object.fromEntries(fields.filter(k=>Object.hasOwn(obj,k)).map(k=>[k,obj[k]]));
-function extract(corpus){
+function extract(corpus,{pcCapture=null}={}){
   const tables=path.join(corpus,'normalized-complete-v1','tables');
   const sourceFiles={},cache=new Map(),languages={},languageSources={};
   function file(rel){const bytes=fs.readFileSync(path.join(corpus,rel));sourceFiles[rel]={sha256:sha(bytes),bytes:bytes.length};return bytes;}
   function load(name){
     if(cache.has(name))return cache.get(name);
+    if(pcCapture){
+      const values=pcCapture.table(name),source=pcCapture.sources.find(s=>s.table===name),conditions={gameVersion:pcCapture.version.game,gameBuild:pcCapture.version.build};
+      const rows=values.map((rawValues,recordIndex)=>({recordKey:String(rawValues.InternalId),rawValues,valuesSha256:sha(JSON.stringify(rawValues)),conditions,conditionsSha256:sha(JSON.stringify(conditions)),provenance:{sourceSha256:source.sha256,recordIndex},_table:name,_copies:[name]}));
+      sourceFiles['BinaryConfig/'+name+'.bin']={sha256:source.sha256,md5:source.md5,rows:rows.length,currentIndexMatch:true};cache.set(name,rows);return rows;
+    }
     const rel='normalized-complete-v1/tables/'+name+'.jsonl';
     const rows=file(rel).toString('utf8').trim().split(/\r?\n/).filter(Boolean).map(line=>JSON.parse(line));
     for(const row of rows){
@@ -29,7 +34,8 @@ function extract(corpus){
   }
   function family(name){
     const by=new Map();
-    for(const f of fs.readdirSync(tables).filter(f=>f===name+'.jsonl'||new RegExp('^'+name+'_\\d+\\.jsonl$').test(f)).sort()){
+    const familyFiles=pcCapture?Object.keys(JSON.parse(fs.readFileSync(path.join(corpus,'BinaryConfig/BinVersionList_Realtime.json')))).filter(n=>n===name||new RegExp('^'+name+'_\\d+$').test(n)).map(n=>n+'.jsonl'):fs.readdirSync(tables).filter(f=>f===name+'.jsonl'||new RegExp('^'+name+'_\\d+\\.jsonl$').test(f));
+    for(const f of familyFiles.sort()){
       for(const row of load(f.slice(0,-6))){
         const k=[row.recordKey,row.valuesSha256,row.conditionsSha256].join(':');
         if(by.has(k)){by.get(k)._copies.push(row._table);continue;}by.set(k,row);
@@ -40,9 +46,9 @@ function extract(corpus){
   function evidence(r,fields=[]){return {table:r._table,recordKey:r.recordKey,internalId:r.rawValues.InternalId,sourceId:r.rawValues.Id,sourceSHA256:r.provenance.sourceSha256,valuesSHA256:r.valuesSha256,conditionsSHA256:r.conditionsSha256,sourceRowIndex:r.provenance.recordIndex,fields,copies:[...new Set(r._copies)].sort()};}
   for(const locale of registry){
     if(missingLocales.has(locale))continue;
-    const code=languageMap[locale]||locale,rel='authorized-decryption/decoded-language/ingame-apk-'+code+'.json';
+    const code=languageMap[locale]||locale,rel=pcCapture?'builder-language/ingame-apk-'+code+'.json':'authorized-decryption/decoded-language/ingame-apk-'+code+'.json';
     languages[locale]=JSON.parse(file(rel).toString('utf8'));
-    languageSources[locale]={cohort:'ingame-apk-'+code,jsonSHA256:sourceFiles[rel].sha256,keyCount:Object.keys(languages[locale]).length};
+    languageSources[locale]={cohort:(pcCapture?'pc-'+pcCapture.version.game+'.'+pcCapture.version.build+'-':'ingame-apk-')+code,jsonSHA256:sourceFiles[rel].sha256,keyCount:Object.keys(languages[locale]).length};
   }
   const selectedStrings={};
   function names(key){
@@ -58,7 +64,7 @@ function extract(corpus){
     selectedStrings[key]=values;return values;
   }
   const allHeroes=load('survivor'),heroes=allHeroes.filter(r=>(r.rawValues.Tags||[]).includes('hero'));
-  if(heroes.length!==35)throw Error('Retained hero census changed; review before updating');
+  if(heroes.length!==(pcCapture?40:35))throw Error('Captured hero census changed; review before updating');
   const byId=new Map(heroes.map(r=>[r.rawValues.InternalId,r]));
   const from=new Map(heroes.filter(r=>ref(r.rawValues.SurvivorRarityUp)).map(r=>[ref(r.rawValues.SurvivorRarityUp),r.rawValues.InternalId]));
   const skillTypes=load('survivor_skill_type'),skillById=new Map(skillTypes.map(r=>[r.rawValues.InternalId,r]));
@@ -101,8 +107,8 @@ function extract(corpus){
     return {id,clientId:v.InternalId,sourceId:v.Id,identityId,baseClientId:baseId,variant,nameKey:v.Name,names:names(v.Name),rarityRaw:v.Rarity,typeRaw:v.Type,professionRaw:v.Profession,factionRaw:v.Faction,factionNameKey,factionNames:names(factionNameKey),roles:{classTags:roles,positionKey:{1:'front',2:'back',3:'middle'}[v.Type]||null,positionMappingStatus:'site presentation mapping of Type/role; not a separate client position field'},promotion:{from:from.get(v.InternalId)||null,to:ref(v.SurvivorRarityUp)||null,sourceField:'SurvivorRarityUp'},clientConditions:take(v,['ClientVersion','MinServerVersion','IsLock','IsBlockByServer','SeasonId','ServerList','InvisibleChannel','WhatWeek','WhatDay','HeroGen','AwakenOpenSeason','SurvivorAwakeMinVersion']),releaseStatus:'not-established-by-client-data',skillRefs:v.SkillConfig,skills,exclusiveGearRef:v.ExclusiveGear,exclusiveGear:gear,growth:{level:{...summary(ownLevels,'Level'),recordRefs:ownLevels.map(r=>({clientId:r.rawValues.InternalId,level:r.rawValues.Level})),preview:[ownLevels[0],ownLevels.at(-1)].filter(Boolean).map(r=>({raw:take(r.rawValues,['InternalId','Level','BattlePower','RaidBattlePower','BenefitsTroops']),evidence:evidence(r)}))},rank:{...summary(ownRanks,'Rank'),notation:'Raw Rank and RankSmall only; not a verified visual-star conversion',rows:ownRanks.map(r=>({raw:take(r.rawValues,['InternalId','Rank','RankSmall','BuildingReq','SurvivorLevelReq','SurvivorLevelMax','ItemReqNew','ItemReq','ItemReqNew_A','SkillLevelMax','UnlockSkills','StarName','StarDescription','BattlePower']),evidence:evidence(r)}))},experience:{...summary(experience,'Level'),status:'hold-unresolved-eight-byte-scalar-encoding',fields:['Exp','ExpUp','ExpNew','ExpUpNew']}},promotionGroups:relevantPromotion.map(r=>{costs(r.rawValues.Cost);return {raw:r.rawValues,evidence:evidence(r)}}),serverControlRefs:controls.filter(r=>ref(r.rawValues.HeroId)===v.InternalId).map(r=>({raw:r.rawValues,evidence:evidence(r)})),evidence:evidence(h,['Name','Rarity','Type','Profession','Faction','RaidProfessionTag','SurvivorRarityUp','SkillConfig','ExclusiveGear','ClientVersion','IsLock','IsBlockByServer','SeasonId'])};
   });
   // Hash every consumed input again: the extractor must not mutate source data.
-  for(const [rel,info] of Object.entries(sourceFiles))if(sha(fs.readFileSync(path.join(corpus,rel)))!==info.sha256)throw Error('Source changed while reading: '+rel);
-  return {schemaVersion:1,version:{game:'2.6.200',build:1512},scope:'35 hero configuration forms = 29 identities and 6 promoted forms; no live release or account eligibility inference',localePolicy:{siteLocales:registry,retainedIngameLocales:Object.keys(languages),englishFallbackLocales:[...missingLocales],fallbackIsOfficialTranslation:false},languageSources,heroes:result,localizations:selectedStrings,items:itemFacts,rankTypes:rankTypes.map(r=>({raw:take(r.rawValues,['InternalId','Rank','ChildRank','Rarity','Name','SkillLevelMax']),evidence:evidence(r)})),sourceFiles,unavailable:[{id:'furiosa',reason:'No Survivor record in the retained cohort; one English IAP title is not a hero/skill/stat model',observedStringKey:'iap_legendaryhero_furiosa_title'},{id:'alita',reason:'No Survivor record or matching English name/string key in the retained cohort'}],limitations:['Current release decisions and official announcements belong to a separate source layer.','Configured level/rank/skill maxima do not establish live accessible caps.','Unresolved eight-byte experience fields are not numeric EXP costs.','Effect templates and bindings are retained without inventing a runtime damage formula.','Source byte hashes cover retained inputs, not proof of current server behavior.']};
+  for(const [rel,info] of Object.entries(sourceFiles))if(!pcCapture||!rel.startsWith('BinaryConfig/'))if(sha(fs.readFileSync(path.join(corpus,rel)))!==info.sha256)throw Error('Source changed while reading: '+rel);
+  return {schemaVersion:1,version:pcCapture?pcCapture.version:{game:'2.6.200',build:1512},scope:pcCapture?'40 hero configuration forms = 34 identities and 6 promoted forms; no live release or account eligibility inference':'35 hero configuration forms = 29 identities and 6 promoted forms; no live release or account eligibility inference',localePolicy:{siteLocales:registry,retainedIngameLocales:Object.keys(languages),englishFallbackLocales:[...missingLocales],fallbackIsOfficialTranslation:false},languageSources,heroes:result,localizations:selectedStrings,items:itemFacts,rankTypes:rankTypes.map(r=>({raw:take(r.rawValues,['InternalId','Rank','ChildRank','Rarity','Name','SkillLevelMax']),evidence:evidence(r)})),sourceFiles,unavailable:pcCapture?[]:[{id:'furiosa',reason:'No Survivor record in the retained cohort; one English IAP title is not a hero/skill/stat model',observedStringKey:'iap_legendaryhero_furiosa_title'},{id:'alita',reason:'No Survivor record or matching English name/string key in the retained cohort'}],limitations:['Current release decisions and official announcements belong to a separate source layer.','Configured level/rank/skill maxima do not establish live accessible caps.','Unresolved eight-byte experience fields are not numeric EXP costs.','Effect templates and bindings are retained without inventing a runtime damage formula.','Source byte hashes cover retained inputs, not proof of current server behavior.']};
 }
 function compact(full){
   const usedItems=new Set(),rankById=new Map(full.rankTypes.map(r=>[r.raw.InternalId,r]));
@@ -130,9 +136,10 @@ function compact(full){
   return {...take(full,['schemaVersion','version','scope','localePolicy','languageSources','sourceFiles','unavailable','limitations']),heroes,localizations:Object.fromEntries(sharedKeys.filter(k=>full.localizations[k]).map(k=>[k,full.localizations[k]])),items:Object.fromEntries([...usedItems].filter(id=>full.items[id]).map(id=>[id,full.items[id]])),exportPolicy:'Compact build model. Unresolved effect templates, full level/rank rows and detailed source audit remain private; no client-presence release inference.'};
 }
 function build(corpus){return compact(extract(corpus));}
+function buildPc(root){const capture=require('./build-xssr-details').createCapture(root);capture.version.reviewedOn='2026-12-12';return compact(extract(root,{pcCapture:capture}));}
 if(require.main===module){
  const i=process.argv.indexOf('--corpus');if(i<0||!process.argv[i+1])throw Error('Usage: --corpus <retained foundation-40 directory>');
  const result=build(path.resolve(process.argv[i+1]));const out=path.join(ROOT,'data','hero-atlas-client.json');
  fs.writeFileSync(out,JSON.stringify(result)+'\n');console.log(JSON.stringify({heroes:result.heroes.length,identities:new Set(result.heroes.map(h=>h.identityId)).size,forms:result.heroes.filter(h=>h.variant==='promoted').length,selectedStringKeys:Object.keys(result.localizations).length,sourceFiles:Object.keys(result.sourceFiles).length,bytes:fs.statSync(out).size}));
 }
-module.exports={build,extract,compact};
+module.exports={build,buildPc,extract,compact};

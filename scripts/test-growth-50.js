@@ -2,6 +2,7 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('fs'),path=require('path'),{parseHTML}=require('linkedom');
 const D=require('../data/product-50/growth-gear.json'),C=require('../data/product-50/growth-copy'),M=require('../js/growth-50'),B=require('./build-growth-50');
 const root=path.resolve(__dirname,'..');
+const legacyCache=new Map();function legacyPage(file){const rel=path.relative(root,file).replaceAll('\\','/');if(!legacyCache.has(rel))legacyCache.set(rel,require('node:child_process').execFileSync('git',['show','a52d7ff4386c37ffc5896bab334603fdeed067a4:'+rel],{cwd:root,encoding:'utf8',maxBuffer:5e6}));return legacyCache.get(rel);}
 const RD=require('../data/product-50/growth-research.json');
 test('explicit shared gear curve preserves17 identities and adds only Ragnar/Dave in six locales',()=>{
  assert.equal(D.heroes.length,19);assert.equal(new Set(D.heroes.map(h=>h.id)).size,19);assert.equal(D.curve.length,15);
@@ -39,11 +40,11 @@ test('actual browser client updates all metrics and recovers from invalid input'
  set(from,15);form.dispatchEvent(new d.defaultView.Event('change'));assert.equal(d.querySelector('[data-growth-results]').hidden,false);assert.equal(d.querySelector('[data-growth-metric=power] [data-value=gain]').textContent,'0');
  M.mount(d);assert.equal(d.querySelectorAll('form').length,1);
 });
-test('generated pages contain exactly one additive block and keep existing gear/banner content',()=>{
+test('historical published pages contain one exact level comparison and original gear/banner content',()=>{
  let pages=0;
  for(const lang of B.langs)for(const h of [...D.heroes,null]){
   const file=path.join(root,h?B.heroRoute(lang,h.id):`${lang}/database/exclusive-gear/index.html`);if(!fs.existsSync(file))continue;
-  const d=parseHTML(fs.readFileSync(file,'utf8')).document;assert.equal(d.querySelectorAll('[data-growth-50]').length,1,file);assert.equal(d.querySelectorAll('script[data-growth50-asset]').length,1);
+  const d=parseHTML(legacyPage(file)).document;assert.equal(d.querySelectorAll('[data-growth-50]').length,1,file);assert.equal(d.querySelectorAll('script[data-growth50-asset]').length,1);
   if(h){assert(d.querySelector('.ts-lootbar-slot--hero'));if(['lagnar','dave'].includes(h.id)){assert(d.querySelector('[data-sea-growth="gear"]'));assert(d.querySelector('#gear-costs-51'));}else{assert(d.querySelector('[data-hero-gear-levels-41]'));assert(d.querySelector('.ts-skill-body'));}}
   else assert(d.querySelector('form[data-growth-form]'),'Existing cost calculator must remain');
   assert(d.querySelector('link[rel=canonical]'));assert.equal(d.querySelectorAll('[data-growth-config]').length,1);pages++;
@@ -83,3 +84,5 @@ test('client version scope appears before the existing calculator with exact cli
  const current=require('./build-client-growth-52');let count=0;for(const lang of B.langs){const file=path.join(root,lang,'database/gear-exp/index.html');if(!fs.existsSync(file))continue;const d=parseHTML(fs.readFileSync(file,'utf8')).document,notes=d.querySelectorAll('[data-growth-exp-condition-50]');assert.equal(notes.length,1);assert.equal(notes[0].textContent,current.copy[lang].gear);assert(notes[0].nextElementSibling.matches('form[data-growth-form="gear"]'));assert.equal(d.querySelectorAll('form[data-growth-form="gear"]').length,1);count++;}assert.equal(count,6);
  const actual=require('../data/expansion-22/database.json').datasets.gear;assert.equal(actual.rows.length,79);assert.equal(actual.rows.reduce((sum,r)=>sum+r.cost,0),1592200);assert.deepEqual(actual.rows,current.model.gear.rows);
 });
+
+test('current gear publication uses26individualstarcurves instead of the historicalshared15levelcurve',()=>{const Gear=require('./build-266-gear'),Content=require('./xssr-gear-content');for(const lang of B.langs){const route='/'+lang+'/database/exclusive-gear/',html=fs.readFileSync(path.join(root,route,'index.html'),'utf8');assert(Gear.validateOwnership(html,lang,route));const d=parseHTML(html).document;assert.equal(d.querySelectorAll('[data-growth-50]').length,0);assert.equal(d.querySelectorAll('[data-gear-profile]').length,26);assert.equal(d.querySelectorAll('[data-gear-profile] tbody tr').length,1346);for(const p of Content.data.profiles){const node=d.querySelector('[data-gear-profile="'+p.heroId+'"]');const digest=s=>require('node:crypto').createHash('sha256').update(s).digest('hex');assert.equal(digest(node.outerHTML),digest(parseHTML(Content.table(Content.localized(p,lang),lang,true)).document.querySelector('table').outerHTML),lang+'/'+p.heroId+' exact current table');}}});

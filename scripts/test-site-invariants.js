@@ -13,8 +13,8 @@ test('an unrelated inert redirect stays inert and no new tracker is silently int
  assert(A.preserved('<html><head></head><body>Redirect</body></html>','<html><head><link rel="icon" href="/favicon.ico"></head><body>Redirect</body></html>'));
  assert.throws(()=>A.preserved('<html><head></head><body>Redirect</body></html>',page()),/analytics|destination/);
 });
-test('reviewed route registry allows exactly the nuclear age owner across existing21 locales',t=>{
- assert.equal(R.entries().length,1);const rows=R.routes();assert.equal(rows.length,21);assert.equal(new Set(rows.map(r=>r.route)).size,21);assert(rows.every(r=>r.route==='/'+r.locale+'/eras/nuclear-age/'));
+test('reviewed route registry allows the bound Nuclear Age and PC owners across existing21 locales',t=>{
+ assert.equal(R.entries().length,9);const all=R.routes();assert.equal(new Set(all.map(r=>r.route)).size,189);const rows=all.filter(r=>r.id==='nuclear-age');assert.equal(rows.length,21);assert.equal(new Set(rows.map(r=>r.route)).size,21);assert(rows.every(r=>r.route==='/'+r.locale+'/eras/nuclear-age/'));
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'ts-route-registry-'));t.after(()=>fs.rmSync(root,{recursive:true,force:true}));fs.mkdirSync(path.join(root,'data'),{recursive:true});const original=JSON.parse(fs.readFileSync(path.join(ROOT,'data/reviewed-routes.json'),'utf8'));
  for(const change of [x=>x.routes.push({...x.routes[0],id:'unreviewed'}),x=>x.routes[0].path='seasons/season-3/',x=>x.routes[0].owner='scripts/build-core-content.js',x=>x.routes[0].clientBuild=1531]){const bad=structuredClone(original);change(bad);fs.writeFileSync(path.join(root,'data/reviewed-routes.json'),JSON.stringify(bad));assert.throws(()=>R.entries(root),/Unreviewed route/);}
 });

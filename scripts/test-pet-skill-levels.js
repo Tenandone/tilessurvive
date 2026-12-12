@@ -7,17 +7,40 @@ const base='c7e2ac44a9e4e3388b0c041d4faef70212d0217d',langs=['ko','en','ja','ru'
 const read=f=>fs.readFileSync(path.join(root,f),'utf8'),page=(l,p)=>`${l}/database/pet-system/${p?p+'/':''}index.html`,doc=s=>parseHTML(s).document;
 const baseline=new Map();
 const original=file=>{if(!baseline.has(file))baseline.set(file,cp.execFileSync('git',['show',base+':'+file],{cwd:root,encoding:'utf8',maxBuffer:5e6}));return baseline.get(file);};
+const deployedBase='a52d7ff4386c37ffc5896bab334603fdeed067a4',deployedCache=new Map();
+function deployed(file){if(!deployedCache.has(file))deployedCache.set(file,cp.execFileSync('git',['show',deployedBase+':'+file],{cwd:root,encoding:'utf8',maxBuffer:12e6}));return deployedCache.get(file);}
+// The 63 historical effects above remain pinned to c7e2ac. Preservation of
+// complete pages starts at the last deployed site, with each newer owner
+// verified before removing it. Trusted git blobs need no current-model claim.
+function publicationSource(html,file,trusted=false){
+ const locale=file.split('/')[0],route='/'+file.replace(/index\.html$/,''),V6=require('./build-v6-system'),Comp=require('./build-companions-266'),Updates=require('./build-game-updates'),Pet=require('./build-hero-pet-pages'),Answers=require('./answer-guide-content'),V3=require('./build-v3-platform'),Ads=require('./install-adsense');
+ if(!trusted)V6.validateOwnership(html,locale,route);html=V6.strip(html);
+ html=trusted?Comp.strip(html):Comp.validateAndStrip(html,locale,route);
+ html=trusted?Updates.strip(html):Updates.validateAndStrip(html,locale,route,{required:true});
+ if(!trusted)Pet.validateOwnership(html,locale);html=Pet.strip(html);
+ html=trusted?Answers.strip(html):Answers.validateAndStrip(html,locale,route);
+ if(!trusted)V3.validateOwnership(html,locale,route);html=V3.strip(html);
+ return Ads.project(html,file);
+}
 const normalize=s=>s.replace(/\r\n/g,'\n');
 function protectedText(file){
- const text=read(file);if(file!=='sitemap.xml')return text;
- const old=normalize(original(file)),urls=[...old.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
- const buildings=['greenhouse','smelter','lumberyard','refinery','lookout-tower','kitchen','houses','artifact-workshop','lab-2'];
- const additions=langs.flatMap(lang=>[...buildings.map(id=>`https://tilessurvive.net/${lang}/buildings/${id}/`),...['hopper','snowy','chompy'].map(id=>`https://tilessurvive.net/${lang}/database/pet-system/${id}/`)]);
- assert.equal(additions.length,72);assert(additions.every(url=>!urls.includes(url)));
- const research=langs.map(lang=>`https://tilessurvive.net/${lang}/database/research/`);
- assert.equal(research.length,6);assert(research.every(url=>!urls.includes(url)&&!additions.includes(url)));
- const expected='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+[...urls,...additions,...research].sort().map(url=>'<url><loc>'+url+'</loc></url>').join('\n')+'\n</urlset>\n';
- assert.equal(normalize(text),expected,'Exact original sitemap plus72 Phase2 and six research explorer canonical routes');
+ const text=read(file);
+ const deployedRuntimes=['js/database-22.js','js/platform-affiliate.js','js/pet-exp-profiles-40.js','js/pet-training-profiles-41.js'];
+ if(deployedRuntimes.includes(file)){
+  // These complete runtime assets already shipped with locale/analytics changes.
+  // Pin every byte to that deployment, and independently retain the original math.
+  assert.equal(normalize(text),normalize(deployed(file)),file+' exact deployed runtime');
+  if(file!=='js/platform-affiliate.js'){
+   const calculate=source=>{const sandbox={module:{exports:{}},require:id=>{assert.equal(id,'./platform-math');return require('../js/platform-math');}};vm.runInNewContext(normalize(source),sandbox);assert.equal(typeof sandbox.module.exports.calculate,'function');return sandbox.module.exports.calculate.toString();};
+   assert.equal(calculate(text),calculate(original(file)),file+' unchanged original numeric function');
+  }
+  return original(file);
+ }
+ if(file!=='sitemap.xml')return text;
+ const old=normalize(original(file)),urls=[...old.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]),actual=[...text.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
+ const G=require('./client-release-gate'),PC=require('./pc-routes'),codes=require('../data/i18n/locales.json').locales.map(l=>l.code),expected=[...new Set([...G.reviewedSitemap().expected,...PC.approved.flatMap(e=>codes.map(l=>'https://tilessurvive.net/'+l+'/'+e.path))])];
+ assert.equal(actual.length,new Set(actual).size,'No duplicate sitemap entries');assert.deepEqual([...actual].sort(),expected.sort(),'Only the reviewed canonical registry may extend the sitemap');
+ for(const url of urls)if(!/\/[a-z-]+\/search\/$/.test(url))assert(actual.includes(url),'Preserved original canonical '+url);
  return old;
 }
 function semantic(n){
@@ -97,10 +120,7 @@ test('42 static detail pages default to their highest verified effect and expose
 });
 
 test('existing tables, growth forms, official portraits, affiliate URLs and SEO remain unchanged on 48 pages',()=>{
- for(const lang of langs)for(const pet of [...pets,'']){const file=page(lang,pet),before=doc(original(file)),after=doc(read(file));
-  // Validate the entire latest hub first, then compare the historical skill UI.
-  require('./content-phase2-test-allowances').restore(after,file);
-  require('./asset-cache-test-allowances').restore(after);
+ for(const lang of langs)for(const pet of [...pets,'']){const file=page(lang,pet),before=doc(publicationSource(deployed(file),file,true)),after=doc(publicationSource(read(file),file));
   stripOwned(before,lang,pet);stripOwned(after,lang,pet);
   for(const selector of['title,meta,link[rel="canonical"],link[hreflang],script[type="application/ld+json"]','main table','form','main img','a[href*="lootbar"]','script[type="application/json"]'])assert.deepEqual(extract(after,selector),extract(before,selector),`${file}: ${selector}`);
   assert.deepEqual(semantic(after.documentElement),semantic(before.documentElement),file+' complete DOM outside owned skill UI');
@@ -108,10 +128,11 @@ test('existing tables, growth forms, official portraits, affiliate URLs and SEO 
  for(const file of['js/database-22.js','js/platform-math.js','js/platform-affiliate.js','js/pet-exp-profiles-40.js','js/pet-training-profiles-41.js','data/foundation-40/pet-exp-profiles.json','data/foundation-40/pet-training-profiles-41.json','data/foundation-40/starhorn-growth.json','data/companions.json','data/expansion-22/database.json','sitemap.xml','robots.txt']){if(file==='data/expansion-22/database.json')require('./client-truth-52-test-allowances').assertSource(JSON.parse(read(file)),JSON.parse(original(file)),file);else assert.equal(normalize(protectedText(file)),normalize(original(file)),file+' unchanged protected file');}
 });
 
-test('the builder is byte-idempotent and all roster links retain the existing per-skill anchor scheme',()=>{
- for(const lang of langs){for(const pet of D.pets){const file=page(lang,pet.id),d=doc(read(file));B.applyPetSkillLevels(d,pet,lang,D);const once=d.documentElement.outerHTML;B.applyPetSkillLevels(d,pet,lang,D);assert.equal(d.documentElement.outerHTML,once);assert.equal(once,doc(read(file)).documentElement.outerHTML,file+' reproducible output');}
-  const file=page(lang,''),d=doc(read(file));B.applyPetSkillRoster(d,lang,D);const once=d.documentElement.outerHTML;B.applyPetSkillRoster(d,lang,D);assert.equal(d.documentElement.outerHTML,once);assert.equal(once,doc(read(file)).documentElement.outerHTML);
+test('the builder is byte-idempotent, preserves later owners and retains existing skill anchors',()=>{
+ for(const lang of langs){for(const pet of D.pets){const file=page(lang,pet.id),d=doc(read(file)),before=doc(read(file));B.applyPetSkillLevels(d,pet,lang,D);const once=d.documentElement.outerHTML;B.applyPetSkillLevels(d,pet,lang,D);assert.equal(d.documentElement.outerHTML,once);stripOwned(d,lang,pet.id);stripOwned(before,lang,pet.id);assert.deepEqual(semantic(d.documentElement),semantic(before.documentElement),file+' unchanged outside exact skill owner');}
+  const file=page(lang,''),d=doc(read(file)),before=doc(read(file));B.applyPetSkillRoster(d,lang,D);const once=d.documentElement.outerHTML;B.applyPetSkillRoster(d,lang,D);assert.equal(d.documentElement.outerHTML,once);
   for(const pet of D.pets){const link=d.querySelector(`#pet-${pet.id} [data-pet-skill-roster-levels]`);assert(link);assert.equal(link.textContent,C[lang].roster);const href=link.getAttribute('href'),hash=href.split('#')[1];assert(doc(read(page(lang,pet.id))).getElementById(hash));}
+  stripOwned(d,lang);stripOwned(before,lang);assert.deepEqual(semantic(d.documentElement),semantic(before.documentElement),file+' unchanged outside roster link owner');
  }
 });
 

@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-11-04T08:55:46.238Z",
-  "itemCount": 9406,
+  "itemCount": 9595,
   "items": [
     {
       "language": "ar",
@@ -1163,8 +1163,8 @@
     {
       "language": "ar",
       "type": "database",
-      "title": "جدول ترقية العتاد الحصري | قاعدة بيانات Tiles Survive | TilesSurvive.net",
-      "description": "هذا جدول ترقية المعدات الحصرية في Tiles Survive. ينظم تكاليف رفع مستويات المعدات الحصرية وإجمالي الكمية المطلوبة.",
+      "title": "حاسبة نجوم العتاد الحصري | TilesSurvive.net",
+      "description": "احسب تفعيل العتاد الحصري لكل بطل ونجومه والشظايا المطلوبة.",
       "url": "/ar/database/exclusive-gear/"
     },
     {
@@ -1387,7 +1387,7 @@
     {
       "language": "ar",
       "type": "database",
-      "title": "دليل الحيوانات الأليفة · 11 | TilesSurvive.net",
+      "title": "دليل الحيوانات الأليفة · 14 | TilesSurvive.net",
       "description": "Bamboo · خدمات — يساعد بامبو في إطعام الحيوانات الأليفة وفقس البيض ولا يشارك في القتال. تزداد خبرة الإطعام بنسبة 5%.",
       "url": "/ar/database/pet-system/"
     },
@@ -3876,8 +3876,8 @@
     {
       "language": "de",
       "type": "database",
-      "title": "Exklusive Gear Upgrade Tabelle | Tiles Survive Datenbank | TilesSurvive.net",
-      "description": "Dies ist der Tiles Survive Exclusive Gear Upgrade Tisch. Es organisiert exklusive Ausrüstungslevel-Up-Kosten und den endgültigen Gesamtbetrag.",
+      "title": "Sternrechner für Spezialausrüstung | TilesSurvive.net",
+      "description": "Plane Freischaltung, Sternaufwertungen und Fragmente für die Ausrüstung jedes Helden.",
       "url": "/de/database/exclusive-gear/"
     },
     {
@@ -4744,7 +4744,7 @@
     {
       "language": "de",
       "type": "database",
-      "title": "Pet-Verzeichnis · 11 | TilesSurvive.net",
+      "title": "Pet-Verzeichnis · 14 | TilesSurvive.net",
       "description": "Bambus · Hilfe — Bambus ist zwar kein besonders guter Kämpfer, verfügt aber über einzigartige Produktionsfähigkeiten. Erhöht die Haustierfütterung-EP um 5 %.",
       "url": "/de/database/pet-system/"
     },
@@ -7052,8 +7052,8 @@
     {
       "language": "en",
       "type": "database",
-      "title": "Exclusive Gear Upgrade Table | Tiles Survive Database | TilesSurvive.net",
-      "description": "This is the Tiles Survive Exclusive Gear Upgrade Table. It organizes exclusive gear level-up costs and the final total required amount.",
+      "title": "Exclusive gear star calculator | TilesSurvive.net",
+      "description": "Plan activation, star upgrades and fragment costs for each hero’s exclusive gear.",
       "url": "/en/database/exclusive-gear/"
     },
     {
@@ -7763,7 +7763,7 @@
     {
       "language": "en",
       "type": "database",
-      "title": "Pet directory · 11 | TilesSurvive.net",
+      "title": "Pet directory · 14 | TilesSurvive.net",
       "description": "Bamboo · Utility — Bamboo isn't much of a fighter, but it has unique production skills. Increases Pet Feeding EXP by 5%.",
       "url": "/en/database/pet-system/"
     },
@@ -10216,7 +10216,7 @@
     {
       "language": "es",
       "type": "database",
-      "title": "Directorio de mascotas · 11 | TilesSurvive.net",
+      "title": "Directorio de mascotas · 14 | TilesSurvive.net",
       "description": "Bambú · Utilidad — Bambú no es muy bueno peleando, pero tiene habilidades de producción únicas. Aumenta la EXP de alimentación de mascota un 5%.",
       "url": "/es/database/pet-system/"
     },
@@ -11982,8 +11982,8 @@
     {
       "language": "es",
       "type": "database",
-      "title": "Tabla de mejora del equipo exclusivo | Base de datos de Tiles Survive | TilesSurvive.net",
-      "description": "Esta es la tabla de mejora de equipo exclusivo de Tiles Survive. Organiza los costes para subirlo de nivel y la cantidad total final necesaria.",
+      "title": "Calculadora de estrellas de equipo exclusivo | TilesSurvive.net",
+      "description": "Calcula la activación, las estrellas y los fragmentos del equipo de cada héroe.",
       "url": "/es/database/exclusive-gear/"
     },
     {
@@ -14790,7 +14790,7 @@
     {
       "language": "fr",
       "type": "database",
-      "title": "Répertoire des familiers · 11 | TilesSurvive.net",
+      "title": "Répertoire des familiers · 14 | TilesSurvive.net",
       "description": "Bambou · Utilitaire — Bambou n'est pas vraiment un combattant, mais il possède des compétences de production uniques. Augmente l'EXP de nourrissage des familiers de 5 %.",
       "url": "/fr/database/pet-system/"
     },
@@ -15040,8 +15040,8 @@
     {
       "language": "fr",
       "type": "database",
-      "title": "Tableau d’amélioration des équipements exclusifs | Base de données Tiles Survive | TilesSurvive.net",
-      "description": "Voici le tableau d’amélioration des équipements exclusifs de Tiles Survive. Il présente les coûts de montée de niveau et la quantité totale finale requise.",
+      "title": "Calculateur d’étoiles d’équipement exclusif | TilesSurvive.net",
+      "description": "Planifiez l’activation, les étoiles et les fragments de l’équipement de chaque héros.",
       "url": "/fr/database/exclusive-gear/"
     },
     {
@@ -16299,7 +16299,7 @@
     {
       "language": "id",
       "type": "database",
-      "title": "Direktori peliharaan · 11 | TilesSurvive.net",
+      "title": "Direktori peliharaan · 14 | TilesSurvive.net",
       "description": "Bambu · Utilitas — Bambu bukan petarung handal, tetapi punya skill produksi yang unik. Meningkatkan EXP Pemberian Makan Peliharaan sebesar 5%.",
       "url": "/id/database/pet-system/"
     },
@@ -18247,8 +18247,8 @@
     {
       "language": "id",
       "type": "database",
-      "title": "Tabel peningkatan perlengkapan eksklusif | Basis data Tiles Survive | TilesSurvive.net",
-      "description": "Ini adalah Tabel Peningkatan Perlengkapan Eksklusif Tiles Survive. Tabel ini merangkum biaya peningkatan tingkat perlengkapan eksklusif dan total akhir yang diperlukan.",
+      "title": "Kalkulator bintang perlengkapan eksklusif | TilesSurvive.net",
+      "description": "Hitung aktivasi, peningkatan bintang, dan fragmen perlengkapan setiap hero.",
       "url": "/id/database/exclusive-gear/"
     },
     {
@@ -19542,7 +19542,7 @@
     {
       "language": "it",
       "type": "database",
-      "title": "Elenco animali · 11 | TilesSurvive.net",
+      "title": "Elenco animali · 14 | TilesSurvive.net",
       "description": "Bambù · Utilità — Bambù non è un granché nel combattimento, ma possiede abilità produttive uniche. Aumenta l'ESP ottenuto nutrendo gli animali di un 5%.",
       "url": "/it/database/pet-system/"
     },
@@ -21348,8 +21348,8 @@
     {
       "language": "it",
       "type": "database",
-      "title": "Tabella potenziamenti equipaggiamento esclusivo | Database Tiles Survive | TilesSurvive.net",
-      "description": "Questa è la tabella dei potenziamenti dell’equipaggiamento esclusivo di Tiles Survive. Presenta i costi per livello e la quantità totale finale richiesta.",
+      "title": "Calcolatore stelle dell’equipaggiamento esclusivo | TilesSurvive.net",
+      "description": "Calcola attivazione, stelle e frammenti dell’equipaggiamento di ogni eroe.",
       "url": "/it/database/exclusive-gear/"
     },
     {
@@ -22923,8 +22923,8 @@
     {
       "language": "ja",
       "type": "database",
-      "title": "専用装備強化表 | タイルズサバイバル データベース | TilesSurvive.net",
-      "description": "タイルズサバイバルの専用装備強化表です。専用装備のレベルアップ費用と最終必要数量をまとめました。",
+      "title": "専用装備の星ランク計算機 | TilesSurvive.net",
+      "description": "英雄ごとに専用装備の解放、星ランク強化、欠片の必要数を計算します。",
       "url": "/ja/database/exclusive-gear/"
     },
     {
@@ -24385,7 +24385,7 @@
     {
       "language": "ja",
       "type": "database",
-      "title": "ペット図鑑 · 11 | TilesSurvive.net",
+      "title": "ペット図鑑 · 14 | TilesSurvive.net",
       "description": "タケマル · 機能型 — タケマルは戦闘こそ苦手ですが、独自の生産スキルを持っています ペットへの餌やりで獲得する経験値が5%増加します.",
       "url": "/ja/database/pet-system/"
     },
@@ -26897,8 +26897,8 @@
     {
       "language": "ko",
       "type": "database",
-      "title": "전용장비 강화표 | 타일서바이벌 데이터베이스 | TilesSurvive.net",
-      "description": "타일서바이벌 전용장비 강화표입니다. 전용장비 레벨업 비용과 최종 필요 수량을 정리했습니다.",
+      "title": "전용 장비 성급 계산기 | TilesSurvive.net",
+      "description": "영웅별 전용 장비의 활성화, 성급 강화와 조각 비용을 계산하세요.",
       "url": "/ko/database/exclusive-gear/"
     },
     {
@@ -27515,7 +27515,7 @@
     {
       "language": "ko",
       "type": "database",
-      "title": "펫 도감 · 11 | TilesSurvive.net",
+      "title": "펫 도감 · 14 | TilesSurvive.net",
       "description": "판바오 · 기능형 — 판바오는 전투에 소질 없지만, 아주 특별한 생산 스킬을 보유하고 있습니다. 펫에게 먹이를 줄 때 경험치가 5% 증가합니다.",
       "url": "/ko/database/pet-system/"
     },
@@ -28796,7 +28796,7 @@
     {
       "language": "ms",
       "type": "database",
-      "title": "Direktori haiwan peliharaan · 11 | TilesSurvive.net",
+      "title": "Direktori haiwan peliharaan · 14 | TilesSurvive.net",
       "description": "Bamboo · Utiliti — Bamboo tak pandai berlawan, tetapi ia mempunyai kemahiran pengeluaran yang unik. Meningkatkan EXP Beri Makan Haiwan Peliharaan sebanyak 5%.",
       "url": "/ms/database/pet-system/"
     },
@@ -29161,8 +29161,8 @@
     {
       "language": "ms",
       "type": "database",
-      "title": "Jadual Naik Taraf Kelengkapan Eksklusif | Pangkalan Data Tiles Survive | TilesSurvive.net",
-      "description": "Ini Jadual Naik Taraf Kelengkapan Eksklusif Tiles Survive. Ia menyusun kos naik tahap kelengkapan eksklusif dan jumlah akhir diperlukan.",
+      "title": "Kalkulator bintang kelengkapan eksklusif | TilesSurvive.net",
+      "description": "Kira pengaktifan, peningkatan bintang dan serpihan kelengkapan setiap wira.",
       "url": "/ms/database/exclusive-gear/"
     },
     {
@@ -32059,7 +32059,7 @@
     {
       "language": "nb",
       "type": "database",
-      "title": "Kjæledyroversikt · 11 | TilesSurvive.net",
+      "title": "Kjæledyroversikt · 14 | TilesSurvive.net",
       "description": "Bamboo · Nytte — Bamboo hjelper med fôring og klekking og deltar ikke i kamp. Gir 5 % mer erfaring ved fôring.",
       "url": "/nb/database/pet-system/"
     },
@@ -32555,8 +32555,8 @@
     {
       "language": "nb",
       "type": "database",
-      "title": "Oppgraderingstabell for eksklusivt utstyr | Tiles Survive-database | TilesSurvive.net",
-      "description": "Dette er oppgraderingstabellen for eksklusivt utstyr i Tiles Survive. Den viser kostnad per nivå og samlet nødvendig mengde.",
+      "title": "Stjernekalkulator for eksklusivt utstyr | TilesSurvive.net",
+      "description": "Beregn aktivering, stjerner og fragmenter for hver helts utstyr.",
       "url": "/nb/database/exclusive-gear/"
     },
     {
@@ -35039,7 +35039,7 @@
     {
       "language": "nl",
       "type": "database",
-      "title": "Huisdierenoverzicht · 11 | TilesSurvive.net",
+      "title": "Huisdierenoverzicht · 14 | TilesSurvive.net",
       "description": "Bamboe · Nuttig — Bamboe is geen groot vechter maar heeft unieke productievaardigheden. Verhoogt huisdiervoer-XP met 5%.",
       "url": "/nl/database/pet-system/"
     },
@@ -36714,8 +36714,8 @@
     {
       "language": "nl",
       "type": "database",
-      "title": "Verbeteringstabel voor exclusieve uitrusting | Tiles Survive-database | TilesSurvive.net",
-      "description": "Dit is de verbeteringstabel voor exclusieve uitrusting in Tiles Survive. Ze ordent de kosten per niveau en de uiteindelijk benodigde totale hoeveelheid.",
+      "title": "Stercalculator voor exclusieve uitrusting | TilesSurvive.net",
+      "description": "Bereken activering, sterverbeteringen en fragmenten voor de uitrusting van elke held.",
       "url": "/nl/database/exclusive-gear/"
     },
     {
@@ -37741,7 +37741,7 @@
     {
       "language": "pl",
       "type": "database",
-      "title": "Katalog zwierzaków · 11 | TilesSurvive.net",
+      "title": "Katalog zwierzaków · 14 | TilesSurvive.net",
       "description": "Bambusek · Funkcyjny — Bambus nie jest zbyt dobry w walce, ale ma wyjątkowe umiejętności produkcyjne. Zwiększa punkty doświadczenia z karmienia zwierzątka o 5%.",
       "url": "/pl/database/pet-system/"
     },
@@ -39570,8 +39570,8 @@
     {
       "language": "pl",
       "type": "database",
-      "title": "Tabela ulepszeń ekwipunku specjalnego | Baza danych Tiles Survive | TilesSurvive.net",
-      "description": "To tabela ulepszania ekwipunku specjalnego Tiles Survive. Porządkuje koszty poziomów i końcową łączną wymaganą ilość.",
+      "title": "Kalkulator gwiazdek wyjątkowego wyposażenia | TilesSurvive.net",
+      "description": "Oblicz aktywację, gwiazdki i fragmenty wyposażenia każdego bohatera.",
       "url": "/pl/database/exclusive-gear/"
     },
     {
@@ -40689,7 +40689,7 @@
     {
       "language": "pt",
       "type": "database",
-      "title": "Catálogo de pets · 11 | TilesSurvive.net",
+      "title": "Catálogo de pets · 14 | TilesSurvive.net",
       "description": "Bambu · Suporte — O Bambu não é muito de brigar, mas tem habilidades de produção únicas. Aumenta em 5% o EXP de Alimentação do Mascote.",
       "url": "/pt/database/pet-system/"
     },
@@ -42973,8 +42973,8 @@
     {
       "language": "pt",
       "type": "database",
-      "title": "Tabela de melhoria de equipamento exclusivo | Dados de Tiles Survive | TilesSurvive.net",
-      "description": "Esta é a tabela de melhoria de Equipamento Exclusivo de Tiles Survive. Ela organiza os custos por nível e o total final necessário.",
+      "title": "Calculadora de estrelas de equipamento exclusivo | TilesSurvive.net",
+      "description": "Calcule a ativação, as estrelas e os fragmentos do equipamento de cada herói.",
       "url": "/pt/database/exclusive-gear/"
     },
     {
@@ -44344,7 +44344,7 @@
     {
       "language": "ru",
       "type": "database",
-      "title": "Каталог питомцев · 11 | TilesSurvive.net",
+      "title": "Каталог питомцев · 14 | TilesSurvive.net",
       "description": "Бамбук · Функциональн. — Боец из Бамбука неважный, зато он обладает уникальными производственными навыками. Увеличивает опыт кормления питомца на 5%.",
       "url": "/ru/database/pet-system/"
     },
@@ -45975,8 +45975,8 @@
     {
       "language": "ru",
       "type": "database",
-      "title": "Таблица усиления эксклюзивного снаряжения | База данных Tiles Survive | TilesSurvive.net",
-      "description": "Таблица усиления эксклюзивного снаряжения в Tiles Survive. Здесь собраны стоимость повышения уровня эксклюзивного снаряжения и итоговое общее количество материалов.",
+      "title": "Калькулятор звёзд уникального снаряжения | TilesSurvive.net",
+      "description": "Рассчитайте активацию, повышение звёзд и фрагменты снаряжения каждого героя.",
       "url": "/ru/database/exclusive-gear/"
     },
     {
@@ -47378,7 +47378,7 @@
     {
       "language": "sv",
       "type": "database",
-      "title": "Husdjursregister · 11 | TilesSurvive.net",
+      "title": "Husdjursregister · 14 | TilesSurvive.net",
       "description": "Bambu · Funktionell — Bambu är ingen stridsmaskin, men besitter unika produktionsfärdigheter. Ökar husdjurs-EXP efter utfodring med 5%.",
       "url": "/sv/database/pet-system/"
     },
@@ -49347,8 +49347,8 @@
     {
       "language": "sv",
       "type": "database",
-      "title": "Uppgraderingstabell för exklusiv utrustning | Tiles Survive-databas | TilesSurvive.net",
-      "description": "Det här är uppgraderingstabellen för exklusiv utrustning i Tiles Survive. Den ordnar nivåkostnader och den slutliga totalmängden som krävs.",
+      "title": "Stjärnkalkylator för exklusiv utrustning | TilesSurvive.net",
+      "description": "Beräkna aktivering, stjärnor och fragment för varje hjältes utrustning.",
       "url": "/sv/database/exclusive-gear/"
     },
     {
@@ -50758,8 +50758,8 @@
     {
       "language": "th",
       "type": "database",
-      "title": "ตารางอัปเกรดอุปกรณ์เฉพาะตัว | ฐานข้อมูล Tiles Survive | TilesSurvive.net",
-      "description": "ตารางอัปเกรดอุปกรณ์เฉพาะตัว Tiles Survive รวบรวมต้นทุนเพิ่มเลเวลและยอดรวมที่ต้องใช้ทั้งหมด",
+      "title": "เครื่องคำนวณดาวอุปกรณ์เฉพาะ | TilesSurvive.net",
+      "description": "คำนวณการเปิดใช้ การเพิ่มดาว และชิ้นส่วนอุปกรณ์ของฮีโร่แต่ละตัว",
       "url": "/th/database/exclusive-gear/"
     },
     {
@@ -51675,7 +51675,7 @@
     {
       "language": "th",
       "type": "database",
-      "title": "รายชื่อสัตว์เลี้ยง · 11 | TilesSurvive.net",
+      "title": "รายชื่อสัตว์เลี้ยง · 14 | TilesSurvive.net",
       "description": "แบมบู · ยูทิลิตี้ — แบมบูไม่ถนัดการต่อสู้ แต่มีสกิลการผลิตที่เป็นเอกลักษณ์ เพิ่มค่าประสบการณ์การให้อาหารสัตว์เลี้ยง 5% ใช้งานเพื่อรับอาหารสัตว์เลี้ยงแบบสุ่มทั้งปริมาณและคุณภาพ (คูลดาวน์: 24 ชม.",
       "url": "/th/database/pet-system/"
     },
@@ -53310,7 +53310,7 @@
     {
       "language": "tr",
       "type": "database",
-      "title": "Evcil hayvan dizini · 11 | TilesSurvive.net",
+      "title": "Evcil hayvan dizini · 14 | TilesSurvive.net",
       "description": "Bambu · İşlevsel — Bamboo pek de iyi bir savaşçı değildir ama eşsiz üretim becerilerine sahiptir. Evcil Hayvan Besleme TP'sini %5 artırır.",
       "url": "/tr/database/pet-system/"
     },
@@ -54779,8 +54779,8 @@
     {
       "language": "tr",
       "type": "database",
-      "title": "Özel Ekipman Yükseltme Tablosu | Tiles Survive Veritabanı | TilesSurvive.net",
-      "description": "Bu, Tiles Survive Özel Ekipman Yükseltme Tablosudur. Özel ekipmanın seviye atlama maliyetlerini ve gereken nihai toplam miktarı düzenler.",
+      "title": "Özel ekipman yıldız hesaplayıcısı | TilesSurvive.net",
+      "description": "Her kahramanın ekipmanı için etkinleştirme, yıldız ve parça maliyetlerini hesaplayın.",
       "url": "/tr/database/exclusive-gear/"
     },
     {
@@ -55837,8 +55837,8 @@
     {
       "language": "vi",
       "type": "database",
-      "title": "Bảng Nâng cấp Trang bị Độc quyền | Dữ liệu Tiles Survive | TilesSurvive.net",
-      "description": "Đây là Bảng Nâng cấp Trang bị Độc quyền Tiles Survive. Bảng tổng hợp chi phí lên cấp trang bị độc quyền và tổng lượng cuối cần thiết.",
+      "title": "Máy tính sao trang bị riêng | TilesSurvive.net",
+      "description": "Tính kích hoạt, nâng sao và mảnh trang bị riêng của từng anh hùng.",
       "url": "/vi/database/exclusive-gear/"
     },
     {
@@ -56318,7 +56318,7 @@
     {
       "language": "vi",
       "type": "database",
-      "title": "Danh mục thú cưng · 11 | TilesSurvive.net",
+      "title": "Danh mục thú cưng · 14 | TilesSurvive.net",
       "description": "Bamboo · Hỗ trợ sản xuất — Bamboo giúp nuôi thú cưng và ấp trứng, không tham chiến. Tăng 5% EXP khi cho ăn.",
       "url": "/vi/database/pet-system/"
     },
@@ -60625,8 +60625,8 @@
     {
       "language": "zh-cn",
       "type": "database",
-      "title": "专用装备强化表 | TilesSurvive 数据库 | TilesSurvive.net",
-      "description": "Tiles Survive 专用装备强化表。整理专用装备升级成本与最终总需求数量。",
+      "title": "专属装备星级计算器 | TilesSurvive.net",
+      "description": "计算各英雄专属装备的激活、升星与碎片需求。",
       "url": "/zh-cn/database/exclusive-gear/"
     },
     {
@@ -61039,7 +61039,7 @@
     {
       "language": "zh-cn",
       "type": "database",
-      "title": "宠物图鉴 · 11 | TilesSurvive.net",
+      "title": "宠物图鉴 · 14 | TilesSurvive.net",
       "description": "笋宝 · 功能型 — 笋宝不擅长战斗，却拥有独特的生产技能 宠物喂食经验提升5%.",
       "url": "/zh-cn/database/pet-system/"
     },
@@ -64360,8 +64360,8 @@
     {
       "language": "zh-tw",
       "type": "database",
-      "title": "專用裝備強化表 | TilesSurvive 資料庫 | TilesSurvive.net",
-      "description": "Tiles Survive 專用裝備強化表。整理專用裝備升級成本與最終總需求數量。",
+      "title": "專屬裝備星級計算器 | TilesSurvive.net",
+      "description": "計算各英雄專屬裝備的啟用、升星與碎片需求。",
       "url": "/zh-tw/database/exclusive-gear/"
     },
     {
@@ -64645,7 +64645,7 @@
     {
       "language": "zh-tw",
       "type": "database",
-      "title": "寵物圖鑑 · 11 | TilesSurvive.net",
+      "title": "寵物圖鑑 · 14 | TilesSurvive.net",
       "description": "筍寶 · 功能型 — 筍寶不擅長戰鬥，卻擁有獨特的生產技能 寵物餵食經驗提升5%.",
       "url": "/zh-tw/database/pet-system/"
     },
@@ -65173,7 +65173,7 @@
     {
       "language": "ar",
       "type": "heroe",
-      "title": "Lava · المهارات · متطلبات التطوير | TilesSurvive.net",
+      "title": "لافا · المهارات · متطلبات التطوير | TilesSurvive.net",
       "description": "تصف الملاحظات الرسمية هجمات قد تسبب الاحتراق، وهجمات أسرع أثناء الهياج، والتبديل بين الضرر الإضافي والشفاء عن طريق الهجمات مع تغير الصحة.",
       "url": "/ar/heroes/lava/"
     },
@@ -65188,7 +65188,7 @@
       "language": "ar",
       "type": "heroe",
       "title": "تطوير النجوم",
-      "description": "Lava (Fragment) · الإجمالي: 3,049",
+      "description": "لافا · شظايا البطل · الإجمالي: 3,049",
       "url": "/ar/heroes/lava/#lava-growth"
     },
     {
@@ -65419,7 +65419,7 @@
       "language": "vi",
       "type": "heroe",
       "title": "Phát triển sao",
-      "description": "Lava (Fragment) · Tổng: 3.049",
+      "description": "Lava · Mảnh anh hùng · Tổng: 3.049",
       "url": "/vi/heroes/lava/#lava-growth"
     },
     {
@@ -65461,7 +65461,7 @@
       "language": "nb",
       "type": "heroe",
       "title": "Stjerneutvikling",
-      "description": "Lava (Fragment) · Totalt: 3 049",
+      "description": "Lava · Heltefragmenter · Totalt: 3 049",
       "url": "/nb/heroes/lava/#lava-growth"
     },
     {
@@ -66006,14 +66006,14 @@
     {
       "language": "ar",
       "type": "heroe",
-      "title": "Furiosa · المهارات · متطلبات التطوير | TilesSurvive.net",
+      "title": "فيوريوسا · المهارات · متطلبات التطوير | TilesSurvive.net",
       "description": "بطلة X-SSR من فصيل Rover تدعم الصف الأمامي. تُلحق Ragehorn ضررًا جماعيًا وتصعق الأعداء، بينما تُضعف مهاراتها دفاعهم وتقوّي الحلفاء في المقدمة.",
       "url": "/ar/heroes/furiosa/"
     },
     {
       "language": "ar",
       "type": "heroe",
-      "title": "Alita · المهارات · متطلبات التطوير | TilesSurvive.net",
+      "title": "أليتا · المهارات · متطلبات التطوير | TilesSurvive.net",
       "description": "أليتا بطلة X-SSR من فصيل السماء. تجمع آلة Bad Bunny Mk. I بين الليزر وقنابل الجزر وإزالة التأثيرات السلبية عن نفسها ومقاومة التحكم.",
       "url": "/ar/heroes/alita/"
     },
@@ -66300,7 +66300,7 @@
     {
       "language": "ar",
       "type": "heroe",
-      "title": "Mitch · المهارات · متطلبات التطوير | TilesSurvive.net",
+      "title": "ميتش · المهارات · متطلبات التطوير | TilesSurvive.net",
       "description": "ميتش بطل X-SSR من الفصيل البحري وعمل سابقًا منقذًا. تقلل ضربات لوح التزلج ضرر مهارات الأعداء، وتعزز الأمواج هجماته العادية وتدعم الحلفاء بالدروع.",
       "url": "/ar/heroes/mitch/"
     },
@@ -66495,6 +66495,153 @@
     },
     {
       "language": "en",
+      "type": "heroe",
+      "title": "Gale · Skills · Growth requirements | TilesSurvive.net",
+      "description": "A Wasteland X-SSR gunner who blinds enemies, reduces damage received by allies and strengthens the front row’s resistance to critical hits.",
+      "url": "/en/heroes/gale/"
+    },
+    {
+      "language": "ko",
+      "type": "heroe",
+      "title": "게일 · 스킬 · 성장 조건 | TilesSurvive.net",
+      "description": "적에게 실명을 부여하고 아군의 받는 피해를 줄이며 전방 아군의 치명타 저항을 높이는 황야 진영 X-SSR 중거리 영웅입니다.",
+      "url": "/ko/heroes/gale/"
+    },
+    {
+      "language": "ja",
+      "type": "heroe",
+      "title": "ゲイル · スキル · 育成条件 | TilesSurvive.net",
+      "description": "敵を暗闇にし、味方全体の被ダメージを軽減し、前列の会心耐性を高める荒野陣営のX-SSR中距離英雄です。",
+      "url": "/ja/heroes/gale/"
+    },
+    {
+      "language": "zh-tw",
+      "type": "heroe",
+      "title": "沙嵐 · 技能 · 成長條件 | TilesSurvive.net",
+      "description": "荒野陣營X-SSR中距離英雄，可致盲敵人、降低全體友方所受傷害，並提升前排友方的暴擊抗性。",
+      "url": "/zh-tw/heroes/gale/"
+    },
+    {
+      "language": "de",
+      "type": "heroe",
+      "title": "Gale · Fähigkeiten · Entwicklungsvoraussetzungen | TilesSurvive.net",
+      "description": "Eine X-SSR-Schützin des Ödlands, die Gegner blendet, den erlittenen Schaden der Verbündeten senkt und die Krit-Resistenz der vorderen Reihe stärkt.",
+      "url": "/de/heroes/gale/"
+    },
+    {
+      "language": "ru",
+      "type": "heroe",
+      "title": "Гейл · Навыки · Условия развития | TilesSurvive.net",
+      "description": "Стрелок X-SSR фракции Пустошей: ослепляет врагов, снижает получаемый союзниками урон и повышает сопротивление критическим ударам переднего ряда.",
+      "url": "/ru/heroes/gale/"
+    },
+    {
+      "language": "zh-cn",
+      "type": "heroe",
+      "title": "沙岚 · 技能 · 成长条件 | TilesSurvive.net",
+      "description": "荒野阵营X-SSR中距离英雄，可致盲敌人、降低全体友方所受伤害，并提升前排友方的暴击抗性。",
+      "url": "/zh-cn/heroes/gale/"
+    },
+    {
+      "language": "ar",
+      "type": "heroe",
+      "title": "غايل · المهارات · متطلبات التطوير | TilesSurvive.net",
+      "description": "بطلة X-SSR من فصيل الأراضي القاحلة تقاتل من مسافة متوسطة، وتعمي الأعداء وتخفض الضرر الذي يتلقاه الحلفاء وتعزز مقاومة الضربات الحرجة للصف الأمامي.",
+      "url": "/ar/heroes/gale/"
+    },
+    {
+      "language": "nl",
+      "type": "heroe",
+      "title": "Gale · Vaardigheden · Ontwikkelingsvereisten | TilesSurvive.net",
+      "description": "Een X-SSR-schutter uit de Woestenij die vijanden verblindt, schade aan bondgenoten vermindert en de kritieke weerstand van de voorste rij verhoogt.",
+      "url": "/nl/heroes/gale/"
+    },
+    {
+      "language": "fr",
+      "type": "heroe",
+      "title": "Gale · Compétences · Conditions de progression | TilesSurvive.net",
+      "description": "Une tireuse X-SSR des Terres désolées qui aveugle les ennemis, réduit les dégâts subis par les alliés et renforce la résistance critique de la première ligne.",
+      "url": "/fr/heroes/gale/"
+    },
+    {
+      "language": "id",
+      "type": "heroe",
+      "title": "Gale · Skill · Persyaratan pengembangan | TilesSurvive.net",
+      "description": "Penembak X-SSR faksi Wasteland yang membutakan musuh, mengurangi kerusakan yang diterima sekutu, dan meningkatkan ketahanan kritis baris depan.",
+      "url": "/id/heroes/gale/"
+    },
+    {
+      "language": "it",
+      "type": "heroe",
+      "title": "Gale · Abilità · Requisiti di crescita | TilesSurvive.net",
+      "description": "Una tiratrice X-SSR delle Terre desolate che acceca i nemici, riduce i danni subiti dagli alleati e rafforza la resistenza critica della prima fila.",
+      "url": "/it/heroes/gale/"
+    },
+    {
+      "language": "pl",
+      "type": "heroe",
+      "title": "Gale · Umiejętności · Wymagania rozwoju | TilesSurvive.net",
+      "description": "Strzelczyni X-SSR z Pustkowi, która oślepia wrogów, zmniejsza obrażenia otrzymywane przez sojuszników i wzmacnia odporność przedniego rzędu na trafienia krytyczne.",
+      "url": "/pl/heroes/gale/"
+    },
+    {
+      "language": "pt",
+      "type": "heroe",
+      "title": "Gale · Habilidades · Requisitos de desenvolvimento | TilesSurvive.net",
+      "description": "Atiradora X-SSR das Terras Devastadas que cega inimigos, reduz o dano recebido pelos aliados e reforça a resistência crítica da linha da frente.",
+      "url": "/pt/heroes/gale/"
+    },
+    {
+      "language": "es",
+      "type": "heroe",
+      "title": "Gale · Habilidades · Requisitos de desarrollo | TilesSurvive.net",
+      "description": "Tiradora X-SSR del Yermo que ciega a los enemigos, reduce el daño recibido por los aliados y mejora la resistencia crítica de la primera fila.",
+      "url": "/es/heroes/gale/"
+    },
+    {
+      "language": "sv",
+      "type": "heroe",
+      "title": "Gale · Färdigheter · Utvecklingskrav | TilesSurvive.net",
+      "description": "En X-SSR-skytt från Ödemarken som bländar fiender, minskar skadan på allierade och stärker främre radens motstånd mot kritiska träffar.",
+      "url": "/sv/heroes/gale/"
+    },
+    {
+      "language": "th",
+      "type": "heroe",
+      "title": "เกล · สกิล · เงื่อนไขการพัฒนา | TilesSurvive.net",
+      "description": "ฮีโร่ยิงระยะกลาง X-SSR แห่งแดนรกร้าง ทำให้ศัตรูตาบอด ลดความเสียหายที่พันธมิตรได้รับ และเพิ่มความต้านทานคริติคอลให้แถวหน้า",
+      "url": "/th/heroes/gale/"
+    },
+    {
+      "language": "tr",
+      "type": "heroe",
+      "title": "Gale · Beceriler · Gelişim gereksinimleri | TilesSurvive.net",
+      "description": "Düşmanları kör eden, müttefiklerin aldığı hasarı azaltan ve ön sıranın kritik direncini güçlendiren Çorak Topraklar fraksiyonundan X-SSR nişancı.",
+      "url": "/tr/heroes/gale/"
+    },
+    {
+      "language": "vi",
+      "type": "heroe",
+      "title": "Gale · Kỹ năng · Điều kiện phát triển | TilesSurvive.net",
+      "description": "Xạ thủ X-SSR phe Hoang Địa, gây mù cho địch, giảm sát thương đồng minh phải chịu và tăng kháng chí mạng cho hàng trước.",
+      "url": "/vi/heroes/gale/"
+    },
+    {
+      "language": "ms",
+      "type": "heroe",
+      "title": "Gale · Kemahiran · Keperluan pembangunan | TilesSurvive.net",
+      "description": "Penembak X-SSR puak Tanah Gersang yang membutakan musuh, mengurangkan kerosakan diterima sekutu dan meningkatkan rintangan kritikal barisan hadapan.",
+      "url": "/ms/heroes/gale/"
+    },
+    {
+      "language": "nb",
+      "type": "heroe",
+      "title": "Gale · Ferdigheter · Utviklingskrav | TilesSurvive.net",
+      "description": "En X-SSR-skytter fra Ødemarken som blender fiender, reduserer skaden allierte mottar og styrker fremste rads motstand mot kritiske treff.",
+      "url": "/nb/heroes/gale/"
+    },
+    {
+      "language": "en",
       "type": "guide",
       "title": "Tiles Survive Power Plant N1–N3 Nuclear Fuel Costs and Calculator | TilesSurvive.net",
       "description": "Upgrading the Power Plant from normal Lv. 30 to completed N3 requires 2,380 Nuclear Fuel in total. This covers the Power Plant itself; prerequisite buildings cost extra. If N2 is already complete, the additional cost to complete N3 is 1,050 Nuclear Fuel.",
@@ -66639,6 +66786,1182 @@
       "title": "Tiles Survive: kjernebrennstoff for kraftverk N1–N3 og kalkulator | TilesSurvive.net",
       "description": "Å oppgradere kraftverket fra vanlig nivå 30 til fullført N3 krever totalt 2 380 kjernebrennstoff. Dette gjelder bare kraftverket; nødvendige bygninger koster ekstra. Hvis N2 allerede er fullført, kreves ytterligere 1 050 kjernebrennstoff for å fullføre N3.",
       "url": "/nb/eras/nuclear-age/"
+    },
+    {
+      "language": "en",
+      "type": "guide",
+      "title": "Mariner enhancement calculator | TilesSurvive.net",
+      "description": "Plan Mariner hero stars, enhancement points and the five enhancement nodes.",
+      "url": "/en/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "en",
+      "type": "guide",
+      "title": "Pinchy | TilesSurvive.net",
+      "description": "Strikes with its massive pincers and provides shields for allies.",
+      "url": "/en/database/pet-system/pinchy/"
+    },
+    {
+      "language": "en",
+      "type": "guide",
+      "title": "Puffy | TilesSurvive.net",
+      "description": "Puffy doesn't participate in battle, but increases the Pup Coins earned in Pawsome Toyland.",
+      "url": "/en/database/pet-system/puffy/"
+    },
+    {
+      "language": "en",
+      "type": "guide",
+      "title": "Stellar | TilesSurvive.net",
+      "description": "Stellar summons a meteor shower to repeatedly strike enemies and apply Vulnerability.",
+      "url": "/en/database/pet-system/stellar/"
+    },
+    {
+      "language": "en",
+      "type": "guide",
+      "title": "Blazing Reaper | TilesSurvive.net",
+      "description": "Obtained from Rising Legend.",
+      "url": "/en/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "en",
+      "type": "guide",
+      "title": "Frostlight Sovereign | TilesSurvive.net",
+      "description": "Born in the depths of an ancient glacier, this mighty Behemoth has absorbed the power of the aurora over countless polar nights. As the undisputed ruler of the polar skies, a single beat of its wings summons a tempest that darkens the heavens, while a barrage of razor-sharp ice feathers tears through enemy ranks in an instant. Only those strong enough to conquer the hundred newly opened stages of Honor Expedition can earn its allegiance and fight alongside it to turn the tide of battle.",
+      "url": "/en/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "en",
+      "type": "guide",
+      "title": "7 Days of Winter · Winter Wonderland | TilesSurvive.net",
+      "description": "7 Days of Winter lasts for 7 days, with 3 sets of tasks unlocked each day. Snowball Showdown Harvest Guardians Rewards · 0–2,100",
+      "url": "/en/events/winter-festival/"
+    },
+    {
+      "language": "en",
+      "type": "guide",
+      "title": "S5 · Golden Voyage · Season · Rewards | TilesSurvive.net",
+      "description": "Upgrade your season ship to boost Corrosion Resistance. Participate in season events to claim Deepsea Crude",
+      "url": "/en/seasons/golden-voyage/"
+    },
+    {
+      "language": "ko",
+      "type": "guide",
+      "title": "바다 진영 강화 계산기 | TilesSurvive.net",
+      "description": "바다 영웅의 성급, 강화 포인트와 다섯 강화 노드를 계산하세요.",
+      "url": "/ko/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "ko",
+      "type": "guide",
+      "title": "핀치 | TilesSurvive.net",
+      "description": "거대 집게발을 사용한 강력한 공격에 능숙하며, 팀원에게 실드를 제공합니다.",
+      "url": "/ko/database/pet-system/pinchy/"
+    },
+    {
+      "language": "ko",
+      "type": "guide",
+      "title": "봉봉이 | TilesSurvive.net",
+      "description": "봉봉이는 전투에 참여하지 않지만, '멍멍 토이랜드'에서 획득하는 멍멍이 코인 수량이 증가합니다.",
+      "url": "/ko/database/pet-system/puffy/"
+    },
+    {
+      "language": "ko",
+      "type": "guide",
+      "title": "스텔라 | TilesSurvive.net",
+      "description": "유니콘은 유성우를 소환하여 목표를 공격하고, 취약 효과를 부여합니다.",
+      "url": "/ko/database/pet-system/stellar/"
+    },
+    {
+      "language": "ko",
+      "type": "guide",
+      "title": "불꽃 사신 | TilesSurvive.net",
+      "description": "전설적인 전투의 서막 참여 시 획득",
+      "url": "/ko/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "ko",
+      "type": "guide",
+      "title": "서릿빛 군주 | TilesSurvive.net",
+      "description": "극지 하늘의 지배자인 이 베헤모스는 만 년 빙하의 깊속한 곳에서 태어나 길고 긴 극야를 거치며 오로라의 힘을 흡수했습니다. 날갯짓 한번으로 하늘을 뒤덮는 폭풍을 일으키고, 얼음 결정으로 이뤄진 깃털 칼날이 순식간에 하늘 전체를 덮으며 적진을 찢어발깁니다. 오직 '영광의 원정'에서 새롭게 개척된 100개의 관문을 돌파해 원정의 끝에 도달한 강자만이 이 베헤모스의 인정을 받아 함께 싸우며 전세를 뒤집을 수 있습니다.",
+      "url": "/ko/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "ko",
+      "type": "guide",
+      "title": "한겨울의 7일 여정 · 아이스 스노우 모험 시즌 | TilesSurvive.net",
+      "description": "한겨울의 7일 여정은 7일간 진행되며, 매일 3세트의 미션이 오픈됩니다. 눈덩이 대작전 풍년 디펜스 보상 · 0–2,100",
+      "url": "/ko/events/winter-festival/"
+    },
+    {
+      "language": "ko",
+      "type": "guide",
+      "title": "S5·금빛 항해 · 시즌 · 보상 | TilesSurvive.net",
+      "description": "시즌 함선 업그레이드 시 부식 저항이 증가합니다. 시즌 콘텐츠 참여 시 해저 원유를 획득할 수 있습니다.",
+      "url": "/ko/seasons/golden-voyage/"
+    },
+    {
+      "language": "ja",
+      "type": "guide",
+      "title": "海洋陣営強化計算機 | TilesSurvive.net",
+      "description": "海洋英雄の星、強化ポイント、5つの強化項目を計算します。",
+      "url": "/ja/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "ja",
+      "type": "guide",
+      "title": "ハサミン | TilesSurvive.net",
+      "description": "巨大なハサミによる先制攻撃と、味方へのシールド付与が得意です",
+      "url": "/ja/database/pet-system/pinchy/"
+    },
+    {
+      "language": "ja",
+      "type": "guide",
+      "title": "モフマル | TilesSurvive.net",
+      "description": "モフマルは戦闘には参加せず、「わんこトイランド」でのわんこコインの獲得量を増やします",
+      "url": "/ja/database/pet-system/puffy/"
+    },
+    {
+      "language": "ja",
+      "type": "guide",
+      "title": "ユニコーン | TilesSurvive.net",
+      "description": "ユニコーンは強敵を狙い定め、対象がクリティカルを受けると「月光の追撃」を繰り出します",
+      "url": "/ja/database/pet-system/stellar/"
+    },
+    {
+      "language": "ja",
+      "type": "guide",
+      "title": "灼炎の死神 | TilesSurvive.net",
+      "description": "伝説の幕開けに参加して獲得",
+      "url": "/ja/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "ja",
+      "type": "guide",
+      "title": "氷曜の帝王 | TilesSurvive.net",
+      "description": "一万年もの時を重ねた氷河の奥深くで、氷の不死鳥は生まれた。長い極夜の中でオーロラの力を蓄え、やがて極地の空を統べる覇者となった。翼をひと振りするだけで、空を覆う嵐が巻き起こる。無数の氷晶の羽は鋭い刃となり、瞬く間に敵陣を切り裂く！\n「栄光の遠征」で新たに待ち受ける100のステージ。そのすべてを乗り越え、遠征の果てにたどり着いた強者だけが、氷の覇者に認められる。その翼を味方につけ、ともに戦局を覆す力を手に入れよう！",
+      "url": "/ja/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "ja",
+      "type": "guide",
+      "title": "冬空の7日間 · ウィンターワンダーランド | TilesSurvive.net",
+      "description": "「冬空の7日間」では、7日間にわたり、毎日3セットの任務が解放されます。 スノーボール大作戦 豊穣防衛戦 報酬 · 0–2,100",
+      "url": "/ja/events/winter-festival/"
+    },
+    {
+      "language": "ja",
+      "type": "guide",
+      "title": "S5 · 黄金の航海 · シーズン · 報酬 | TilesSurvive.net",
+      "description": "シーズン艦船をLvアップすると、腐食耐性が向上します シーズンイベントに参加することで海底油田を獲得できます",
+      "url": "/ja/seasons/golden-voyage/"
+    },
+    {
+      "language": "zh-tw",
+      "type": "guide",
+      "title": "海洋陣營強化計算器 | TilesSurvive.net",
+      "description": "計算海洋英雄星級、強化點數與五個強化節點。",
+      "url": "/zh-tw/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "zh-tw",
+      "type": "guide",
+      "title": "熾鉗 | TilesSurvive.net",
+      "description": "擅長先使用巨鉗攻擊，並為隊友提供護盾。",
+      "url": "/zh-tw/database/pet-system/pinchy/"
+    },
+    {
+      "language": "zh-tw",
+      "type": "guide",
+      "title": "毛球 | TilesSurvive.net",
+      "description": "毛球不參與戰鬥，但能提升「汪汪玩具城」中獲得的汪汪幣數量。",
+      "url": "/zh-tw/database/pet-system/puffy/"
+    },
+    {
+      "language": "zh-tw",
+      "type": "guide",
+      "title": "獨角獸 | TilesSurvive.net",
+      "description": "獨角獸擅長鎖定強敵，並借助暴擊不斷觸發月輝追擊。",
+      "url": "/zh-tw/database/pet-system/stellar/"
+    },
+    {
+      "language": "zh-tw",
+      "type": "guide",
+      "title": "怒焰死神 | TilesSurvive.net",
+      "description": "參與崛起傳奇之戰獲得",
+      "url": "/zh-tw/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "zh-tw",
+      "type": "guide",
+      "title": "冰曜君王 | TilesSurvive.net",
+      "description": "誕生於萬年冰川深處，在漫長的極夜中汲取極光之力。身為極地天空的霸主，牠振翅便能掀起遮天風暴，漫天冰晶羽刃頃刻間便可撕裂敵陣。唯有在「榮耀遠征」中，越過新開闢的百道關隘，抵達遠征盡頭的強者，才能贏得牠的認可，與牠並肩作戰，逆轉戰局。",
+      "url": "/zh-tw/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "zh-tw",
+      "type": "guide",
+      "title": "凜冬七日行 · 冰雪奇遇季 | TilesSurvive.net",
+      "description": "凜冬七日行持續7天，每天開放3組任務。 雪球大作戰 守護豐收 獎勵 · 0–2,100",
+      "url": "/zh-tw/events/winter-festival/"
+    },
+    {
+      "language": "zh-tw",
+      "type": "guide",
+      "title": "S5 · 金色航程 · 賽季 · 獎勵 | TilesSurvive.net",
+      "description": "升級賽季船艦可提升抗腐蝕性 參與賽季玩法可獲得海底原油",
+      "url": "/zh-tw/seasons/golden-voyage/"
+    },
+    {
+      "language": "de",
+      "type": "guide",
+      "title": "Rechner für Meeresverstärkung | TilesSurvive.net",
+      "description": "Plane Heldensterne, Verstärkungspunkte und die fünf Knoten der Meeresfraktion.",
+      "url": "/de/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "de",
+      "type": "guide",
+      "title": "Zwicki | TilesSurvive.net",
+      "description": "Schlägt mit seinen massiven Scheren zu und gewährt Verbündeten Schilde.",
+      "url": "/de/database/pet-system/pinchy/"
+    },
+    {
+      "language": "de",
+      "type": "guide",
+      "title": "Puffi | TilesSurvive.net",
+      "description": "Puffi nimmt nicht am Kampf teil, erhöht jedoch die im Pfotastischen Spielzeugland verdienten Welpenmünzen.",
+      "url": "/de/database/pet-system/puffy/"
+    },
+    {
+      "language": "de",
+      "type": "guide",
+      "title": "Einhorn | TilesSurvive.net",
+      "description": "Einhorn ist darauf spezialisiert, mächtige Gegner ins Visier zu nehmen und durch Krit-Treffer wiederholte Mondlicht-Angriffe auszuführen.",
+      "url": "/de/database/pet-system/stellar/"
+    },
+    {
+      "language": "de",
+      "type": "guide",
+      "title": "Glühender Schlächter | TilesSurvive.net",
+      "description": "Vom Legendenaufstieg-Turnier erhalten.",
+      "url": "/de/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "de",
+      "type": "guide",
+      "title": "Frostlichtgebieter | TilesSurvive.net",
+      "description": "Tief im Inneren eines uralten Gletschers geboren, hat dieses mächtige Ungeheuer über zahllose Polarnächte hinweg die Kraft der Aurora in sich aufgenommen. Als unangefochtener Herrscher der Polarhimmel entfesselt es schon mit einem einzigen Flügelschlag einen Sturm, der den Himmel verdunkelt, während ein Hagel rasiermesserscharfer Eisfedern in einem Augenblick durch die feindlichen Reihen schneidet. Nur wer stark genug ist, die hundert neu geöffneten Etappen der Ehren-Expedition zu bezwingen, kann sich seine Treue verdienen und an seiner Seite kämpfen, um das Blatt in der Schlacht zu wenden.",
+      "url": "/de/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "de",
+      "type": "guide",
+      "title": "7 Tage Winter · Winterwunderland | TilesSurvive.net",
+      "description": "7 Tage Winter läuft 7 Tage lang, wobei jeden Tag 3 Aufgabenpakete freigeschaltet werden. Schneeball-Showdown Erntehüter Belohnungen · 0–2,100",
+      "url": "/de/events/winter-festival/"
+    },
+    {
+      "language": "de",
+      "type": "guide",
+      "title": "S5 · Goldene Seereise · Saison · Belohnungen | TilesSurvive.net",
+      "description": "Verbessere dein Schiff der Saison, um deinen Korrosionswiderstand zu erhöhen. Nimm an den Events der Saison teil, um Tiefsee-Rohöl zu beanspruchen",
+      "url": "/de/seasons/golden-voyage/"
+    },
+    {
+      "language": "ru",
+      "type": "guide",
+      "title": "Калькулятор усиления морской фракции | TilesSurvive.net",
+      "description": "Рассчитайте звёзды морских героев, очки и пять узлов усиления.",
+      "url": "/ru/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "ru",
+      "type": "guide",
+      "title": "Клац-клац | TilesSurvive.net",
+      "description": "Наносит удары массивными клешнями и укрывает союзников щитом.",
+      "url": "/ru/database/pet-system/pinchy/"
+    },
+    {
+      "language": "ru",
+      "type": "guide",
+      "title": "Пухлик | TilesSurvive.net",
+      "description": "Пухлик не участвует в бою, но увеличивает количество монет щенка, которое вы получаете в «Лапотрясающей Стране игрушек».",
+      "url": "/ru/database/pet-system/puffy/"
+    },
+    {
+      "language": "ru",
+      "type": "guide",
+      "title": "Единорог | TilesSurvive.net",
+      "description": "Единорог отлично умеет прицеливаться в сильных врагов и использовать критические попадания для нанесения непрерывных лунных ударов.",
+      "url": "/ru/database/pet-system/stellar/"
+    },
+    {
+      "language": "ru",
+      "type": "guide",
+      "title": "Пылающий жнец | TilesSurvive.net",
+      "description": "Можно получить в событии «Рождение легенды».",
+      "url": "/ru/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "ru",
+      "type": "guide",
+      "title": "Ледяной владыка | TilesSurvive.net",
+      "description": "Этот могучий титан, рожденный в глубинах древнего ледника, провел бесчисленные полярные ночи, впитывая силу северного сияния. Этот абсолютный владыка полярных небес одним взмахом крыльев вызывает бурю, затмевающую небо, а град их острейших ледяных перьев в мгновение ока прорезает ряды противника. Лишь те, кому под силу пройти сотню новых этапов «Экспедиции славы», смогут заслужить его верность и сражаться в бою, обратив его мощь в свою пользу.",
+      "url": "/ru/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "ru",
+      "type": "guide",
+      "title": "7 зимних дней · Зимние чудеса | TilesSurvive.net",
+      "description": "Событие «7 зимних дней» длится 7 дней. Снежное сражение Стражи урожая Награды · 0–2,100",
+      "url": "/ru/events/winter-festival/"
+    },
+    {
+      "language": "ru",
+      "type": "guide",
+      "title": "S5 · Золотое плавание · Сезон · Награды | TilesSurvive.net",
+      "description": "Улучшайте сезонный корабль, чтобы повысить устойчивость к разъеданию. Участвуйте в событиях сезона, чтобы получать глубоководную нефть",
+      "url": "/ru/seasons/golden-voyage/"
+    },
+    {
+      "language": "zh-cn",
+      "type": "guide",
+      "title": "海洋阵营强化计算器 | TilesSurvive.net",
+      "description": "计算海洋英雄星级、强化点数与五个强化节点。",
+      "url": "/zh-cn/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "zh-cn",
+      "type": "guide",
+      "title": "炽钳 | TilesSurvive.net",
+      "description": "擅长先使用巨钳攻击，并为队友提供护盾。",
+      "url": "/zh-cn/database/pet-system/pinchy/"
+    },
+    {
+      "language": "zh-cn",
+      "type": "guide",
+      "title": "毛球 | TilesSurvive.net",
+      "description": "毛球不参与战斗，但能提升「汪汪玩具城」中汪汪币的获取数量。",
+      "url": "/zh-cn/database/pet-system/puffy/"
+    },
+    {
+      "language": "zh-cn",
+      "type": "guide",
+      "title": "星辉 | TilesSurvive.net",
+      "description": "独角兽能召来流星雨，连续轰击目标并施加易伤效果。",
+      "url": "/zh-cn/database/pet-system/stellar/"
+    },
+    {
+      "language": "zh-cn",
+      "type": "guide",
+      "title": "怒焰死神 | TilesSurvive.net",
+      "description": "参与崛起传奇之战获取",
+      "url": "/zh-cn/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "zh-cn",
+      "type": "guide",
+      "title": "冰曜君王 | TilesSurvive.net",
+      "description": "诞生于万年冰川深处，在漫长的极夜中汲取极光之力。身为极地天空的霸主，它振翼便能掀起遮天风暴，漫天冰晶羽刃顷刻间便可撕裂敌阵。唯有在“荣耀远征”中越过新开辟的百道关隘，抵达远征尽头的强者，才能赢得它的认可，与它并肩作战，逆转战局。",
+      "url": "/zh-cn/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "zh-cn",
+      "type": "guide",
+      "title": "凛冬七日行 · 冰雪奇遇季 | TilesSurvive.net",
+      "description": "凛冬七日行持续7天，每天开放3组任务。 雪球大作战 守护丰收 奖励 · 0–2,100",
+      "url": "/zh-cn/events/winter-festival/"
+    },
+    {
+      "language": "zh-cn",
+      "type": "guide",
+      "title": "S5 · 金色航程 · 赛季 · 奖励 | TilesSurvive.net",
+      "description": "升级赛季舰船可提升腐蚀抗性 参与赛季玩法可获得海底原油",
+      "url": "/zh-cn/seasons/golden-voyage/"
+    },
+    {
+      "language": "ar",
+      "type": "guide",
+      "title": "حاسبة تعزيز فصيل البحر | TilesSurvive.net",
+      "description": "احسب نجوم أبطال البحر والنقاط وعقد التعزيز الخمس.",
+      "url": "/ar/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "ar",
+      "type": "guide",
+      "title": "بينشي | TilesSurvive.net",
+      "description": "يضرب بمخالبه القوية ويوفر دروعًا للحلفاء.",
+      "url": "/ar/database/pet-system/pinchy/"
+    },
+    {
+      "language": "ar",
+      "type": "guide",
+      "title": "بافي | TilesSurvive.net",
+      "description": "لا يشارك بافي في القتال؛ يزيد عملات الجراء المكتسبة في مدينة الألعاب.",
+      "url": "/ar/database/pet-system/puffy/"
+    },
+    {
+      "language": "ar",
+      "type": "guide",
+      "title": "ستيلا | TilesSurvive.net",
+      "description": "تستدعي ستيلا وابل شهب يضرب الأعداء مرارًا ويزيد الضرر الذي يتلقونه.",
+      "url": "/ar/database/pet-system/stellar/"
+    },
+    {
+      "language": "ar",
+      "type": "guide",
+      "title": "حاصد اللهب | TilesSurvive.net",
+      "description": "وحش تنين ناري يُكتسب من الأسطورة الصاعدة.",
+      "url": "/ar/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "ar",
+      "type": "guide",
+      "title": "سيد ضوء الصقيع | TilesSurvive.net",
+      "description": "وحش جليدي يهاجم منطقة واسعة ويقوي الحلفاء.",
+      "url": "/ar/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "ar",
+      "type": "guide",
+      "title": "أيام الشتاء السبعة · مغامرة الثلج | TilesSurvive.net",
+      "description": "تفتح ثلاث مجموعات يوميا. معركة كرات الثلج الدفاع عن الحصاد المكافآت · 0–2,100",
+      "url": "/ar/events/winter-festival/"
+    },
+    {
+      "language": "ar",
+      "type": "guide",
+      "title": "S5 · الرحلة الذهبية · الموسم · المكافآت | TilesSurvive.net",
+      "description": "ارفع مستوى سفينة الموسم لزيادة مقاومة التآكل. شارك في أنشطة الموسم للحصول على النفط من أعماق البحر.",
+      "url": "/ar/seasons/golden-voyage/"
+    },
+    {
+      "language": "nl",
+      "type": "guide",
+      "title": "Calculator voor zeeversterking | TilesSurvive.net",
+      "description": "Bereken heldensterren, punten en de vijf versterkingspunten van de zeefactie.",
+      "url": "/nl/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "nl",
+      "type": "guide",
+      "title": "Knipper | TilesSurvive.net",
+      "description": "Valt aan met zijn enorme scharen en geeft bondgenoten schilden.",
+      "url": "/nl/database/pet-system/pinchy/"
+    },
+    {
+      "language": "nl",
+      "type": "guide",
+      "title": "Pluisje | TilesSurvive.net",
+      "description": "Pluisje neemt niet deel aan gevechten, maar verhoogt het aantal hondenmunten dat je verdient in 'Pootjesstad'.",
+      "url": "/nl/database/pet-system/puffy/"
+    },
+    {
+      "language": "nl",
+      "type": "guide",
+      "title": "Eenhoorn | TilesSurvive.net",
+      "description": "De eenhoorn blinkt uit in het uitschakelen van sterke vijanden en het herhaaldelijk activeren van maanlichtaanvallen via kritieke treffers.",
+      "url": "/nl/database/pet-system/stellar/"
+    },
+    {
+      "language": "nl",
+      "type": "guide",
+      "title": "Vlammende reaper | TilesSurvive.net",
+      "description": "Verkregen tijdens het 'Opkomende legende'-evenement.",
+      "url": "/nl/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "nl",
+      "type": "guide",
+      "title": "Vorstlichtheerser | TilesSurvive.net",
+      "description": "Deze machtige kolos, geboren in de diepten van een oeroude gletsjer, heeft de kracht van het noorderlicht tijdens talloze poolnachten geabsorbeerd. Als onbetwiste heerser van de poolhemel doet één enkele vleugelslag een storm opsteken die de hemel verduistert, terwijl een stortvloed van vlijmscherpe ijsveren de vijandelijke gelederen in een oogwenk doorboort. Alleen zij die sterk genoeg zijn om de honderd nieuw geopende niveaus van de ere-expeditie te overwinnen, kunnen zijn trouw verdienen en samen met hem het tij van de strijd keren.",
+      "url": "/nl/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "nl",
+      "type": "guide",
+      "title": "Winterweek · Winterwonderland | TilesSurvive.net",
+      "description": "'Winterweek' duurt 7 dagen, met elke dag 3 sets taken die worden ontgrendeld. Sneeuwballengevecht Oogstbewakers Beloningen · 0–2,100",
+      "url": "/nl/events/winter-festival/"
+    },
+    {
+      "language": "nl",
+      "type": "guide",
+      "title": "S5 · Gouden zeereis · Seizoen · Beloningen | TilesSurvive.net",
+      "description": "Upgrade je seizoensschip om je corrosieweerstand te verhogen. Doe mee aan seizoensevenementen om diepzeeolie te claimen",
+      "url": "/nl/seasons/golden-voyage/"
+    },
+    {
+      "language": "fr",
+      "type": "guide",
+      "title": "Calculateur d’amélioration marine | TilesSurvive.net",
+      "description": "Planifiez les étoiles des héros marins, les points et les cinq nœuds d’amélioration.",
+      "url": "/fr/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "fr",
+      "type": "guide",
+      "title": "Pinsouillette | TilesSurvive.net",
+      "description": "Frappe avec ses pinces gigantesques et confère des boucliers à ses alliés.",
+      "url": "/fr/database/pet-system/pinchy/"
+    },
+    {
+      "language": "fr",
+      "type": "guide",
+      "title": "Toudou | TilesSurvive.net",
+      "description": "Toudou ne participe pas aux combats, mais augmente les pièces-de-toutou gagnées au Pays des jouets chienpathiques.",
+      "url": "/fr/database/pet-system/puffy/"
+    },
+    {
+      "language": "fr",
+      "type": "guide",
+      "title": "Licorne | TilesSurvive.net",
+      "description": "La Licorne excelle à cibler les ennemis puissants et à déclencher des Frappes du clair de lune répétées grâce à ses coups critiques.",
+      "url": "/fr/database/pet-system/stellar/"
+    },
+    {
+      "language": "fr",
+      "type": "guide",
+      "title": "Faucheuse ardente | TilesSurvive.net",
+      "description": "À obtenir via la Légende montante",
+      "url": "/fr/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "fr",
+      "type": "guide",
+      "title": "Souverain de Givréclat | TilesSurvive.net",
+      "description": "Né dans les profondeurs d'un glacier ancestral, ce redoutable béhémoth a absorbé la puissance des aurores boréales au cours d'innombrables nuits polaires. Un seul battement des ailes de ce souverain incontesté des cieux polaires suffit à déclencher une tempête qui assombrit le ciel, tandis qu'une pluie de plumes de glace tranchantes comme des rasoirs déchire les rangs ennemis en un instant. Seuls ceux qui sont assez forts pour venir à bout des cent paliers récemment débloqués de l'Expédition d'honneur peuvent gagner son allégeance et combattre à ses côtés pour renverser le cours du combat.",
+      "url": "/fr/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "fr",
+      "type": "guide",
+      "title": "7 jours d'hiver · Pays des merveilles hivernales | TilesSurvive.net",
+      "description": "L'événement « 7 jours d'hiver » dure 7 jours, avec 3 séries de tâches débloquées chaque jour. Duel de boules de neige Gardiens des moissons Récompenses · 0–2,100",
+      "url": "/fr/events/winter-festival/"
+    },
+    {
+      "language": "fr",
+      "type": "guide",
+      "title": "S5 · Traversée dorée · Saison · Récompenses | TilesSurvive.net",
+      "description": "Améliorez votre navire de saison pour en augmenter la résistance à la corrosion. Participez aux événements de la saison pour obtenir du pétrole brut des profondeurs.",
+      "url": "/fr/seasons/golden-voyage/"
+    },
+    {
+      "language": "id",
+      "type": "guide",
+      "title": "Kalkulator peningkatan faksi laut | TilesSurvive.net",
+      "description": "Hitung bintang hero laut, poin, dan lima simpul peningkatan.",
+      "url": "/id/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "id",
+      "type": "guide",
+      "title": "Pinchy | TilesSurvive.net",
+      "description": "Menyerang dengan capit-capit besarnya dan menyediakan perisai untuk para sekutu.",
+      "url": "/id/database/pet-system/pinchy/"
+    },
+    {
+      "language": "id",
+      "type": "guide",
+      "title": "Puffy | TilesSurvive.net",
+      "description": "Puffy tidak ikut bertempur, tetapi meningkatkan perolehan Koin Anjing di Negeri Mainan Guk-Guk.",
+      "url": "/id/database/pet-system/puffy/"
+    },
+    {
+      "language": "id",
+      "type": "guide",
+      "title": "Unikorn | TilesSurvive.net",
+      "description": "Unikorn unggul dalam membidik musuh kuat dan memicu Serangan Cahaya Rembulan berulang kali melalui Hit Kritikal.",
+      "url": "/id/database/pet-system/stellar/"
+    },
+    {
+      "language": "id",
+      "type": "guide",
+      "title": "Penuai Berapi | TilesSurvive.net",
+      "description": "Diperoleh dari Legenda Bangkit.",
+      "url": "/id/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "id",
+      "type": "guide",
+      "title": "Penguasa Cahaya Beku | TilesSurvive.net",
+      "description": "Lahir di kedalaman gletser purba, Behemot perkasa ini telah menyerap kekuatan aurora selama begitu banyak malam kutub. Sebagai penguasa tak terbantahkan langit kutub, satu kali kepakan sayapnya memanggil badai yang menggelapkan langit, sementara hujan bulu es setajam pisau merobek barisan musuh dalam sekejap. Hanya mereka yang cukup kuat untuk menaklukkan seratus tahap Ekspedisi Kehormatan yang baru saja dibuka yang akan memperoleh kesetiaannya dan bertarung bersamanya untuk membalikkan keadaan pertempuran.",
+      "url": "/id/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "id",
+      "type": "guide",
+      "title": "7 Hari Musim Dingin · Dunia Impian Musim Dingin | TilesSurvive.net",
+      "description": "7 Hari Musim Dingin berlangsung selama 7 hari, dengan 3 set tugas dibuka setiap harinya. Pertikaian Bola Salju Penjaga Panen Hadiah · 0–2,100",
+      "url": "/id/events/winter-festival/"
+    },
+    {
+      "language": "id",
+      "type": "guide",
+      "title": "S5 · Pelayaran emas · Musim · Hadiah | TilesSurvive.net",
+      "description": "Tingkatkan kapal musim Anda untuk meningkatkan Ketahanan Korosi. Ikuti serta dalam event musim untuk mendapatkan Minyak Mentah Deepsea",
+      "url": "/id/seasons/golden-voyage/"
+    },
+    {
+      "language": "it",
+      "type": "guide",
+      "title": "Calcolatore potenziamento marino | TilesSurvive.net",
+      "description": "Calcola stelle marine, punti e i cinque nodi di potenziamento.",
+      "url": "/it/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "it",
+      "type": "guide",
+      "title": "Pinzapinza | TilesSurvive.net",
+      "description": "Colpisce con le sue enormi chele e fornisce scudi agli alleati.",
+      "url": "/it/database/pet-system/pinchy/"
+    },
+    {
+      "language": "it",
+      "type": "guide",
+      "title": "Paffuto | TilesSurvive.net",
+      "description": "Paffuto non partecipa alle battaglie, ma aumenta le Monete cucciolo ottenute a Paese degli Zampabalocchi.",
+      "url": "/it/database/pet-system/puffy/"
+    },
+    {
+      "language": "it",
+      "type": "guide",
+      "title": "Unicorno | TilesSurvive.net",
+      "description": "L'Unicorno eccelle nel prendere di mira nemici potenti e nell'attivare ripetuti Colpi al Chiaro di Luna tramite colpi critici.",
+      "url": "/it/database/pet-system/stellar/"
+    },
+    {
+      "language": "it",
+      "type": "guide",
+      "title": "Mietitore fiammeggiante | TilesSurvive.net",
+      "description": "Ottenibile dal Leggenda nascente.",
+      "url": "/it/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "it",
+      "type": "guide",
+      "title": "Dominatore Geloluce | TilesSurvive.net",
+      "description": "Nato nelle profondità di un antico ghiacciaio, questo possente Behemoth ha assorbito il potere dell'aurora nel corso di innumerevoli notti polari. Sovrano indiscusso dei cieli polari, con un solo battito d'ali scatena una tempesta che oscura il firmamento, mentre una raffica di piume di ghiaccio, affilate come lame, squarcia in un istante le fila nemiche. Solo chi sarà abbastanza forte da superare i cento livelli, appena aggiunti di Onore spedizione potrà guadagnarsi la sua lealtà e combattere al suo fianco per ribaltare le sorti della battaglia.",
+      "url": "/it/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "it",
+      "type": "guide",
+      "title": "7 giorni d’inverno · Meravinverno | TilesSurvive.net",
+      "description": "7 giorni d'inverno dura 7 giorni; ogni giorno vengono sbloccati 3 set di ordini. Resa dei conti a palle di neve Custodi del raccolto Ricompense · 0–2,100",
+      "url": "/it/events/winter-festival/"
+    },
+    {
+      "language": "it",
+      "type": "guide",
+      "title": "S5 · Viaggio dorato · Stagione · Ricompense | TilesSurvive.net",
+      "description": "Potenzia la tua nave stagione per aumentare la resistenza corrosione. Partecipa agli eventi stagionali per riscattare Greggio degli abissi",
+      "url": "/it/seasons/golden-voyage/"
+    },
+    {
+      "language": "pl",
+      "type": "guide",
+      "title": "Kalkulator wzmocnień morskich | TilesSurvive.net",
+      "description": "Oblicz gwiazdki morskich bohaterów, punkty i pięć węzłów wzmocnień.",
+      "url": "/pl/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "pl",
+      "type": "guide",
+      "title": "Szczypek | TilesSurvive.net",
+      "description": "Atakuje potężnymi szczypcami i zapewnia tarcze sojusznikom.",
+      "url": "/pl/database/pet-system/pinchy/"
+    },
+    {
+      "language": "pl",
+      "type": "guide",
+      "title": "Puchatek | TilesSurvive.net",
+      "description": "Puchatek nie bierze udziału w walce, ale zwiększa liczbę zdobywanych monet piesków w Krainie zabawek.",
+      "url": "/pl/database/pet-system/puffy/"
+    },
+    {
+      "language": "pl",
+      "type": "guide",
+      "title": "Jednorożec | TilesSurvive.net",
+      "description": "Jednorożec mistrzowsko namierza potężnych wrogów i wykorzystuje trafienia krytyczne, by wielokrotnie wywoływać Księżycowe Uderzenia.",
+      "url": "/pl/database/pet-system/stellar/"
+    },
+    {
+      "language": "pl",
+      "type": "guide",
+      "title": "Płonący Żniwiarz | TilesSurvive.net",
+      "description": "Uzyskano w wydarzeniu Wschodząca Legenda.",
+      "url": "/pl/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "pl",
+      "type": "guide",
+      "title": "Władca Mroźnego Światła | TilesSurvive.net",
+      "description": "Ten potężny, zrodzony w głębinach pradawnego lodowca behemot przez niezliczone noce polarne pochłaniał moc zorzy. Jako niekwestionowany władca biegunowego nieba jednym uderzeniem skrzydeł potrafi wezwać burzę zaciemniającą nieboskłon i przywołać ogień zaporowy z ostrych jak brzytwa piór, które w okamgnieniu przebijają się przez zastępy wroga. Jedyne śmiałkowie wystarczająco silni, by sprostać wyzwaniom setek nowo otwartych etapów Ekspedycji Honorowej, zdobędą lojalność tego behemota i będą mogli wezwać go do swojego boku, by odwrócić losy bitwy.",
+      "url": "/pl/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "pl",
+      "type": "guide",
+      "title": "7 Dni Zimy · Zimowa Kraina Czarów | TilesSurvive.net",
+      "description": "Wydarzenie 7 Dni Zimy trwa przez siedem dni. Śnieżkowy Pojedynek Strażnicy Żniw Nagrody · 0–2,100",
+      "url": "/pl/events/winter-festival/"
+    },
+    {
+      "language": "pl",
+      "type": "guide",
+      "title": "S5 · Złoty rejs · Sezon · Nagrody | TilesSurvive.net",
+      "description": "Ulepsz statek sezonowy, by zwiększyć odporność na korozję. Weź udział w wydarzeniach sezonowych, by odebrać podmorską ropę.",
+      "url": "/pl/seasons/golden-voyage/"
+    },
+    {
+      "language": "pt",
+      "type": "guide",
+      "title": "Calculadora de melhoria marinha | TilesSurvive.net",
+      "description": "Calcule as estrelas marinhas, os pontos e os cinco nós de melhoria.",
+      "url": "/pt/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "pt",
+      "type": "guide",
+      "title": "Beliscão | TilesSurvive.net",
+      "description": "Ataca com as pinças enormes e concede escudos aos aliados.",
+      "url": "/pt/database/pet-system/pinchy/"
+    },
+    {
+      "language": "pt",
+      "type": "guide",
+      "title": "Fofura | TilesSurvive.net",
+      "description": "Fofura não participa das batalhas, mas aumenta a quantidade de Moedas Caninas obtidas na Brinquedolândia Patástica.",
+      "url": "/pt/database/pet-system/puffy/"
+    },
+    {
+      "language": "pt",
+      "type": "guide",
+      "title": "Unicórnio | TilesSurvive.net",
+      "description": "O Unicórnio é especialista em atacar inimigos poderosos e desencadear Golpes Enluarados sucessivos com Acertos Críticos.",
+      "url": "/pt/database/pet-system/stellar/"
+    },
+    {
+      "language": "pt",
+      "type": "guide",
+      "title": "Ceifador Flamejante | TilesSurvive.net",
+      "description": "Obtido na Lenda em Ascensão.",
+      "url": "/pt/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "pt",
+      "type": "guide",
+      "title": "Soberano da Aurora Gélida | TilesSurvive.net",
+      "description": "Nascido nas profundezas de uma geleira ancestral, este Beemote poderoso absorveu a energia da aurora ao longo de incontáveis noites polares. Como soberano absoluto dos céus polares, um simples bater de suas asas evoca uma tempestade que escurece os céus, enquanto uma saraivada de penas de gelo afiadas como navalhas atravessa as fileiras inimigas. Somente aqueles fortes o bastante para conquistar as cem novas etapas da Expedição de Honra poderão conquistar a lealdade e lutar ao lado dele para virar o rumo da batalha.",
+      "url": "/pt/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "pt",
+      "type": "guide",
+      "title": "7 Dias de Inverno · País das Maravilhas de Inverno | TilesSurvive.net",
+      "description": "O evento 7 Dias de Inverno dura 7 dias, com 3 conjuntos de tarefas desbloqueados por dia. Confronto de Bolas de Neve Guardiões da Colheita Recompensas · 0–2,100",
+      "url": "/pt/events/winter-festival/"
+    },
+    {
+      "language": "pt",
+      "type": "guide",
+      "title": "S5 · Viagem dourada · Temporada · Recompensas | TilesSurvive.net",
+      "description": "Eleve o navio da temporada para aumentar a Resistência à Corrosão. Participe dos eventos da temporada para resgatar Petróleo do Fundo do Mar",
+      "url": "/pt/seasons/golden-voyage/"
+    },
+    {
+      "language": "es",
+      "type": "guide",
+      "title": "Calculadora de mejora marina | TilesSurvive.net",
+      "description": "Calcula las estrellas marinas, los puntos y los cinco nodos de mejora.",
+      "url": "/es/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "es",
+      "type": "guide",
+      "title": "Pinchy | TilesSurvive.net",
+      "description": "Golpea con sus enormes pinzas y otorga escudos a sus aliados.",
+      "url": "/es/database/pet-system/pinchy/"
+    },
+    {
+      "language": "es",
+      "type": "guide",
+      "title": "Puffy | TilesSurvive.net",
+      "description": "Puffy no participa en batallas, pero aumenta las monedas perrunas que ganas en Juguetelandia de patitas.",
+      "url": "/es/database/pet-system/puffy/"
+    },
+    {
+      "language": "es",
+      "type": "guide",
+      "title": "Unicornio | TilesSurvive.net",
+      "description": "El Unicornio se especializa en atacar a enemigos poderosos y activar Golpes lunares repetidamente mediante golpes críticos.",
+      "url": "/es/database/pet-system/stellar/"
+    },
+    {
+      "language": "es",
+      "type": "guide",
+      "title": "Segador llameante | TilesSurvive.net",
+      "description": "Se obtiene en la Leyenda en ascenso.",
+      "url": "/es/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "es",
+      "type": "guide",
+      "title": "Soberano glacial | TilesSurvive.net",
+      "description": "Nacido en las profundidades de un glaciar milenario, este poderoso bégimo absorbió el poder de la aurora durante incontables noches polares. Como soberano indiscutible de los cielos polares, invoca con un solo aleteo una tempestad que oscurece el firmamento, mientras una lluvia de plumas de hielo afiladas desgarra las filas enemigas en un instante. Solo quienes tengan la fuerza para conquistar las cien nuevas etapas de la Expedición del honor podrán ganarse su lealtad y combatir a su lado para cambiar el rumbo de la batalla.",
+      "url": "/es/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "es",
+      "type": "guide",
+      "title": "7 días de invierno · Maravilla invernal | TilesSurvive.net",
+      "description": "7 días de invierno dura 7 días, con 3 conjuntos de tareas que se desbloquean cada día. Duelo de bolas de nieve Guardianes de la cosecha Recompensas · 0–2,100",
+      "url": "/es/events/winter-festival/"
+    },
+    {
+      "language": "es",
+      "type": "guide",
+      "title": "S5 · Travesía dorada · Temporada · Recompensas | TilesSurvive.net",
+      "description": "Mejora tu nave de temporada para aumentar la resistencia a la corrosión. Participa en eventos de la temporada para reclamar Crudo de aguas profundas",
+      "url": "/es/seasons/golden-voyage/"
+    },
+    {
+      "language": "sv",
+      "type": "guide",
+      "title": "Kalkylator för havsförstärkning | TilesSurvive.net",
+      "description": "Beräkna havshjältars stjärnor, poäng och de fem förstärkningsnoderna.",
+      "url": "/sv/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "sv",
+      "type": "guide",
+      "title": "Pinchy | TilesSurvive.net",
+      "description": "Slår med sina enorma klor och ger sköldar åt allierade.",
+      "url": "/sv/database/pet-system/pinchy/"
+    },
+    {
+      "language": "sv",
+      "type": "guide",
+      "title": "Puffy | TilesSurvive.net",
+      "description": "Puffy deltar inte i strid, men ökar antalet hundmynt som fås i Tassigt lekland.",
+      "url": "/sv/database/pet-system/puffy/"
+    },
+    {
+      "language": "sv",
+      "type": "guide",
+      "title": "Enhörning | TilesSurvive.net",
+      "description": "Enhörningen utmärker sig genom att rikta in sig på kraftfulla fiender och utlösa upprepade månskensanfall via kritiska träffar.",
+      "url": "/sv/database/pet-system/stellar/"
+    },
+    {
+      "language": "sv",
+      "type": "guide",
+      "title": "Flammande lieman | TilesSurvive.net",
+      "description": "Fås i Stigande legend.",
+      "url": "/sv/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "sv",
+      "type": "guide",
+      "title": "Frostljushärskaren | TilesSurvive.net",
+      "description": "Född i djupet av en uråldrig glaciär har denna mäktiga jättebest absorberat norrskenets kraft under oräkneliga polarnätter. Som polarhimlens obestridda härskare kan den med ett enda vingslag frammana en storm som förmörkar hela himlavalvet, medan en störtskur av rakbladsvassa isfjädrar rasar fiendens led på ett ögonblick. Endast de som är starka nog att klara av de hundra nyöppnade nivåerna i Hedersexpeditionen kan vinna dess trohet och vända stridens utgång genom att strida vid dess sida.",
+      "url": "/sv/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "sv",
+      "type": "guide",
+      "title": "7 vinterdagar · Vintrigt underland | TilesSurvive.net",
+      "description": "Eventet 7 vinterdagar pågår i 7 dagar, då 3 uppsättningar uppgifter låses upp varje dag. Snöbollskampen Skördens väktare Belöningar · 0–2,100",
+      "url": "/sv/events/winter-festival/"
+    },
+    {
+      "language": "sv",
+      "type": "guide",
+      "title": "S5 · Gyllene sjöresa · Säsong · Belöningar | TilesSurvive.net",
+      "description": "Uppgradera ditt säsongsfartyg för att öka frätskyddet. Delta i säsongsmässiga event för att få råolja från djupet",
+      "url": "/sv/seasons/golden-voyage/"
+    },
+    {
+      "language": "th",
+      "type": "guide",
+      "title": "เครื่องคำนวณเสริมพลังฝ่ายทะเล | TilesSurvive.net",
+      "description": "คำนวณดาวฮีโร่ทะเล แต้ม และจุดเสริมพลังทั้งห้า",
+      "url": "/th/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "th",
+      "type": "guide",
+      "title": "พินชี่ | TilesSurvive.net",
+      "description": "โจมตีด้วยก้ามขนาดยักษ์และมอบโล่ป้องกันให้พันธมิตร",
+      "url": "/th/database/pet-system/pinchy/"
+    },
+    {
+      "language": "th",
+      "type": "guide",
+      "title": "พัฟฟี่ | TilesSurvive.net",
+      "description": "พัฟฟี่ไม่เข้าร่วมการต่อสู้ แต่ช่วยเพิ่มจำนวนเหรียญลูกสุนัขที่ได้รับในดินแดนของเล่นแสนน่ารัก",
+      "url": "/th/database/pet-system/puffy/"
+    },
+    {
+      "language": "th",
+      "type": "guide",
+      "title": "ยูนิคอร์น | TilesSurvive.net",
+      "description": "ยูนิคอร์นถนัดการเล็งเป้าหมายศัตรูที่ทรงพลัง และอาศัยคริติคอลเพื่อกระตุ้นใช้งานการถล่มปะทะแสงจันทร์ซ้ำอย่างต่อเนื่อง",
+      "url": "/th/database/pet-system/stellar/"
+    },
+    {
+      "language": "th",
+      "type": "guide",
+      "title": "ยมฑูตลุกโชน | TilesSurvive.net",
+      "description": "ได้รับจากตำนานผงาด",
+      "url": "/th/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "th",
+      "type": "guide",
+      "title": "จักรพรรดิฟรอสต์ไลต์ | TilesSurvive.net",
+      "description": "เบเฮมอธผู้ทรงพลังตนนี้ถือกำเนิดขึ้นในส่วนลึกของธารน้ำแข็งโบราณ มันได้ดูดซับพลังของแสงออโรร่ามานับครั้งไม่ถ้วนในคืนของแถบขั้วโลก ในฐานะผู้ปกครองท้องฟ้าในแถบขั้วโลกที่ไร้ผู้ท้าทาย เพียงแค่กระพือปีกครั้งเดียวก็อัญเชิญพายุที่บดบังท้องฟ้าให้มืดมิดได้ ขณะที่ขนนกน้ำแข็งแหลมคมจำนวนมากก็ฉีกกระชากแนวรบศัตรูในพริบตา มีเพียงผู้ที่แข็งแกร่งพอที่จะพิชิตด่านใหม่ทั้งร้อยด่านของภารกิจเกียรติยศเท่านั้น จึงจะได้รับความภักดีจากมันและร่วมต่อสู้เคียงข้างเพื่อพลิกสถานการณ์การต่อสู้",
+      "url": "/th/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "th",
+      "type": "guide",
+      "title": "ฤดูหนาว 7 วัน · แดนมหัศจรรย์ฤดูหนาว | TilesSurvive.net",
+      "description": "ฤดูหนาว 7 วัน กินเวลา 7 วัน โดยแต่ละวันจะปลดล็อกภารกิจ 3 ชุด ทำภารกิจประจำวันให้สำเร็จเพื่อรับแต้มความร้อน ซึ่งจะช่วยดันบอลลูนลมร้อนให้ลอยสูงขึ้นและปลดล็อกรางวัลความคืบหน้า ภารกิจจะรีเซ็ตทุกวัน และรางวัลภารกิจประจำวันที่ไม่ได้รับจะไม่ถูกส่งให้ภายหลัง ส่วนรางวัลความคืบหน้าที่ยังไม่ได้รับจะถูกส่งทางจดหมายหลังอีเวนต์สิ้นสุดลง ศึกประลองลูกหิมะ ผู้พิทักษ์การเก็บเกี่ยว รางวัล · 0–2,100",
+      "url": "/th/events/winter-festival/"
+    },
+    {
+      "language": "th",
+      "type": "guide",
+      "title": "S5 · การเดินเรือสีทอง · ฤดูกาล · รางวัล | TilesSurvive.net",
+      "description": "อัปเกรดเรือฤดูกาลของคุณเพื่อเพิ่มความต้านทานการกัดกร่อน เข้าร่วมอีเวนต์ประจำซีซั่นเพื่อรับน้ำมันดิบใต้ทะเล",
+      "url": "/th/seasons/golden-voyage/"
+    },
+    {
+      "language": "tr",
+      "type": "guide",
+      "title": "Deniz grubu güçlendirme hesaplayıcısı | TilesSurvive.net",
+      "description": "Deniz kahramanlarının yıldızlarını, puanlarını ve beş güçlendirme düğümünü hesaplayın.",
+      "url": "/tr/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "tr",
+      "type": "guide",
+      "title": "Kıstırgaç | TilesSurvive.net",
+      "description": "Devasa kıskaçlarıyla saldırır ve müttefiklere kalkan sağlar.",
+      "url": "/tr/database/pet-system/pinchy/"
+    },
+    {
+      "language": "tr",
+      "type": "guide",
+      "title": "Tombiş | TilesSurvive.net",
+      "description": "Tombiş, muharebelere katılmaz ama Pati-htişamlı Oyuncak Diyarında kazanılan Yavru Köpek Sikkelerini artırır.",
+      "url": "/tr/database/pet-system/puffy/"
+    },
+    {
+      "language": "tr",
+      "type": "guide",
+      "title": "Tek Boynuzlu | TilesSurvive.net",
+      "description": "Tek Boynuzlu, güçlü düşmanları hedefe almada ve Kritik Vuruşlarla art arda Ay Işığı Saldırılarını tetiklemede olağanüstü başarılıdır.",
+      "url": "/tr/database/pet-system/stellar/"
+    },
+    {
+      "language": "tr",
+      "type": "guide",
+      "title": "Alevli Biçici | TilesSurvive.net",
+      "description": "Yükselen Efsaneden elde edilir.",
+      "url": "/tr/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "tr",
+      "type": "guide",
+      "title": "Ayaz Işığı Hükümdar | TilesSurvive.net",
+      "description": "Kadim bir buzulun derinliklerinde doğan bu kudretli Behemot, sayısız kutup gecesi boyunca auroranın gücünü emdi. Kutuplarda gökyüzünün tartışmasız hükümdarı olan bu Behemot, tek bir kanat çırpışıyla gökyüzünü karartan bir bora başlatırken jilet keskinliğindeki buz tüylerinden oluşan yaylım ateşiyle düşman saflarını bir anda paramparça eder. Sadece Onur Keşif Gezisinin yeni açılan yüz aşamasını geçebilecek kadar güçlü olanlar onun bağlılığını kazanabilir ve muharebenin gidişatını değiştirmek için yanında savaşabilir.",
+      "url": "/tr/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "tr",
+      "type": "guide",
+      "title": "7 Günlük Kış · Kış Harikalar Diyarı | TilesSurvive.net",
+      "description": "7 Günlük Kış etkinliği 7 gün sürer ve her gün 3 görev setinin kilidi açılır. Kar Topu Karşılaşması Hasat Muhafızları Ödüller · 0–2,100",
+      "url": "/tr/events/winter-festival/"
+    },
+    {
+      "language": "tr",
+      "type": "guide",
+      "title": "S5 · Altın yolculuk · Sezon · Ödüller | TilesSurvive.net",
+      "description": "Korozyon Direncini güçlendirmek için sezon gemini yükselt! Derin Deniz Ham Petrolü almak için sezon etkinliklerine katıl",
+      "url": "/tr/seasons/golden-voyage/"
+    },
+    {
+      "language": "vi",
+      "type": "guide",
+      "title": "Máy tính cường hóa phe Biển | TilesSurvive.net",
+      "description": "Tính sao anh hùng phe Biển, điểm và năm nút cường hóa.",
+      "url": "/vi/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "vi",
+      "type": "guide",
+      "title": "Pinchy | TilesSurvive.net",
+      "description": "Tấn công bằng càng lớn và tạo khiên cho đồng minh.",
+      "url": "/vi/database/pet-system/pinchy/"
+    },
+    {
+      "language": "vi",
+      "type": "guide",
+      "title": "Puffy | TilesSurvive.net",
+      "description": "Puffy không tham chiến; tăng xu cún kiếm được trong xứ sở đồ chơi.",
+      "url": "/vi/database/pet-system/puffy/"
+    },
+    {
+      "language": "vi",
+      "type": "guide",
+      "title": "Stellar | TilesSurvive.net",
+      "description": "Stellar gọi mưa sao băng tấn công địch nhiều lần và khiến chúng nhận thêm sát thương.",
+      "url": "/vi/database/pet-system/stellar/"
+    },
+    {
+      "language": "vi",
+      "type": "guide",
+      "title": "Tử thần rực lửa | TilesSurvive.net",
+      "description": "Behemoth rồng lửa nhận được từ Huyền thoại trỗi dậy.",
+      "url": "/vi/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "vi",
+      "type": "guide",
+      "title": "Chúa tể băng quang | TilesSurvive.net",
+      "description": "Behemoth băng tấn công diện rộng và hỗ trợ đồng minh.",
+      "url": "/vi/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "vi",
+      "type": "guide",
+      "title": "Bảy ngày mùa đông · Phiêu lưu mùa đông | TilesSurvive.net",
+      "description": "Mỗi ngày mở ba nhóm nhiệm vụ. Đại chiến cầu tuyết Bảo vệ mùa màng Phần thưởng · 0–2,100",
+      "url": "/vi/events/winter-festival/"
+    },
+    {
+      "language": "vi",
+      "type": "guide",
+      "title": "S5 · Hải trình vàng · Mùa · Phần thưởng | TilesSurvive.net",
+      "description": "Nâng cấp tàu mùa giải để tăng kháng ăn mòn. Tham gia hoạt động mùa giải để nhận dầu thô biển sâu.",
+      "url": "/vi/seasons/golden-voyage/"
+    },
+    {
+      "language": "ms",
+      "type": "guide",
+      "title": "Kalkulator peningkatan puak laut | TilesSurvive.net",
+      "description": "Kira bintang wira laut, mata dan lima nod peningkatan.",
+      "url": "/ms/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "ms",
+      "type": "guide",
+      "title": "Pinchy | TilesSurvive.net",
+      "description": "Menyerang dengan sepit besarnya dan memberikan perisai kepada sekutu.",
+      "url": "/ms/database/pet-system/pinchy/"
+    },
+    {
+      "language": "ms",
+      "type": "guide",
+      "title": "Puffy | TilesSurvive.net",
+      "description": "Puffy tidak menyertai pertempuran, tetapi meningkatkan Syiling Anak Anjing yang diperoleh dalam Bandar Mainan Anjing.",
+      "url": "/ms/database/pet-system/puffy/"
+    },
+    {
+      "language": "ms",
+      "type": "guide",
+      "title": "Unicorn | TilesSurvive.net",
+      "description": "Unicorn mahir dalam menyasarkan musuh yang kuat dan mencetuskan Serangan Cahaya Bulan secara berulang melalui Serangan Kritikal.",
+      "url": "/ms/database/pet-system/stellar/"
+    },
+    {
+      "language": "ms",
+      "type": "guide",
+      "title": "Dewa Maut Berapi | TilesSurvive.net",
+      "description": "Diperoleh daripada Legenda Bangkit.",
+      "url": "/ms/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "ms",
+      "type": "guide",
+      "title": "Pemerintah Cahaya Fros | TilesSurvive.net",
+      "description": "Dilahirkan di kedalaman glasier purba, Behemoth perkasa ini telah menyerap kuasa aurora sepanjang bilangan malam kutub yang tidak terkira. Sebagai pemerintah langit kutub yang tiada tandingan, satu kibasan sayapnya cukup untuk menyeru ribut yang menggelapkan langit, manakala rentetan bulu ais yang setajam pisau mencincang barisan musuh dalam sekelip mata. Hanya mereka yang cukup kuat untuk menakluki seratus peringkat baharu Ekspedisi Kehormatan yang dibuka layak meraihkan kesetiaannya dan berjuang bersamanya untuk mengubah arus pertempuran.",
+      "url": "/ms/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "ms",
+      "type": "guide",
+      "title": "7 Hari Musim Sejuk · Alam Ajaib Musim Sejuk | TilesSurvive.net",
+      "description": "7 Hari Musim Sejuk berlangsung selama 7 hari, dengan 3 set tugas dibuka setiap hari. Persemukaan Bola Salji Pengawal Penuaian Ganjaran · 0–2,100",
+      "url": "/ms/events/winter-festival/"
+    },
+    {
+      "language": "ms",
+      "type": "guide",
+      "title": "S5 · Pelayaran emas · Musim · Ganjaran | TilesSurvive.net",
+      "description": "Tingkatkan kapal musim anda untuk meningkatkan Ketahanan Hakisan. Sertai acara musim untuk mendapatkan Deepsea Crude.",
+      "url": "/ms/seasons/golden-voyage/"
+    },
+    {
+      "language": "nb",
+      "type": "guide",
+      "title": "Kalkulator for havforsterkning | TilesSurvive.net",
+      "description": "Beregn havheltenes stjerner, poeng og de fem forsterkningsnodene.",
+      "url": "/nb/calculators/ocean-enhancement/"
+    },
+    {
+      "language": "nb",
+      "type": "guide",
+      "title": "Pinchy | TilesSurvive.net",
+      "description": "Slår med kraftige klør og gir allierte skjold.",
+      "url": "/nb/database/pet-system/pinchy/"
+    },
+    {
+      "language": "nb",
+      "type": "guide",
+      "title": "Puffy | TilesSurvive.net",
+      "description": "Puffy deltar ikke i kamp, men øker valpemyntene fra lekelandet.",
+      "url": "/nb/database/pet-system/puffy/"
+    },
+    {
+      "language": "nb",
+      "type": "guide",
+      "title": "Stellar | TilesSurvive.net",
+      "description": "Stellar tilkaller meteorregn som treffer fiender gjentatte ganger og øker skaden de mottar.",
+      "url": "/nb/database/pet-system/stellar/"
+    },
+    {
+      "language": "nb",
+      "type": "guide",
+      "title": "Flammende høster | TilesSurvive.net",
+      "description": "En ilddrage-behemoth fra Rising Legend.",
+      "url": "/nb/behemoths/blazing-reaper/"
+    },
+    {
+      "language": "nb",
+      "type": "guide",
+      "title": "Frostlysets hersker | TilesSurvive.net",
+      "description": "En is-behemoth med områdeangrep og støtte til allierte.",
+      "url": "/nb/behemoths/frostlight-sovereign/"
+    },
+    {
+      "language": "nb",
+      "type": "guide",
+      "title": "Sju vinterdager · Vintereventyret | TilesSurvive.net",
+      "description": "Tre oppdragsgrupper åpnes hver dag. Snøballkamp Forsvar av innhøstingen Belønninger · 0–2,100",
+      "url": "/nb/events/winter-festival/"
+    },
+    {
+      "language": "nb",
+      "type": "guide",
+      "title": "S5 · Gyllen sjøreise · Sesong · Belønninger | TilesSurvive.net",
+      "description": "Oppgrader sesongskipet for bedre korrosjonsmotstand. Delta i sesongaktiviteter for å få råolje fra havdypet.",
+      "url": "/nb/seasons/golden-voyage/"
     }
   ]
 }

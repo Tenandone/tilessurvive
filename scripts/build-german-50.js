@@ -196,6 +196,8 @@ function render(source, translate, route) {
   const Nuclear=require('./build-nuclear-age'),nuclearGuide=route==='eras/nuclear-age/index.html',sourceRoute='/en/'+route.replace(/index\.html$/,'');
   source=require('./build-game-updates').validateAndStrip(source,'en',sourceRoute);
   source=require('./answer-guide-content').validateAndStrip(source,'en',sourceRoute);
+  const Companions=require('./build-companions-266');
+  source=Companions.validateAndStrip(source,'en',sourceRoute);
   if(nuclearGuide)Nuclear.validateOwnership(source,'en',sourceRoute);
   if(Nuclear.linkRoutes('en').includes(sourceRoute)){
     Nuclear.validateLinks(source,'en',sourceRoute);source=Nuclear.stripLinks(source);
@@ -223,6 +225,7 @@ function render(source, translate, route) {
     // native answer owner only after all source content owners have finished.
     if(parseHTML(projected).document.querySelector('main h1')){
       projected=require('./answer-guide-content').project(projected,'de',target);
+      if(Companions.modeFor(target))projected=Companions.project(projected,'de',target);
       projected=require('./build-game-updates').project(projected,'de',target);
     }
     // V6 owns only its asset block/root flags; translation-only fragments are
@@ -258,6 +261,11 @@ function render(source, translate, route) {
     translate=(raw,context)=>{const text=clean(raw),value=scoped.exact[text];return typeof value==='string'?raw.replace(raw.trim(),germanNumbers(text,value)):inherited(raw,context);};
   }
   const {document} = parseHTML(source);
+  for(const summary of document.querySelectorAll('details[data-gear266-historical] > summary')){
+    const label=code=>{const c=require('./gear-266-copy').copy(code);return c.gear+' · '+c.legacyLevel+' · 2.6.200';};
+    if(summary.textContent!==label('en'))throw Error('Unexpected historical gear heading on '+sourceRoute);
+    summary.textContent=label('de');
+  }
   // The Power Plant section has reviewed copy in all six languages. Do not
   // feed its localized number buttons or inline model through the EN catalog.
   const powerPlantOwned=route==='buildings/power-plant/index.html'&&document.querySelector('[data-power-plant-original]');
@@ -271,6 +279,7 @@ function render(source, translate, route) {
   // Display-localized cells retain their source lexemes for existing numeric readers.
   for(const cell of document.querySelectorAll('td')) if(!cell.closest('[data-nuclear-owned]'))cell.setAttribute('data-ts-original-value',cell.textContent.trim());
   function visit(node) {
+    if(node.nodeType===1&&node.matches('details[data-gear266-historical] > summary'))return;
     if(node.nodeType===1&&(node.hasAttribute('data-v3-owned')||node.hasAttribute('data-hero-atlas-owned')||node.hasAttribute('data-hero-pet-owned')||node.hasAttribute('data-v4-owned')||node.hasAttribute('data-v5-owned')||node.hasAttribute('data-gift-owned')||node.hasAttribute('data-nuclear-owned')||(nuclearGuide&&node.tagName==='TITLE')))return;
     if (node.nodeType===3 && !['SCRIPT','STYLE'].includes(node.parentNode?.tagName) && !node.parentElement?.closest('[lang]:not([lang="en"]):not(html),.ts3-language nav,.language-switcher')) node.textContent=translate(node.textContent,route+':text');
     for (const child of [...(node.childNodes||[])]) visit(child);

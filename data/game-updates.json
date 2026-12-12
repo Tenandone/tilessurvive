@@ -76,6 +76,22 @@
         "ko": 1288,
         "ru": 1289
       }
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "ids": {
+        "en": 1313,
+        "zh-tw": 1314,
+        "de": 1315,
+        "fr": 1316,
+        "ja": 1317,
+        "ko": 1318,
+        "ru": 1319
+      },
+      "pinnedBodySha256": {
+        "en": "74c78ac8d27f77919ba16fe398ea2e1e8dc3d95ef71501f55b8a5cf3d4392293",
+        "ko": "64e8749df7572e290d2cfee5dd50850d8f0367fafb23e10fefe5ae08f0c9fb7f"
+      }
     }
   },
   "facts": {
@@ -295,6 +311,25 @@
         "events/",
         "seasons/season-4/"
       ]
+    }
+  ],
+  "plannedNotices": [
+    {
+      "id": "developer-plans-20261212",
+      "date": "2026-12-12",
+      "source": "2026-12-12",
+      "status": "announced-plans-not-confirmed-live",
+      "facts": {
+        "oceanTradePorts": 4,
+        "oceanTradeStateSeasonProgress": true,
+        "pearlClashForceChatAndAssault": true,
+        "pawsomeWallsFrozenLaunchersAndSavedProgress": true,
+        "gemPopMatch3AndAllianceEnergy": true,
+        "confirmedReleaseDate": null,
+        "newHeroIds": [],
+        "newClientValues": null
+      },
+      "translationPolicy": "Seven official article languages supply terminology; the other fourteen are editorial translations, not extracted client strings. All summaries describe plans."
     }
   ]
 }

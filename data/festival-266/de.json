@@ -1,0 +1,1552 @@
+{
+ "t": {
+  "rewards": "Belohnungen",
+  "day": "Tag {0}",
+  "state": "Staat",
+  "store": "Laden",
+  "reset": "Neu starten",
+  "personal": "Einzel",
+  "event": "Events",
+  "all": "Alle",
+  "items": "Gegenstand",
+  "hero": "Helden",
+  "beast": "Ungeheuer",
+  "decoration": "Dekoration",
+  "duration": "{0} T.",
+  "permanent": "Dauerhaft",
+  "stock": "In Besitz",
+  "rank": "Anzahl",
+  "box": "Kisten",
+  "skin": "Skin",
+  "need": "Anforderungen",
+  "season": "Saison",
+  "pet": "Haustiere",
+  "goals": "Ziel",
+  "gear": "Prestige-Ausrüstung",
+  "points": "Punkte",
+  "alliance": "Allianz",
+  "attack": "Angriff",
+  "main": "Winterwunderland",
+  "winter": "7 Tage Winter",
+  "rules": "7 Tage Winter läuft 7 Tage lang, wobei jeden Tag 3 Aufgabenpakete freigeschaltet werden. Schließe die Aufgaben des Tages ab, um Hitzepunkte zu verdienen, den Heißluftballon höher steigen zu lassen und Fortschrittsbelohnungen freizuschalten. Aufgaben werden täglich zurückgesetzt, und nicht abgeholte Belohnungen aus Tagesaufgaben werden dir nicht zugeschickt. Nicht abgeholte Fortschrittsbelohnungen werden nach dem Ende des Events per Post verschickt.",
+  "harvest": "Erntehüter",
+  "snow": "Schneeball-Showdown",
+  "personDesc": "Verbessere dein Schiff der Saison, um deinen Korrosionswiderstand zu erhöhen.",
+  "allyDesc": "Nimm an den Events der Saison teil, um Tiefsee-Rohöl zu beanspruchen",
+  "progress": "Fortschritt:",
+  "resource": "Ressourcen",
+  "toy": "Pfotastisches Spielzeugland",
+  "ranks": [
+   "Legende",
+   "Meister",
+   "Jade",
+   "Diamant",
+   "Platin",
+   "Gold",
+   "Silber",
+   "Bronze"
+  ],
+  "task": [
+   "Verwende Schneebälle x{0}",
+   "Schließe {0}-mal Spionage ab",
+   "Schließe {0}-mal Raid auf Infizierte Fanatiker ab",
+   "Tägliche Aufgabenkiste {0}-mal beanspruchen",
+   "Verwende {0} Min. Beschleuniger",
+   "Trainiere {0} Truppen beliebigen Levels",
+   "Verwende {0}-mal Ungeheuer-Zellen zur Ungeheuer-Verbesserung",
+   "Tägliche Aufgabenkiste {0}-mal beanspruchen",
+   "Führe {0}-mal Fortgeschrittene Rekrutierung oder Wunsch-Rekrutierung durch",
+   "Schließe {0}-mal Raid auf Infizierte Fanatiker ab",
+   "Verwende {0} Min. Beschleuniger",
+   "Tägliche Aufgabenkiste {0}-mal beanspruchen",
+   "Fordere {0}-mal einen Kommandanten in der Arena heraus"
+  ]
+ },
+ "items": [
+  [
+   "Abzeichen: Zwicki",
+   "Wird für das Training von Zwicki verwendet."
+  ],
+  [
+   "Haustier-Ei (Zwicki)",
+   "Lässt das folgende Haustier schlüpfen: Zwicki."
+  ],
+  [
+   "Energiekanister",
+   "Verwende den Gegenstand im Perlenkampf, um die Stärke deines Teams zu steigern. Verfällt, sobald das Event endet."
+  ],
+  [
+   "Ernte-Münze",
+   "Eine exklusive Währung, die du während des Events „Erntedankfest“ verdienst. Kann im Ernte-Markt gegen Belohnungen eingetauscht werden."
+  ],
+  [
+   "Kürbisbombe",
+   "Setz die Kürbisbombe während des Events „Erntehüter“ ein, um Infizierte anzugreifen und Event-Belohnungen zu erhalten."
+  ],
+  [
+   "Ernte-Truhe",
+   "Eine Truhe, die du durch die Teilnahme an Events verdienst. Öffne sie, um Belohnungen zu erhalten."
+  ],
+  [
+   "Ernte-Kraftstoff",
+   "Sorgt dafür, dass der LKW immer vollgetankt ist und weiterfährt – mit einer vollen Ladung frischer Ernte!"
+  ],
+  [
+   "Frische Vorräte",
+   "Diese glänzende goldene Kiste ist randvoll mit festlichen Leckereien! Nutze sie, um deinem LKW einen Geschwindigkeitsschub zu verpassen und mit einer vollen Ladung Ernte davonzurasen."
+  ],
+  [
+   "Tomaten-Wrap",
+   "Tortillas gefüllt mit Tomaten, Gemüse und Extras. Ein wichtiges Handelsgut."
+  ],
+  [
+   "Hitzepunkte",
+   "Verwende dies während des Siebentageaufstieg-Events, damit der Heißluftballon höher steigt."
+  ],
+  [
+   "Unterstützungspunkt",
+   "Schließe Unterstützungsaufgaben ab, um Unterstützungspunkte zu sammeln. Erreiche staatsweite Unterstützungspunkte-Meilensteine, um Unterstützungsboni freizuschalten."
+  ],
+  [
+   "Karnevalstruhe",
+   "Eine Truhe, die beim Karnevalsüberraschungs-Event erbeutet wurde. Öffne sie, um Überraschungsbelohnungen und Energy-Drinks zu erhalten."
+  ],
+  [
+   "Welpenmünze",
+   "Eventwährung, mit der das Glücksrad gedreht werden kann. Dein höchster Welpenmünzen-Rekord bestimmt deinen Rang. Nicht verwendete Welpenmünzen werden umgewandelt, wenn das Event „Pfotastisches Spielzeugland“ endet."
+  ],
+  [
+   "Energieriegel",
+   "Ein Energieriegel in Form eines Knochens, der Ausdauer gibt. Starte eine Runde, indem du einen verwendest. Nicht verwendete Energieriegel werden entfernt, wenn das Event „Pfotastisches Spielzeugland“ endet."
+  ],
+  [
+   "Quietscheentchen",
+   "Beiß rein und hör, wie es quakt! Dein Welpe wird es lieben, es mit sich herumzutragen."
+  ],
+  [
+   "Wackelknochen",
+   "Ein kleiner, wackeliger Knochen, an dem dein Welpe nach Herzenslust kauen kann!"
+  ],
+  [
+   "Abzeichen: Puffi",
+   "Wird für das Training von Puffi verwendet."
+  ],
+  [
+   "Haustier-Ei (Puffi)",
+   "Lässt das folgende Haustier schlüpfen: Puffi."
+  ],
+  [
+   "Leuchtender Stein (Puffi)",
+   "Ein seltenes Material, das zum Freischalten der leuchtenden Form von Puffi verwendet wird."
+  ],
+  [
+   "Ernte-Ticket",
+   "Wird für die Teilnahme bei Push & Ernte verwendet. Jeder Versuch verbraucht eine bestimmte Anzahl an Ernte-Tickets."
+  ],
+  [
+   "Ernte-Ticket-Packung-Coupon",
+   "Gewährt einen Rabatt beim Kauf einer Ernte-Ticket-Packung. Während des Events kann nur ein Coupon verwendet werden, also wähle deine Packung mit Bedacht. Dieser Coupon wird nach ende des Events umgewandelt."
+  ],
+  [
+   "Zusätzliches Tablett",
+   "Fügt dem Förderband ein weiteres Tablett hinzu."
+  ],
+  [
+   "Mischen",
+   "Mischt die Starter in der Warteschlange."
+  ],
+  [
+   "Starterwähler",
+   "Erlaubt dir, einen Starter in der Warteschlange auszuwählen."
+  ],
+  [
+   "Superstarter",
+   "Wähle eine Farbe, um einen Superstarter zu beschwören und alle Pixel der Farbe zu entfernen."
+  ],
+  [
+   "Wiederbeleben",
+   "Werde wiederbelebt und drehe das Blatt, um weiterzuspielen!"
+  ],
+  [
+   "Erntekorb",
+   "Spende Erntekörbe, um deiner Allianz etwas Gutes zu tun und die Vorbereitungen für das Festmahl voranzutreiben."
+  ],
+  [
+   "Vulcan",
+   "Wird verwendet, um den Helden Vulcan zu rekrutieren und zu verbessern."
+  ],
+  [
+   "Vulcan (Fragment)",
+   "Wird verwendet, um den Helden Vulcan zu rekrutieren und zu verbessern."
+  ],
+  [
+   "Himmelsbrenner (Fragment)",
+   "Wird verwendet, um Vulcans Prestige-Ausrüstung Himmelsbrenner zu verstärken."
+  ],
+  [
+   "Donnerflügel-Schlächter",
+   "Vom Legendenaufstieg-Turnier erhalten."
+  ],
+  [
+   "Weihnachtsschneekugel",
+   "🎄 Events · Events"
+  ],
+  [
+   "Weihnachtsstrumpf",
+   "🎄 Events · Events"
+  ],
+  [
+   "Wunschkerze",
+   "🎄 Events · Events"
+  ],
+  [
+   "Legendär · Kisten 🎄",
+   "🎄 Events · Kisten"
+  ],
+  [
+   "Episch · Kisten 🎄",
+   "🎄 Events · Kisten"
+  ],
+  [
+   "Selten · Kisten 🎄",
+   "🎄 Events · Kisten"
+  ],
+  [
+   "Geheimnistruhen-Coupon",
+   "Wird für einen Sonderrabatt auf Geheimnistruhen-Packungen verwendet, um tolle Belohnungen zu erhalten! Wird umgewandelt, wenn das Event endet."
+  ],
+  [
+   "Kauring",
+   "Kauen, rollen, jagen! Endloser Spaß für deinen Welpen."
+  ],
+  [
+   "Leckerli-Ball",
+   "Ein kleiner Bissen, und schon purzeln die Leckereien heraus!"
+  ],
+  [
+   "Knittertasche",
+   "Knister, knister! Dieses Rascheln lädt geradezu zu einem verspielten Sprung ein!"
+  ],
+  [
+   "Zugseil",
+   "Nimm ein Ende in die Hand und lass deinen Welpen das andere Ende packen. Das Tauziehen kann losgehen!"
+  ],
+  [
+   "Hüpffrosch",
+   "Dieser kleine Frosch hüpft herum, und dein Welpe springt ihm hinterher!"
+  ],
+  [
+   "Spielzeugauto",
+   "Schau zu, wie das kleine Auto davonrast und dein Welpe ihm hinterherjagt!"
+  ],
+  [
+   "Mini-Tennisball",
+   "Ein kleiner, federnder Tennisball, den dein Welpe apportieren kann."
+  ],
+  [
+   "Mini-Fußball",
+   "Ein kleiner Stoß mit der Nase, ein leichtes Antippen mit der Pfote. Zeit für Welpenfußball!"
+  ],
+  [
+   "Mini-Basketball",
+   "Der kleine Basketball hüpft, und dein Welpe springt hinterher!"
+  ],
+  [
+   "Mini-Baseball",
+   "Wirf den kleinen Baseball und warte, bis dein Welpe ihn zurückbringt."
+  ],
+  [
+   "Football",
+   "Er rollt hin und her und regt deinen Welpen zu einer spielerischen Verfolgungsjagd an!"
+  ],
+  [
+   "Noppenball",
+   "Dank der weichen, abgerundeten Noppen macht es Spaß, an diesem Ball zu kauen und damit zu spielen."
+  ],
+  [
+   "Knochenfrisbee",
+   "Wirf den knochenförmigen Frisbee und schau zu, wie dein Welpe ihn fängt und zurückbringt!"
+  ],
+  [
+   "Löcherfrisbee",
+   "Dank der drei praktischen Aussparungen kann dein Welpe diese Wurfscheibe ganz leicht aufheben!"
+  ],
+  [
+   "Welpen-Strandschirm",
+   "Ein schattiges Plätzchen am Strand, wo sich dein Welpe entspannen kann."
+  ],
+  [
+   "Entchen-Schwimmring",
+   "Lass deinen Welpen auf das coole Schwimmentchen hüpfen und sich treiben lassen!"
+  ],
+  [
+   "Welpen-Schnorchelset",
+   "Tauchbrille auf, Schnorchel bereit! Eine ganze Unterwasserwelt wartet auf deinen Welpen!"
+  ],
+  [
+   "Schwimmflamingo",
+   "Lass deinen Welpen auf dem Flamingo-Schwimmring faulenzen und sanft mit den Wellen schaukeln."
+  ],
+  [
+   "Pfoten-Surfbrett",
+   "Schau zu, wie dein Welpe auf einem Surfbrett mit Pfotenabdruck über die Wellen reitet!"
+  ],
+  [
+   "Knochensand-Eimer",
+   "Schaufel Sand auf, vergrabe Schätze und grabe gemeinsam mit deinem Hund Überraschungen aus!"
+  ],
+  [
+   "Knochen-Snowboard",
+   "Schau zu, wie dein Welpe auf einem Snowboard einen verschneiten Hang hinuntergleitet!"
+  ],
+  [
+   "Welpen-Skibrille",
+   "Schneebrille auf! Dein Welpe ist bereit für windigen Spaß im Schnee!"
+  ],
+  [
+   "Pfotenschlitten",
+   "Alle einsteigen! Nimm deinen Hund mit auf eine Schlittenfahrt durch den Schnee."
+  ],
+  [
+   "Welpen-Schneereifen",
+   "Schau zu, wie dein Welpe in einem Schneereifen einen verschneiten Hang hinunterrast!"
+  ],
+  [
+   "Welpen-Winterhut",
+   "Eine kuschelige Mütze, die die Ohren deines Hundes bei Abenteuern im Schnee warm hält."
+  ],
+  [
+   "Welpen-Schneestiefel",
+   "Zieh deinem Welpen diese kleinen Stiefel an und schon können die Abenteuer im Schnee losgehen!"
+  ],
+  [
+   "Welpen-Hürde",
+   "Ein kleiner Sprung, und dein Welpe nimmt die Hürde!"
+  ],
+  [
+   "Welpen-Balancebrücke",
+   "Eine Pfote nach der anderen! Schafft es dein Welpe, ohne zu wackeln rüberzukommen?"
+  ],
+  [
+   "Welpen-Tunnel",
+   "Da geht dein Welpe rein und dort guckt ein fröhliches kleines Gesichtchen heraus!"
+  ],
+  [
+   "Welpen-Sprungreifen",
+   "Schau zu, wie dein Welpe direkt durch den Reifen springt!"
+  ],
+  [
+   "Welpen-Slalomstangen",
+   "Schlängle dich mit schnellen, geschickten Drehungen links und rechts zwischen den Stangen hindurch!"
+  ],
+  [
+   "Knochenwippe",
+   "Schritt für Schritt bringt dein Welpe die knochenförmige Wippe zum Kippen und Schwanken!"
+  ],
+  [
+   "Welpen-Laufband",
+   "Pfoten in Bewegung! Lass deinen Welpen drinnen ein bisschen herumtollen."
+  ],
+  [
+   "Welpen-Spielzeug",
+   "Voller baumelnder Spielzeuge, auf die sich dein Welpe stürzen und in die er beißen kann!"
+  ],
+  [
+   "Knochenhanteln",
+   "Drei Reihen mit knochenförmigen Gewichten! Welches wird dein Welpe sich als Erstes aussuchen?"
+  ],
+  [
+   "Häppchen-Wobbler",
+   "Schnapp dir das Leckerli und schau zu, wie es gleich wieder zurückwackelt!"
+  ],
+  [
+   "Knochenburg-Rutsche",
+   "Kletter auf die Knochenburg und sause die Rutsche hinunter!"
+  ],
+  [
+   "Pfotenkapitän",
+   "Alle an Bord des Pfotenkapitäns! Dein Welpe ist am Steuer dieses schaukelnden kleinen Bootes!"
+  ],
+  [
+   "Welpen-Ballonschaukel",
+   "Lass deinen Welpen durch die Luft schwingen und vom Fliegen träumen!"
+  ],
+  [
+   "Königliches Trampolin",
+   "Ein kleines, kronenförmiges Trampolin, auf dem dein Welpe vor Freude herumhüpfen kann!"
+  ],
+  [
+   "Welpen-Skatepark",
+   "Skateboard-tauglich! Schau zu, wie dein Welpe die Rampen hinunterrollt!"
+  ],
+  [
+   "Welpen-Fallschirm",
+   "Lass deinen Welpen die Brise spüren und durch die Lüfte gleiten!"
+  ],
+  [
+   "Welpen-Segelboot",
+   "Setz die Segel mit deinem Welpen und erkunde, wohin dich der Wind auch immer trägt!"
+  ],
+  [
+   "Welpen-Tauchstation",
+   "Tauchhelm auf! Dein Welpe macht sich auf, die Wunder der Tiefsee zu erkunden!"
+  ],
+  [
+   "Bunbun",
+   "Ein schelmisches und bezauberndes kleines Häschen, das es liebt, alles mit Blumen zu schmücken."
+  ],
+  [
+   "Curly",
+   "Seine Latzhose hat zwei Taschen: eine für Tannenzapfen und die andere für Tannenzapfen, die zu wertvoll sind, um sie zu essen."
+  ],
+  [
+   "Gaspy",
+   "Ein kleiner Hamster, der sich leicht erschrecken lässt und auf so ziemlich alles überreagiert."
+  ],
+  [
+   "Hugsy",
+   "Ein warmer und freundlicher kleiner Igel, der regelmäßig seine Stacheln weich werden lässt, nur damit er seine Freunde richtig fest umarmen kann."
+  ],
+  [
+   "Whizzy",
+   "Wie teilt man eine Leckerei am fairsten? Einmal die Brille hochschieben, und schon ist die Antwort klar!"
+  ],
+  [
+   "Chirpy",
+   "Ein kleiner Spatz, der Klatsch liebt und jede pikante Neuigkeit in einen eingängigen Reim verwandelt."
+  ],
+  [
+   "Ribbit",
+   "Ein kleiner Frosch, der es liebt, hübsch auszusehen. Vor jeder Teeparty achtet er darauf, dass sein Blumenkragen perfekt sitzt."
+  ],
+  [
+   "Snoozy",
+   "Diese Katze interessiert sich nur für zwei Dinge: ob ihre Katzenkekse knusprig genug sind und ob ihr Kissen genug Sonne abbekommt."
+  ],
+  [
+   "MooMoo",
+   "Die ganze Farm mit einem mächtigen „Muuuuuuh“ aufzuwecken, das kann MooMoo am besten."
+  ],
+  [
+   "Pockets",
+   "Dieses kleine Schweinchen stopft am liebsten alles in die Taschen seiner Latzhose, vor allem diese runden Knöpfe, die es einfach nicht wegwerfen kann."
+  ],
+  [
+   "Puffball",
+   "Ein flauschiges kleines Schaf, das es liebt, sich zu einem Bällchen zusammenzurollen und in der Sonne zu baden."
+  ],
+  [
+   "BaaBaa",
+   "Diese kleine Ziege sieht schlecht. Selbst mit Brille muss sie ganz nah herangehen, um Dinge klar zu erkennen."
+  ],
+  [
+   "Hoppy",
+   "Ein lebhaftes kleines Pony, das es liebt, herumzuspringen, und dabei scheinbar immer seinen Hut verliert."
+  ],
+  [
+   "Stompy",
+   "Ein sturer kleiner Esel, der sich weigert, seine geliebte Möhre loszulassen, selbst wenn es Zeit zum Schlafen ist."
+  ],
+  [
+   "Clucky",
+   "Sobald es seine Schürze umbindet, ist es bereit, das Frühstück zuzubereiten. Und wenn das Frühstück fertig ist, verkündet es das, indem es dreimal begeistert gackert!"
+  ],
+  [
+   "Quacky",
+   "Ein stolzer kleiner Matrose mit einer Anker-Mütze, der die abgefallenen Blätter dazu bringt, am Rand des Teiches anzulegen."
+  ],
+  [
+   "Bowtie",
+   "Diese kleine Fledermaus trägt ihre gelbe Fliege immer perfekt gerade. Am liebsten besucht sie den Unterricht kopfüber."
+  ],
+  [
+   "Dozy",
+   "Dieser Bär fühlt sich nur sicher, wenn er seine Schlafmütze aufhat. Er ist ein Meister darin, so zu tun, als würde er zuhören, während er die Augen geschlossen hält."
+  ],
+  [
+   "Buttons",
+   "Dieser kleine Dachs hat immer Kreide in der Tasche seiner Latzhose. Seine Lieblingsbeschäftigung ist es, unterirdische Tunnel in knifflige Labyrinthe zu verwandeln."
+  ],
+  [
+   "Rascal",
+   "Je ordentlicher dieser Fuchs seine Weste zuknöpft, desto wahrscheinlicher ist es, dass er schon seinen nächsten Streich plant."
+  ],
+  [
+   "Satchel",
+   "Schulbücher nehmen nur eine Ecke in der Tasche dieses Waschbären ein. Der Rest ist ausschließlich für Mitternachtssnacks reserviert."
+  ],
+  [
+   "Prof. Hoot",
+   "Diese Eule unterrichtet am liebsten mit einem offenen und einem geschlossenen Auge, und trotzdem entgeht ihr irgendwie kein einziger Schüler, der einschläft."
+  ],
+  [
+   "Lovey",
+   "Normalerweise strahlt dieser Löwe vor Freude, doch als er sich dem Nilpferd mit einem Blumenstrauß nähert, wird er plötzlich so nervös, dass er nur noch grinsen kann."
+  ],
+  [
+   "Grumpy",
+   "Dieses eifersüchtige kleine Zebra zupft an seinem Halstuch herum und murmelt, dass der Blumenstrauß gar nicht so schön ist."
+  ],
+  [
+   "Stretch",
+   "Diese Giraffe liebt es, ein bisschen zu tratschen. Mit einer einzigen Streckbewegung ihres Halses hat sie es geschafft, das ganze Geständnis mitzuhören!"
+  ],
+  [
+   "Memo",
+   "Dieser Elefant kann Geheimnisse am besten für sich behalten. Er notiert sich leise das Datum des Geständnisses auf einem Zettel und steckt ihn in seine Westentasche."
+  ],
+  [
+   "Smitten",
+   "Der blaue Hut war früher der wertvollste Besitz dieses Nilpferds. Aber nachdem es Blumen bekommen hat, merkt es gar nicht mehr, dass sein Hut schief sitzt."
+  ],
+  [
+   "Shadow",
+   "Dieser Wolf kann sein selbstgefälliges Grinsen unter seiner roten Kapuze nicht verbergen. Schließlich war er es, der den Platz für das Nilpferd ausgesucht hat."
+  ],
+  [
+   "Groovy",
+   "Die Kopfhörer sitzen bei diesem Gorilla praktisch fest am Kopf. Er liebt es, dem Trommeln der Regentropfen auf den breiten Blättern zu lauschen."
+  ],
+  [
+   "Drowsy",
+   "Dieses Faultier nimmt die Schlafenszeit sehr ernst, aber selbst bei Zimmerkontrollen kann es es nicht über sich bringen, sein Kissen mit Halbmond-Motiv beiseitezulegen."
+  ],
+  [
+   "Scout",
+   "Dieser kleine Tukan liebt es, mit seinem Strohhut den Weg vorzugeben. Er kennt jede Weggabelung, kann aber nicht widerstehen, einen Umweg zu machen, um die Landschaft zu genießen."
+  ],
+  [
+   "Sleuth",
+   "Seine Schutzbrille sitzt fast immer auf seiner Stirn. Es hat die Angewohnheit, zwei Hinweise gleichzeitig zu verfolgen – mit jedem Auge einen."
+  ],
+  [
+   "Crafty",
+   "Dieses kleine Krokodil hat immer Werkzeug in den Taschen seiner Latzhose. Immer wenn es eine knarrende Diele hört, kann es einfach nicht widerstehen, sie zu reparieren."
+  ],
+  [
+   "Citrus",
+   "Dieses Capybara hat ein Händchen dafür, die süßesten Orangen auszusuchen, und liebt es, die allersüßeste davon auf seinem Kopf zu balancieren."
+  ],
+  [
+   "Captain",
+   "Seine goldenen Knöpfe sind immer auf Hochglanz poliert. Er gibt sich alle Mühe, streng und würdevoll zu wirken, doch am Ende lächelt er die Besucher doch immer als Erstes an."
+  ],
+  [
+   "Waddles",
+   "Dieser Kaiserpinguin liebt es, Gäste in seinem roten Umhang zu begrüßen, und kann sich den Namen jedes Besuchers merken."
+  ],
+  [
+   "Skipper",
+   "Dieses Walross ist nie ohne seinen goldenen Kompass unterwegs. Selbst auf der vertrautesten Strecke muss es immer noch kurz nach unten schauen und nachsehen."
+  ],
+  [
+   "Bubbles",
+   "Diese kleine Robbe trägt ihren Zylinder am liebsten schräg auf dem Kopf, aber wenn sie den nächsten Darsteller ankündigt, spricht sie jedes Wort ganz deutlich aus."
+  ],
+  [
+   "Boomer",
+   "Sobald dieses Mammut sein rotes Bandana umbindet, ist es bereit, Bass zu spielen. Es liebt es, wenn die erste Reihe im Takt der Bassspur mitstampft."
+  ],
+  [
+   "Rumble",
+   "Dieses Nashorn liebt Lederjacken mit Nieten und verzerrte Gitarren. Egal, wie laut es schon wird, es wünscht sich immer, es könnte die Lautstärke noch weiter aufdrehen."
+  ],
+  [
+   "Screech",
+   "Mit seinen stacheligen, blaugrünen Haaren liebt es dieser Säbelzahn, den Refrain so laut herauszuschreien, dass sogar die Eishöhlen das Echo zurückwerfen."
+  ],
+  [
+   "Squeaky",
+   "Normalerweise bewegt sich dieses Faultier so langsam, dass selbst der Reißverschluss seiner Lederjacke kaum ein Geräusch macht. Aber wenn es darum geht, hohe Töne zu treffen, ist es immer bereit, zu glänzen."
+  ],
+  [
+   "Rexy",
+   "Dieser König legt großen Wert auf jedes Detail seines roten Gewandes und seiner goldenen Krone. Nichts freut ihn mehr, als wenn man ihm sagt, wie majestätisch er aussieht, wenn er lächelt."
+  ],
+  [
+   "Queenie",
+   "Ihre Krone sitzt immer perfekt gerade, und nichts nervt sie mehr als eine schief liegende Serviette am Festtisch."
+  ],
+  [
+   "Trixie",
+   "Sie liebt es, in ihrem Sternenkleid zu tanzen, und vergisst nie, sich zu bücken, um ihre kleineren Freunde zu begrüßen."
+  ],
+  [
+   "Dash",
+   "Sein rotgefiederter Helm sitzt immer kerzengerade. Er liebt es, ganz vorne zu stehen, doch wenn er Wache steht, zeigt er bemerkenswerte Geduld."
+  ],
+  [
+   "Community-Mitwirkender (7 T.)",
+   "Schaltet den Rahmen Community-Mitwirkender für 7 Tage frei."
+  ],
+  [
+   "Community-Mitwirkender (14 T.)",
+   "Schaltet den Rahmen Community-Mitwirkender für 14 Tage frei."
+  ],
+  [
+   "Community-Mitwirkender (90 T.)",
+   "Schaltet den Rahmen Community-Mitwirkender für 90 Tage frei."
+  ],
+  [
+   "Perlenflut (7 T.)",
+   "Schaltet den Rahmen Perlenflut für 7 Tage frei."
+  ],
+  [
+   "Weihnachtsflipper",
+   "🎄 Events · Events"
+  ],
+  [
+   "Pinball-Packung-Rabattcoupon",
+   "🎄 Events · Laden"
+  ],
+  [
+   "Lebkuchenherz",
+   "🎄 Events · Events"
+  ],
+  [
+   "Ranke des Segens",
+   "🎄 Events · Events"
+  ],
+  [
+   "Ernte-Truhe",
+   "Chance, folgende Belohnungen zu erhalten:"
+  ],
+  [
+   "Einzelpunkte",
+   "Verdiene genügend Einzelpunkte im Perlenkampf, um Fortschrittsbelohnungen zu beanspruchen."
+  ],
+  [
+   "Festhammer",
+   "🎄 Events · Events"
+  ],
+  [
+   "Sternenschlüssel",
+   "🎄 Events · Events"
+  ],
+  [
+   "Stadt des Truthahnfests (dauerhaft)",
+   "Schaltet den Kraftwerksskin Stadt des Truthahnfests dauerhaft frei."
+  ],
+  [
+   "Stadt des Truthahnfests (30 T.)",
+   "Schaltet den Kraftwerksskin Stadt des Truthahnfests für 30 Tage frei."
+  ],
+  [
+   "Stadt des Truthahnfests (14 T.)",
+   "Schaltet den Kraftwerksskin Stadt des Truthahnfests für 14 Tage frei."
+  ],
+  [
+   "Stadt des Truthahnfests (7 T.)",
+   "Schaltet den Kraftwerksskin Stadt des Truthahnfests für 7 Tage frei."
+  ],
+  [
+   "Stadt des Truthahnfests (3 T.)",
+   "Schaltet den Kraftwerksskin Stadt des Truthahnfests für 3 Tage frei."
+  ],
+  [
+   "Stadt des Truthahnfests (1 T.)",
+   "Schaltet den Kraftwerksskin Stadt des Truthahnfests für 1 Tag frei."
+  ],
+  [
+   "Truthahn-Tycoon (dauerhaft)",
+   "Schaltet den Marschskin Truthahn-Tycoon dauerhaft frei."
+  ],
+  [
+   "Truthahn-Tycoon (30 T.)",
+   "Schaltet den Marschskin Truthahn-Tycoon für 30 Tage frei."
+  ],
+  [
+   "Truthahn-Tycoon (14 T.)",
+   "Schaltet den Marschskin Truthahn-Tycoon für 14 Tage frei."
+  ],
+  [
+   "Truthahn-Tycoon (7 T.)",
+   "Schaltet den Marschskin Truthahn-Tycoon für 7 Tage frei."
+  ],
+  [
+   "Truthahn-Tycoon (3 T.)",
+   "Schaltet den Marschskin Truthahn-Tycoon für 3 Tage frei."
+  ],
+  [
+   "Truthahn-Tycoon (1 T.)",
+   "Schaltet den Marschskin Truthahn-Tycoon für 1 Tag frei."
+  ],
+  [
+   "Festmahl von oben (dauerhaft)",
+   "Schaltet den Kraftwerkseffekt Festmahl von oben dauerhaft frei."
+  ],
+  [
+   "Festmahl von oben (30 T.)",
+   "Schaltet den Kraftwerkseffekt Festmahl von oben für 30 Tage frei."
+  ],
+  [
+   "Festmahl von oben (14 T.)",
+   "Schaltet den Kraftwerkseffekt Festmahl von oben für 14 Tage frei."
+  ],
+  [
+   "Festmahl von oben (7 T.)",
+   "Schaltet den Kraftwerkseffekt Festmahl von oben für 7 Tage frei."
+  ],
+  [
+   "Festmahl von oben (3 T.)",
+   "Schaltet den Kraftwerkseffekt Festmahl von oben für 3 Tage frei."
+  ],
+  [
+   "Festmahl von oben (1 T.)",
+   "Schaltet den Kraftwerkseffekt Festmahl von oben für 1 Tag frei."
+  ],
+  [
+   "Herbst-Gourmet (dauerhaft)",
+   "Schaltet den Rahmen Herbst-Gourmet dauerhaft frei."
+  ],
+  [
+   "Ernte-Tycoon (dauerhaft)",
+   "Schaltet den Titel Ernte-Tycoon dauerhaft frei."
+  ],
+  [
+   "Ernte-Ruf (dauerhaft)",
+   "Schaltet die Chat-Blase Ernte-Ruf dauerhaft frei."
+  ],
+  [
+   "Ernte-Lounge (permanent)",
+   "Schaltet die Namenskarte Ernte-Lounge dauerhaft frei."
+  ],
+  [
+   "Pilzquelle (dauerhaft)",
+   "Schaltet den Kraftwerksskin Pilzquelle dauerhaft frei."
+  ],
+  [
+   "Pilzquelle (30 T.)",
+   "Schaltet den Kraftwerksskin Pilzquelle für 30 Tage frei."
+  ],
+  [
+   "Pilzquelle (14 T.)",
+   "Schaltet den Kraftwerksskin Pilzquelle für 14 Tage frei."
+  ],
+  [
+   "Pilzquelle (7 T.)",
+   "Schaltet den Kraftwerksskin Pilzquelle für 7 Tage frei."
+  ],
+  [
+   "Pilzquelle (3 T.)",
+   "Schaltet den Kraftwerksskin Pilzquelle für 3 Tage frei."
+  ],
+  [
+   "Pilzquelle (1 T.)",
+   "Schaltet den Kraftwerksskin Pilzquelle für 1 Tag frei."
+  ],
+  [
+   "Sauna-Pilz (dauerhaft)",
+   "Schaltet den Marschskin Sauna-Pilz dauerhaft frei."
+  ],
+  [
+   "Sauna-Pilz (30 T.)",
+   "Schaltet den Marschskin Sauna-Pilz für 30 Tage frei."
+  ],
+  [
+   "Sauna-Pilz (14 T.)",
+   "Schaltet den Marschskin Sauna-Pilz für 14 Tage frei."
+  ],
+  [
+   "Sauna-Pilz (7 T.)",
+   "Schaltet den Marschskin Sauna-Pilz für 7 Tage frei."
+  ],
+  [
+   "Sauna-Pilz (3 T.)",
+   "Schaltet den Marschskin Sauna-Pilz für 3 Tage frei."
+  ],
+  [
+   "Sauna-Pilz (1 T.)",
+   "Schaltet den Marschskin Sauna-Pilz für 1 Tag frei."
+  ],
+  [
+   "Wohliges Bad",
+   "Schaltet den Sticker „Wohliges Bad“ frei."
+  ],
+  [
+   "Truthahn-Koch",
+   "Schaltet den Sticker „Truthahn-Koch“ frei."
+  ],
+  [
+   "Füllhorn",
+   "Goldene Kürbisse und duftender Mais! Das Füllhorn quillt über vor herbstlichen Köstlichkeiten und bringt die Freude an der Ernte direkt nach Hause!"
+  ],
+  [
+   "Große Truthahn-Tour",
+   "Goldene Federn flattern im Wind, während die Räder den Herbst mit sich tragen. Lieder der Ernte hallen von den Feldern bis hinauf zu den Wolken."
+  ],
+  [
+   "Perlenflut (dauerhaft)",
+   "Schaltet den Rahmen Perlenflut dauerhaft frei."
+  ],
+  [
+   "Perlenflut (30 T.)",
+   "Schaltet den Rahmen Perlenflut für 30 Tage frei."
+  ],
+  [
+   "Perlenflut (14 T.)",
+   "Schaltet den Rahmen Perlenflut für 14 Tage frei."
+  ],
+  [
+   "Perlenflut (3 T.)",
+   "Schaltet den Rahmen Perlenflut für 3 Tage frei."
+  ],
+  [
+   "Perlenflut (1 T.)",
+   "Schaltet den Rahmen Perlenflut für 1 Tag frei."
+  ],
+  [
+   "Community-Mitwirkender (3 T.)",
+   "Schaltet den Rahmen Community-Mitwirkender für 3 Tage frei."
+  ],
+  [
+   "Community-Mitwirkender (1 T.)",
+   "Schaltet den Rahmen Community-Mitwirkender für 1 Tag frei."
+  ],
+  [
+   "Frank: Gold!",
+   "Schaltet den Sticker „Frank: Gold!“ frei."
+  ],
+  [
+   "Frank: Spielzeug!",
+   "Schaltet den Sticker „Frank: Spielzeug!“ frei."
+  ],
+  [
+   "Frank: Schwindelig",
+   "Schaltet den Sticker „Frank: Schwindelig“ frei."
+  ],
+  [
+   "Frank: Hier komme ich",
+   "Schaltet den Sticker „Frank: Hier komme ich“ frei."
+  ],
+  [
+   "Frank: Die Fernbedienung streikt",
+   "Schaltet den Sticker „Frank: Die Fernbedienung streikt“ frei."
+  ],
+  [
+   "Futter für die Schnappschildkröte",
+   "Saison · Saison"
+  ],
+  [
+   "Zertifizierungs-EP",
+   "Verdiene Zertifizierungs-EP, um die Zertifizierungsstufe zu verbessern."
+  ],
+  [
+   "1+1-Gutschein / Schneeball-Packung-BOGO-Coupon",
+   "Gegenstand · Laden • Verwende diesen Coupon, um beim Kauf einer teilnahmeberechtigten Schneeball-Packung eine Extra-Belohnung zu erhalten. • 🎄 Events · Laden • Erntehüter · Laden"
+  ],
+  [
+   "1+3-Gutschein",
+   "Gegenstand · Laden"
+  ],
+  [
+   "Coupon für Geschenke zur Festmahlvorbereitung",
+   "Wird für einen Sonderrabatt auf Geschenke zur Festmahlvorbereitung verwendet, um tolle Belohnungen zu erhalten! Während des Events kann nur ein Coupon eingelöst werden. Nicht verwendete Coupons werden nach dem Event umgewandelt."
+  ],
+  [
+   "Benutzerdefinierte Ernte-Express-Kiste",
+   "Wähle einen der folgenden Gegenstände als Belohnung aus. Diese Kiste wird nach Ende des Events umgewandelt:"
+  ],
+  [
+   "Karten-Sticker: Flucht",
+   "Damit schaltest du den Karten-Sticker: Flucht frei. (Kann nicht im Chat verwendet werden.)"
+  ],
+  [
+   "Karten-Sticker: Nervös",
+   "Damit schaltest du den Karten-Sticker: Nervös frei. (Kann nicht im Chat verwendet werden.)"
+  ],
+  [
+   "Individuelle Titel-Kiste",
+   "Wähle einen Titel oder ein Skin-Ticket aus:"
+  ],
+  [
+   "Individuelle Marsch-Skin-Kiste",
+   "Wähle einen Marsch-Skin oder ein Skin-Ticket aus:"
+  ],
+  [
+   "Pfotastischer Planet (dauerhaft)",
+   "Schaltet den Rahmen „Pfotastischer Planet“ dauerhaft frei."
+  ],
+  [
+   "Pfotastischer Planet (30 T.)",
+   "Schaltet den Rahmen „Pfotastischer Planet“ für 30 Tage frei."
+  ],
+  [
+   "Pfotastischer Planet (14 T.)",
+   "Schaltet den Rahmen „Pfotastischer Planet“ für 14 Tage frei."
+  ],
+  [
+   "Pfotastischer Planet (7 T.)",
+   "Schaltet den Rahmen „Pfotastischer Planet“ für 7 Tage frei."
+  ],
+  [
+   "Pfotastischer Planet (3 T.)",
+   "Schaltet den Rahmen „Pfotastischer Planet“ für 3 Tage frei."
+  ],
+  [
+   "Pfotastischer Planet (1 T.)",
+   "Schaltet den Rahmen „Pfotastischer Planet“ für 1 Tag frei."
+  ],
+  [
+   "Ass-Spieler (dauerhaft)",
+   "Schaltet den Titel „Ass-Spieler“ dauerhaft frei."
+  ],
+  [
+   "Ass-Spieler (30 T.)",
+   "Schaltet den Titel „Ass-Spieler“ für 30 Tage frei."
+  ],
+  [
+   "Ass-Spieler (14 T.)",
+   "Schaltet den Titel „Ass-Spieler“ für 14 Tage frei."
+  ],
+  [
+   "Ass-Spieler (7 T.)",
+   "Schaltet den Titel „Ass-Spieler“ für 7 Tage frei."
+  ],
+  [
+   "Ass-Spieler (3 T.)",
+   "Schaltet den Titel „Ass-Spieler“ für 3 Tage frei."
+  ],
+  [
+   "Ass-Spieler (1 T.)",
+   "Schaltet den Titel „Ass-Spieler“ für 1 Tag frei."
+  ],
+  [
+   "Herr der Zivilisation S3 (dauerhaft)",
+   "Schaltet den Legendenaufstieg-S3-Titel: Herr der Zivilisation S3 dauerhaft frei."
+  ],
+  [
+   "Furchtloser Pionier S3 (dauerhaft)",
+   "Schaltet den Legendenaufstieg-S3-Titel: Furchtloser Pionier S3 dauerhaft frei."
+  ],
+  [
+   "Aufsteigender Stern S3 (dauerhaft)",
+   "Schaltet den Legendenaufstieg-S3-Titel: Aufsteigender Stern S3 dauerhaft frei."
+  ],
+  [
+   "Worte des Ruhmes S3 (dauerhaft)",
+   "Schaltet die Legendenaufstieg-S3-Chat-Blase: Worte des Ruhmes S3 dauerhaft frei."
+  ],
+  [
+   "Krone des Ruhmes S3 (dauerhaft)",
+   "Schaltet den Legendenaufstieg-S3-Rahmen: Krone des Ruhmes S3 dauerhaft frei."
+  ],
+  [
+   "Ultimative Krone (60 T.)",
+   "Schaltet den Legendenaufstieg-Rahmen: Ultimative Krone für 60 Tage frei."
+  ],
+  [
+   "Frostlichtgebieter",
+   "Tief im Inneren eines uralten Gletschers geboren, hat dieses mächtige Ungeheuer über zahllose Polarnächte hinweg die Kraft der Aurora in sich aufgenommen. Als unangefochtener Herrscher der Polarhimmel entfesselt es schon mit einem einzigen Flügelschlag einen Sturm, der den Himmel verdunkelt, während ein Hagel rasiermesserscharfer Eisfedern in einem Augenblick durch die feindlichen Reihen schneidet. Nur wer stark genug ist, die hundert neu geöffneten Etappen der Ehren-Expedition zu bezwingen, kann sich seine Treue verdienen und an seiner Seite kämpfen, um das Blatt in der Schlacht zu wenden."
+  ],
+  [
+   "Individuelle Dekorationskiste",
+   "Wird verwendet, um eine der folgenden Belohnungen auszuwählen."
+  ],
+  [
+   "Pfotastisches-Spielzeugland-Stickerkiste I",
+   "Wird verwendet, um einen der folgenden Gegenstände auszuwählen."
+  ],
+  [
+   "Pfotastisches-Spielzeugland-Stickerkiste II",
+   "Wird verwendet, um einen der folgenden Gegenstände auszuwählen."
+  ],
+  [
+   "Zuckerstange",
+   "🎄 Events · Events"
+  ],
+  [
+   "1 Frischwasser",
+   "Gewährt deiner Siedlung 1 Frischwasser."
+  ],
+  [
+   "10 Frischwasser",
+   "Gewährt deiner Siedlung 10 Frischwasser."
+  ],
+  [
+   "100 Frischwasser",
+   "Gewährt deiner Siedlung 100 Frischwasser."
+  ],
+  [
+   "1.000 Frischwasser",
+   "Gewährt deiner Siedlung 1.000 Frischwasser."
+  ],
+  [
+   "10.000 Frischwasser",
+   "Gewährt deiner Siedlung 10.000 Frischwasser."
+  ],
+  [
+   "100.000 Frischwasser",
+   "Gewährt deiner Siedlung 100.000 Frischwasser."
+  ],
+  [
+   "1 Mio. Frischwasser",
+   "Gewährt deiner Siedlung 1 Mio. Frischwasser."
+  ],
+  [
+   "1 Brennstoff",
+   "Gewährt deiner Siedlung 1 Brennstoff."
+  ],
+  [
+   "10 Brennstoff",
+   "Gewährt deiner Siedlung 10 Brennstoff."
+  ],
+  [
+   "100 Brennstoff",
+   "Gewährt deiner Siedlung 100 Brennstoff."
+  ],
+  [
+   "1.000 Brennstoff",
+   "Gewährt deiner Siedlung 1.000 Brennstoff."
+  ],
+  [
+   "10.000 Brennstoff",
+   "Gewährt deiner Siedlung 10.000 Brennstoff"
+  ],
+  [
+   "100.000 Brennstoff",
+   "Gewährt deiner Siedlung 100.000 Brennstoff."
+  ],
+  [
+   "1 Mio. Brennstoff",
+   "Gewährt deiner Siedlung 1 Mio. Brennstoff."
+  ],
+  [
+   "Goldenes Insel-Ei",
+   "Ein besonderes goldenes Ei, das an Kommandanten vergeben wird, die während des aktuellen Perlenkampf-Events zum MVP ihrer Streitkraft werden. Es wird automatisch im Staatschat geteilt."
+  ],
+  [
+   "Schneeflockenlimonade",
+   "🎄 Events · Events"
+  ],
+  [
+   "Doppelschub",
+   "Wird automatisch aktiviert, sobald du ihn erhältst, und verdoppelt für eine begrenzte Zeit die zurückgelegte Strecke."
+  ],
+  [
+   "Weihnachtsexpress-Wahlkiste",
+   "Wähle einen der folgenden Gegenstände als Belohnung aus. Diese Kiste wird nach Ende des Events umgewandelt:"
+  ],
+  [
+   "Abzeichen (Einhorn)",
+   "Wird für das Training von Einhorn verwendet."
+  ],
+  [
+   "Haustier-Ei (Einhorn)",
+   "Lässt das folgende Haustier schlüpfen: Einhorn."
+  ],
+  [
+   "Schneeball",
+   "Wirf im Schneeball-Showdown Schneebälle auf Schneemilben, um Event-Belohnungen zu verdienen."
+  ],
+  [
+   "Schneeball-Packung-Coupon",
+   "Verwende diesen Coupon, um beim Kauf teilnahmeberechtigter Schneeball-Packungen einen Rabatt zu erhalten."
+  ],
+  [
+   "Kristallmünze",
+   "Wird im Schneeball-Showdown verdient. Kann im Kristallmarkt gegen Belohnungen eingetauscht werden."
+  ],
+  [
+   "Individuelle Angebote",
+   "Wähle eine der folgenden Belohnungen:"
+  ],
+  [
+   "Schneemann-Geschenkzentrum (Dauerhaft)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Schneemann-Geschenkzentrum (30 T.)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Schneemann-Geschenkzentrum (14 T.)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Schneemann-Geschenkzentrum (7 T.)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Schneemann-Geschenkzentrum (3 T.)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Schneemann-Geschenkzentrum (1 T.)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Schneemann-Rentier (Dauerhaft)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Schneemann-Rentier (30 T.)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Schneemann-Rentier (14 T.)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Schneemann-Rentier (7 T.)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Schneemann-Rentier (3 T.)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Schneemann-Rentier (1 T.)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Weihnachtsgirlande (Dauerhaft)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Weihnachtsgirlande (30 T.)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Weihnachtsgirlande (14 T.)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Weihnachtsgirlande (7 T.)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Weihnachtsgirlande (3 T.)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Weihnachtsgirlande (1 T.)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Weihnachtsglocken (Dauerhaft)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Weihnachtsparty-Star (Dauerhaft)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Rentiergruß (Dauerhaft)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Gemütliche Weihnachten (Dauerhaft)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Schneemann-Geschenkzentrum · Schneekönig (Dauerhaft)",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Krone des Schneekönigs",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Lecker!",
+   "🎄 Events · Events • 🎄 Events · Skin"
+  ],
+  [
+   "Hoppla!",
+   "🎄 Events · Events • 🎄 Events · Skin"
+  ],
+  [
+   "Kino der Zeit (Dauerhaft)",
+   "Dekoration · Skin"
+  ],
+  [
+   "Kino der Zeit (30 T.)",
+   "Dekoration · Skin"
+  ],
+  [
+   "Kino der Zeit (14 T.)",
+   "Dekoration · Skin"
+  ],
+  [
+   "Kino der Zeit (7 T.)",
+   "Dekoration · Skin"
+  ],
+  [
+   "Kino der Zeit (3 T.)",
+   "Dekoration · Skin"
+  ],
+  [
+   "Kino der Zeit (1 T.)",
+   "Dekoration · Skin"
+  ],
+  [
+   "Popcorn-Kreuzer (Dauerhaft)",
+   "Dekoration · Skin"
+  ],
+  [
+   "Popcorn-Kreuzer (30 T.)",
+   "Dekoration · Skin"
+  ],
+  [
+   "Popcorn-Kreuzer (14 T.)",
+   "Dekoration · Skin"
+  ],
+  [
+   "Popcorn-Kreuzer (7 T.)",
+   "Dekoration · Skin"
+  ],
+  [
+   "Popcorn-Kreuzer (3 T.)",
+   "Dekoration · Skin"
+  ],
+  [
+   "Popcorn-Kreuzer (1 T.)",
+   "Dekoration · Skin"
+  ],
+  [
+   "Aufstieg des Lebkuchenkönigs",
+   "🎄 Events · Dekoration"
+  ],
+  [
+   "Wildes Rentier",
+   "🎄 Events · Dekoration"
+  ],
+  [
+   "Schillerndes Muschelherz (Dauerhaft)",
+   "Saison · Saison"
+  ],
+  [
+   "Schillerndes Muschelherz (45 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Schillerndes Muschelherz (30 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Schillerndes Muschelherz (14 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Schillerndes Muschelherz (7 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Schillerndes Muschelherz (3 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Schillerndes Muschelherz (1 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Schillernde Surfparty (Dauerhaft)",
+   "Saison · Saison"
+  ],
+  [
+   "Schillernde Surfparty (45 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Schillernde Surfparty (30 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Schillernde Surfparty (14 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Schillernde Surfparty (7 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Schillernde Surfparty (3 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Schillernde Surfparty (1 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Legendärer Aufbruch (Dauerhaft)",
+   "Saison · Saison"
+  ],
+  [
+   "Legendärer Aufbruch (45 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Legendärer Aufbruch (30 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Legendärer Aufbruch (14 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Legendärer Aufbruch (7 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Legendärer Aufbruch (3 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Legendärer Aufbruch (1 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Ruf des Navigators (Dauerhaft)",
+   "Saison · Saison"
+  ],
+  [
+   "Ruf des Navigators (45 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Ruf des Navigators (30 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Ruf des Navigators (14 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Ruf des Navigators (7 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Ruf des Navigators (3 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "Ruf des Navigators (1 T.)",
+   "Saison · Saison"
+  ],
+  [
+   "S5 · Goldene Seereise",
+   "Saison · Saison"
+  ],
+  [
+   "Gale",
+   "Gegenstand · Helden"
+  ],
+  [
+   "Gale-Fragment",
+   "Gegenstand · Helden"
+  ],
+  [
+   "Heimkehr-Fallschirmfragment",
+   "Helden · Gale · Prestige-Ausrüstung"
+  ],
+  [
+   "Individuelle Chat-Blasen-Kiste",
+   "Wähle eine Chat-Blase oder ein Skin-Ticket aus:"
+  ],
+  [
+   "Kartensticker · Ausrutscher",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Kartensticker · Ausraster",
+   "🎄 Events · Skin"
+  ],
+  [
+   "Tiefsee-Rohöl",
+   "Saison · Saison"
+  ],
+  [
+   "Apokalypse-Gitarre-Fragmente",
+   "Verbesser Rosies Prestige-Ausrüstung – Apokalypse-Gitarre"
+  ],
+  [
+   "Sturm-Armbrust-Fragmente",
+   "Verbesser Maddies Prestige-Ausrüstung – Sturm-Armbrust"
+  ],
+  [
+   "Obsidian-Granate-Fragmente",
+   "Verbesser Rays Prestige-Ausrüstung – Obsidian-Granate"
+  ],
+  [
+   "Fragmente: Peitsche der Wiederbelebung",
+   "Verbesser Laylas Prestige-Ausrüstung – Peitsche der Wiederbelebung"
+  ],
+  [
+   "Voltsturm (Fragment)",
+   "Wird zur Verbesserung von Nikolas spezieller Ausrüstung, dem Voltsturm, verwendet."
+  ],
+  [
+   "Horizon Hunter (Fragment)",
+   "Wird verwendet, um Beckas Unterschriftenausrüstung, den Horizon Hunter, zu verbessern."
+  ],
+  [
+   "Sternenfeuer (Fragment)",
+   "Wird verwendet, um Tonys Unterschriftenausrüstung, den Starfire, zu verbessern."
+  ],
+  [
+   "Donner-Aegis-Fragment",
+   "Wird verwendet, um Mikes Prestige-Ausrüstung, Donner-Aegis, zu verbessern."
+  ],
+  [
+   "Ripple (Fragment)",
+   "Wird verwendet, um Candys signatur Ausrüstung, das Ripple, zu verstärken."
+  ],
+  [
+   "Sturmbrecher-Fragment",
+   "Wird verwendet, um Wrights Prestige-Ausrüstung, den Sturmbrecher, zu verstärken."
+  ],
+  [
+   "Haibiss-Blaster-Fragment",
+   "Wird verwendet, um Kikis Prestige-Ausrüstung, den Haibiss-Blaster, zu verstärken."
+  ],
+  [
+   "Fenris-Hammer-Fragment",
+   "Wird verwendet, um Taras Prestige-Ausrüstung, den Fenris-Hammer, zu verstärken."
+  ],
+  [
+   "Lachende-Pistole-Fragment",
+   "Wird verwendet, um Jacobs Prestige-Ausrüstung, die Lachende Pistole, zu verstärken."
+  ],
+  [
+   "Donnerfaust-Fragment",
+   "Wird verwendet, um Tarzans Prestige-Ausrüstung, die Donnerfaust, zu verstärken."
+  ],
+  [
+   "Götterdurchbohrer-Fragment",
+   "Wird verwendet, um Chirons Prestige-Ausrüstung, den Götterdurchbohrer, zu verstärken."
+  ],
+  [
+   "Eisfestung",
+   "Ein ewiges Eisschloss, das selbst im heißesten Sommer kühl bleibt."
+  ],
+  [
+   "Großer Baum der Geister",
+   "Die Wurzeln verbinden sich mit den Erinnerungen der Erde, während die Blätter alle Geschichten aufzeichnen, die sich hier entfaltet haben."
+  ],
+  [
+   "Heiliges Portal",
+   "Ein geheimnisvoller Grenzstein, der zwei verschiedene Welten zu trennen scheint."
+  ],
+  [
+   "Abgrundanker-Fragment",
+   "Kann verwendet werden, um Sharks Prestige-Ausrüstung Abgrundanker zu verstärken"
+  ],
+  [
+   "Wasserklingen-Fragment",
+   "Kann verwendet werden, um Ragnars Prestige-Ausrüstung Wasserklinge zu verstärken"
+  ],
+  [
+   "Pyroschleuder-Fragment",
+   "Wird verwendet, um Knottys Prestige-Ausrüstung, die Pyroschleuder, zu verstärken."
+  ],
+  [
+   "Stimme des Ozeans (Fragment)",
+   "Wird verwendet, um Undines Prestige-Ausrüstung, die Stimme des Ozeans, zu verstärken."
+  ],
+  [
+   "Krone des Ruhmes I (dauerhaft)",
+   "Schaltet den Rahmen Krone des Ruhmes I dauerhaft frei."
+  ],
+  [
+   "Worte des Ruhmes I (dauerhaft)",
+   "Schaltet die Chat-Blase Worte des Ruhmes I dauerhaft frei."
+  ],
+  [
+   "Hochdruckreiniger (Fragment)",
+   "Wird verwendet, um Daves Prestige-Ausrüstung, den Hochdruckreiniger, zu verstärken."
+  ],
+  [
+   "Kisten nach Wahl",
+   "Wähle einen Gegenstand als Belohnung. Jede Belohnung kann nur einmal ausgewählt werden. Den „Donnerflügel-Schlächter“-Skin kannst du nur auswählen, wenn du „Glühender Schlächter“ bereits besitzt."
+  ],
+  [
+   "Krone des Ruhmes II (dauerhaft)",
+   "Schaltet den Rahmen Krone des Ruhmes II dauerhaft frei."
+  ],
+  [
+   "Worte des Ruhmes II (dauerhaft)",
+   "Schaltet die Chat-Blase Worte des Ruhmes II dauerhaft frei."
+  ],
+  [
+   "Lavaklauen-Fragment",
+   "Wird verwendet, um Lavas Prestige-Ausrüstung, die Lavaklauen, zu verstärken."
+  ],
+  [
+   "Haustier-Ei (Beißer)",
+   "Lässt das folgende Haustier schlüpfen: Beißer."
+  ],
+  [
+   "Haustier-Ei (Hopser)",
+   "Lässt das folgende Haustier schlüpfen: Hopser."
+  ],
+  [
+   "Wuthorn-Fragment",
+   "Wird verwendet, um Furiosas Prestige-Ausrüstung, Wuthorn, zu verbessern."
+  ],
+  [
+   "Surf-Party (7 T.)",
+   "Dekoration · Skin"
+  ],
+  [
+   "Surf-Party (3 T.)",
+   "Dekoration · Skin"
+  ],
+  [
+   "Community-Mitwirkender (30 T.)",
+   "Schaltet den Rahmen Community-Mitwirkender für 30 Tage frei."
+  ],
+  [
+   "Haustier-Ei (Bambus)",
+   "Lässt das folgende Haustier schlüpfen: Bambus."
+  ],
+  [
+   "Bad Bunny Mk. I (Fragment)",
+   "Wird verwendet, um Alitas Prestige-Ausrüstung, Bad Bunny Mk. I, zu verstärken."
+  ],
+  [
+   "Wellenbrecher (Fragment)",
+   "Wird verwendet, um Mitchs Prestige-Ausrüstung, Wellenbrecher, zu verstärken."
+  ],
+  [
+   "Kernbrennstoff-Wochenpass-Probe",
+   "Wird verwendet, um für 7 Tage die Vorteile des Kernbrennstoff-Wochenpasses freizuschalten."
+  ]
+ ],
+ "reward": [
+  "Schneeball",
+  "Individuelle Level 2 Ressourcenkiste",
+  "1 Std. Universalbeschleuniger",
+  "Heldenfähigkeiten-Handbuch",
+  "Ziehung-Gutschein",
+  "Kürbisbombe",
+  "100 Brennstoff",
+  "100 Frischwasser",
+  "Freja (Fragment)",
+  "Fortgeschrittene Rekrutierungsmarke",
+  "Beförderungsmedaille",
+  "Klassenwechsel-Gutschein",
+  "Präzisionsentwurf",
+  "Kampfmedaille",
+  "Umschmiedehammer",
+  "Schillerndes Muschelherz (45 T.)",
+  "Schillernde Surfparty (45 T.)",
+  "Ruf des Navigators (45 T.)",
+  "Prestige-Ausrüstung-Marke",
+  "Ungeheuer-Zellen",
+  "500 Allianzsilber",
+  "Individuelle Level 1 Ressourcenkiste",
+  "Schillerndes Muschelherz (30 T.)",
+  "Schillernde Surfparty (30 T.)",
+  "Schillerndes Muschelherz (14 T.)",
+  "Schillernde Surfparty (14 T.)",
+  "Ruf des Navigators (30 T.)",
+  "Ruf des Navigators (14 T.)",
+  "Ruf des Navigators (7 T.)",
+  "Legendäres Heldenfragment",
+  "Ruhmesmünze",
+  "Edelstein",
+  "Fortgeschrittenenversetzer",
+  "Marschbeschleuniger I",
+  "Hitzepunkte"
+ ]
+}

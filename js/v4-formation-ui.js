@@ -1,9 +1,9 @@
 (function(root,factory){'use strict';if(typeof module==='object'&&module.exports)module.exports=factory(require('./v4-formation-math'));else root.TS_V4_FORMATION_UI=factory(root.TS_V4_FORMATION_MATH);})(typeof globalThis!=='undefined'?globalThis:this,function(math){
  'use strict';let serial=0;
- function petImageSrc(id){if(['snowy','hopper','chompy'].includes(id))return '/img/content-60/pets/'+id+'.png';if(['snowball','dodo','buckler','fluffy','hardhead','shadow','starhorn'].includes(id))return '/img/pets/'+id+'.webp';return null;}
+ function petImageSrc(id){if(['pinchy','stellar'].includes(id))return '/img/game-26600/companions/sp_icon_pet_full_'+(id==='pinchy'?'crab':'unicorn')+'.png';if(['snowy','hopper','chompy'].includes(id))return '/img/content-60/pets/'+id+'.png';if(['snowball','dodo','buckler','fluffy','hardhead','shadow','starhorn'].includes(id))return '/img/pets/'+id+'.webp';return null;}
  function mount(ctx){
   const {host,model,copy,locale}=ctx,doc=host.ownerDocument,u={...copy.ui,...(copy.guide?{intro:copy.guide.ui.formationIntro,heroSkills:copy.guide.ui.heroSkills,unknown:copy.guide.ui.notSet,yes:copy.guide.ui.skillYes,no:copy.guide.ui.skillNo}:{})},prefix='v4-formation-'+(++serial)+'-',nf=new Intl.NumberFormat(ctx.numberLocale||locale),pf=new Intl.NumberFormat(ctx.numberLocale||locale,{style:'percent',maximumFractionDigits:2});let state=math.emptyInput(model);
-  const name=x=>(x.names[locale]||x.names.en).value;
+  const name=x=>copy.petSkillDisplayNames?.[x.clientId]||(x.names[locale]||x.names.en).value;
   const guide=copy.guide||{ui:{petsTitle:u.candidates,details:u.conditions,conditions:u.conditions,skills:u.evidence,petDetails:u.petDetails,heroDetails:u.heroDetails,noPets:u.noCandidates,unlockStage:u.trainingStage,alternatives:u.alternatives},reasons:copy.reasons,conditions:copy.conditions};
   function el(tag,text,cls){const n=doc.createElement(tag);if(text!==undefined)n.textContent=String(text);if(cls)n.className=cls;return n;}
   function append(parent,...nodes){for(const n of nodes)parent.appendChild(n);return parent;}

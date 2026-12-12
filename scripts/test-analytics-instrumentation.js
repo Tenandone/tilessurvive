@@ -75,10 +75,17 @@ test('sea hero skill/gear comparisons count a successful committed range and exc
  const html=[d.querySelector('#sea-hero-growth-data'),...d.querySelectorAll('[data-sea-growth-controls]'),d.querySelector('#dave-live-level-table'),d.querySelector('#sea-gear-live-table')].filter(Boolean).map(n=>n.outerHTML).join('');
  const h=fixture(html);h.run('js/sea-hero-growth-40.js');assert.equal(h.events.length,0);const form=h.find('[data-sea-growth-controls]'),from=form.querySelector('[name=from]'),to=form.querySelector('[name=to]');from.value=from.querySelector('option')?.value||'1';to.value=to.querySelector('option')?.value||'1';h.event(to,'change');assert.equal(h.events.length,1);assert.equal(h.events[0].feature,'hero_growth');const invalid=h.document.createElement('option');invalid.value='999';from.append(invalid);from.value='999';h.event(from,'change');assert.equal(h.events.length,1);assertNoRaw(h);
 });
-test('all touched exported arithmetic remains byte-identical to the task-start implementation',()=>{
+test('arithmetic stays byte-identical after the reviewed variable-length gear range guard',()=>{
  const {execFileSync}=require('node:child_process'),{createRequire}=require('node:module');
  const cases={'database-22':['calculate'],'pet-exp-profiles-40':['calculate'],'pet-training-profiles-41':['calculate'],'pets-phase2':['sumExp'],'growth-50':['compare'],'xssr-growth-calculator':['calculate'],'nuclear-age':['plan','powerPlantCondition'],'v3-planner':['calculate']};
- for(const [name,keys]of Object.entries(cases)){const file='js/'+name+'.js',before=execFileSync('git',['show','c24bf28940a8e2322b71764140e3c687377e12a1:'+file],{cwd:ROOT,encoding:'utf8'}),sandbox={module:{exports:{}},require:createRequire(path.join(ROOT,file))};vm.runInNewContext(before,sandbox);const actual=require('../'+file);for(const key of keys){assert.equal(typeof sandbox.module.exports[key],'function');assert.equal(actual[key].toString().replaceAll('\r\n','\n'),sandbox.module.exports[key].toString().replaceAll('\r\n','\n'),file+' '+key);}}
+ for(const [name,keys]of Object.entries(cases)){const file='js/'+name+'.js',before=execFileSync('git',['show','c24bf28940a8e2322b71764140e3c687377e12a1:'+file],{cwd:ROOT,encoding:'utf8'}),sandbox={module:{exports:{}},require:createRequire(path.join(ROOT,file))};vm.runInNewContext(before,sandbox);const actual=require('../'+file);for(const key of keys){assert.equal(typeof sandbox.module.exports[key],'function');const original=sandbox.module.exports[key].toString().replaceAll('\r\n','\n');
+ const expected=name==='growth-50'&&key==='compare'?original.replace('curve.length !== 15','curve.length === 0').replace('to > 15','to > curve.length'):original;
+ assert.equal(actual[key].toString().replaceAll('\r\n','\n'),expected,file+' '+key);
+ if(expected!==original){
+  const make=n=>Array.from({length:n},(_,i)=>({level:i+1,...Object.fromEntries(actual.metrics.map(k=>[k,i+1]))}));
+  for(const n of [15,20]){const rows=make(n);assert.throws(()=>actual.compare(rows,1,n+1),RangeError);assert.doesNotThrow(()=>actual.compare(rows,1,n));}
+  assert.throws(()=>actual.compare([],1,1),RangeError);
+ }}}
 });
 test('historical source guards allow only exact instrumentation patches and still reject arithmetic or hook drift',()=>{
  const {execFileSync}=require('node:child_process'),P=require('./analytics-instrumentation-preservation');

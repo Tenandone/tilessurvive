@@ -99,6 +99,54 @@
     {
       "name": "Hopping Tour (1 day)",
       "description": "Use to obtain the Hopping Tour (1 day) march skin."
+    },
+    {
+      "name": "Rainbow Pinball",
+      "description": "A limited-edition pinball that brings good luck! Let it bounce and win amazing rewards!"
+    },
+    {
+      "name": "Rainbow Badge",
+      "description": "A special badge celebrating your adventures and discoveries. Exchange it for rewards of your choice at the market."
+    },
+    {
+      "name": "Pinball Pack Discount Coupon",
+      "description": "Used for a special discount on Pinball packs to get great rewards! Only one coupon may be redeemed during the event. Any unused coupons will be converted after the event."
+    },
+    {
+      "name": "Fan's Pickaxe",
+      "description": "Swing the Fan's Pickaxe to clear the grass. The treasure is right here!"
+    },
+    {
+      "name": "Picnic Mystery Box",
+      "description": "Use in the Camping Party event to draw for special event rewards."
+    },
+    {
+      "name": "Rare Camping Chest",
+      "description": "Open during the Camping Party event for a chance to receive valuable rewards."
+    },
+    {
+      "name": "Epic Camping Chest",
+      "description": "Open during the Camping Party event for a chance to receive valuable rewards."
+    },
+    {
+      "name": "Legendary Camping Chest",
+      "description": "Open during the Camping Party event for a chance to receive valuable rewards."
+    },
+    {
+      "name": "Rare Camping Chest",
+      "description": "Open during the Camping Party event for a chance to receive valuable rewards."
+    },
+    {
+      "name": "Epic Camping Chest",
+      "description": "Open during the Camping Party event for a chance to receive valuable rewards."
+    },
+    {
+      "name": "Legendary Camping Chest",
+      "description": "Open during the Camping Party event for a chance to receive valuable rewards."
+    },
+    {
+      "name": "Mystery Box Coupon",
+      "description": "Used for a special discount on Mystery Box packs to get great rewards! It will be converted when the event ends."
     }
   ],
   "ko": [
@@ -201,6 +249,54 @@
     {
       "name": "깡충깡충 투어 (1일)",
       "description": "사용 시 행군 스킨 깡충깡충 투어 (1일)를 획득할 수 있습니다."
+    },
+    {
+      "name": "무지개 핀볼",
+      "description": "행운을 부르는 한정 핀볼. 구슬을 튕겨 행운을 잡고 푸짐한 보상을 획득하세요!"
+    },
+    {
+      "name": "무지개 배지",
+      "description": "모든 탐색과 수확의 순간을 기록한 특별한 배지. 마켓에서 원하는 보상으로 교환할 수 있습니다."
+    },
+    {
+      "name": "핀볼 패키지 쿠폰",
+      "description": "핀볼 패키지 구매 시 엄청난 할인 혜택과 푸짐한 보상을 받을 수 있습니다! 쿠폰은 이벤트 기간 동안 1장만 사용할 수 있으니, 사용할 패키지를 신중히 선택해 주세요. 해당 아이템은 이벤트 종료 후 회수됩니다."
+    },
+    {
+      "name": "응원 곡괭이",
+      "description": "응원 곡괭이를 휘둘러 잡초를 제거하고 보물을 획득하세요!"
+    },
+    {
+      "name": "피크닉 럭키박스",
+      "description": "캠핑 파티 이벤트에서 럭키박스를 소모해 뽑기를 진행하면, 이벤트 보상을 획득할 수 있습니다."
+    },
+    {
+      "name": "희귀 캠핑 상자",
+      "description": "캠핑 파티 이벤트에서 오픈 가능하며, 일정 확률로 특가 보상을 획득할 수 있습니다."
+    },
+    {
+      "name": "에픽 캠핑 상자",
+      "description": "캠핑 파티 이벤트에서 오픈 가능하며, 일정 확률로 특가 보상을 획득할 수 있습니다."
+    },
+    {
+      "name": "전설 캠핑 상자",
+      "description": "캠핑 파티 이벤트에서 오픈 가능하며, 일정 확률로 특가 보상을 획득할 수 있습니다."
+    },
+    {
+      "name": "희귀 캠핑 상자",
+      "description": "캠핑 파티 이벤트에서 오픈 가능하며, 일정 확률로 특가 보상을 획득할 수 있습니다."
+    },
+    {
+      "name": "에픽 캠핑 상자",
+      "description": "캠핑 파티 이벤트에서 오픈 가능하며, 일정 확률로 특가 보상을 획득할 수 있습니다."
+    },
+    {
+      "name": "전설 캠핑 상자",
+      "description": "캠핑 파티 이벤트에서 오픈 가능하며, 일정 확률로 특가 보상을 획득할 수 있습니다."
+    },
+    {
+      "name": "럭키박스 쿠폰",
+      "description": "럭키박스 패키지 구매 시 엄청난 할인 혜택과 푸짐한 보상을 받을 수 있습니다! 이벤트가 종료되면 아이템이 회수됩니다."
     }
   ],
   "ja": [
@@ -303,6 +399,54 @@
     {
       "name": "ぴょんぴょんツアー (1日)",
       "description": "使用すると行軍スキン「ぴょんぴょんツアー (1日)」を獲得できます。"
+    },
+    {
+      "name": "レインボーボール",
+      "description": "幸運を呼ぶ限定ボールです。弾ませて、豪華な報酬を獲得しましょう！"
+    },
+    {
+      "name": "レインボーバッジ",
+      "description": "冒険や発見を記念する特別なバッジです。レインボーマーケットで、お好きな報酬と交換できます"
+    },
+    {
+      "name": "ピンボールパック割引券",
+      "description": "ピンボールパック購入時に使用すると特別割引が適用されます。イベント期間中は1枚のみ使用可能です。未使用の割引券はイベント終了後に回収されます"
+    },
+    {
+      "name": "応援ピッケル",
+      "description": "応援ピッケルを振って雑草を取り除きましょう。お宝はすぐそこです！"
+    },
+    {
+      "name": "お花見ミステリーボックス",
+      "description": "キャンプ日和マッチで使用すると、抽選でイベント報酬を獲得できます"
+    },
+    {
+      "name": "レアキャンプ宝箱",
+      "description": "キャンプ日和マッチで開封すると、一定確率で豪華報酬を獲得できます"
+    },
+    {
+      "name": "エピックキャンプ宝箱",
+      "description": "キャンプ日和マッチで開封すると、一定確率で豪華報酬を獲得できます"
+    },
+    {
+      "name": "レジェンドキャンプ宝箱",
+      "description": "キャンプ日和マッチで開封すると、一定確率で豪華報酬を獲得できます"
+    },
+    {
+      "name": "レアキャンプ宝箱",
+      "description": "キャンプ日和マッチで開封すると、一定確率で豪華報酬を獲得できます"
+    },
+    {
+      "name": "エピックキャンプ宝箱",
+      "description": "キャンプ日和マッチで開封すると、一定確率で豪華報酬を獲得できます"
+    },
+    {
+      "name": "レジェンドキャンプ宝箱",
+      "description": "キャンプ日和マッチで開封すると、一定確率で豪華報酬を獲得できます"
+    },
+    {
+      "name": "ミステリークーポン券",
+      "description": "ミステリーボックスの購入時に使用すると、お得な割引が適用され、豪華な報酬を獲得できます。本アイテムはイベント終了後に回収されます"
     }
   ],
   "zh-tw": [
@@ -405,6 +549,54 @@
     {
       "name": "蹦蹦跳跳之旅 (1天)",
       "description": "使用後可獲得行軍外觀「蹦蹦跳跳之旅 (1天)」。"
+    },
+    {
+      "name": "繽紛彈珠",
+      "description": "代表好運的限定彈珠，撞擊好運，贏取豐富獎勵！"
+    },
+    {
+      "name": "繽紛徽章",
+      "description": "記錄每一次探索與收穫的特別徽章，可在市集中兌換心儀獎勵。"
+    },
+    {
+      "name": "彈珠禮包折價券",
+      "description": "可用於購買彈珠禮包時，獲得對應超值折扣進行支付扣抵，獲得豐厚獎勵！活動期間僅可使用一張折扣券，請謹慎選擇所需要使用的禮包，該道具將在活動結束後進行回收"
+    },
+    {
+      "name": "應援鎬",
+      "description": "揮動應援鎬清除雜草，寶物就在這裡！"
+    },
+    {
+      "name": "野餐盲盒",
+      "description": "在露營消消樂活動中，可消耗盲盒進行抽獎，獲得活動獎勵。"
+    },
+    {
+      "name": "稀有露營寶箱",
+      "description": "可在露營消消樂活動中開啟，有機會開出超值獎勵。"
+    },
+    {
+      "name": "紫色露營寶箱",
+      "description": "可在露營消消樂活動中開啟，有機會開出超值獎勵。"
+    },
+    {
+      "name": "傳說露營寶箱",
+      "description": "可在露營消消樂活動中開啟，有機會開出超值獎勵。"
+    },
+    {
+      "name": "稀有露營寶箱",
+      "description": "可在露營消消樂活動中開啟，有機會開出超值獎勵。"
+    },
+    {
+      "name": "紫色露營寶箱",
+      "description": "可在露營消消樂活動中開啟，有機會開出超值獎勵。"
+    },
+    {
+      "name": "傳說露營寶箱",
+      "description": "可在露營消消樂活動中開啟，有機會開出超值獎勵。"
+    },
+    {
+      "name": "盲盒折價券",
+      "description": "購買盲盒禮包時，可用來獲得對應超值折扣優惠及豐富獎勵！道具將在活動結束後回收"
     }
   ],
   "zh-cn": [
@@ -507,6 +699,54 @@
     {
       "name": "蹦蹦跳跳之旅 (1天)",
       "description": "使用后可获得行军外观“蹦蹦跳跳之旅 (1天)”。"
+    },
+    {
+      "name": "缤纷弹珠",
+      "description": "代表好运的限定弹珠，撞击好运，赢取丰厚奖励！"
+    },
+    {
+      "name": "缤纷徽章",
+      "description": "记录每一次探索与收获的特别徽章，可在集市中兑换心仪奖励。"
+    },
+    {
+      "name": "弹珠礼包折扣券",
+      "description": "可用于购买弹珠礼包时，获得对应超值折扣支付，获得丰厚奖励！活动期间仅可使用一张折扣券，请谨慎选择所需要使用的礼包，该道具将在活动结束后进行回收"
+    },
+    {
+      "name": "应援镐",
+      "description": "挥动应援镐清除杂草，宝物就在这里！"
+    },
+    {
+      "name": "野餐盲盒",
+      "description": "可在露营碰碰乐活动中，消耗盲盒进行抽奖，获得活动奖励。"
+    },
+    {
+      "name": "蓝色露营宝箱",
+      "description": "可在露营碰碰乐活动中就开启，有概率开出超值奖励。"
+    },
+    {
+      "name": "紫色露营宝箱",
+      "description": "可在露营碰碰乐活动中就开启，有概率开出超值奖励。"
+    },
+    {
+      "name": "橙色露营宝箱",
+      "description": "可在露营碰碰乐活动中就开启，有概率开出超值奖励。"
+    },
+    {
+      "name": "蓝色露营宝箱",
+      "description": "可在露营碰碰乐活动中就开启，有概率开出超值奖励。"
+    },
+    {
+      "name": "紫色露营宝箱",
+      "description": "可在露营碰碰乐活动中就开启，有概率开出超值奖励。"
+    },
+    {
+      "name": "橙色露营宝箱",
+      "description": "可在露营碰碰乐活动中就开启，有概率开出超值奖励。"
+    },
+    {
+      "name": "盲盒折扣券",
+      "description": "可用于购买盲盒礼包时，获得对应超值折扣支付，获得丰厚奖励！道具将在活动结束后进行回收"
     }
   ],
   "de": [
@@ -609,6 +849,54 @@
     {
       "name": "Hüpftour (1 Tag)",
       "description": "Gewährt das Marsch-Design „Hüpftour (1 Tag)“."
+    },
+    {
+      "name": "Regenbogen-Pinball",
+      "description": "Ein limitierter Pinball, der Glück bringt! Lass ihn hüpfen und gewinne fantastische Belohnungen!"
+    },
+    {
+      "name": "Regenbogen-Abzeichen",
+      "description": "Ein besonderes Abzeichen zur Feier deiner Abenteuer und Entdeckungen. Tausche es auf dem Markt gegen Belohnungen deiner Wahl ein."
+    },
+    {
+      "name": "Pinball-Packung-Rabattcoupon",
+      "description": "Wird für einen Sonderrabatt auf Pinball-Packungen verwendet, um tolle Belohnungen zu erhalten! Während des Events darfst du nur einen Coupon einlösen. Nicht verwendet Coupons werden nach dem Event umgewandelt."
+    },
+    {
+      "name": "Fan-Spitzhacke",
+      "description": "Schwing die Fan-Spitzhacke, um das Gras zu entfernen. Der Schatz ist genau hier!"
+    },
+    {
+      "name": "Picknick-Geheimnistruhe",
+      "description": "Während des Lager-Party-Events verwenden, um für besondere Eventbelohnungen zu ziehen."
+    },
+    {
+      "name": "Seltene Lager-Truhe",
+      "description": "Während des Lager-Party-Events für eine Chance auf wertvolle Belohnungen öffnen."
+    },
+    {
+      "name": "Epische Lager-Truhe",
+      "description": "Während des Lager-Party-Events für eine Chance auf wertvolle Belohnungen öffnen."
+    },
+    {
+      "name": "Legendäre Lager-Truhe",
+      "description": "Während des Lager-Party-Events für eine Chance auf wertvolle Belohnungen öffnen."
+    },
+    {
+      "name": "Seltene Lager-Truhe",
+      "description": "Während des Lager-Party-Events für eine Chance auf wertvolle Belohnungen öffnen."
+    },
+    {
+      "name": "Epische Lager-Truhe",
+      "description": "Während des Lager-Party-Events für eine Chance auf wertvolle Belohnungen öffnen."
+    },
+    {
+      "name": "Legendäre Lager-Truhe",
+      "description": "Während des Lager-Party-Events für eine Chance auf wertvolle Belohnungen öffnen."
+    },
+    {
+      "name": "Geheimnistruhen-Coupon",
+      "description": "Wird für einen Sonderrabatt auf Geheimnistruhen-Packungen verwendet, um tolle Belohnungen zu erhalten! Wird umgewandelt, wenn das Event endet."
     }
   ],
   "ru": [
@@ -711,6 +999,54 @@
     {
       "name": "Прыгучий тур (1 день)",
       "description": "Позволяет получить облик марша «Прыгучий тур (1 день)»."
+    },
+    {
+      "name": "Радужный пинбол",
+      "description": "Пинбол из ограниченной серии, приносящий удачу! Запускайте шарик и выигрывайте потрясающие награды!"
+    },
+    {
+      "name": "Радужный значок",
+      "description": "Особый значок в честь ваших приключений и открытий. Обменяйте на выбранные награды на рынке."
+    },
+    {
+      "name": "Скидочный купон на набор «Пинбол»",
+      "description": "Нужен для активации особой скидки на наборы «Пинбол», из которых можно получить ценные награды! Во время события можно использовать только один купон. После окончания события все неиспользованные купоны будут преобразованы."
+    },
+    {
+      "name": "Кирка фаната",
+      "description": "Машите киркой фаната, чтобы убрать траву. Сокровище рядом!"
+    },
+    {
+      "name": "Загадочная коробка для пикника",
+      "description": "Используйте в событии «Вечеринка на природе» для розыгрыша ценных наград."
+    },
+    {
+      "name": "Редкий походный сундук",
+      "description": "Откройте во время события «Вечеринка на природе» и получите шанс забрать ценные награды."
+    },
+    {
+      "name": "Эпический походный сундук",
+      "description": "Откройте во время события «Вечеринка на природе» и получите шанс забрать ценные награды."
+    },
+    {
+      "name": "Легендарный походный сундук",
+      "description": "Откройте во время события «Вечеринка на природе» и получите шанс забрать ценные награды."
+    },
+    {
+      "name": "Редкий походный сундук",
+      "description": "Откройте во время события «Вечеринка на природе» и получите шанс забрать ценные награды."
+    },
+    {
+      "name": "Эпический походный сундук",
+      "description": "Откройте во время события «Вечеринка на природе» и получите шанс забрать ценные награды."
+    },
+    {
+      "name": "Легендарный походный сундук",
+      "description": "Откройте во время события «Вечеринка на природе» и получите шанс забрать ценные награды."
+    },
+    {
+      "name": "Купон на загадочную коробку",
+      "description": "Дает специальную скидку на наборы с загадочной коробкой — спешите получить отличные награды! По окончании события будет преобразован."
     }
   ],
   "nl": [
@@ -813,6 +1149,54 @@
     {
       "name": "Huppeltocht (1 dag)",
       "description": "Gebruik om de marsskin Huppeltocht (1 dag) te krijgen."
+    },
+    {
+      "name": "Regenboogflipperkogel",
+      "description": "Een exclusieve flipperkogel die geluk brengt! Laat het stuiteren en win geweldige beloningen!"
+    },
+    {
+      "name": "Regenboogbadge",
+      "description": "Een speciale badge die je avonturen en ontdekkingen viert. Wissel deze in op de markt voor beloningen naar keuze."
+    },
+    {
+      "name": "Kortingsbon voor flipperkogelpakket",
+      "description": "Te gebruiken voor een speciale korting op flipperkastpakketten en geweldige beloningen! Slechts één coupon kan tijdens het evenement worden ingewisseld. Ongebruikte coupons worden na het evenement omgezet."
+    },
+    {
+      "name": "Fanpikhouweel",
+      "description": "Zwaai met de fanpikhouweel om het gras weg te halen. De schat ligt hier!"
+    },
+    {
+      "name": "Picknickverrassingskist",
+      "description": "Gebruik het in het 'Kampeerfeest'-evenement om speciale evenementbeloningen te trekken."
+    },
+    {
+      "name": "Zeldzame kampeerkist",
+      "description": "Open het tijdens het 'Kampeerfeest'-evenement om kans te maken op waardevolle beloningen."
+    },
+    {
+      "name": "Epische kampeerkist",
+      "description": "Open het tijdens het 'Kampeerfeest'-evenement om kans te maken op waardevolle beloningen."
+    },
+    {
+      "name": "Legendarische kampeerkist",
+      "description": "Open het tijdens het 'Kampeerfeest'-evenement om kans te maken op waardevolle beloningen."
+    },
+    {
+      "name": "Zeldzame kampeerkist",
+      "description": "Open het tijdens het 'Kampeerfeest'-evenement om kans te maken op waardevolle beloningen."
+    },
+    {
+      "name": "Epische kampeerkist",
+      "description": "Open het tijdens het 'Kampeerfeest'-evenement om kans te maken op waardevolle beloningen."
+    },
+    {
+      "name": "Legendarische kampeerkist",
+      "description": "Open het tijdens het 'Kampeerfeest'-evenement om kans te maken op waardevolle beloningen."
+    },
+    {
+      "name": "Kortingsbon voor verrassingskisten",
+      "description": "Gebruikt voor speciale korting op verrassingskist-pakketten met geweldige beloningen! Wordt omgezet wanneer het evenement afloopt."
     }
   ],
   "fr": [
@@ -915,6 +1299,54 @@
     {
       "name": "Circuit bondissant (1 jour)",
       "description": "Permet d’obtenir l’apparence de marche Circuit bondissant (1 jour)."
+    },
+    {
+      "name": "Flipper arc-en-ciel",
+      "description": "Un flipper en édition limitée qui porte chance ! Laissez la bille rebondir et remportez des récompenses incroyables !"
+    },
+    {
+      "name": "Insigne Arc-en-ciel",
+      "description": "Un insigne spécial célébrant vos aventures et vos découvertes. Échangez-le contre les récompenses de votre choix au marché."
+    },
+    {
+      "name": "Coupon de remise de pack Flipper",
+      "description": "À utiliser pour bénéficier d'une remise spéciale sur les packs Flipper et obtenir de superbes récompenses ! Un seul coupon utilisable au cours de l'événement. Tout coupon non utilisé sera converti à la fin de l'événement."
+    },
+    {
+      "name": "Pioche du fan",
+      "description": "Utilisez la pioche du fan pour débroussailler. Le trésor est juste là !"
+    },
+    {
+      "name": "Boîte-mystère de pique-nique",
+      "description": "À utiliser lors de l'événement « Fête de camping » pour participer au tirage de récompenses spéciales."
+    },
+    {
+      "name": "Coffre de camping rare",
+      "description": "À ouvrir lors de l'événement « Fête de camping » pour tenter de gagner des récompenses précieuses."
+    },
+    {
+      "name": "Coffre de camping épique",
+      "description": "À ouvrir lors de l'événement « Fête de camping » pour tenter de gagner des récompenses précieuses."
+    },
+    {
+      "name": "Coffre de camping légendaire",
+      "description": "À ouvrir lors de l'événement « Fête de camping » pour tenter de gagner des récompenses précieuses."
+    },
+    {
+      "name": "Coffre de camping rare",
+      "description": "À ouvrir lors de l'événement « Fête de camping » pour tenter de gagner des récompenses précieuses."
+    },
+    {
+      "name": "Coffre de camping épique",
+      "description": "À ouvrir lors de l'événement « Fête de camping » pour tenter de gagner des récompenses précieuses."
+    },
+    {
+      "name": "Coffre de camping légendaire",
+      "description": "À ouvrir lors de l'événement « Fête de camping » pour tenter de gagner des récompenses précieuses."
+    },
+    {
+      "name": "Coupon de boîte-mystère",
+      "description": "Permet de profiter d'une réduction spéciale sur les packs de boîte-mystère et d'obtenir de superbes récompenses. Il sera converti à la fin de l'événement."
     }
   ],
   "id": [
@@ -1017,6 +1449,54 @@
     {
       "name": "Tur Melompat (1 hari)",
       "description": "Gunakan untuk memperoleh tampilan pasukan berbaris Tur Melompat (1 hari)."
+    },
+    {
+      "name": "Pinball Pelangi",
+      "description": "Pinball edisi terbatas yang membawa keberuntungan! Biarkan memantul dan menangkan hadiah menakjubkan!"
+    },
+    {
+      "name": "Lencana Pelangi",
+      "description": "Lencana spesial yang merayakan petualangan dan penemuanmu. Tukarkan dengan hadiah pilihanmu di pasar."
+    },
+    {
+      "name": "Kupon Diskon Paket Pinball",
+      "description": "Digunakan untuk diskon khusus pada paket Pinball untuk mendapatkan hadiah hebat! Hanya satu kupon yang dapat ditukar selama event. Kupon yang tidak digunakan akan dikonversi setelah event."
+    },
+    {
+      "name": "Beliung Penggemar",
+      "description": "Ayunkan Beliung Penggemar untuk membersihkan rumput. Harta karun ada di sini!"
+    },
+    {
+      "name": "Kotak Misteri Piknik",
+      "description": "Gunakan dalam event Pesta Berkemah untuk mengundi hadiah event khusus."
+    },
+    {
+      "name": "Peti Berkemah Langka",
+      "description": "Buka selama event Pesta Berkemah untuk mendapatkan peluang menerima hadiah berharga."
+    },
+    {
+      "name": "Peti Berkemah Epik",
+      "description": "Buka selama event Pesta Berkemah untuk mendapatkan peluang menerima hadiah berharga."
+    },
+    {
+      "name": "Peti Berkemah Legendaris",
+      "description": "Buka selama event Pesta Berkemah untuk mendapatkan peluang menerima hadiah berharga."
+    },
+    {
+      "name": "Peti Berkemah Langka",
+      "description": "Buka selama event Pesta Berkemah untuk mendapatkan peluang menerima hadiah berharga."
+    },
+    {
+      "name": "Peti Berkemah Epik",
+      "description": "Buka selama event Pesta Berkemah untuk mendapatkan peluang menerima hadiah berharga."
+    },
+    {
+      "name": "Peti Berkemah Legendaris",
+      "description": "Buka selama event Pesta Berkemah untuk mendapatkan peluang menerima hadiah berharga."
+    },
+    {
+      "name": "Kupon Kotak Misteri",
+      "description": "Digunakan untuk diskon khusus di paket Kotak Misteri guna mendapatkan hadiah! Akan dikonversi ketika event berakhir."
     }
   ],
   "it": [
@@ -1119,6 +1599,54 @@
     {
       "name": "Tour saltellante (1 giorno)",
       "description": "Permette di ottenere l’aspetto della marcia Tour saltellante (1 giorno)."
+    },
+    {
+      "name": "Flippercobaleno",
+      "description": "Un flipper in edizione limitata che porta fortuna! Lascia che la pallina rimbalzi e vinci fantastiche ricompense!"
+    },
+    {
+      "name": "Distintivobaleno",
+      "description": "Uno speciale distintivo che celebra le tue avventure e le tue scoperte. Scambialo al mercato con ricompense a tua scelta."
+    },
+    {
+      "name": "Coupon sconto pacchetto pallina",
+      "description": "Utilizzalo per uno sconto speciale sui pacchetti pallina e ottenere fantastiche ricompense! È possibile utilizzare un solo coupon durante l'evento. Tutti i coupon non utilizzati verranno convertiti al termine dell'evento."
+    },
+    {
+      "name": "Piccone del tifoso",
+      "description": "Usa il piccone del tifoso per ripulire l'erba. Il tesoro è proprio qui!"
+    },
+    {
+      "name": "Scatola misteriosa picnic",
+      "description": "Si usa in Campeggiatori festaioli per estrarre ricompense evento speciali."
+    },
+    {
+      "name": "Forziere campeggio raro",
+      "description": "Apri durante Campeggiatori festaioli per una certa probabilità di ricevere preziose ricompense."
+    },
+    {
+      "name": "Forziere campeggio epico",
+      "description": "Apri durante Campeggiatori festaioli per una certa probabilità di ricevere preziose ricompense."
+    },
+    {
+      "name": "Forziere campeggio leggendario",
+      "description": "Apri durante Campeggiatori festaioli per una certa probabilità di ricevere preziose ricompense."
+    },
+    {
+      "name": "Forziere campeggio raro",
+      "description": "Apri durante Campeggiatori festaioli per una certa probabilità di ricevere preziose ricompense."
+    },
+    {
+      "name": "Forziere campeggio epico",
+      "description": "Apri durante Campeggiatori festaioli per una certa probabilità di ricevere preziose ricompense."
+    },
+    {
+      "name": "Forziere campeggio leggendario",
+      "description": "Apri durante Campeggiatori festaioli per una certa probabilità di ricevere preziose ricompense."
+    },
+    {
+      "name": "Coupon scatola misteriosa",
+      "description": "Si usa per ottenere uno sconto speciale sui pacchetti Scatola misteriosa, ottenendo grandiose ricompense! Verrà convertito al termine dell’evento."
     }
   ],
   "pl": [
@@ -1221,6 +1749,54 @@
     {
       "name": "Skoczna wycieczka (1 dzień)",
       "description": "Pozwala zdobyć wygląd marszu „Skoczna wycieczka (1 dzień)”."
+    },
+    {
+      "name": "Tęczowy flipper",
+      "description": "Limitowana, szczęśliwa kulka! Niech się toczy i przynosi niesamowite nagrody!"
+    },
+    {
+      "name": "Tęczowa odznaka",
+      "description": "Specjalna odznaka upamiętniająca twoje przygody i odkrycia. Wymień ją na wybrane nagrody na rynku."
+    },
+    {
+      "name": "Kupon zniżkowy pakietu flipperów",
+      "description": "Służy do specjalnej zniżki na pakiety fliperki, dzięki którym otrzymasz świetne nagrody! Podczas wydarzenia można wykorzystać tylko jeden kupon. Wszystkie nieużyte kupony zostaną zamienione po zakończeniu wydarzenia."
+    },
+    {
+      "name": "Kilof kibica",
+      "description": "Zamachnij się kilofem kibica, by wyczyścić trawę. Skarb jest właśnie tutaj!"
+    },
+    {
+      "name": "Tajemnicza skrzynka piknikowa",
+      "description": "Użyj podczas wydarzenia Impreza Biwakowa, by losować specjalne nagrody wydarzenia."
+    },
+    {
+      "name": "Rzadka skrzynia biwakowa",
+      "description": "Otwórz podczas wydarzenia Impreza Biwakowa, by mieć szansę na otrzymanie cennych nagród."
+    },
+    {
+      "name": "Niesamowita skrzynia biwakowa",
+      "description": "Otwórz podczas wydarzenia Impreza Biwakowa, by mieć szansę na otrzymanie cennych nagród."
+    },
+    {
+      "name": "Legendarna skrzynia biwakowa",
+      "description": "Otwórz podczas wydarzenia Impreza Biwakowa, by mieć szansę na otrzymanie cennych nagród."
+    },
+    {
+      "name": "Rzadka skrzynia biwakowa",
+      "description": "Otwórz podczas wydarzenia Impreza Biwakowa, by mieć szansę na otrzymanie cennych nagród."
+    },
+    {
+      "name": "Niesamowita skrzynia biwakowa",
+      "description": "Otwórz podczas wydarzenia Impreza Biwakowa, by mieć szansę na otrzymanie cennych nagród."
+    },
+    {
+      "name": "Legendarna skrzynia biwakowa",
+      "description": "Otwórz podczas wydarzenia Impreza Biwakowa, by mieć szansę na otrzymanie cennych nagród."
+    },
+    {
+      "name": "Kupon tajemniczej skrzynki",
+      "description": "Służy do uzyskania specjalnej zniżki na pakiety tajemniczych skrzynek, dzięki którym otrzymasz świetne nagrody! Zostanie przekształcony po zakończeniu wydarzenia."
     }
   ],
   "pt": [
@@ -1323,6 +1899,54 @@
     {
       "name": "Passeio Saltitante (1 dia)",
       "description": "Use para obter a aparência de marcha Passeio Saltitante (1 dia)."
+    },
+    {
+      "name": "Pinball Arco-Íris",
+      "description": "Pinball de edição limitada que dá sorte! Deixe a bolinha rolar e ganhe recompensas incríveis!"
+    },
+    {
+      "name": "Distintivo Arco-Íris",
+      "description": "Distintivo especial para celebrar suas aventuras e descobertas. Troque-o por recompensas à sua escolha no mercado."
+    },
+    {
+      "name": "Cupom de Desconto do Pacote de Pinball",
+      "description": "Use este cupom para obter um desconto especial em pacotes de Pinball e ganhar recompensas ótimas! Só é possível resgatar um cupom durante o evento. Após o fim do evento, cupons não usados serão convertidos."
+    },
+    {
+      "name": "Picareta de Torcedor",
+      "description": "Use a Picareta de Torcedor para remover a grama. O tesouro está bem aqui!"
+    },
+    {
+      "name": "Caixa Misteriosa de Piquenique",
+      "description": "Use no evento Diversão no Acampamento para sortear recompensas especiais do evento."
+    },
+    {
+      "name": "Baú Raro de Acampamento",
+      "description": "Abra durante o evento Diversão no Acampamento para ter a chance de receber recompensas valiosas."
+    },
+    {
+      "name": "Baú Épico de Acampamento",
+      "description": "Abra durante o evento Diversão no Acampamento para ter a chance de receber recompensas valiosas."
+    },
+    {
+      "name": "Baú Lendário de Acampamento",
+      "description": "Abra durante o evento Diversão no Acampamento para ter a chance de receber recompensas valiosas."
+    },
+    {
+      "name": "Baú Raro de Acampamento",
+      "description": "Abra durante o evento Diversão no Acampamento para ter a chance de receber recompensas valiosas."
+    },
+    {
+      "name": "Baú Épico de Acampamento",
+      "description": "Abra durante o evento Diversão no Acampamento para ter a chance de receber recompensas valiosas."
+    },
+    {
+      "name": "Baú Lendário de Acampamento",
+      "description": "Abra durante o evento Diversão no Acampamento para ter a chance de receber recompensas valiosas."
+    },
+    {
+      "name": "Cupom de Caixa Misteriosa",
+      "description": "Usado para obter um desconto especial em pacotes de Caixa Misteriosa e ganhar recompensas! Quando o evento terminar, ele será convertido."
     }
   ],
   "es": [
@@ -1425,6 +2049,54 @@
     {
       "name": "Tour Saltarín (1 día)",
       "description": "Se usa para obtener la apariencia de marcha Tour Saltarín (1 día)."
+    },
+    {
+      "name": "Bola de pinball arcoíris",
+      "description": "¡Una bola de pinball de edición limitada que trae buena suerte! ¡Déjala rebotar y gana recompensas increíbles!"
+    },
+    {
+      "name": "Insignia arcoíris",
+      "description": "Una insignia especial que celebra tus aventuras y descubrimientos. Intercámbiala en el mercado por las recompensas que prefieras."
+    },
+    {
+      "name": "Cupón de descuento de paquete de pinball",
+      "description": "¡Úsalo para obtener un descuento especial en paquetes de pinball y conseguir grandes recompensas! Solo se puede canjear un cupón durante el evento. Los cupones sin usar se convertirán al terminar el evento."
+    },
+    {
+      "name": "Pico del fan",
+      "description": "Usa el pico del fan para despejar el césped. ¡El tesoro está justo aquí!"
+    },
+    {
+      "name": "Caja misteriosa de pícnic",
+      "description": "Úsala en el evento Fiesta de campamento para participar en un sorteo de recompensas especiales del evento."
+    },
+    {
+      "name": "Cofre de campamento inusual",
+      "description": "Ábrelo durante el evento Fiesta de campamento para tener la oportunidad de recibir recompensas valiosas."
+    },
+    {
+      "name": "Cofre de campamento épico",
+      "description": "Ábrelo durante el evento Fiesta de campamento para tener la oportunidad de recibir recompensas valiosas."
+    },
+    {
+      "name": "Cofre de campamento legendario",
+      "description": "Ábrelo durante el evento Fiesta de campamento para tener la oportunidad de recibir recompensas valiosas."
+    },
+    {
+      "name": "Cofre de campamento inusual",
+      "description": "Ábrelo durante el evento Fiesta de campamento para tener la oportunidad de recibir recompensas valiosas."
+    },
+    {
+      "name": "Cofre de campamento épico",
+      "description": "Ábrelo durante el evento Fiesta de campamento para tener la oportunidad de recibir recompensas valiosas."
+    },
+    {
+      "name": "Cofre de campamento legendario",
+      "description": "Ábrelo durante el evento Fiesta de campamento para tener la oportunidad de recibir recompensas valiosas."
+    },
+    {
+      "name": "Cupón de caja misteriosa",
+      "description": "Se usa para obtener un descuento especial en paquetes de cajas misteriosas y conseguir grandes recompensas. Se convertirá cuando termine el evento."
     }
   ],
   "sv": [
@@ -1527,6 +2199,54 @@
     {
       "name": "Hoppande rundtur (1 dag)",
       "description": "Använd för att få marschutseendet Hoppande rundtur (1 dag)."
+    },
+    {
+      "name": "Regnbågskula",
+      "description": "En tursam flipperkula i begränsad upplaga! Låt den studsa och vinn fantastiska belöningar!"
+    },
+    {
+      "name": "Regnbågsmärke",
+      "description": "Ett speciellt märke som hyllar dina äventyr och upptäckter. Byt det mot valfria belöningar på marknaden."
+    },
+    {
+      "name": "Rabattkupong för flipperkulpaket",
+      "description": "Används för att få en särskild rabatt på flipperkulpaket som ger fantastiska belöningar! Endast en kupong kan utnyttjas under eventet. Oanvända kuponger kommer att konverteras efter eventet."
+    },
+    {
+      "name": "Supporterhacka",
+      "description": "Svinga supporterhackan för att rensa bort gräset. Skatten är här!"
+    },
+    {
+      "name": "Mystisk picknickkista",
+      "description": "Använd i campingfesteventet för att delta i en utlottning av speciella eventbelöningar."
+    },
+    {
+      "name": "Sällsynt campingkista",
+      "description": "Öppna under campingfesten för att ha chans att få värdefulla belöningar."
+    },
+    {
+      "name": "Episk campingkista",
+      "description": "Öppna under campingfesten för att ha chans att få värdefulla belöningar."
+    },
+    {
+      "name": "Legendarisk campingkista",
+      "description": "Öppna under campingfesten för att ha chans att få värdefulla belöningar."
+    },
+    {
+      "name": "Sällsynt campingkista",
+      "description": "Öppna under campingfesten för att ha chans att få värdefulla belöningar."
+    },
+    {
+      "name": "Episk campingkista",
+      "description": "Öppna under campingfesten för att ha chans att få värdefulla belöningar."
+    },
+    {
+      "name": "Legendarisk campingkista",
+      "description": "Öppna under campingfesten för att ha chans att få värdefulla belöningar."
+    },
+    {
+      "name": "Mystisk kistkupong",
+      "description": "Används för att få särskild rabatt på paket med mystiska kistor som ger fantastiska belöningar! Konverteras när eventet är slut."
     }
   ],
   "th": [
@@ -1629,6 +2349,54 @@
     {
       "name": "ทัวร์กระโดดโลดเต้น (1 วัน)",
       "description": "ใช้เพื่อรับสกินเดินทัพ ทัวร์กระโดดโลดเต้น (1 วัน)"
+    },
+    {
+      "name": "ลูกบอลเรนโบว์",
+      "description": "ลูกบอลพินบอลสุดพิเศษแบบจำกัดที่นำโชคมาให้! ปล่อยให้มันกระดอนและคว้ารางวัลสุดคุ้ม!"
+    },
+    {
+      "name": "ตราเรนโบว์",
+      "description": "ตราสัญลักษณ์พิเศษที่บันทึกทุกการผจญภัยและการค้นพบของคุณ สามารถนำไปแลกของรางวัลที่ต้องการได้ที่ตลาด"
+    },
+    {
+      "name": "คูปองส่วนลดแพ็กลูกบอล",
+      "description": "ใช้เพื่อรับส่วนลดพิเศษสำหรับแพ็กลูกบอลเพื่อรับรางวัลสุดคุ้ม! ใช้ได้เพียงหนึ่งคูปองต่อหนึ่งอีเวนต์ คูปองที่ไม่ได้ใช้จะถูกแปลงหลังอีเวนต์สิ้นสุด"
+    },
+    {
+      "name": "อีเต้อของแฟนบอล",
+      "description": "เหวี่ยงอีเต้อของแฟนบอลเพื่อเคลียร์หญ้า สมบัติอยู่ตรงนี้!"
+    },
+    {
+      "name": "กล่องปริศนาปิกนิก",
+      "description": "ใช้ในอีเวนต์ปาร์ตี้แคมป์ปิ้งเพื่อจับฉลากรางวัลอีเวนต์พิเศษ"
+    },
+    {
+      "name": "หีบแคมป์ปิ้งหายาก",
+      "description": "เปิดในอีเวนต์ปาร์ตี้แคมป์ปิ้งเพื่อมีโอกาสรับรางวัลอันมีค่า"
+    },
+    {
+      "name": "หีบแคมป์ปิ้งยิ่งใหญ่",
+      "description": "เปิดในอีเวนต์ปาร์ตี้แคมป์ปิ้งเพื่อมีโอกาสรับรางวัลอันมีค่า"
+    },
+    {
+      "name": "หีบแคมป์ปิ้งตำนาน",
+      "description": "เปิดในอีเวนต์ปาร์ตี้แคมป์ปิ้งเพื่อมีโอกาสรับรางวัลอันมีค่า"
+    },
+    {
+      "name": "หีบแคมป์ปิ้งหายาก",
+      "description": "เปิดในอีเวนต์ปาร์ตี้แคมป์ปิ้งเพื่อมีโอกาสรับรางวัลอันมีค่า"
+    },
+    {
+      "name": "หีบแคมป์ปิ้งยิ่งใหญ่",
+      "description": "เปิดในอีเวนต์ปาร์ตี้แคมป์ปิ้งเพื่อมีโอกาสรับรางวัลอันมีค่า"
+    },
+    {
+      "name": "หีบแคมป์ปิ้งตำนาน",
+      "description": "เปิดในอีเวนต์ปาร์ตี้แคมป์ปิ้งเพื่อมีโอกาสรับรางวัลอันมีค่า"
+    },
+    {
+      "name": "คูปองกล่องลึกลับ",
+      "description": "ใช้เพื่อรับส่วนลดพิเศษสำหรับแพ็กกล่องปริศนาเพื่อรับรางวัลสุดคุ้ม! ไอเทมจะถูกแปลงเมื่ออีเวนต์สิ้นสุดลง"
     }
   ],
   "tr": [
@@ -1731,6 +2499,54 @@
     {
       "name": "Zıp Zıp Turu (1 gün)",
       "description": "Zıp Zıp Turu (1 gün) yürüyüş görünümünü elde etmek için kullanılır."
+    },
+    {
+      "name": "Gökkuşağı Tilt Topu",
+      "description": "Sınırlı sayıda üretilmiş şans getiren bir tilt topu! Topu zıplat ve muhteşem ödüller kazan!"
+    },
+    {
+      "name": "Gökkuşağı Rozeti",
+      "description": "Maceralarını ve keşiflerini simgeleyen özel bir rozet. Onu pazarda istediğin ödüllerle takas et."
+    },
+    {
+      "name": "Tilt Topu Paketi İndirim Kuponu",
+      "description": "Harika ödüller almak için Tilt Topu paketlerindeki özel indirimde kullanılır! Etkinlik sırasında sadece bir kupon alınabilir. Kullanılmayan kuponlar etkinlikten sonra dönüştürülür."
+    },
+    {
+      "name": "Taraftar Kazması",
+      "description": "Taraftar Kazmasını sallayarak çimleri temizle. Gerçek hazine tam burada!"
+    },
+    {
+      "name": "Piknik Gizemli Kutusu",
+      "description": "Özel etkinlik ödülleri çekmek için Kamp Partisi etkinliğinde kullan."
+    },
+    {
+      "name": "Nadir Kamp Sandığı",
+      "description": "Değerli ödüller alma şansı için Kamp Partisi etkinliği sırasında aç."
+    },
+    {
+      "name": "Destansı Kamp Sandığı",
+      "description": "Değerli ödüller alma şansı için Kamp Partisi etkinliği sırasında aç."
+    },
+    {
+      "name": "Efsanevi Kamp Sandığı",
+      "description": "Değerli ödüller alma şansı için Kamp Partisi etkinliği sırasında aç."
+    },
+    {
+      "name": "Nadir Kamp Sandığı",
+      "description": "Değerli ödüller alma şansı için Kamp Partisi etkinliği sırasında aç."
+    },
+    {
+      "name": "Destansı Kamp Sandığı",
+      "description": "Değerli ödüller alma şansı için Kamp Partisi etkinliği sırasında aç."
+    },
+    {
+      "name": "Efsanevi Kamp Sandığı",
+      "description": "Değerli ödüller alma şansı için Kamp Partisi etkinliği sırasında aç."
+    },
+    {
+      "name": "Gizemli Kutu Kuponu",
+      "description": "Gizemli Kutu paketlerindeki özel indirimden yararlanarak harika ödüller almak için kullanılır! Etkinlik sona erdiğinde dönüştürülür."
     }
   ],
   "ms": [
@@ -1833,6 +2649,54 @@
     {
       "name": "Jelajah Melompat (1 hari)",
       "description": "Gunakan untuk mendapatkan rupa perarakan Jelajah Melompat (1 hari)."
+    },
+    {
+      "name": "Pinbol Pelangi",
+      "description": "Bola pin edisi terhad yang membawa tuah! Lantunkannya dan menangi ganjaran hebat!"
+    },
+    {
+      "name": "Lencana Pelangi",
+      "description": "Lencana istimewa yang meraikan pengembaraan dan penemuan anda. Tukarkannya untuk ganjaran pilihan anda di pasaran."
+    },
+    {
+      "name": "Kupon Diskaun Pek Pinbol",
+      "description": "Digunakan untuk diskaun khas pada pek Pinball untuk mendapat ganjaran hebat! Hanya satu kupon boleh ditebus semasa acara. Sebarang kupon yang tidak digunakan akan ditukar selepas acara."
+    },
+    {
+      "name": "Cangkul Burung Penyokong",
+      "description": "Hayunkan Cangkul Burung Penyokong untuk menghapuskan rumput. Harta karun ada di sini!"
+    },
+    {
+      "name": "Kotak Misteri Piknik",
+      "description": "Gunakan dalam acara Parti Berkhemah untuk cabutan ganjaran acara khas."
+    },
+    {
+      "name": "Peti Berkhemah Nadir",
+      "description": "Buka semasa acara Parti Berkhemah untuk berpeluang menerima ganjaran berharga."
+    },
+    {
+      "name": "Peti Berkhemah Epik",
+      "description": "Buka semasa acara Parti Berkhemah untuk berpeluang menerima ganjaran berharga."
+    },
+    {
+      "name": "Peti Berkhemah Legenda",
+      "description": "Buka semasa acara Parti Berkhemah untuk berpeluang menerima ganjaran berharga."
+    },
+    {
+      "name": "Peti Berkhemah Nadir",
+      "description": "Buka semasa acara Parti Berkhemah untuk berpeluang menerima ganjaran berharga."
+    },
+    {
+      "name": "Peti Berkhemah Epik",
+      "description": "Buka semasa acara Parti Berkhemah untuk berpeluang menerima ganjaran berharga."
+    },
+    {
+      "name": "Peti Berkhemah Legenda",
+      "description": "Buka semasa acara Parti Berkhemah untuk berpeluang menerima ganjaran berharga."
+    },
+    {
+      "name": "Kupon Kotak Misteri",
+      "description": "Digunakan untuk diskaun khas pada pek Kotak Misteri untuk dapatkan ganjaran hebat! Ia akan ditukar apabila acara tamat."
     }
   ],
   "ar": [
@@ -1935,6 +2799,54 @@
     {
       "name": "جولة القفز (يوم واحد)",
       "description": "يُستخدم للحصول على مظهر المسير «جولة القفز (يوم واحد)»."
+    },
+    {
+      "name": "كرة الدبابيس بألوان قوس قزح",
+      "description": "كرة دبابيس محدودة الإصدار تجلب الحظ! أطلقها لترتد وتفوز بمكافآت رائعة!"
+    },
+    {
+      "name": "شارة قوس قزح",
+      "description": "شارة خاصة تحتفي بمغامراتك واكتشافاتك. استبدلها في السوق بمكافآت من اختيارك."
+    },
+    {
+      "name": "قسيمة خصم حزمة كرات الدبابيس",
+      "description": "تُستخدم للحصول على خصم خاص على حزم كرات الدبابيس ومكافآت رائعة! يمكن استخدام قسيمة واحدة فقط خلال الفعالية. تُحوَّل القسائم غير المستخدمة بعد انتهاء الفعالية."
+    },
+    {
+      "name": "معول المشجع",
+      "description": "استخدم معول المشجع لإزالة العشب. الكنز هنا!"
+    },
+    {
+      "name": "صندوق النزهة الغامض",
+      "description": "استخدمه في فعالية حفلة التخييم للسحب على مكافآت خاصة بالفعالية."
+    },
+    {
+      "name": "صندوق تخييم نادر",
+      "description": "افتحه خلال فعالية حفلة التخييم لتحصل على فرصة للفوز بمكافآت قيّمة."
+    },
+    {
+      "name": "صندوق تخييم ملحمي",
+      "description": "افتحه خلال فعالية حفلة التخييم لتحصل على فرصة للفوز بمكافآت قيّمة."
+    },
+    {
+      "name": "صندوق تخييم أسطوري",
+      "description": "افتحه خلال فعالية حفلة التخييم لتحصل على فرصة للفوز بمكافآت قيّمة."
+    },
+    {
+      "name": "صندوق تخييم نادر",
+      "description": "افتحه خلال فعالية حفلة التخييم لتحصل على فرصة للفوز بمكافآت قيّمة."
+    },
+    {
+      "name": "صندوق تخييم ملحمي",
+      "description": "افتحه خلال فعالية حفلة التخييم لتحصل على فرصة للفوز بمكافآت قيّمة."
+    },
+    {
+      "name": "صندوق تخييم أسطوري",
+      "description": "افتحه خلال فعالية حفلة التخييم لتحصل على فرصة للفوز بمكافآت قيّمة."
+    },
+    {
+      "name": "قسيمة الصندوق الغامض",
+      "description": "تُستخدم للحصول على خصم خاص على حزم الصندوق الغامض ومكافآت رائعة! تُحوَّل عند انتهاء الفعالية."
     }
   ],
   "vi": [
@@ -2037,6 +2949,54 @@
     {
       "name": "Chuyến Đi Nhảy Nhót (1 ngày)",
       "description": "Dùng để nhận ngoại hình hành quân Chuyến Đi Nhảy Nhót (1 ngày)."
+    },
+    {
+      "name": "Bi pinball cầu vồng",
+      "description": "Viên bi pinball phiên bản giới hạn mang lại may mắn! Hãy để viên bi nảy và giành những phần thưởng hấp dẫn!"
+    },
+    {
+      "name": "Huy hiệu cầu vồng",
+      "description": "Huy hiệu đặc biệt kỷ niệm những chuyến phiêu lưu và khám phá của bạn. Đổi huy hiệu tại chợ để nhận phần thưởng bạn chọn."
+    },
+    {
+      "name": "Phiếu giảm giá gói pinball",
+      "description": "Dùng để nhận ưu đãi đặc biệt cho gói pinball và những phần thưởng hấp dẫn! Chỉ được sử dụng một phiếu trong sự kiện. Phiếu chưa sử dụng sẽ được chuyển đổi sau khi sự kiện kết thúc."
+    },
+    {
+      "name": "Cuốc của cổ động viên",
+      "description": "Vung cuốc của cổ động viên để dọn cỏ. Kho báu ở ngay đây!"
+    },
+    {
+      "name": "Hộp bí ẩn dã ngoại",
+      "description": "Dùng trong sự kiện Tiệc cắm trại để rút các phần thưởng đặc biệt của sự kiện."
+    },
+    {
+      "name": "Rương cắm trại hiếm",
+      "description": "Mở trong sự kiện Tiệc cắm trại để có cơ hội nhận phần thưởng giá trị."
+    },
+    {
+      "name": "Rương cắm trại sử thi",
+      "description": "Mở trong sự kiện Tiệc cắm trại để có cơ hội nhận phần thưởng giá trị."
+    },
+    {
+      "name": "Rương cắm trại huyền thoại",
+      "description": "Mở trong sự kiện Tiệc cắm trại để có cơ hội nhận phần thưởng giá trị."
+    },
+    {
+      "name": "Rương cắm trại hiếm",
+      "description": "Mở trong sự kiện Tiệc cắm trại để có cơ hội nhận phần thưởng giá trị."
+    },
+    {
+      "name": "Rương cắm trại sử thi",
+      "description": "Mở trong sự kiện Tiệc cắm trại để có cơ hội nhận phần thưởng giá trị."
+    },
+    {
+      "name": "Rương cắm trại huyền thoại",
+      "description": "Mở trong sự kiện Tiệc cắm trại để có cơ hội nhận phần thưởng giá trị."
+    },
+    {
+      "name": "Phiếu hộp bí ẩn",
+      "description": "Dùng để nhận ưu đãi đặc biệt cho gói hộp bí ẩn và những phần thưởng hấp dẫn! Vật phẩm sẽ được chuyển đổi khi sự kiện kết thúc."
     }
   ],
   "nb": [
@@ -2139,6 +3099,54 @@
     {
       "name": "Hoppetur (1 dag)",
       "description": "Bruk for å få marsjutseendet Hoppetur (1 dag)."
+    },
+    {
+      "name": "Regnbueflipperkule",
+      "description": "En flipperkule i begrenset opplag som bringer lykke! La den sprette og vinn flotte belønninger!"
+    },
+    {
+      "name": "Regnbuemerke",
+      "description": "Et spesielt merke som feirer eventyrene og oppdagelsene dine. Bytt det mot belønningene du ønsker på markedet."
+    },
+    {
+      "name": "Rabattkupong for flipperkulepakke",
+      "description": "Brukes til å få en spesialrabatt på flipperkulepakker og flotte belønninger! Bare én kupong kan brukes under arrangementet. Ubrukte kuponger blir omgjort etter arrangementet."
+    },
+    {
+      "name": "Supporterhakke",
+      "description": "Sving supporterhakken for å fjerne gresset. Skatten er rett her!"
+    },
+    {
+      "name": "Mystisk piknikboks",
+      "description": "Brukes under campingfesten til å trekke spesielle arrangementsbelønninger."
+    },
+    {
+      "name": "Sjelden campingkiste",
+      "description": "Åpnes under campingfesten for en sjanse til å få verdifulle belønninger."
+    },
+    {
+      "name": "Episk campingkiste",
+      "description": "Åpnes under campingfesten for en sjanse til å få verdifulle belønninger."
+    },
+    {
+      "name": "Legendarisk campingkiste",
+      "description": "Åpnes under campingfesten for en sjanse til å få verdifulle belønninger."
+    },
+    {
+      "name": "Sjelden campingkiste",
+      "description": "Åpnes under campingfesten for en sjanse til å få verdifulle belønninger."
+    },
+    {
+      "name": "Episk campingkiste",
+      "description": "Åpnes under campingfesten for en sjanse til å få verdifulle belønninger."
+    },
+    {
+      "name": "Legendarisk campingkiste",
+      "description": "Åpnes under campingfesten for en sjanse til å få verdifulle belønninger."
+    },
+    {
+      "name": "Kupong for mystisk boks",
+      "description": "Brukes til å få en spesialrabatt på pakker med mystiske bokser og flotte belønninger! Blir omgjort når arrangementet avsluttes."
     }
   ]
 }

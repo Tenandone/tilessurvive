@@ -21,7 +21,7 @@ function rankRange(h,from,to){
  const boundary=rank=>counts.slice(0,rank).reduce((a,b)=>a+b,0);
  return interval(rows.map((r,i)=>({level:i+1,quantity:r.cost?.quantity,recordId:r.clientRowId})),boundary(from),boundary(to));
 }
-function gearRange(h,from,to){return interval(h.exclusiveGear.levels.map(r=>({level:r.level,quantity:r.cost?.quantity,recordId:r.clientRowId})),from,to);}
+function gearRange(h,from,to){const profile=require('../../data/exclusive-gear-266.json').profiles.find(p=>p.clientId===h.clientId);assert(profile,'Missing hero-specific gear');const result=require('../../js/exclusive-gear-266').calculate(profile,{owned:from!==null,stars:from===null?0:from,step:0},to,0);return{status:result.required===0?'confirmed-zero':'confirmed',value:result.required,knownSubtotal:result.required,unknownRecordIds:[],recordIds:profile.states.slice(result.fromIndex+1,result.targetIndex+1).map(r=>r.clientRowId)};}
 function skillRange(s,from,to){
  assert(s.automaticUpgrade===false,'Automatic skills are not manual upgrades');
  assert(Number.isInteger(from)&&Number.isInteger(to)&&from>=s.configuredLevelRange.min&&to>=from&&to<=s.configuredLevelRange.max,'Invalid skill level');
@@ -35,6 +35,6 @@ function projectHero(id,data=Data.data){
   growth:rankIds.map(rank=>({rank,steps:h.growth.rankRows.filter(r=>r.rank===rank).length,incremental:rankRange(h,rank-1,rank),cumulative:rankRange(h,0,rank)})),
   growthExample:rankRange(h,3,rankIds.at(-1)),
   skills:manual.map(s=>({skill:s,total:skillRange(s,s.configuredLevelRange.min,s.configuredLevelRange.max),example:skillRange(s,1,10)})),
-  gear:{total:gearRange(h,0,h.exclusiveGear.levels.at(-1).level),fromOne:gearRange(h,1,h.exclusiveGear.levels.at(-1).level),example:gearRange(h,10,h.exclusiveGear.levels.at(-1).level),unchanged:gearRange(h,10,10)}};
+  gear:{maxStars:10,total:gearRange(h,null,10),activated:gearRange(h,0,10),fromOne:gearRange(h,1,10),example:gearRange(h,8,10),unchanged:gearRange(h,10,10)}};
 }
 module.exports={interval,rankRange,gearRange,skillRange,projectHero};

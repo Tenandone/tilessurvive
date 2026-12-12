@@ -1,0 +1,216 @@
+{
+  "profiles": [
+    {
+      "type": "turtle",
+      "item": "gear",
+      "rate": 600000,
+      "days": [
+        1,
+        5,
+        7
+      ],
+      "weeks": [
+        "3",
+        "4–5",
+        "6–11"
+      ]
+    },
+    {
+      "type": "turtle",
+      "item": "gear",
+      "rate": 1200000,
+      "days": [
+        1,
+        5,
+        7
+      ],
+      "weeks": [
+        "12",
+        "15",
+        "17"
+      ]
+    },
+    {
+      "type": "turtle",
+      "item": "fuel",
+      "rate": 56000,
+      "days": [
+        2,
+        6,
+        7
+      ],
+      "weeks": [
+        "17"
+      ]
+    },
+    {
+      "type": "duel",
+      "item": "gear",
+      "rate": 266600,
+      "days": [
+        1,
+        5
+      ],
+      "weeks": []
+    },
+    {
+      "type": "duel",
+      "item": "fuel",
+      "rate": 13500,
+      "days": [
+        2,
+        6
+      ],
+      "weeks": []
+    }
+  ],
+  "text": {
+    "en": {
+      "turtle": "Turbo Turtle",
+      "duel": "Alliance Duel",
+      "week": "Week {0}",
+      "gear": "Consume {0} Hero Signature Gear Fragment(s).",
+      "fuel": "Use Nuclear Fuel x{0}"
+    },
+    "ko": {
+      "turtle": "거북이 경주",
+      "duel": "동맹 대결",
+      "week": "{0}주차",
+      "gear": "영웅 전용 장비 조각 {0}개 소모",
+      "fuel": "핵연료 {0}개 소모"
+    },
+    "ja": {
+      "turtle": "走るカメさん",
+      "duel": "同盟対決",
+      "week": "{0}週目",
+      "gear": "英雄専用装備の欠片を{0}個消費",
+      "fuel": "核燃料を{0}個消費する"
+    },
+    "zh-tw": {
+      "turtle": "小龜快跑",
+      "duel": "聯盟對決",
+      "week": "第{0}週",
+      "gear": "消耗{0}個英雄專屬裝備碎片",
+      "fuel": "消耗{0}個核燃料"
+    },
+    "de": {
+      "turtle": "Turbo-Schildkröte",
+      "duel": "Allianzkampf",
+      "week": "Woche {0}",
+      "gear": "Verbrauche {0} Fragment(e) für Prestige-Ausrüstung von Helden.",
+      "fuel": "Verwende Kernbrennstoff x{0}"
+    },
+    "ru": {
+      "turtle": "Турбочерепашка",
+      "duel": "Дуэль союза",
+      "week": "Неделя {0}",
+      "gear": "Потратьте фрагменты особого снаряжения героя ×{0}.",
+      "fuel": "Используйте ядерное топливо: {0}"
+    },
+    "zh-cn": {
+      "turtle": "小龟快跑",
+      "duel": "联盟对决",
+      "week": "第{0}周",
+      "gear": "消耗{0}个英雄专武碎片",
+      "fuel": "消耗{0}个核燃料"
+    },
+    "ar": {
+      "turtle": "سباق السلاحف",
+      "duel": "مواجهة التحالفات",
+      "week": "الأسبوع {0}",
+      "gear": "استهلاك {0} من شظايا المعدات الخاصة",
+      "fuel": "استهلاك {0} من الوقود النووي"
+    },
+    "nl": {
+      "turtle": "Turboschildpad",
+      "duel": "Alliantiestrijd",
+      "week": "Week {0}",
+      "gear": "Verbruik {0} speciale heldenuitrustingsfragment(en).",
+      "fuel": "Nucleaire brandstof gebruiken x{0}"
+    },
+    "fr": {
+      "turtle": "Tortue turbo",
+      "duel": "Clash des Alliances",
+      "week": "Semaine {0}",
+      "gear": "Utilisez {0} fragment(s) d'équipement spécial de héros.",
+      "fuel": "Utilisez du combustible nucléaire x{0}"
+    },
+    "id": {
+      "turtle": "Kura-Kura Turbo",
+      "duel": "Duel Aliansi",
+      "week": "Minggu {0}",
+      "gear": "Gunakan {0} Fragmen Perlengkapan Signature Hero.",
+      "fuel": "Gunakan Bahan Bakar Nuklir x{0}"
+    },
+    "it": {
+      "turtle": "Turbo tartaruga",
+      "duel": "Scontro tra Alleanze",
+      "week": "Settimana {0}",
+      "gear": "Consuma {0} frammento/i equipaggiamento speciale eroe.",
+      "fuel": "Usa combustibile nucleare x{0}"
+    },
+    "pl": {
+      "turtle": "Turbożółw",
+      "duel": "Starcie Sojuszu",
+      "week": "Tydzień {0}",
+      "gear": "Zużyj następującą liczbę fragmentów sprzętu rozpoznawczego bohatera: {0}.",
+      "fuel": "Użyj paliwa jądrowego ×{0}"
+    },
+    "pt": {
+      "turtle": "Tartaruga Turbo",
+      "duel": "Confronto de Alianças",
+      "week": "Semana {0}",
+      "gear": "Use {0} Fragmento(s) de Equipamento Característico de Herói.",
+      "fuel": "Use Combustível Nuclear x{0}"
+    },
+    "es": {
+      "turtle": "Turbotortuga",
+      "duel": "Enfrentamiento de alianzas",
+      "week": "Semana {0}",
+      "gear": "Consumir {0} fragmento(s) de equipo distintivo de héroe.",
+      "fuel": "Usa combustible nuclear x{0}"
+    },
+    "sv": {
+      "turtle": "Turbosköldpaddan",
+      "duel": "Allianskonflikt",
+      "week": "Vecka {0}",
+      "gear": "Använd {0} fragment av hjältars signaturutrustning.",
+      "fuel": "Använd kärnbränsle x{0}"
+    },
+    "th": {
+      "turtle": "เต่าเทอร์โบ",
+      "duel": "การต่อสู้ของพันธมิตร",
+      "week": "สัปดาห์ {0}",
+      "gear": "ใช้เศษอุปกรณ์ลายเซ็นของฮีโร่ {0} ชิ้น",
+      "fuel": "ใช้เชื้อเพลิงนิวเคลียร์ x{0}"
+    },
+    "tr": {
+      "turtle": "Turbo Kaplumbağa",
+      "duel": "İttifak Düellosu",
+      "week": "{0}. Hafta",
+      "gear": "{0} Kahraman İmza Teçhizatı Parçacığı Tüket.",
+      "fuel": "Nükleer Yakıt x{0} Kullan"
+    },
+    "vi": {
+      "turtle": "Đua rùa",
+      "duel": "Đối đầu liên minh",
+      "week": "Tuần {0}",
+      "gear": "Dùng {0} mảnh trang bị độc quyền",
+      "fuel": "Dùng {0} nhiên liệu hạt nhân"
+    },
+    "ms": {
+      "turtle": "Penyu Turbo",
+      "duel": "Duel Pakatan",
+      "week": "Minggu {0}",
+      "gear": "Gunakan {0} Serpihan Gear Eksklusif Wira.",
+      "fuel": "Guna Bahan Api Nuklear x{0}"
+    },
+    "nb": {
+      "turtle": "Skilpaddeløp",
+      "duel": "Allianseduell",
+      "week": "Uke {0}",
+      "gear": "Bruk {0} fragment av signaturutstyr",
+      "fuel": "Bruk {0} enhet kjernebrensel"
+    }
+  }
+}

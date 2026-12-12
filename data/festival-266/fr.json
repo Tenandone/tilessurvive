@@ -1,0 +1,1552 @@
+{
+ "t": {
+  "rewards": "Récompenses",
+  "day": "Jour {0}",
+  "state": "État",
+  "store": "Magasin",
+  "reset": "Redémarrer",
+  "personal": "Solo",
+  "event": "Événements",
+  "all": "Tous",
+  "items": "Objet",
+  "hero": "Héros",
+  "beast": "Béhémoth",
+  "decoration": "Décoration",
+  "duration": "{0} j",
+  "permanent": "Définitif",
+  "stock": "En stock",
+  "rank": "N°",
+  "box": "Caisses",
+  "skin": "Apparence",
+  "need": "Conditions",
+  "season": "Saison",
+  "pet": "Familiers",
+  "goals": "Cible",
+  "gear": "Équipement spécial",
+  "points": "Points",
+  "alliance": "Alliance",
+  "attack": "Attaque",
+  "main": "Pays des merveilles hivernales",
+  "winter": "7 jours d'hiver",
+  "rules": "L'événement « 7 jours d'hiver » dure 7 jours, avec 3 séries de tâches débloquées chaque jour. Accomplissez les tâche du jour pour gagner des points de chaleur, faire monter la montgolfière et débloquer des récompenses de progression. Les tâches sont réinitialisées quotidiennement, et les récompenses de tâches quotidiennes non récupérées ne vous seront pas envoyées. Les récompenses de progression non récupérées vous seront envoyées par mail à la fin de l'événement.",
+  "harvest": "Gardiens des moissons",
+  "snow": "Duel de boules de neige",
+  "personDesc": "Améliorez votre navire de saison pour en augmenter la résistance à la corrosion.",
+  "allyDesc": "Participez aux événements de la saison pour obtenir du pétrole brut des profondeurs.",
+  "progress": "Progression : ",
+  "resource": "Ressources",
+  "toy": "Pays des jouets chienpathiques",
+  "ranks": [
+   "Légende",
+   "Maître",
+   "Jade",
+   "Diamant",
+   "Platine",
+   "Or",
+   "Argent",
+   "Bronze"
+  ],
+  "task": [
+   "Utilisez une boule de neige x{0}.",
+   "Remplissez les conditions de renseignements x{0}.",
+   "Terminez un raid contre un démon infecté x{0}.",
+   "Récupérez la caisse de tâches quotidiennes (x{0}).",
+   "Utilisez {0} minute(s) d'accélérations.",
+   "Entraînez des troupes de n'importe quel niveau x{0}.",
+   "Utilisez une cellule de béhémoth x{0} pour l'optimisation de béhémoth.",
+   "Récupérez la caisse de tâches quotidiennes (x{0}).",
+   "Exécutez des recrutements avancés ou recrutements ciblés x{0}.",
+   "Terminez un raid contre un démon infecté x{0}.",
+   "Utilisez {0} minute(s) d'accélérations.",
+   "Récupérez la caisse de tâches quotidiennes (x{0}).",
+   "Défiez d'autres chefs dans l'arène x{0}."
+  ]
+ },
+ "items": [
+  [
+   "Marque (Pinsouillette)",
+   "Sert à entraîner Pinsouillette."
+  ],
+  [
+   "Œuf de familier (Pinsouillette)",
+   "Fait éclore le familier désigné : Pinsouillette."
+  ],
+  [
+   "Bonbonne d'énergie",
+   "À utiliser pendant le Clash perlé pour booster la puissance de votre équipe. Expire à la fin de l'événement."
+  ],
+  [
+   "Pièce des moissons",
+   "Monnaie exclusive gagnée pendant l'événement « Festin de Thanksgiving ». Elle peut être échangée contre des récompenses au Marché des moissons."
+  ],
+  [
+   "Bombe citrouille",
+   "Utilisez la bombe citrouille pendant l'événement « Gardiens des moissons » pour attaquer les infectés et obtenir des récompenses d'événement."
+  ],
+  [
+   "Coffre des moissons",
+   "Un coffre obtenu en participant à des événements. Ouvrez-le pour recevoir des récompenses."
+  ],
+  [
+   "Carburant des moissons",
+   "Fait le plein du camion et le maintient sur la route, avec à son bord une cargaison complète de récoltes fraîches !"
+  ],
+  [
+   "Ravitaillement frais",
+   "Cette magnifique caisse dorée regorge de trésors festifs ! Utilisez-la pour donner un coup de boost à votre camion et tracer la route avec une cargaison pleine de produits de la moisson."
+  ],
+  [
+   "Wrap de tomate",
+   "Tortillas remplies de tomates, de légumes et de garnitures. Un produit de base du commerce."
+  ],
+  [
+   "Points de chaleur",
+   "Utilisez ceci pendant l'événement « Ascension de 7 jours » pour aider la montgolfière à grimper plus haut."
+  ],
+  [
+   "Points de soutien",
+   "Accomplissez des tâches de soutien pour gagner des points de soutien. Atteignez les paliers de points de soutien de l'État pour débloquer des bonus de soutien."
+  ],
+  [
+   "Coffre de carnaval",
+   "Un coffre obtenu lors de l'événement « Surprise de carnaval ». Ouvrez-le pour obtenir des récompenses surprise et des boissons énergétiques."
+  ],
+  [
+   "Pièce-de-toutou",
+   "Monnaie d'événement utilisée pour lancer la Roue de la chance. Votre record le plus élevé en pièces-de-toutou détermine votre classement. Les pièces-de-toutou non utilisées seront converties à la fin de l'événement « Pays des jouets chienpathiques »."
+  ],
+  [
+   "Barre d'énergie",
+   "Une barre énergétique en forme d'os qui redonne de l'endurance. Utilisez-en une pour commencer chaque manche. Les barres énergétiques non utilisées seront supprimées à la fin de l'événement « Pays des jouets chienpathiques »."
+  ],
+  [
+   "Canard pouet-pouet",
+   "Mordez-le et écoutez-le cancaner ! Votre chiot adorera le transporter partout."
+  ],
+  [
+   "Os souple",
+   "Un petit os qui remue pour que votre chiot puisse le mâchouiller à sa guise !"
+  ],
+  [
+   "Marque (Toudou)",
+   "Sert à entraîner Toudou."
+  ],
+  [
+   "Œuf de familier (Toudou)",
+   "Fait éclore le familier désigné : Toudou."
+  ],
+  [
+   "Pierre rayonnante (Toudou)",
+   "Un matériau rare permettant de débloquer la forme radieuse de Toudou."
+  ],
+  [
+   "Ticket de moissons",
+   "Permet de participer à l'événement « Pousse et moissonne ». Chaque tentative consomme un certain nombre de tickets de moissons."
+  ],
+  [
+   "Coupon de pack de tickets des moissons",
+   "Offre une réduction lors de l'achat d'un pack de tickets des moissons. Un seul coupon peut être utilisé pendant l'événement, alors choisissez votre pack avec soin. Ce coupon sera converti à la fin de l'événement."
+  ],
+  [
+   "Plateau bonus",
+   "Ajoute un plateau supplémentaire au tapis roulant."
+  ],
+  [
+   "Mélanger",
+   "Mélange les lanceurs dans la file d'attente."
+  ],
+  [
+   "Sélecteur de lanceur",
+   "Vous permet de sélectionner n'importe quel lanceur dans la file d'attente."
+  ],
+  [
+   "Super lanceur",
+   "Sélectionnez une couleur pour invoquer un super lanceur et éliminer tous les pixels de cette couleur."
+  ],
+  [
+   "Ressusciter",
+   "Reprenez la partie et renversez la situation pour continuer à jouer !"
+  ],
+  [
+   "Panier de moissons",
+   "Faites don de paniers de moissons pour montrer votre soutien à l'Alliance et contribuer aux préparatifs du festin."
+  ],
+  [
+   "Vulcan",
+   "Permet de recruter et d'améliorer le héros Vulcan"
+  ],
+  [
+   "Vulcan (fragment)",
+   "Permet de recruter et d'améliorer le héros Vulcan"
+  ],
+  [
+   "Brûle-cieux (fragment)",
+   "Permet d'optimiser l'arme spéciale de Vulcan, le Brûle-cieux."
+  ],
+  [
+   "Moissonneur Aile-du-tonnerre",
+   "À obtenir via la Légende montante."
+  ],
+  [
+   "Boule à neige de Noël",
+   "🎄 Événements · Événements"
+  ],
+  [
+   "Chaussette de Noël",
+   "🎄 Événements · Événements"
+  ],
+  [
+   "Bougie à souhaits",
+   "🎄 Événements · Événements"
+  ],
+  [
+   "Légendaire · Caisses 🎄",
+   "🎄 Événements · Caisses"
+  ],
+  [
+   "Épique · Caisses 🎄",
+   "🎄 Événements · Caisses"
+  ],
+  [
+   "Rare · Caisses 🎄",
+   "🎄 Événements · Caisses"
+  ],
+  [
+   "Coupon de boîte-mystère",
+   "Permet de profiter d'une réduction spéciale sur les packs de boîte-mystère et d'obtenir de superbes récompenses. Il sera converti à la fin de l'événement."
+  ],
+  [
+   "Anneau à mâchouiller",
+   "Mâchonne-le, fais-le rouler, cours après ! Du plaisir sans fin pour votre chiot."
+  ],
+  [
+   "Balle à friandises",
+   "Un petit coup de dent, et les friandises s'échappent !"
+  ],
+  [
+   "Sac bruissant",
+   "Crac ! Ce bruissement ne demande qu'à être rattrapé d'un bond enjoué !"
+  ],
+  [
+   "Corde à tirer",
+   "Attrapez une extrémité et laissez votre chiot s'emparer de l'autre. Que le tir à la corde commence !"
+  ],
+  [
+   "Grenouille rebondissante",
+   "Cette petite grenouille sautille partout, et votre chiot bondit à sa poursuite !"
+  ],
+  [
+   "Petite voiture",
+   "Regardez la petite voiture filer à toute allure tandis que votre chiot court à sa poursuite !"
+  ],
+  [
+   "Mini balle de tennis",
+   "Une petite balle de tennis rebondissante que votre chiot adorera aller chercher."
+  ],
+  [
+   "Mini ballon de foot",
+   "Un petit coup de truffe, une petite tape de patte. C'est l'heure du foot pour chiots !"
+  ],
+  [
+   "Mini ballon de basket",
+   "Le petit ballon de basket rebondit, et votre chiot bondit pour l'attraper !"
+  ],
+  [
+   "Mini balle de baseball",
+   "Lancez la petite balle de baseball et attendez que votre chiot vous la rapporte."
+  ],
+  [
+   "Ballon de football américain",
+   "Elle roule dans tous les sens, entraînant votre chiot dans une course-poursuite ludique !"
+  ],
+  [
+   "Balle à picots",
+   "Ses picots souples et arrondis rendent cette balle amusante à mâchouiller et à manipuler."
+  ],
+  [
+   "Frisbee os",
+   "Lancez le frisbee en forme d'os et regardez votre chiot l'attraper et vous le rapporter !"
+  ],
+  [
+   "Frisbee triple prise",
+   "Grâce à ses trois découpes pratiques, ce frisbee est un jeu d'enfant à attraper pour votre chiot !"
+  ],
+  [
+   "Parasol de chiot",
+   "Un petit coin ombragé pour que votre chiot se détende à la plage."
+  ],
+  [
+   "Canard gonflable",
+   "Laissez votre chiot monter à bord de ce canard gonflable sympa et se laisser porter par le courant !"
+  ],
+  [
+   "Kit de plongée de chiot",
+   "Lunettes de plongée sur le nez, tuba prêt ! Tout un monde sous-marin attend votre chiot !"
+  ],
+  [
+   "Flamant rose gonflable",
+   "Laissez votre chiot se prélasser sur le flamant rose gonflable et se laisser doucement bercer par les vagues."
+  ],
+  [
+   "Planche de surf pattes",
+   "Regardez votre chiot surfer sur les vagues avec sa planche de surf aux empreintes de pattes !"
+  ],
+  [
+   "Seau de plage os",
+   "Ramassez du sable, enterrez des trésors et déterrez des surprises avec votre chiot !"
+  ],
+  [
+   "Snowboard os",
+   "Regardez votre chiot dévaler une pente enneigée sur un snowboard !"
+  ],
+  [
+   "Masque de ski de chiot",
+   "Masque de ski sur le nez ! Votre chiot est prêt à s'amuser dans la neige, malgré le vent !"
+  ],
+  [
+   "Luge pattes",
+   "Tous à bord ! Emmenez votre chiot faire une balade en luge."
+  ],
+  [
+   "Luge-bouée de chiot",
+   "Regardez votre chiot dévaler une pente enneigée dans une luge-bouée !"
+  ],
+  [
+   "Bonnet d'hiver de chiot",
+   "Un bonnet douillet pour garder les oreilles de votre chiot au chaud pendant ses aventures dans la neige."
+  ],
+  [
+   "Bottines de neige de chiot",
+   "Enfilez ces petites bottines à votre chiot et que l'aventure dans la neige commence !"
+  ],
+  [
+   "Haie d'agilité de chiot",
+   "Un petit saut, et votre chiot franchit la haie !"
+  ],
+  [
+   "Passerelle d'équilibre de chiot",
+   "Une patte après l'autre ! Votre chiot parviendra-t-il à traverser sans vaciller ?"
+  ],
+  [
+   "Tunnel d'agilité de chiot",
+   "Votre chiot s'engouffre dedans, et en ressort un petit visage tout joyeux !"
+  ],
+  [
+   "Cerceau de saut de chiot",
+   "Regardez votre chiot sauter à travers le cerceau !"
+  ],
+  [
+   "Slalom de chiot",
+   "Slalomez à gauche et à droite entre les piquets avec des virages rapides et astucieux !"
+  ],
+  [
+   "Balançoire os",
+   "Pas à pas, votre chiot fait basculer la balançoire en forme d'os !"
+  ],
+  [
+   "Tapis de course de chiot",
+   "Faites bouger ces pattes ! Laissez votre chiot profiter d'une petite course à l'intérieur."
+  ],
+  [
+   "Aire de jeux de chiot",
+   "Rempli de jouets suspendus que votre chiot pourra attraper et mordre !"
+  ],
+  [
+   "Râtelier à haltères os",
+   "Trois rangées de poids en forme d'os ! Lequel votre chiot choisira-t-il en premier ?"
+  ],
+  [
+   "Culbuto pilon de poulet",
+   "Bondissez sur le pilon et regardez-le rebondir !"
+  ],
+  [
+   "Toboggan château os",
+   "Grimpez au sommet du château en forme d'os et dévalez le toboggan à toute vitesse !"
+  ],
+  [
+   "Capitaine Pattes",
+   "Tous à bord du Capitaine Pattes ! Votre chiot est le capitaine de ce petit bateau à bascule !"
+  ],
+  [
+   "Balançoire ballon de chiot",
+   "Laissez votre chiot se balancer dans les airs et rêver de voler !"
+  ],
+  [
+   "Trampoline royal",
+   "Un petit trampoline en forme de couronne pour que votre chiot rebondisse de joie !"
+  ],
+  [
+   "Skatepark de chiot",
+   "Prêt pour le skateboard ! Regardez votre chiot dévaler les rampes !"
+  ],
+  [
+   "Toutou-parachute",
+   "Laissez votre chiot profiter de la brise et s'envoler dans le ciel !"
+  ],
+  [
+   "Voilier de chiot",
+   "Mettez les voiles avec votre chiot et partez à la découverte de l'horizon !"
+  ],
+  [
+   "Capsule de plongée de chiot",
+   "Enfilez votre casque de plongée ! Votre chiot part explorer les merveilles des profondeurs !"
+  ],
+  [
+   "Lapinou",
+   "Un petit lapin espiègle et adorable qui adore tout décorer avec des fleurs."
+  ],
+  [
+   "Bouclettes",
+   "Sa salopette comporte deux poches : l'une pour les pommes de pin, et l'autre pour celles qui sont trop précieuses pour être mangées."
+  ],
+  [
+   "Souffle-court",
+   "Un petit hamster qui sursaute facilement et a tendance à réagir au quart de tour à la moindre chose."
+  ],
+  [
+   "Câlinou",
+   "Un petit hérisson chaleureux et sympathique qui ramollit régulièrement ses piquants pour pouvoir serrer ses amis dans ses bras comme il se doit."
+  ],
+  [
+   "Rapido",
+   "Quelle est la manière la plus équitable de partager une friandise ? Il suffit de remonter ces lunettes d'un doigt pour que la réponse apparaisse clairement !"
+  ],
+  [
+   "Pioupiou",
+   "Un petit moineau qui adore les potins et transforme chaque nouvelle croustillante en une rimaille entraînante."
+  ],
+  [
+   "Croâ",
+   "Une petite grenouille qui adore se faire belle. Avant chaque goûter, elle s'assure que son col fleuri est parfaitement droit."
+  ],
+  [
+   "Dodo",
+   "Ce chat ne se soucie que de deux choses : savoir si ses croquettes sont assez croustillantes et si son coussin est suffisamment au soleil."
+  ],
+  [
+   "Meuh-Meuh",
+   "Réveiller toute la ferme d'un puissant « meuh », voilà ce que MooMoo fait de mieux."
+  ],
+  [
+   "Poches",
+   "Ce petit cochon adore fourrer tout et n'importe quoi dans les poches de sa salopette, surtout ces boutons ronds qu'il ne peut tout simplement pas se résoudre à jeter."
+  ],
+  [
+   "Pompon",
+   "Un petit mouton tout doux qui adore se recroqueviller en boule et se prélasser au soleil."
+  ],
+  [
+   "Bêê-Bêê",
+   "Cette petite chèvre a une mauvaise vue. Même avec ses lunettes, elle doit s'approcher tout près pour voir clairement."
+  ],
+  [
+   "Sautille",
+   "Un petit poney plein d'entrain qui adore sautiller partout et qui semble toujours perdre son chapeau en chemin."
+  ],
+  [
+   "Pataud",
+   "Un petit âne têtu qui refuse de lâcher sa carotte bien-aimée, même quand c'est l'heure de dormir."
+  ],
+  [
+   "Cot-Cot",
+   "Dès qu'elle enfile son tablier, elle est prête à concocter le petit-déjeuner. Et une fois celui-ci prêt, elle l'annonce par trois caquètements enthousiastes !"
+  ],
+  [
+   "Coin-Coin",
+   "Un petit marin fier, coiffé d'un chapeau orné d'une ancre, qui guide les feuilles mortes pour qu'elles accostent au bord de l'étang."
+  ],
+  [
+   "Nœud-Pap'",
+   "Cette petite chauve-souris garde toujours son nœud papillon jaune parfaitement droit. Elle adore particulièrement assister aux cours la tête en bas."
+  ],
+  [
+   "Somnolent",
+   "Cet ours ne se sent en sécurité que lorsqu'il porte son bonnet de nuit. Sa spécialité : prétendre qu'il écoute tout en gardant les yeux fermés."
+  ],
+  [
+   "Boutons",
+   "Ce petit blaireau garde toujours de la craie dans la poche de sa salopette. Son passe-temps favori est de transformer les tunnels souterrains en labyrinthes complexes."
+  ],
+  [
+   "Fripon",
+   "Plus ce renard boutonne soigneusement son gilet, plus il y a de chances qu'il soit déjà en train de préparer sa prochaine farce."
+  ],
+  [
+   "Besace",
+   "Les manuels scolaires n'occupent qu'un coin du cartable de ce raton laveur. Le reste est strictement réservé aux grignotages nocturnes."
+  ],
+  [
+   "Prof. Houhou",
+   "Ce hibou adore enseigner avec un œil ouvert et l'autre fermé, mais pas un seul élève en train de somnoler ne lui échappe."
+  ],
+  [
+   "Chouchou",
+   "D'ordinaire tout sourire, ce lion devient soudain si nerveux lorsqu'il s'approche de l'hippopotame, un bouquet à la main, qu'il ne sait plus faire autre chose que sourire."
+  ],
+  [
+   "Grincheux",
+   "Ce petit zèbre jaloux tire sur son foulard et marmonne que le bouquet n'est même pas si joli que ça."
+  ],
+  [
+   "Élastique",
+   "Cette girafe adore les potins. D'un simple étirement du cou, elle a réussi à entendre toute la déclaration !"
+  ],
+  [
+   "Mémo",
+   "Cet éléphant est le meilleur pour garder les secrets. Il note discrètement la date de la déclaration sur un bout de papier et le glisse dans la poche de son gilet."
+  ],
+  [
+   "Épris",
+   "Le chapeau bleu était autrefois le bien le plus précieux de cet hippopotame. Mais depuis qu'il a reçu des fleurs, il ne remarque même pas que son chapeau est de travers."
+  ],
+  [
+   "Ombre",
+   "Ce loup ne peut cacher son sourire suffisant sous son chaperon rouge. Après tout, c'est lui qui a choisi l'endroit pour l'hippopotame."
+  ],
+  [
+   "Rythmo",
+   "Ce gorille a ses écouteurs pratiquement collés à la tête. Il adore écouter les gouttes de pluie tambouriner sur les larges feuilles."
+  ],
+  [
+   "Assoupi",
+   "Ce paresseux prend l'heure du coucher très au sérieux, mais même pendant l'inspection des chambres, il ne peut se résoudre à poser son oreiller au design de croissant de lune."
+  ],
+  [
+   "Éclaireur",
+   "Ce petit toucan adore ouvrir la marche avec son chapeau de paille. Il connaît chaque bifurcation, mais ne peut s'empêcher de faire un détour pour profiter du paysage."
+  ],
+  [
+   "Limier",
+   "Ses lunettes sont presque toujours perchées sur son front. Il a l'habitude de suivre deux indices à la fois, un de chaque œil."
+  ],
+  [
+   "Bricolo",
+   "Ce petit crocodile garde toujours des outils dans les poches de sa salopette. Dès qu'il entend une lame de parquet craquer, il ne peut s'empêcher de la réparer."
+  ],
+  [
+   "Agrume",
+   "Ce capybara a le don de choisir les oranges les plus sucrées et adore faire tenir la meilleure d'entre elles en équilibre sur sa tête."
+  ],
+  [
+   "Capitaine",
+   "Ses boutons dorés sont toujours astiqués à la perfection. Il fait de son mieux pour avoir l'air sévère et digne, mais finit toujours par être le premier à sourire aux visiteurs."
+  ],
+  [
+   "Dandine",
+   "Ce manchot empereur adore accueillir les invités vêtu de sa cape rouge et se souvient du nom de chaque visiteur."
+  ],
+  [
+   "Moussaillon",
+   "Ce morse ne se déplace jamais sans sa boussole dorée. Même sur l'itinéraire qu'il connaît le mieux, il ne peut s'empêcher de baisser les yeux pour la consulter."
+  ],
+  [
+   "Bulles",
+   "Ce petit phoque adore porter son haut-de-forme légèrement de travers, mais lorsqu'il présente le numéro suivant, il prononce chaque mot avec une clarté parfaite."
+  ],
+  [
+   "Boum",
+   "Dès que ce mammouth noue son bandana rouge, il est prêt à jouer de la basse. Il adore faire taper du pied le premier rang au rythme de la ligne de basse."
+  ],
+  [
+   "Grondement",
+   "Ce rhinocéros adore les vestes en cuir cloutées et les guitares saturées. Quel que soit le volume, il aimerait toujours pouvoir monter encore le son."
+  ],
+  [
+   "Criard",
+   "Avec ses cheveux bleu sarcelle hérissés, ce tigre à dents de sabre adore chanter le refrain à tue-tête, si fort que même les grottes de glace lui renvoient l'écho."
+  ],
+  [
+   "Pouic",
+   "D'ordinaire, ce paresseux se déplace si lentement que même la fermeture éclair de sa veste en cuir ne fait pratiquement pas de bruit. Mais quand il s'agit de pousser la voix dans les aigus, il est toujours prêt à faire le spectacle."
+  ],
+  [
+   "Rex",
+   "Ce roi est très pointilleux sur chaque détail de sa robe rouge et de sa couronne dorée. Rien ne lui fait plus plaisir qu'on lui dise à quel point il a l'air majestueux quand il sourit."
+  ],
+  [
+   "Reinette",
+   "Sa couronne est toujours parfaitement droite, et rien ne la dérange plus qu'une serviette de travers sur la table du banquet."
+  ],
+  [
+   "Malice",
+   "Elle adore danser dans sa robe constellée d'étoiles et n'oublie jamais de se baisser pour saluer ses amis de plus petite taille."
+  ],
+  [
+   "Éclair",
+   "Son casque à plumes rouges n'est jamais de travers. Il adore être le premier de la file, mais lorsqu'il monte la garde, il fait preuve d'une patience remarquable."
+  ],
+  [
+   "Contributeur de la communauté (7 j)",
+   "Débloque le cadre d'avatar « Contributeur de la communauté » pendant 7 jours."
+  ],
+  [
+   "Contributeur de la communauté (14 j)",
+   "Débloque le cadre d'avatar « Contributeur de la communauté » pendant 14 jours."
+  ],
+  [
+   "Contributeur de la communauté (90 j)",
+   "Débloque le cadre d'avatar « Contributeur de la communauté » pendant 90 jours."
+  ],
+  [
+   "Marée perlée (7 j)",
+   "Débloque le cadre d'avatar « Marée perlée » pendant 7 jours."
+  ],
+  [
+   "Flipper de Noël",
+   "🎄 Événements · Événements"
+  ],
+  [
+   "Coupon de remise de pack Flipper",
+   "🎄 Événements · Magasin"
+  ],
+  [
+   "Cœur de pain d’épice",
+   "🎄 Événements · Événements"
+  ],
+  [
+   "Couronne de Noël",
+   "🎄 Événements · Événements"
+  ],
+  [
+   "Coffre des moissons",
+   "Chances de recevoir les récompenses suivantes :"
+  ],
+  [
+   "Points solo",
+   "Gagnez suffisamment de points solo dans Clash perlé pour récupérer des récompenses de progression."
+  ],
+  [
+   "Marteau festif",
+   "🎄 Événements · Événements"
+  ],
+  [
+   "Clé étoilée",
+   "🎄 Événements · Événements"
+  ],
+  [
+   "Ville du festin de la dinde (permanent)",
+   "Débloque la centrale électrique « Ville du festin de la dinde » de façon permanente."
+  ],
+  [
+   "Ville du festin de la dinde (30 j)",
+   "Débloque la centrale électrique « Ville du festin de la dinde » pendant 30 jours."
+  ],
+  [
+   "Ville du festin de la dinde (14 j)",
+   "Débloque la centrale électrique « Ville du festin de la dinde » pendant 14 jours."
+  ],
+  [
+   "Ville du festin de la dinde (7 j)",
+   "Débloque la centrale électrique « Ville du festin de la dinde » pendant 7 jours."
+  ],
+  [
+   "Ville du festin de la dinde (3 j)",
+   "Débloque la centrale électrique « Ville du festin de la dinde » pendant 3 jours."
+  ],
+  [
+   "Ville du festin de la dinde (1 j)",
+   "Débloque la centrale électrique « Ville du festin de la dinde » pendant 1 jour."
+  ],
+  [
+   "Magnat des dindes (permanent)",
+   "Débloque le déploiement « Magnat des dindes » de façon permanente."
+  ],
+  [
+   "Magnat des dindes (30 j)",
+   "Débloque le déploiement « Magnat des dindes » pendant 30 jours."
+  ],
+  [
+   "Magnat des dindes (14 j)",
+   "Débloque le déploiement « Magnat des dindes » pendant 14 jours."
+  ],
+  [
+   "Magnat des dindes (7 j)",
+   "Débloque le déploiement « Magnat des dindes » pendant 7 jours."
+  ],
+  [
+   "Magnat des dindes (3 j)",
+   "Débloque le déploiement « Magnat des dindes » pendant 3 jours."
+  ],
+  [
+   "Magnat des dindes (1 j)",
+   "Débloque le déploiement « Magnat des dindes » pendant 1 jour."
+  ],
+  [
+   "Festin de là-haut (permanent)",
+   "Débloque l'effet de centrale électrique « Festin de là-haut » de façon permanente."
+  ],
+  [
+   "Festin de là-haut (30 j)",
+   "Débloque l'effet de centrale électrique « Festin de là-haut » pendant 30 jours."
+  ],
+  [
+   "Festin de là-haut (14 j)",
+   "Débloque l'effet de centrale électrique « Festin de là-haut » pendant 14 jours."
+  ],
+  [
+   "Festin de là-haut (7 j)",
+   "Débloque l'effet de centrale électrique « Festin de là-haut » pendant 7 jours."
+  ],
+  [
+   "Festin de là-haut (3 j)",
+   "Débloque l'effet de centrale électrique « Festin de là-haut » pendant 3 jours."
+  ],
+  [
+   "Festin de là-haut (1 j)",
+   "Débloque l'effet de centrale électrique « Festin de là-haut » pendant 1 jour."
+  ],
+  [
+   "Gourmet d'automne (permanent)",
+   "Débloque le cadre d'avatar « Gourmet d'automne » de façon permanente."
+  ],
+  [
+   "Magnat des moissons (permanent)",
+   "Débloque le titre « Magnat des moissons » de façon permanente."
+  ],
+  [
+   "Appel des moissons (permanent)",
+   "Débloque la bulle de chat « Appel des moissons » de façon permanente."
+  ],
+  [
+   "Salon des moissons (permanent)",
+   "Débloque la carte de nom « Salon des moissons » de façon permanente."
+  ],
+  [
+   "Source aux champignons (permanent)",
+   "Débloque la centrale électrique « Source aux champignons » de façon permanente."
+  ],
+  [
+   "Source aux champignons (30 j)",
+   "Débloque la centrale électrique « Source aux champignons » pendant 30 jours."
+  ],
+  [
+   "Source aux champignons (14 j)",
+   "Débloque la centrale électrique « Source aux champignons » pendant 14 jours."
+  ],
+  [
+   "Source aux champignons (7 j)",
+   "Débloque la centrale électrique « Source aux champignons » pendant 7 jours."
+  ],
+  [
+   "Source aux champignons (3 j)",
+   "Débloque la centrale électrique « Source aux champignons » pendant 3 jours."
+  ],
+  [
+   "Source aux champignons (1 j)",
+   "Débloque la centrale électrique « Source aux champignons » pendant 1 jour."
+  ],
+  [
+   "Champi-sauna (permanent)",
+   "Débloque le déploiement « Champi-sauna » de façon permanente."
+  ],
+  [
+   "Champi-sauna (30 j)",
+   "Débloque le déploiement « Champi-sauna » pendant 30 jours."
+  ],
+  [
+   "Champi-sauna (14 j)",
+   "Débloque le déploiement « Champi-sauna » pendant 14 jours."
+  ],
+  [
+   "Champi-sauna (7 j)",
+   "Débloque le déploiement « Champi-sauna » pendant 7 jours."
+  ],
+  [
+   "Champi-sauna (3 j)",
+   "Débloque le déploiement « Champi-sauna » pendant 3 jours."
+  ],
+  [
+   "Champi-sauna (1 j)",
+   "Débloque le déploiement « Champi-sauna » pendant 1 jour."
+  ],
+  [
+   "Bain bien chaud",
+   "Débloque le sticker « Bain bien chaud »."
+  ],
+  [
+   "Cuistot dinde",
+   "Débloque le sticker « Cuistot dinde »."
+  ],
+  [
+   "Corne d'abondance",
+   "Des citrouilles dorées et du maïs parfumé ! La corne d'abondance regorge des richesses de l'automne et vous fait profiter chez vous de la joie des récoltes !"
+  ],
+  [
+   "Grande tournée de la dinde",
+   "Les plumes dorées virevoltent au gré de la brise tandis que les roues emportent l'automne. Les chants des moissons résonnent depuis les champs jusqu'aux nuages."
+  ],
+  [
+   "Marée perlée (permanent)",
+   "Débloque le cadre d'avatar « Marée perlée » de façon permanente."
+  ],
+  [
+   "Marée perlée (30 j)",
+   "Débloque le cadre d'avatar « Marée perlée » pendant 30 jours."
+  ],
+  [
+   "Marée perlée (14 j)",
+   "Débloque le cadre d'avatar « Marée perlée » pendant 14 jours."
+  ],
+  [
+   "Marée perlée (3 j)",
+   "Débloque le cadre d'avatar « Marée perlée » pendant 3 jours."
+  ],
+  [
+   "Marée perlée (1 j)",
+   "Débloque le cadre d'avatar « Marée perlée » pendant 1 jour."
+  ],
+  [
+   "Contributeur de la communauté (3 j)",
+   "Débloque le cadre d'avatar « Contributeur de la communauté » pendant 3 jours."
+  ],
+  [
+   "Contributeur de la communauté (1 j)",
+   "Débloque le cadre d'avatar « Contributeur de la communauté » pendant 1 jour."
+  ],
+  [
+   "Frank : Or !",
+   "Débloque le sticker « Frank : Or ! »."
+  ],
+  [
+   "Frank : Jouet !",
+   "Débloque le sticker « Frank : Jouet ! »."
+  ],
+  [
+   "Frank : Vertiges",
+   "Débloque le sticker « Frank : Vertiges »."
+  ],
+  [
+   "Frank : Me voilà",
+   "Débloque le sticker « Frank : Me voilà »."
+  ],
+  [
+   "Frank : Problème de télécommande",
+   "Débloque le sticker « Frank : Problème de télécommande »."
+  ],
+  [
+   "Nourriture pour tortue serpentine",
+   "Saison · Saison"
+  ],
+  [
+   "EXP de certification",
+   "Gagnez de l'EXP de certification pour améliorer le niveau de certification."
+  ],
+  [
+   "Coupon 1+1 / Coupon « Un acheté, un offert » - Pack de boules de neige",
+   "Objet · Magasin • Utilisez ce coupon pour obtenir une récompense supplémentaire lors de l'achat d'un pack de boules de neige concerné. • 🎄 Événements · Magasin • Gardiens des moissons · Magasin"
+  ],
+  [
+   "Coupon 1+3",
+   "Objet · Magasin"
+  ],
+  [
+   "Coupon de cadeaux de Préparatifs du festin",
+   "À utiliser pour bénéficier d'une remise spéciale sur les cadeaux de Préparatifs du festin et obtenir de superbes récompenses ! Un seul coupon utilisable au cours de l'événement. Tout coupon non utilisé sera converti à la fin de l'événement."
+  ],
+  [
+   "Caisse personnalisée Moissons Express",
+   "Choisissez l'un des objets suivants comme récompense. Cette caisse sera convertie à la fin de l'événement :"
+  ],
+  [
+   "Sticker de carte : Fuir",
+   "À utiliser pour débloquer le sticker de carte : Fuir. (Non utilisable dans le chat.)"
+  ],
+  [
+   "Sticker de carte : Nerveux",
+   "À utiliser pour débloquer le sticker de carte : Nerveux. (Non utilisable dans le chat.)"
+  ],
+  [
+   "Caisse personnalisée de titres",
+   "Choisissez un titre ou un ticket d'apparence :"
+  ],
+  [
+   "Caisse personnalisée d'apparences de déploiement",
+   "Choisissez une apparence de déploiement ou un ticket d'apparence :"
+  ],
+  [
+   "Planète chienpathique (permanent)",
+   "Débloque le cadre d'avatar « Planète chienpathique » de façon permanente."
+  ],
+  [
+   "Planète chienpathique (30 j)",
+   "Débloque le cadre d'avatar « Planète chienpathique » pendant 30 jours."
+  ],
+  [
+   "Planète chienpathique (14 j)",
+   "Débloque le cadre d'avatar « Planète chienpathique » pendant 14 jours."
+  ],
+  [
+   "Planète chienpathique (7 j)",
+   "Débloque le cadre d'avatar « Planète chienpathique » pendant 7 jours."
+  ],
+  [
+   "Planète chienpathique (3 j)",
+   "Débloque le cadre d'avatar « Planète chienpathique » pendant 3 jours."
+  ],
+  [
+   "Planète chienpathique (1 j)",
+   "Débloque le cadre d'avatar « Planète chienpathique » pendant 1 jour."
+  ],
+  [
+   "Jouer d'élite (permanent)",
+   "Débloque le titre « Joueur d'élite » de façon permanente."
+  ],
+  [
+   "Jouer d'élite (30 j)",
+   "Débloque le titre « Joueur d'élite » pendant 30 jours."
+  ],
+  [
+   "Jouer d'élite (14 j)",
+   "Débloque le titre « Joueur d'élite » pendant 14 jours."
+  ],
+  [
+   "Jouer d'élite (7 j)",
+   "Débloque le titre « Joueur d'élite » pendant 7 jours."
+  ],
+  [
+   "Jouer d'élite (3 j)",
+   "Débloque le titre « Joueur d'élite » pendant 3 jours."
+  ],
+  [
+   "Jouer d'élite (1 j)",
+   "Débloque le titre « Joueur d'élite » pendant 1 jour."
+  ],
+  [
+   "Seigneur de la civilisation S3 (permanent)",
+   "Débloque le titre « Légende montante S3 : Seigneur de la civilisation S3 » de façon permanente."
+  ],
+  [
+   "Pionnier intrépide S3 (permanent)",
+   "Débloque le titre « Légende montante S3 : Pionnier intrépide S3 » de façon permanente."
+  ],
+  [
+   "Étoile montante S3 (permanent)",
+   "Débloque le titre « Légende montante S3 : Étoile montante S3 » de façon permanente."
+  ],
+  [
+   "Mots de la gloire S3 (permanent)",
+   "Débloque la bulle de chat « Légende montante S3 : Mots de la gloire S3 » de façon permanente."
+  ],
+  [
+   "Couronne de la gloire S3 (permanent)",
+   "Débloque le cadre d'avatar « Légende montante S3 : Couronne de la gloire S3 » de façon permanente."
+  ],
+  [
+   "Couronne suprême (60 j)",
+   "Débloque le cadre d'avatar « Légende montante : Couronne suprême » pendant 60 jours."
+  ],
+  [
+   "Souverain de Givréclat",
+   "Né dans les profondeurs d'un glacier ancestral, ce redoutable béhémoth a absorbé la puissance des aurores boréales au cours d'innombrables nuits polaires. Un seul battement des ailes de ce souverain incontesté des cieux polaires suffit à déclencher une tempête qui assombrit le ciel, tandis qu'une pluie de plumes de glace tranchantes comme des rasoirs déchire les rangs ennemis en un instant. Seuls ceux qui sont assez forts pour venir à bout des cent paliers récemment débloqués de l'Expédition d'honneur peuvent gagner son allégeance et combattre à ses côtés pour renverser le cours du combat."
+  ],
+  [
+   "Caisse personnalisée de décorations",
+   "À utiliser pour choisir l'une des récompenses suivantes."
+  ],
+  [
+   "Pays des jouets chienpathiques - Caisse de stickers I",
+   "À utiliser pour choisir l'un des objets suivants."
+  ],
+  [
+   "Pays des jouets chienpathiques - Caisse de stickers II",
+   "À utiliser pour choisir l'un des objets suivants."
+  ],
+  [
+   "Sucre d'orge",
+   "🎄 Événements · Événements"
+  ],
+  [
+   "1 unité d'eau fraîche",
+   "Attribue 1 unité d'eau fraîche à votre colonie."
+  ],
+  [
+   "10 unités d'eau fraîche",
+   "Attribue 10 unités d'eau fraîche à votre colonie."
+  ],
+  [
+   "100 unités d'eau fraîche",
+   "Attribue 100 unités d'eau fraîche à votre colonie."
+  ],
+  [
+   "1K unités d'eau fraîche",
+   "Attribue 1 000 unités d'eau fraîche à votre colonie."
+  ],
+  [
+   "10K unités d'eau fraîche",
+   "Attribue 10 000 unités d'eau fraîche à votre colonie."
+  ],
+  [
+   "100K unités d'eau fraîche",
+   "Attribue 100 000 unités d'eau fraîche à votre colonie."
+  ],
+  [
+   "1M d'unités d'eau fraîche",
+   "Attribue 1 million d'unités d'eau fraîche à votre colonie."
+  ],
+  [
+   "1 unité de carburant",
+   "Attribue 1 unité de carburant à votre colonie."
+  ],
+  [
+   "10 unités de carburant",
+   "Attribue 10 unités de carburant à votre colonie."
+  ],
+  [
+   "100 unités de carburant",
+   "Attribue 100 unités de carburant à votre colonie."
+  ],
+  [
+   "1K unités de carburant",
+   "Attribue 1 000 unités de carburant à votre colonie."
+  ],
+  [
+   "10K unités de carburant",
+   "Attribue 10 000 unités de carburant à votre colonie."
+  ],
+  [
+   "100K unités de carburant",
+   "Attribue 100 000 unités de carburant à votre colonie."
+  ],
+  [
+   "1M d'unités de carburant",
+   "Attribue 1 million d'unités de carburant à votre colonie."
+  ],
+  [
+   "Œuf d'or insulaire",
+   "Un œuf d'or spécial remis aux chefs qui sont élus MVP de leur force lors de l'événement « Clash perlé » en cours. Il sera automatiquement partagé dans le chat d'État."
+  ],
+  [
+   "Soda aux flocons",
+   "🎄 Événements · Événements"
+  ],
+  [
+   "Double boost",
+   "S'active automatiquement dès son obtention, doublant la distance parcourue pendant une durée limitée."
+  ],
+  [
+   "Caisse au choix de l’Express de Noël",
+   "Choisissez l'un des objets suivants comme récompense. Cette caisse sera convertie à la fin de l'événement :"
+  ],
+  [
+   "Marque (Licorne)",
+   "Permet d'entraîner la Licorne."
+  ],
+  [
+   "Œuf de familier (Licorne)",
+   "Fait éclore le familier désigné : Licorne."
+  ],
+  [
+   "Boule de neige",
+   "Lancez des boules de neige sur les tiques-de-neige lors du Duel de boules de neige pour gagner des récompenses de l'événement."
+  ],
+  [
+   "Coupon Pack de boules de neige",
+   "Utilisez ce coupon pour bénéficier d'une réduction lors de l'achat de packs de boules de neige concernés."
+  ],
+  [
+   "Pièce de cristal",
+   "À gagner lors du Duel de boules de neige. Échangeable contre des récompenses au Marché des cristaux."
+  ],
+  [
+   "Offres personnalisées",
+   "Sélectionnez une des récompenses suivantes :"
+  ],
+  [
+   "Centre de cadeaux du bonhomme de neige (Définitif)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Centre de cadeaux du bonhomme de neige (30 j)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Centre de cadeaux du bonhomme de neige (14 j)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Centre de cadeaux du bonhomme de neige (7 j)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Centre de cadeaux du bonhomme de neige (3 j)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Centre de cadeaux du bonhomme de neige (1 j)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Renne des neiges (Définitif)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Renne des neiges (30 j)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Renne des neiges (14 j)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Renne des neiges (7 j)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Renne des neiges (3 j)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Renne des neiges (1 j)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Couronne de Noël (Définitif)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Couronne de Noël (30 j)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Couronne de Noël (14 j)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Couronne de Noël (7 j)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Couronne de Noël (3 j)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Couronne de Noël (1 j)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Grelots de Noël (Définitif)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Vedette du réveillon (Définitif)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Salut du renne (Définitif)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Noël chaleureux (Définitif)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Centre de cadeaux du bonhomme de neige · Roi des neiges (Définitif)",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Couronne du roi des neiges",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Miam !",
+   "🎄 Événements · Événements • 🎄 Événements · Apparence"
+  ],
+  [
+   "Oups !",
+   "🎄 Événements · Événements • 🎄 Événements · Apparence"
+  ],
+  [
+   "Cinéma du temps (Définitif)",
+   "Décoration · Apparence"
+  ],
+  [
+   "Cinéma du temps (30 j)",
+   "Décoration · Apparence"
+  ],
+  [
+   "Cinéma du temps (14 j)",
+   "Décoration · Apparence"
+  ],
+  [
+   "Cinéma du temps (7 j)",
+   "Décoration · Apparence"
+  ],
+  [
+   "Cinéma du temps (3 j)",
+   "Décoration · Apparence"
+  ],
+  [
+   "Cinéma du temps (1 j)",
+   "Décoration · Apparence"
+  ],
+  [
+   "Croiseur pop-corn (Définitif)",
+   "Décoration · Apparence"
+  ],
+  [
+   "Croiseur pop-corn (30 j)",
+   "Décoration · Apparence"
+  ],
+  [
+   "Croiseur pop-corn (14 j)",
+   "Décoration · Apparence"
+  ],
+  [
+   "Croiseur pop-corn (7 j)",
+   "Décoration · Apparence"
+  ],
+  [
+   "Croiseur pop-corn (3 j)",
+   "Décoration · Apparence"
+  ],
+  [
+   "Croiseur pop-corn (1 j)",
+   "Décoration · Apparence"
+  ],
+  [
+   "L’ascension du roi de pain d’épice",
+   "🎄 Événements · Décoration"
+  ],
+  [
+   "Renne en cavale",
+   "🎄 Événements · Décoration"
+  ],
+  [
+   "Cœur de coquillage irisé (Définitif)",
+   "Saison · Saison"
+  ],
+  [
+   "Cœur de coquillage irisé (45 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Cœur de coquillage irisé (30 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Cœur de coquillage irisé (14 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Cœur de coquillage irisé (7 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Cœur de coquillage irisé (3 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Cœur de coquillage irisé (1 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Fête du surf irisée (Définitif)",
+   "Saison · Saison"
+  ],
+  [
+   "Fête du surf irisée (45 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Fête du surf irisée (30 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Fête du surf irisée (14 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Fête du surf irisée (7 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Fête du surf irisée (3 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Fête du surf irisée (1 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Départ légendaire (Définitif)",
+   "Saison · Saison"
+  ],
+  [
+   "Départ légendaire (45 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Départ légendaire (30 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Départ légendaire (14 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Départ légendaire (7 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Départ légendaire (3 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Départ légendaire (1 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Appel du navigateur (Définitif)",
+   "Saison · Saison"
+  ],
+  [
+   "Appel du navigateur (45 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Appel du navigateur (30 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Appel du navigateur (14 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Appel du navigateur (7 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Appel du navigateur (3 j)",
+   "Saison · Saison"
+  ],
+  [
+   "Appel du navigateur (1 j)",
+   "Saison · Saison"
+  ],
+  [
+   "S5 · Traversée dorée",
+   "Saison · Saison"
+  ],
+  [
+   "Gale",
+   "Objet · Héros"
+  ],
+  [
+   "Fragment de Gale",
+   "Objet · Héros"
+  ],
+  [
+   "Fragment du parachute du retour",
+   "Héros · Gale · Équipement spécial"
+  ],
+  [
+   "Caisse personnalisée de bulles de chat",
+   "Choisissez une bulle de chat ou un ticket d'apparence :"
+  ],
+  [
+   "Autocollant de carte · Glissade",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Autocollant de carte · Panique",
+   "🎄 Événements · Apparence"
+  ],
+  [
+   "Brut de mer",
+   "Saison · Saison"
+  ],
+  [
+   "Fragments de Guitare de l'apocalypse",
+   "Optimiser l'équipement spécial de Rosie -- Guitare de l'apocalypse"
+  ],
+  [
+   "Fragments d'Arbalète de la tempête",
+   "Optimiser l'équipement spécial de Maddie -- Arbalète de la tempête"
+  ],
+  [
+   "Fragments de Grenade d'obsidienne",
+   "Optimiser l'équipement spécial de Ray -- Grenade d'obsidienne"
+  ],
+  [
+   "Fragments de Fouet de la réanimation",
+   "Optimiser l'équipement spécial de Layla -- Fouet de la réanimation"
+  ],
+  [
+   "Voltstorm (Fragment)",
+   "Utilisé pour améliorer l'équipement signature de Nikola, le Voltstorm."
+  ],
+  [
+   "Horizon hunter (Fragment)",
+   "Utilisé pour améliorer l'équipement signature de Becca, le Horizon hunter."
+  ],
+  [
+   "Starfire (Fragment)",
+   "Utilisé pour améliorer l'équipement signature de Tony, le Starfire."
+  ],
+  [
+   "Fragment d'égide du tonnerre",
+   "Permet d'optimiser l'équipement spécial de Mike : Égide du tonnerre."
+  ],
+  [
+   "Ondulation (Fragment)",
+   "Utilisé pour améliorer l'équipement signature de Candy, le Ripple."
+  ],
+  [
+   "Perce-tempête (fragment)",
+   "Permet d'optimiser l'équipement spécial de Wright : Perce-tempête"
+  ],
+  [
+   "Destructeur Morsure-de-requin (fragment)",
+   "Permet d'optimiser l'équipement spécial de Cici : le destructeur Morsure-de-requin"
+  ],
+  [
+   "Marteau de Fenrir (fragment)",
+   "Permet d'optimiser l'équipement spécial de Tara : Marteau de Fenrir"
+  ],
+  [
+   "Madgun hilare - fragment",
+   "Permet d'optimiser l'équipement spécial de Jacob : Madgun hilare"
+  ],
+  [
+   "Poing-de-tonnerre (fragment)",
+   "Permet d'optimiser l'équipement spécial de Tarzan : Poing-de-tonnerre."
+  ],
+  [
+   "Perce-Dieu (fragment)",
+   "Permet d'optimiser l'équipement spécial de Chiron : Perce-Dieu."
+  ],
+  [
+   "Forteresse de glace",
+   "Un château de givre éternel qui reste glacial, même pendant les étés les plus caniculaires."
+  ],
+  [
+   "Grand arbre des esprits",
+   "Les racines sont en symbiose avec les souvenirs de la terre tandis que les feuilles racontent toutes les histoires qui se sont déroulées ici."
+  ],
+  [
+   "Portail sacré",
+   "Une pierre mystérieuse qui semble séparer deux mondes différents."
+  ],
+  [
+   "Fragment d'ancre abyssale",
+   "Permet d'améliorer l'équipement spécial de Requin : Ancre abyssale"
+  ],
+  [
+   "Fragment de Lame d'eau",
+   "Permet d'améliorer l'équipement spécial de Ragnar : Lame d'eau"
+  ],
+  [
+   "Fronde de feu (Fragment)",
+   "Permet d'optimiser l'équipement spécial de Knotty : fronde de feu."
+  ],
+  [
+   "Vox oceana (Fragment)",
+   "Permet d'optimiser l'équipement spécial d'Ondine : Vox oceana"
+  ],
+  [
+   "Couronne de la gloire I (permanent)",
+   "Débloque le cadre d'avatar « Couronne de la gloire I » de façon permanente."
+  ],
+  [
+   "Mots de la gloire I (permanent)",
+   "Débloque la bulle de chat « Mots de la gloire I » de façon permanente."
+  ],
+  [
+   "Nettoyeur haute pression (fragment)",
+   "Permet d'optimiser l'équipement spécial de Dave : le nettoyeur haute pression."
+  ],
+  [
+   "Caisses de choix",
+   "Choisissez un objet comme récompense. Chaque récompense ne peut être sélectionnée qu'une seule fois. L'apparence Moissonneur Aile-du-tonnerre n'est sélectionnable que si vous possédez déjà Faucheuse ardente."
+  ],
+  [
+   "Couronne de la gloire II (permanent)",
+   "Débloque le cadre d'avatar « Couronne de la gloire II » de façon permanente."
+  ],
+  [
+   "Mots de la gloire II (permanent)",
+   "Débloque la bulle de chat « Mots de la gloire II » de façon permanente."
+  ],
+  [
+   "Griffes de Lave (fragment)",
+   "Permet d'optimiser l'équipement emblématique de Lave : Griffes de Lave."
+  ],
+  [
+   "Œuf de familier (Croc')",
+   "Fait éclore le familier désigné : Croc'."
+  ],
+  [
+   "Œuf de familier (Sautilleur)",
+   "Fait éclore le familier désigné : Sautilleur."
+  ],
+  [
+   "Fragment de Corne-de-Rage",
+   "Permet d'améliorer l'équipement spécial de Furiosa, Corne-de-Rage."
+  ],
+  [
+   "Fête du surf (7 j)",
+   "Décoration · Apparence"
+  ],
+  [
+   "Fête du surf (3 j)",
+   "Décoration · Apparence"
+  ],
+  [
+   "Contributeur de la communauté (30 j)",
+   "Débloque le cadre d'avatar « Contributeur de la communauté » pendant 30 jours."
+  ],
+  [
+   "Œuf de familier (Bambou)",
+   "Fait éclore le familier désigné : Bambou."
+  ],
+  [
+   "Bad Bunny Mk-1 (fragment)",
+   "Permet d'optimiser l'équipement spécial d'Alita, Bad Bunny Mk-1."
+  ],
+  [
+   "Brise-vague (fragment)",
+   "Permet d'optimiser l'équipement spécial de Mitch, Brise-vague."
+  ],
+  [
+   "Essai du pass hebdo de combustible nucléaire",
+   "Utilisez pour débloquer les avantages du Pass hebdo de combustible nucléaire pendant 7 jours."
+  ]
+ ],
+ "reward": [
+  "Boule de neige",
+  "Caisse de ressources Niv. 2 (choix)",
+  "Accélération de 1h",
+  "Manuel de compétences de héros",
+  "Coupon de recrutement",
+  "Bombe citrouille",
+  "100 unités de carburant",
+  "100 unités d'eau fraîche",
+  "Freja (Fragment)",
+  "Jeton de recrutement avancé",
+  "Médaille de promotion",
+  "Coupon de changement de classe",
+  "Schéma de précision",
+  "Médaille de clash",
+  "Marteau de refonte",
+  "Cœur de coquillage irisé (45 j)",
+  "Fête du surf irisée (45 j)",
+  "Appel du navigateur (45 j)",
+  "Jeton d'équipement spécial",
+  "Cellules de béhémoth",
+  "500 unités d'argent d'Alliance",
+  "Caisse de ressources Niv. 1 (choix)",
+  "Cœur de coquillage irisé (30 j)",
+  "Fête du surf irisée (30 j)",
+  "Cœur de coquillage irisé (14 j)",
+  "Fête du surf irisée (14 j)",
+  "Appel du navigateur (30 j)",
+  "Appel du navigateur (14 j)",
+  "Appel du navigateur (7 j)",
+  "Fragment de héros légendaire",
+  "Pièces de gloire",
+  "Gemme",
+  "Repositionneur avancé",
+  "Accélérateur de Manœuvre I",
+  "Points de chaleur"
+ ]
+}

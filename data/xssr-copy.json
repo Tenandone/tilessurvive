@@ -56,7 +56,8 @@
       "effect": "Effect",
       "attackDefenseEffect": "Increases own Attack and Defense by {percent}%.",
       "mitchOverview": "Mitch is a Mariner X-SSR hero and former lifeguard. His surfboard attacks weaken enemy skill damage, while waves enhance his normal attacks and help shield allies.",
-      "vulcanOverview": "Vulcan is a Stalwart X-SSR ranged damage dealer who fights with the Lava Bow. He combines explosive area damage with increased Attack and attack speed."
+      "vulcanOverview": "Vulcan is a Stalwart X-SSR ranged damage dealer who fights with the Lava Bow. He combines explosive area damage with increased Attack and attack speed.",
+      "galeOverview": "A Wasteland X-SSR gunner who blinds enemies, reduces damage received by allies and strengthens the front row’s resistance to critical hits."
     },
     "ko": {
       "unknown": "미공개",
@@ -114,7 +115,8 @@
       "effect": "효과",
       "attackDefenseEffect": "자신의 공격력과 방어력을 {percent}% 높입니다.",
       "mitchOverview": "미치는 바다 진영의 X-SSR 영웅이자 전직 구조대원입니다. 서핑보드 공격으로 적의 스킬 대미지를 낮추고, 파도로 자동 공격을 강화하며 아군에게 실드를 지원합니다.",
-      "vulcanOverview": "불칸은 볼케이노활을 사용하는 산맥 진영의 X-SSR 원거리 딜러입니다. 폭발하는 범위 공격과 자신의 공격력·공격 속도 증가를 함께 활용합니다."
+      "vulcanOverview": "불칸은 볼케이노활을 사용하는 산맥 진영의 X-SSR 원거리 딜러입니다. 폭발하는 범위 공격과 자신의 공격력·공격 속도 증가를 함께 활용합니다.",
+      "galeOverview": "적에게 실명을 부여하고 아군의 받는 피해를 줄이며 전방 아군의 치명타 저항을 높이는 황야 진영 X-SSR 중거리 영웅입니다."
     },
     "ja": {
       "unknown": "未発表",
@@ -172,7 +174,8 @@
       "effect": "効果",
       "attackDefenseEffect": "自身の攻撃と防御が{percent}%増加します。",
       "mitchOverview": "ミッチは海洋陣営のX-SSR英雄で、元ライフガードです。サーフボードで敵のスキルダメージを弱め、波で通常攻撃を強化し、味方をシールドで支援します。",
-      "vulcanOverview": "ヴァルカンは溶岩の弓を使う山岳陣営のX-SSR遠距離アタッカーです。爆発による範囲攻撃と、自身の攻撃力・攻撃速度の上昇が特徴です。"
+      "vulcanOverview": "ヴァルカンは溶岩の弓を使う山岳陣営のX-SSR遠距離アタッカーです。爆発による範囲攻撃と、自身の攻撃力・攻撃速度の上昇が特徴です。",
+      "galeOverview": "敵を暗闇にし、味方全体の被ダメージを軽減し、前列の会心耐性を高める荒野陣営のX-SSR中距離英雄です。"
     },
     "zh-tw": {
       "unknown": "尚未公布",
@@ -230,7 +233,8 @@
       "effect": "效果",
       "attackDefenseEffect": "自身攻擊與防禦提高{percent}%。",
       "mitchOverview": "米奇是海洋陣營的X-SSR英雄，曾任救生員。他用衝浪板攻擊降低敵方技能傷害，以海浪強化普通攻擊，並為友軍提供護盾支援。",
-      "vulcanOverview": "炎岳是使用熔岩弓的山岳陣營X-SSR遠程輸出英雄，結合爆炸範圍傷害及自身攻擊力、攻擊速度提升。"
+      "vulcanOverview": "炎岳是使用熔岩弓的山岳陣營X-SSR遠程輸出英雄，結合爆炸範圍傷害及自身攻擊力、攻擊速度提升。",
+      "galeOverview": "荒野陣營X-SSR中距離英雄，可致盲敵人、降低全體友方所受傷害，並提升前排友方的暴擊抗性。"
     },
     "zh-cn": {
       "unknown": "尚未公布",
@@ -288,7 +292,8 @@
       "effect": "效果",
       "attackDefenseEffect": "自身攻击与防御提高{percent}%。",
       "mitchOverview": "米奇是海洋阵营的X-SSR英雄，曾任救生员。他用冲浪板攻击降低敌方技能伤害，以海浪强化普通攻击，并为友军提供护盾支援。",
-      "vulcanOverview": "炎岳是使用熔岩弓的山岳阵营X-SSR远程输出英雄，结合爆炸范围伤害及自身攻击力、攻击速度提升。"
+      "vulcanOverview": "炎岳是使用熔岩弓的山岳阵营X-SSR远程输出英雄，结合爆炸范围伤害及自身攻击力、攻击速度提升。",
+      "galeOverview": "荒野阵营X-SSR中距离英雄，可致盲敌人、降低全体友方所受伤害，并提升前排友方的暴击抗性。"
     },
     "de": {
       "unknown": "Nicht angekündigt",
@@ -346,7 +351,8 @@
       "effect": "Effekt",
       "attackDefenseEffect": "Erhöht eigenen Angriff und eigene Verteidigung um {percent} %.",
       "mitchOverview": "Mitch ist ein X-SSR-Held der Seefahrer und ehemaliger Rettungsschwimmer. Sein Surfbrett schwächt gegnerischen Fähigkeitsschaden; Wellen verstärken seine normalen Angriffe und unterstützen Verbündete mit Schilden.",
-      "vulcanOverview": "Vulcan ist ein X-SSR-Fernkämpfer der Standhaften mit dem Lavabogen. Er verbindet explosiven Flächenschaden mit erhöhtem Angriff und Angriffstempo."
+      "vulcanOverview": "Vulcan ist ein X-SSR-Fernkämpfer der Standhaften mit dem Lavabogen. Er verbindet explosiven Flächenschaden mit erhöhtem Angriff und Angriffstempo.",
+      "galeOverview": "Eine X-SSR-Schützin des Ödlands, die Gegner blendet, den erlittenen Schaden der Verbündeten senkt und die Krit-Resistenz der vorderen Reihe stärkt."
     },
     "ru": {
       "unknown": "Не объявлено",
@@ -404,7 +410,8 @@
       "effect": "Эффект",
       "attackDefenseEffect": "Повышает собственную атаку и защиту на {percent}%.",
       "mitchOverview": "Митч — герой X-SSR морской фракции и бывший спасатель. Удары доской снижают урон навыков врага, волны усиливают обычные атаки и помогают защищать союзников щитами.",
-      "vulcanOverview": "Вулкан — герой X-SSR горной фракции, наносящий дальний урон лавовым луком. Он сочетает взрывной урон по области с усилением атаки и скорости атаки."
+      "vulcanOverview": "Вулкан — герой X-SSR горной фракции, наносящий дальний урон лавовым луком. Он сочетает взрывной урон по области с усилением атаки и скорости атаки.",
+      "galeOverview": "Стрелок X-SSR фракции Пустошей: ослепляет врагов, снижает получаемый союзниками урон и повышает сопротивление критическим ударам переднего ряда."
     },
     "fr": {
       "unknown": "Non annoncé",
@@ -462,7 +469,8 @@
       "effect": "Effet",
       "attackDefenseEffect": "Augmente sa propre attaque et sa propre défense de {percent} %.",
       "mitchOverview": "Mitch est un héros X-SSR de la faction maritime et un ancien sauveteur. Sa planche affaiblit les dégâts de compétence ennemis ; les vagues renforcent ses attaques normales et protègent ses alliés avec des boucliers.",
-      "vulcanOverview": "Vulcan est un héros X-SSR à distance de la faction montagneuse, armé de l’Arc de lave. Il combine explosions de zone et augmentation de son attaque et de sa vitesse d’attaque."
+      "vulcanOverview": "Vulcan est un héros X-SSR à distance de la faction montagneuse, armé de l’Arc de lave. Il combine explosions de zone et augmentation de son attaque et de sa vitesse d’attaque.",
+      "galeOverview": "Une tireuse X-SSR des Terres désolées qui aveugle les ennemis, réduit les dégâts subis par les alliés et renforce la résistance critique de la première ligne."
     },
     "es": {
       "unknown": "Sin anunciar",
@@ -520,7 +528,8 @@
       "effect": "Efecto",
       "attackDefenseEffect": "Aumenta su propio ataque y defensa un {percent} %.",
       "mitchOverview": "Mitch es un héroe X-SSR de la facción marina y antiguo socorrista. Su tabla reduce el daño de habilidad enemigo; las olas potencian sus ataques normales y ayudan a proteger a los aliados con escudos.",
-      "vulcanOverview": "Vulcan es un héroe X-SSR de daño a distancia de la facción montañosa que usa el Arco de lava. Combina daño explosivo de área con aumentos de ataque y velocidad de ataque."
+      "vulcanOverview": "Vulcan es un héroe X-SSR de daño a distancia de la facción montañosa que usa el Arco de lava. Combina daño explosivo de área con aumentos de ataque y velocidad de ataque.",
+      "galeOverview": "Tiradora X-SSR del Yermo que ciega a los enemigos, reduce el daño recibido por los aliados y mejora la resistencia crítica de la primera fila."
     },
     "pt": {
       "unknown": "Não anunciado",
@@ -578,7 +587,8 @@
       "effect": "Efeito",
       "attackDefenseEffect": "Aumenta o próprio ataque e a própria defesa em {percent}%.",
       "mitchOverview": "Mitch é um herói X-SSR da facção marítima e antigo salva-vidas. A prancha reduz o dano de habilidade inimigo; as ondas reforçam ataques normais e ajudam a proteger aliados com escudos.",
-      "vulcanOverview": "Vulcan é um herói X-SSR de dano à distância da facção montanhosa que usa o Arco de Lava. Combina dano explosivo em área com aumentos de ataque e velocidade de ataque."
+      "vulcanOverview": "Vulcan é um herói X-SSR de dano à distância da facção montanhosa que usa o Arco de Lava. Combina dano explosivo em área com aumentos de ataque e velocidade de ataque.",
+      "galeOverview": "Atiradora X-SSR das Terras Devastadas que cega inimigos, reduz o dano recebido pelos aliados e reforça a resistência crítica da linha da frente."
     },
     "it": {
       "unknown": "Non annunciato",
@@ -636,7 +646,8 @@
       "effect": "Effetto",
       "attackDefenseEffect": "Aumenta il proprio attacco e la propria difesa del {percent}%.",
       "mitchOverview": "Mitch è un eroe X-SSR della fazione marina ed ex bagnino. La tavola riduce i danni delle abilità nemiche; le onde potenziano gli attacchi normali e proteggono gli alleati con scudi.",
-      "vulcanOverview": "Vulcan è un eroe X-SSR a distanza della fazione montana, armato di Arco di lava. Combina danni esplosivi ad area con aumenti di attacco e velocità d’attacco."
+      "vulcanOverview": "Vulcan è un eroe X-SSR a distanza della fazione montana, armato di Arco di lava. Combina danni esplosivi ad area con aumenti di attacco e velocità d’attacco.",
+      "galeOverview": "Una tiratrice X-SSR delle Terre desolate che acceca i nemici, riduce i danni subiti dagli alleati e rafforza la resistenza critica della prima fila."
     },
     "nl": {
       "unknown": "Niet aangekondigd",
@@ -694,7 +705,8 @@
       "effect": "Effect",
       "attackDefenseEffect": "Verhoogt de eigen aanval en verdediging met {percent}%.",
       "mitchOverview": "Mitch is een X-SSR-held van de zeevaarders en een voormalige badmeester. Zijn surfplank verzwakt vijandelijke vaardigheidsschade; golven versterken zijn normale aanvallen en ondersteunen bondgenoten met schilden.",
-      "vulcanOverview": "Vulcan is een X-SSR-afstandsheld van de bergfactie met de Lavaboog. Hij combineert explosieve gebiedsschade met meer aanval en aanvalssnelheid."
+      "vulcanOverview": "Vulcan is een X-SSR-afstandsheld van de bergfactie met de Lavaboog. Hij combineert explosieve gebiedsschade met meer aanval en aanvalssnelheid.",
+      "galeOverview": "Een X-SSR-schutter uit de Woestenij die vijanden verblindt, schade aan bondgenoten vermindert en de kritieke weerstand van de voorste rij verhoogt."
     },
     "pl": {
       "unknown": "Nie ogłoszono",
@@ -752,7 +764,8 @@
       "effect": "Efekt",
       "attackDefenseEffect": "Zwiększa własny atak i obronę o {percent}%.",
       "mitchOverview": "Mitch to bohater X-SSR morskiej frakcji i były ratownik. Jego deska osłabia obrażenia umiejętności wrogów, a fale wzmacniają zwykłe ataki i wspierają sojuszników tarczami.",
-      "vulcanOverview": "Vulcan to dystansowy bohater X-SSR górskiej frakcji z Łukiem Lawy. Łączy wybuchowe obrażenia obszarowe ze zwiększonym atakiem i szybkością ataku."
+      "vulcanOverview": "Vulcan to dystansowy bohater X-SSR górskiej frakcji z Łukiem Lawy. Łączy wybuchowe obrażenia obszarowe ze zwiększonym atakiem i szybkością ataku.",
+      "galeOverview": "Strzelczyni X-SSR z Pustkowi, która oślepia wrogów, zmniejsza obrażenia otrzymywane przez sojuszników i wzmacnia odporność przedniego rzędu na trafienia krytyczne."
     },
     "sv": {
       "unknown": "Inte tillkännagivet",
@@ -810,7 +823,8 @@
       "effect": "Effekt",
       "attackDefenseEffect": "Ökar eget anfall och försvar med {percent} %.",
       "mitchOverview": "Mitch är en X-SSR-hjälte i havsfraktionen och tidigare livräddare. Surfbrädan försvagar fiendens färdighetsskada; vågor stärker normala attacker och ger allierade sköldstöd.",
-      "vulcanOverview": "Vulcan är en X-SSR-avståndshjälte i bergsfraktionen med Lavabågen. Han kombinerar explosiv områdesskada med högre attack och attackhastighet."
+      "vulcanOverview": "Vulcan är en X-SSR-avståndshjälte i bergsfraktionen med Lavabågen. Han kombinerar explosiv områdesskada med högre attack och attackhastighet.",
+      "galeOverview": "En X-SSR-skytt från Ödemarken som bländar fiender, minskar skadan på allierade och stärker främre radens motstånd mot kritiska träffar."
     },
     "nb": {
       "unknown": "Ikke kunngjort",
@@ -868,7 +882,8 @@
       "effect": "Effekt",
       "attackDefenseEffect": "Øker eget angrep og forsvar med {percent} %.",
       "mitchOverview": "Mitch er en X-SSR-helt i sjøfraksjonen og tidligere livredder. Surfebrettet svekker fiendens ferdighetsskade; bølger styrker vanlige angrep og gir allierte skjoldstøtte.",
-      "vulcanOverview": "Vulcan er en X-SSR-avstandshelt i fjellfraksjonen med Lavabuen. Han kombinerer eksplosiv områdeskade med økt angrep og angrepshastighet."
+      "vulcanOverview": "Vulcan er en X-SSR-avstandshelt i fjellfraksjonen med Lavabuen. Han kombinerer eksplosiv områdeskade med økt angrep og angrepshastighet.",
+      "galeOverview": "En X-SSR-skytter fra Ødemarken som blender fiender, reduserer skaden allierte mottar og styrker fremste rads motstand mot kritiske treff."
     },
     "tr": {
       "unknown": "Duyurulmadı",
@@ -926,7 +941,8 @@
       "effect": "Etki",
       "attackDefenseEffect": "Kendi saldırısını ve savunmasını %{percent} artırır.",
       "mitchOverview": "Mitch, deniz grubunun X-SSR kahramanı ve eski bir cankurtarandır. Sörf tahtası düşman beceri hasarını azaltır; dalgalar normal saldırıları güçlendirir ve müttefiklere kalkan desteği sağlar.",
-      "vulcanOverview": "Vulcan, Lav Yayı kullanan dağ grubunun X-SSR menzilli hasar kahramanıdır. Patlayıcı alan hasarını artırılmış saldırı ve saldırı hızıyla birleştirir."
+      "vulcanOverview": "Vulcan, Lav Yayı kullanan dağ grubunun X-SSR menzilli hasar kahramanıdır. Patlayıcı alan hasarını artırılmış saldırı ve saldırı hızıyla birleştirir.",
+      "galeOverview": "Düşmanları kör eden, müttefiklerin aldığı hasarı azaltan ve ön sıranın kritik direncini güçlendiren Çorak Topraklar fraksiyonundan X-SSR nişancı."
     },
     "id": {
       "unknown": "Belum diumumkan",
@@ -984,7 +1000,8 @@
       "effect": "Efek",
       "attackDefenseEffect": "Meningkatkan serangan dan pertahanan sendiri sebesar {percent}%.",
       "mitchOverview": "Mitch adalah hero X-SSR faksi laut dan mantan penjaga pantai. Papan selancarnya mengurangi damage skill musuh; ombak memperkuat serangan normal dan membantu melindungi sekutu dengan perisai.",
-      "vulcanOverview": "Vulcan adalah penyerang jarak jauh X-SSR faksi pegunungan yang memakai Busur Lava. Ia memadukan ledakan area dengan peningkatan serangan dan kecepatan serang."
+      "vulcanOverview": "Vulcan adalah penyerang jarak jauh X-SSR faksi pegunungan yang memakai Busur Lava. Ia memadukan ledakan area dengan peningkatan serangan dan kecepatan serang.",
+      "galeOverview": "Penembak X-SSR faksi Wasteland yang membutakan musuh, mengurangi kerusakan yang diterima sekutu, dan meningkatkan ketahanan kritis baris depan."
     },
     "ms": {
       "unknown": "Belum diumumkan",
@@ -1042,7 +1059,8 @@
       "effect": "Kesan",
       "attackDefenseEffect": "Meningkatkan serangan dan pertahanan sendiri sebanyak {percent}%.",
       "mitchOverview": "Mitch ialah wira X-SSR puak laut dan bekas penyelamat pantai. Papan luncurnya mengurangkan kerosakan kemahiran musuh; ombak memperkuat serangan biasa dan membantu melindungi sekutu dengan perisai.",
-      "vulcanOverview": "Vulcan ialah wira jarak jauh X-SSR puak gunung yang menggunakan Busur Lava. Dia menggabungkan letupan kawasan dengan peningkatan serangan dan kelajuan serangan."
+      "vulcanOverview": "Vulcan ialah wira jarak jauh X-SSR puak gunung yang menggunakan Busur Lava. Dia menggabungkan letupan kawasan dengan peningkatan serangan dan kelajuan serangan.",
+      "galeOverview": "Penembak X-SSR puak Tanah Gersang yang membutakan musuh, mengurangkan kerosakan diterima sekutu dan meningkatkan rintangan kritikal barisan hadapan."
     },
     "vi": {
       "unknown": "Chưa công bố",
@@ -1100,7 +1118,8 @@
       "effect": "Hiệu ứng",
       "attackDefenseEffect": "Tăng tấn công và phòng thủ bản thân {percent}%.",
       "mitchOverview": "Mitch là anh hùng X-SSR thuộc phe biển và từng làm cứu hộ. Ván lướt sóng làm giảm sát thương kỹ năng của địch; sóng tăng sức mạnh đòn đánh thường và hỗ trợ lá chắn cho đồng minh.",
-      "vulcanOverview": "Vulcan là anh hùng gây sát thương tầm xa X-SSR thuộc phe núi, sử dụng Cung Dung Nham. Anh kết hợp sát thương nổ diện rộng với tăng tấn công và tốc độ đánh."
+      "vulcanOverview": "Vulcan là anh hùng gây sát thương tầm xa X-SSR thuộc phe núi, sử dụng Cung Dung Nham. Anh kết hợp sát thương nổ diện rộng với tăng tấn công và tốc độ đánh.",
+      "galeOverview": "Xạ thủ X-SSR phe Hoang Địa, gây mù cho địch, giảm sát thương đồng minh phải chịu và tăng kháng chí mạng cho hàng trước."
     },
     "th": {
       "unknown": "ยังไม่ประกาศ",
@@ -1158,7 +1177,8 @@
       "effect": "ผล",
       "attackDefenseEffect": "เพิ่มพลังโจมตีและพลังป้องกันของตนเอง {percent}%",
       "mitchOverview": "มิตช์เป็นฮีโร่ X-SSR ฝ่ายทะเลและอดีตเจ้าหน้าที่ช่วยชีวิต กระดานโต้คลื่นลดความเสียหายสกิลของศัตรู ส่วนคลื่นช่วยเสริมการโจมตีปกติและมอบโล่ให้พันธมิตร",
-      "vulcanOverview": "วัลแคนเป็นฮีโร่โจมตีระยะไกล X-SSR ฝ่ายภูเขาที่ใช้ธนูลาวา ผสานความเสียหายระเบิดเป็นพื้นที่กับการเพิ่มพลังโจมตีและความเร็วโจมตีของตนเอง"
+      "vulcanOverview": "วัลแคนเป็นฮีโร่โจมตีระยะไกล X-SSR ฝ่ายภูเขาที่ใช้ธนูลาวา ผสานความเสียหายระเบิดเป็นพื้นที่กับการเพิ่มพลังโจมตีและความเร็วโจมตีของตนเอง",
+      "galeOverview": "ฮีโร่ยิงระยะกลาง X-SSR แห่งแดนรกร้าง ทำให้ศัตรูตาบอด ลดความเสียหายที่พันธมิตรได้รับ และเพิ่มความต้านทานคริติคอลให้แถวหน้า"
     },
     "ar": {
       "unknown": "لم يُعلن",
@@ -1216,7 +1236,8 @@
       "effect": "التأثير",
       "attackDefenseEffect": "يزيد الهجوم والدفاع الذاتيين بنسبة {percent}%.",
       "mitchOverview": "ميتش بطل X-SSR من الفصيل البحري وعمل سابقًا منقذًا. تقلل ضربات لوح التزلج ضرر مهارات الأعداء، وتعزز الأمواج هجماته العادية وتدعم الحلفاء بالدروع.",
-      "vulcanOverview": "فولكان بطل X-SSR بعيد المدى من الفصيل الجبلي، يستخدم قوس الحمم. يجمع بين ضرر الانفجار الجماعي وزيادة هجومه وسرعة هجومه."
+      "vulcanOverview": "فولكان بطل X-SSR بعيد المدى من الفصيل الجبلي، يستخدم قوس الحمم. يجمع بين ضرر الانفجار الجماعي وزيادة هجومه وسرعة هجومه.",
+      "galeOverview": "بطلة X-SSR من فصيل الأراضي القاحلة تقاتل من مسافة متوسطة، وتعمي الأعداء وتخفض الضرر الذي يتلقاه الحلفاء وتعزز مقاومة الضربات الحرجة للصف الأمامي."
     }
   }
 }

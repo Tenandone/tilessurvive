@@ -9,10 +9,17 @@ const before=Object.fromEntries(sourceFiles.map(file=>[file,digest(file)]));
 const result=B.collect(),shards=result.shards;
 const atlasRoutes=require('./build-hero-atlas-search').atlasRoutes();
 function verifyNameProvenance(item,alias){
+  if(alias.source==='site-update'&&item.url==='/'+item.language+'/database/items/'){
+    assert.equal(alias.language,item.language);assert.deepEqual(Object.keys(alias).sort(),['language','source','value']);
+    assert(require('./build-seasonal-content').copy(item.language).items.some(([name])=>name===alias.value));return false;
+  }
   if(alias.source==='site-update'){
     assert.equal(item.url,'/'+item.language+'/updates/');assert.equal(alias.language,item.language);
     const U=require('./build-game-updates');assert(U.model.sections.some(section=>U.copy(item.language).sections[section.id].includes(alias.value)));
     assert.deepEqual(Object.keys(alias).sort(),['language','source','value']);return false;
+  }
+  if(alias.source==='site-editorial'){
+    const hero=atlasRoutes.get(item.url)?.hero;assert(hero);const name=hero.names[alias.language];assert(name&&['authored-localization','authored-proper-name'].includes(name.status));assert.equal(alias.value,name.value);assert.equal(alias.termKey,hero.nameKey);assert.deepEqual(item.search.clientIds,[{kind:'hero',id:hero.clientId}]);assert.equal(item.search.hero.clientId,hero.clientId);return false;
   }
   if(alias.source==='site-question'){
     assert.equal(alias.language,item.language);
@@ -119,7 +126,7 @@ test('official provenance is exact and entity-scoped; authored locales never mas
     if(verifyNameProvenance(item,alias))seen.add(alias.language);
   }
   assert.equal(seen.size,18);
-  const hero=shards.en.items.find(item=>item.url==='/en/heroes/beka/'),fallback=hero.search.aliases.find(a=>a.language==='ar'&&a.source==='retained-english-fallback');assert(fallback);
+  const hero=shards.en.items.find(item=>item.url==='/en/heroes/beka/'),fallback=hero.search.aliases.find(a=>a.language==='ar'&&a.source==='site-editorial');assert(fallback);
   for(const mutation of [{...fallback,source:'retained-client'},{...fallback,language:'fr'},{...fallback,value:'Invented localized name'},{...fallback,termKey:'survivor_ray_name'}])assert.throws(()=>verifyNameProvenance(hero,mutation));
   const wrongIdentity=structuredClone(hero);wrongIdentity.search.clientIds[0].id++;assert.throws(()=>verifyNameProvenance(wrongIdentity,fallback));
   assert.throws(()=>verifyNameProvenance({...hero,url:'/en/heroes/beka/#unreviewed-skill'},fallback));
@@ -212,7 +219,7 @@ test('update aliases add only exact local section prose and preserve all prior a
  for(const code of codes){const row=shards[code].items.find(item=>item.url==='/'+code+'/updates/'),expected=U.model.sections.flatMap(section=>U.copy(code).sections[section.id]).map(value=>({value,language:code,source:'site-update'}));assert.deepEqual(row.search.aliases.filter(alias=>alias.source==='site-update'),expected);assert.equal(expected.length,14);assert.deepEqual(B.updateAliases(code,'/'+code+'/heroes/'),[]);
   const old=JSON.parse(cp.execFileSync('git',['show','e17a3bc21b02fb5612f4a1de3ca1f57fce773585:data/v3-search/'+code+'.json'],{cwd:ROOT,encoding:'utf8',maxBuffer:8e6})).items.find(item=>item.url===row.url);assert.deepEqual(row.search.aliases.filter(alias=>alias.source!=='site-update'),old.search.aliases,code+' retained update aliases');
   for(const alias of expected){assert.equal(verifyNameProvenance(row,alias),false,'Editorial prose is not client terminology');assert(S.rank(shards[code].items,alias.value).some(item=>item.url===row.url),code+' missing update query '+alias.value);}
-  for(const item of shards[code].items)if(item.url!==row.url)assert(!item.search.aliases.some(alias=>alias.source==='site-update'),code+' update alias escaped its route');
+  for(const item of shards[code].items)if(item.url!==row.url&&item.url!=='/'+code+'/database/items/')assert(!item.search.aliases.some(alias=>alias.source==='site-update'),code+' update alias escaped its route');
  }
  for(const [locale,query]of [['en','Frostlight Sovereign'],['ko','서릿빛 군주'],['en','Signature Gear now uses stars'],['ko','전용 장비 성급 개편']])assert(S.rank(shards[locale].items,query).some(item=>item.url==='/'+locale+'/updates/'),locale+' '+query);
  const row=shards.en.items.find(item=>item.url==='/en/updates/'),alias=row.search.aliases.find(alias=>alias.source==='site-update');for(const mutate of [()=>({...alias,value:'Invented patch fact'}),()=>({...alias,language:'ko'}),()=>({...alias,source:'retained-client'}),()=>({...alias,termKey:'invented-client-key'})])assert.throws(()=>verifyNameProvenance(row,mutate()));assert.throws(()=>verifyNameProvenance({...row,url:'/en/heroes/'},alias));

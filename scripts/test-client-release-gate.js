@@ -14,13 +14,13 @@ test('reviewed client rows and release decisions remain separate; new or unheld 
 });
 
 test('evidence-backed introductions authorize all localized routes without inventing unknown client data',()=>{
- const extra=G.officialAdditions(data,routes,introductions);assert.deepEqual(extra.map(h=>h.id),['furiosa','alita','mitch','vulcan']);assert.deepEqual(extra.map(h=>h.clientId),[25300243,25300244,25300245,null]);
+ const extra=G.officialAdditions(data,routes,introductions);assert.deepEqual(extra.map(h=>h.id),['furiosa','alita','mitch','vulcan','gale']);assert.deepEqual(extra.map(h=>h.clientId),[25300243,25300244,25300245,25300246,25300248]);
  assert.equal(G.validatePublication(data,publication,routes,introductions).catalogIdentities,routes.heroes.length);
  assert.equal(G.reviewedSitemap().added.length,extra.length*registry.length+require('./reviewed-routes').routes().length);assert.equal(new Set(G.reviewedSitemap().expected).size,G.reviewedSitemap().expected.length);
  const fake=structuredClone(introductions);fake.heroes.find(h=>h.id==='furiosa').clientId=999;assert.throws(()=>G.officialAdditions(data,routes,fake),/fabricate a client/);
  const releaseIndependent=structuredClone(introductions);for(const h of releaseIndependent.heroes)delete h.release.status;assert.equal(G.officialAdditions(data,routes,releaseIndependent).length,extra.length);
  const unknown=structuredClone(introductions);unknown.heroes.find(h=>h.id==='vulcan').clientId=999;assert.throws(()=>G.officialAdditions(data,routes,unknown),/fabricate a client/);
- const invented=structuredClone(introductions);invented.heroes.find(h=>h.id==='vulcan').skills=[{clientId:123}];assert.throws(()=>G.officialAdditions(data,routes,invented),/fabricate client skill/);
+ const invented=structuredClone(introductions);invented.heroes.find(h=>h.id==='vulcan').skills=[{clientId:123}];assert.throws(()=>G.officialAdditions(data,routes,invented),/Verified hero skill binding changed/);
  const thirdParty=structuredClone(introductions);thirdParty.heroes.find(h=>h.id==='furiosa').release.sources=['https://tilesmania.com/ko/heroes'];assert.throws(()=>G.officialAdditions(data,routes,thirdParty),/official evidence/);
  const wrong=structuredClone(routes);wrong.heroes.find(h=>h.id==='alita').routes.fr='/fr/heroes/furiosa/';assert.throws(()=>G.officialAdditions(data,wrong,introductions),/route shape/);
  const missing=structuredClone(introductions);delete missing.heroes.find(h=>h.id==='alita').names.fr;assert.throws(()=>G.officialAdditions(data,routes,missing),/hero name/);
@@ -57,9 +57,16 @@ test('X-SSR calculator advertising uses the existing exact policy without weaken
  assert.doesNotThrow(()=>G.verifyPreserved(before,after,file));
  const changed=after.replace('data-xssr-calculate','data-unverified-calculate');
  assert.notEqual(changed,after);assert.throws(()=>G.verifyPreserved(before,changed,file),/Hero atlas ownership mismatch/);
- // Neither a normal hero nor an official-only announcement can borrow this
- // policy, even if an unrelated element advertises a calculator marker.
- for(const id of ['rusty','vulcan']){
+ for(const id of ['vulcan','gale']){
+  const file='en/heroes/'+id+'/index.html',route='/en/heroes/'+id+'/',before=withLoader(file),after=Atlas.project(before,'en',route);
+  assert.equal(Ads.inspect(before,file).installed,true);
+  assert.equal(Ads.inspect(after,file).installed,false);
+  assert(parseHTML(after).document.querySelector('[data-xssr-calculator] button[data-xssr-calculate]'));
+  assert.doesNotThrow(()=>G.verifyPreserved(before,after,file));
+  assert.throws(()=>G.verifyPreserved(before,after.replace('data-xssr-calculate','data-forged'),file),/Hero atlas ownership mismatch/);
+ }
+ // A normal hero cannot borrow this policy via an unreviewed control.
+ for(const id of ['rusty']){
   const normalFile='en/heroes/'+id+'/index.html',normalRoute='/en/heroes/'+id+'/',normal=Atlas.project(withLoader(normalFile),'en',normalRoute);
   assert.equal(Ads.inspect(normal,normalFile).installed,true,id+' retains its loader');
   assert.doesNotThrow(()=>G.verifyPreserved(normal,normal,normalFile));

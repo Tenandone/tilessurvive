@@ -1,0 +1,1552 @@
+{
+ "t": {
+  "rewards": "Ganjaran",
+  "day": "Hari {0}",
+  "state": "Negeri",
+  "store": "Gedung",
+  "reset": "Mulakan Semula",
+  "personal": "Solo",
+  "event": "Acara",
+  "all": "Semua",
+  "items": "Item",
+  "hero": "Wira",
+  "beast": "Behemoth",
+  "decoration": "Hiasan",
+  "duration": "{0}h",
+  "permanent": "Tetap",
+  "stock": "Dimiliki",
+  "rank": "Tidak.",
+  "box": "Peti",
+  "skin": "Kulit",
+  "need": "Keperluan",
+  "season": "Musim",
+  "pet": "Haiwan Peliharaan",
+  "goals": "Sasaran",
+  "gear": "Gear Tandatangan",
+  "points": "Mata",
+  "alliance": "Pakatan",
+  "attack": "Serangan",
+  "main": "Alam Ajaib Musim Sejuk",
+  "winter": "7 Hari Musim Sejuk",
+  "rules": "7 Hari Musim Sejuk berlangsung selama 7 hari, dengan 3 set tugas dibuka setiap hari. Selesaikan tugas hari tersebut untuk memperoleh Mata Haba, menaikkan belon udara panas lebih tinggi dan membuka kunci ganjaran kemajuan. Tugas disegar semula setiap hari, dan ganjaran Tugas Harian yang belum dituntut tidak akan dihantar kepada anda. Ganjaran kemajuan yang belum dituntut akan dihantar melalui mel selepas acara tamat.",
+  "harvest": "Pengawal Penuaian",
+  "snow": "Persemukaan Bola Salji",
+  "personDesc": "Tingkatkan kapal musim anda untuk meningkatkan Ketahanan Hakisan.",
+  "allyDesc": "Sertai acara musim untuk mendapatkan Deepsea Crude.",
+  "progress": "Kemajuan:",
+  "resource": "Sumber",
+  "toy": "Bandar Mainan Anjing",
+  "ranks": [
+   "Legenda",
+   "Pakar",
+   "Jed",
+   "Berlian",
+   "Platinum",
+   "Emas",
+   "Perak",
+   "Gangsa"
+  ],
+  "task": [
+   "Gunakan bola salji x{0}",
+   "Selesaikan Risikan x{0}",
+   "Selesaikan Perhimpunan Makhluk Dijangkiti ×{0}",
+   "Tuntut Peti Tugas Harian x{0}",
+   "Guna {0} minit Pemecut",
+   "Latih {0} Pasukan sebarang tahap",
+   "Gunakan Sel Behemoth x{0} untuk Meningkatkan Behemoth",
+   "Tuntut Peti Tugas Harian x{0}",
+   "Jalankan Perekrutan Lanjutan atau Draf Sasaran ×{0}",
+   "Selesaikan Perhimpunan Makhluk Dijangkiti ×{0}",
+   "Guna {0} minit Pemecut",
+   "Tuntut Peti Tugas Harian x{0}",
+   "Cabar Ketua lain di Arena ×{0}"
+  ]
+ },
+ "items": [
+  [
+   "Tanda (Pinchy)",
+   "Digunakan untuk melatih Pinchy."
+  ],
+  [
+   "Telur Haiwan Peliharaan (Pinchy)",
+   "Menetaskan Haiwan Peliharaan yang ditetapkan: Pinchy."
+  ],
+  [
+   "Kanister Tenaga",
+   "Gunakan semasa Pertembungan Mutiara untuk meningkatkan kuasa pasukan anda. Luput apabila acara tamat."
+  ],
+  [
+   "Syiling Penuaian",
+   "Mata wang eksklusif yang diperoleh semasa acara Jamuan Hari Kesyukuran. Boleh ditukar dengan ganjaran di Pasar Penuaian."
+  ],
+  [
+   "Bom Labu",
+   "Gunakan Bom Labu semasa acara Pengawal Penuaian untuk menyerang Makhluk Dijangkiti bagi ganjaran acara."
+  ],
+  [
+   "Peti Penuaian",
+   "Peti yang diperoleh dengan menyertai acara. Buka untuk menerima ganjaran."
+  ],
+  [
+   "Bahan Api Penuaian",
+   "Pastikan trak sentiasa mempunyai bahan api yang mencukupi untuk bergerak, membawa muatan penuh hasil tuaian segar!"
+  ],
+  [
+   "Bekalan Segar",
+   "Peti keemasan yang berkilauan ini dipenuhi dengan hadiah sambutan! Gunakannya untuk memberikan trak anda peningkatan kelajuan dan berlumba ke hadapan dengan muatan penuh hidangan penuaian."
+  ],
+  [
+   "Pembalut Tomato",
+   "Tortilla diisi dengan tomato, sayuran, dan topping. Sebuah makanan pokok dalam perdagangan."
+  ],
+  [
+   "Mata Haba",
+   "Gunakan ini semasa acara Penaikan 7 Hari untuk membantu belon udara panas naik lebih tinggi."
+  ],
+  [
+   "Mata Sokongan",
+   "Selesaikan Tugasan Sokongan untuk memperoleh Mata Sokongan. Penuhi sasaran pencapaian Mata Sokongan seluruh Negeri untuk membuka kunci Bonus Sokongan."
+  ],
+  [
+   "Peti Karnival",
+   "Peti yang jatuh daripada acara Kejutan Karnival. Buka untuk mendapat ganjaran mengejut dan Minuman Tenaga."
+  ],
+  [
+   "Syiling Anak Anjing",
+   "Mata wang acara yang digunakan untuk memutar Roda Bertuah. Rekod Syiling Anak Anjing tertinggi anda menentukan kedudukan anda. Syiling Anak Anjing yang tidak digunakan akan ditukar apabila acara Bandar Mainan Anjing tamat."
+  ],
+  [
+   "Bar Tenaga",
+   "Bar Tenaga berbentuk tulang yang memberikan stamina. Gunakan satu untuk mulakan setiap pusingan. Bar Tenaga yang tidak digunakan akan dihapuskan apabila acara Pawsome Toyland tamat."
+  ],
+  [
+   "Itik Berdecit",
+   "Gigit sikit, dengar ia berbunyi kuek-kuek! Anak anjing anda pasti suka membawanya ke mana-mana."
+  ],
+  [
+   "Tulang Bergoyang-goyang",
+   "Tulang kecil yang bergoyang-goyang untuk anak anjing anda kunyah sepuas hati!"
+  ],
+  [
+   "Tanda (Puffy)",
+   "Digunakan untuk melatih Puffy."
+  ],
+  [
+   "Telur Haiwan Peliharaan (Puffy)",
+   "Menetaskan Haiwan Peliharaan yang ditetapkan: Puffy."
+  ],
+  [
+   "Batu Bersinar (Puffy)",
+   "Bahan nadir yang digunakan untuk membuka kunci Bentuk Bersinar Puffy."
+  ],
+  [
+   "Tiket Penuaian",
+   "Digunakan untuk menyertai Tolak dan Tuai. Setiap percubaan menggunakan sejumlah Tiket Penuaian."
+  ],
+  [
+   "Kupon Pek Tiket Penuaian",
+   "Memberikan diskaun semasa membeli Pek Tiket Penuaian. Hanya satu kupon boleh digunakan semasa acara, jadi pilih pek anda dengan teliti. Kupon ini akan ditukar apabila acara berakhir."
+  ],
+  [
+   "Dulang Tambahan",
+   "Menambah satu dulang tambahan pada tali sawat penghantar."
+  ],
+  [
+   "Kocok",
+   "Mengocok pelancar dalam barisan."
+  ],
+  [
+   "Pemilih Pelancar",
+   "Membolehkan anda memilih mana-mana pelancar dalam barisan."
+  ],
+  [
+   "Pelancar Super",
+   "Pilih satu warna untuk menyeru Pelancar Super dan hapuskan semua piksel warna tersebut."
+  ],
+  [
+   "Hidupkan Semula",
+   "Pulihkan dan ubah keadaan untuk terus bermain!"
+  ],
+  [
+   "Bakul Penuaian",
+   "Derma Bakul Penuaian untuk tunjukkan sokongan kepada Perikatan anda dan majukan persediaan Perayaan."
+  ],
+  [
+   "Vulcan",
+   "Digunakan untuk merekrut dan menaik taraf Wira, Vulcan"
+  ],
+  [
+   "Vulcan (Serpihan)",
+   "Digunakan untuk merekrut dan menaik taraf Wira, Vulcan"
+  ],
+  [
+   "Pembakar Langit (Serpihan)",
+   "Digunakan untuk mempertingkat Senjata Eksklusif Vulcan, Pembakar Langit."
+  ],
+  [
+   "Dewa Maut Sayap Kilat",
+   "Diperoleh daripada Legenda Bangkit."
+  ],
+  [
+   "Glob Salji Krismas",
+   "🎄 Acara · Acara"
+  ],
+  [
+   "Stoking Krismas",
+   "🎄 Acara · Acara"
+  ],
+  [
+   "Lilin hajat",
+   "🎄 Acara · Acara"
+  ],
+  [
+   "Legenda · Peti 🎄",
+   "🎄 Acara · Peti"
+  ],
+  [
+   "Epik · Peti 🎄",
+   "🎄 Acara · Peti"
+  ],
+  [
+   "Jarang Ditemui · Peti 🎄",
+   "🎄 Acara · Peti"
+  ],
+  [
+   "Kupon Kotak Misteri",
+   "Digunakan untuk diskaun khas pada pek Kotak Misteri untuk dapatkan ganjaran hebat! Ia akan ditukar apabila acara tamat."
+  ],
+  [
+   "Gelang Kunyah",
+   "Gigit, golek, kejar! Keseronokan tidak berkesudahan untuk anak anjing anda."
+  ],
+  [
+   "Bola Jajan",
+   "Gigit sikit sahaja, dan jajan pun bertabur keluar!"
+  ],
+  [
+   "Beg Renyuk",
+   "Renyuk, renyuk! Bunyi berdesir itu mengundang anak anjing untuk menerkam dan bermain!"
+  ],
+  [
+   "Tali Tarik",
+   "Pegang satu hujung dan biar anak anjing pegang hujung satu lagi. Mari main tarik tali!"
+  ],
+  [
+   "Katak Lompat",
+   "Katak kecil ini melompat ke sana ke mari, dan anak anjing anda melompat mengejarnya!"
+  ],
+  [
+   "Kereta Mainan",
+   "Lihat kereta kecil itu meluncur laju dengan anak anjing anda berlumba mengejarnya!"
+  ],
+  [
+   "Bola Tenis Mini",
+   "Bola tenis kecil yang melantun-lantun untuk anak anjing anda kejar dan bawa balik."
+  ],
+  [
+   "Bola Sepak Mini",
+   "Tolak dengan hidung, sepak dengan kaki. Masa untuk bola sepak anak anjing!"
+  ],
+  [
+   "Bola Keranjang Mini",
+   "Bola keranjang kecil melantun, dan anak anjing anda melompat-lompat mengejarnya!"
+  ],
+  [
+   "Bola Besbol Mini",
+   "Baling bola besbol kecil itu dan tunggu anak anjing anda membawanya balik."
+  ],
+  [
+   "Bola Ragbi",
+   "Bergolek ke sana ke mari, membuat anak anjing anda mengejarnya dengan gembira!"
+  ],
+  [
+   "Bola Berduri",
+   "Duri lembut dan bulat menjadikan bola ini syokuntuk digigit dan dimainkan."
+  ],
+  [
+   "Cakera Terbang Tulang",
+   "Baling cakera terbang berbentuk tulang itu dan lihat anak anjing anda menangkap serta membawanya balik!"
+  ],
+  [
+   "Cakera Terbang Tiga Kelopak",
+   "Tiga lubang yang berguna menjadikan cakera terbang ini mudah disambut oleh anak anjing anda!"
+  ],
+  [
+   "Payung Pantai Anak Anjing",
+   "Sudut teduh yang nyaman untuk anak anjing anda berehat di tepi pantai."
+  ],
+  [
+   "Pelampung Itik",
+   "Biarkan anak anjing anda naik ke pelampung itik dan hanyut dengan santai!"
+  ],
+  [
+   "Set Snorkel Anak Anjing",
+   "Pakai gogal, bersedia untuk snorkel! Seluruh dunia bawah air menanti anak anjing anda!"
+  ],
+  [
+   "Pelampung Kolam Flamingo",
+   "Biarkan anak anjing anda berbaring di atas pelampung flamingo dan bergoyang mengikut ombak."
+  ],
+  [
+   "Papan Luncur Cap Kaki",
+   "Lihat anak anjing anda menunggang ombak di atas papan luncur cap kaki!"
+  ],
+  [
+   "Baldi Pasir Tulang",
+   "Cangkul pasir, tanam harta, gali kejutan bersama anak anjing anda!"
+  ],
+  [
+   "Papan Luncur Salji Tulang",
+   "Lihat anak anjing anda meluncur menuruni cerun bersalji dengan papan luncur salji!"
+  ],
+  [
+   "Gogal Ski Anak Anjing",
+   "Pakai gogal! Anak anjing anda sedia untuk keseronokan bersalji, angin dan lain-lain!"
+  ],
+  [
+   "Kereta Luncur Salji Cap Kaki",
+   "Sedia bertolak! Bawa anak anjing anda meluncur di atas kereta luncur salji."
+  ],
+  [
+   "Tiub Salji Anak Anjing",
+   "Lihat anak anjing anda berpusing menuruni cerun bersalji dalam tiub salji!"
+  ],
+  [
+   "Topi Musim Sejuk Anak Anjing",
+   "Topi selesa untuk menghangatkan telinga anak anjing semasa pengembaraan bersalji."
+  ],
+  [
+   "But Salji Anak Anjing",
+   "Pakaikan but kecil ini pada anak anjing anda dan biarkan pengembaraan bersalji bermula!"
+  ],
+  [
+   "Pagar Lompat Anak Anjing",
+   "Lompat sikit sahaja, dan anak anjing anda berjaya melepasi pagar lompat!"
+  ],
+  [
+   "Jambatan Imbangan Anak Anjing",
+   "Satu tapak pada satu masa! Bolehkah anak anjing anda melintas tanpa tergoyah?"
+  ],
+  [
+   "Terowong Ketangkasan Anak Anjing",
+   "Anak anjing anda masuk, lalu keluar dengan wajah comel yang gembira!"
+  ],
+  [
+   "Gelung Lompat Anak Anjing",
+   "Lihat anak anjing anda melompat terus melalui gelung tayar!"
+  ],
+  [
+   "Tiang Selekoh Anak Anjing",
+   "Celah kiri dan kanan melalui tiang-tiang dengan pusingan yang pantas dan bijak!"
+  ],
+  [
+   "Jongkang-jongkit Tulang",
+   "Langkah demi langkah, anak anjing anda menggoyangkan papan jongkang-jongkit berbentuk tulang!"
+  ],
+  [
+   "Sawat Injak Anak Anjing",
+   "Gerakkan kaki itu! Biar anak anjing anda berlari di dalam rumah."
+  ],
+  [
+   "Gim Mainan Anak Anjing",
+   "Dipenuhi mainan tergantung untuk anak anjing anda terkam dan gigit!"
+  ],
+  [
+   "Rak Barbel Tulang",
+   "Tiga baris pemberat berbentuk tulang! Mana satu akan dipilih anak anjing anda dahulu?"
+  ],
+  [
+   "Paha Ayam Goyang",
+   "Terkam paha ayam itu dan lihat ia bergoyang-goyang balik!"
+  ],
+  [
+   "Gelongsor Istana Tulang",
+   "Panjat istana tulang dan meluncur turun melalui gelongsor!"
+  ],
+  [
+   "Kapten Tapak Kaki",
+   "Semua naik Kapten Tapak Kaki! Anak anjing anda jadi kapten bot kecil yang bergoyang ini!"
+  ],
+  [
+   "Ayunan Belon Anak Anjing",
+   "Biarkan anak anjing anda berayun di udara dan bermimpi tentang terbang!"
+  ],
+  [
+   "Trampolin Diraja",
+   "Trampolin kecil berbentuk mahkota untuk anak anjing anda melantun dengan gembira!"
+  ],
+  [
+   "Taman Papan Luncur Anak Anjing",
+   "Papan luncur sedia! Lihat anak anjing anda meluncur menuruni susur!"
+  ],
+  [
+   "Payung Terjun Anak Anjing",
+   "Bawa anak anjing anda \"makan angin\" dan melayang di udara!"
+  ],
+  [
+   "Perahu Layar Anak Anjing",
+   "Belayar bersama anak anjing anda dan terokai ke mana sahaja angin membawa!"
+  ],
+  [
+   "Kapsul Selam Anak Anjing",
+   "Pakai topi keledar menyelam! Anak anjing anda bersedia meneroka keajaiban lautan dalam!"
+  ],
+  [
+   "Arnab",
+   "Arnab kecil yang nakal dan comel, suka menghias segalanya dengan bunga."
+  ],
+  [
+   "Si Kerinting",
+   "Ia mempunyai dua saku: satu untuk buah pain, dan satu lagi untuk buah pain yang terlalu berharga untuk dimakan."
+  ],
+  [
+   "Tikus Bercungap",
+   "Hamster kecil yang mudah terkejut dan cenderung bertindak balas secara berlebihan terhadap apa sahaja."
+  ],
+  [
+   "Landak Peluk",
+   "Landak kecil yang mesra dan peramah. Ia sering melembutkan durinya supaya dapat memeluk kawan-kawannya."
+  ],
+  [
+   "Tikus Pandai",
+   "Apakah cara paling adil untuk berkongsi snek? Tolak sahaja cermin matanya, jawapannya jelas!"
+  ],
+  [
+   "Cicit",
+   "Burung pipit kecil yang suka bergosip dan menukar setiap berita sensasi menjadi pantun mudah diingati."
+  ],
+  [
+   "Katak Kuak",
+   "Katak kecil yang suka berdandan. Sebelum setiap majlis minum teh, ia memastikan kolar bunganya kemas sempurna."
+  ],
+  [
+   "Kucing Lena",
+   "Kucing ini cuma mengambil peduli tentang dua perkara: sama ada biskut kucingnya cukup rangup dan sama ada kusyennya dijemur cahaya matahari."
+  ],
+  [
+   "MooMoo",
+   "Mengejutkan seluruh ladang dengan satu laungan moo yang kuat ialah kepakaran MooMoo."
+  ],
+  [
+   "Khinzir Kocek",
+   "Khinzir kecil ini suka menyumbat apa sahaja ke dalam poket baju luarnya, terutamanya butang bulat yang tak sanggup dibuangnya."
+  ],
+  [
+   "Kambing Gebu",
+   "Biri-biri kecil gebu yang suka menggolekkan badan dan berjemur di bawah mentari."
+  ],
+  [
+   "Kambing Mek",
+   "Kambing kecil ini mempunyai penglihatan lemah. Walaupun memakai cermin mata, ia masih perlu mendekat untuk melihat dengan jelas."
+  ],
+  [
+   "Kuda Lompat",
+   "Anak kuda yang suka melompat-lompat riang dan sentiasa kehilangan topinya."
+  ],
+  [
+   "Keldai Degil",
+   "Keldai kecil yang degil, enggan melepaskan lobak merah kesayangannya walaupun ketika tidur."
+  ],
+  [
+   "Keok-keok",
+   "Sebaik sahaja memakai apron, ia bersedia menyediakan sarapan. Apabila sarapan sudah siap pula, ia akan mengumumkannya dengan tiga kokokan penuh semangat!"
+  ],
+  [
+   "Kuek",
+   "Kelasi kecil yang bangga dengan topi sauhnya, mengarahkan daun-daun gugur berlabuh di tepi kolam."
+  ],
+  [
+   "Kelawar Tali Leher",
+   "Kelawar kecil ini sentiasa memastikan tali leher kuningnya kemas dan lurus. Ia amat suka menghadiri kelas sambil tergantung secara terbalik."
+  ],
+  [
+   "Beruang Tidur",
+   "Beruang ini hanya berasa selamat apabila memakai topi tidurnya. Ia paling mahir berpura-pura mendengar sambil memejamkan mata."
+  ],
+  [
+   "Butang",
+   "Alat kapur sentiasa disimpan dalam poket baju luar overall badger ini. Kegemarannya ialah menjadikan terowong bawah tanah sebagai pagar sesat yang rumit."
+  ],
+  [
+   "Musang Nakal",
+   "Semakin kemas kot rompi rubah ini dibutangkan, semakin besar kemungkinan ia sedang merancang usikan seterusnya."
+  ],
+  [
+   "Rakun Beg Galas",
+   "Buku teks hanya mengambil satu sudut beg galas rakun ini. Selebihnya ditempa untuk snek lewat malam."
+  ],
+  [
+   "Prof. Burung Hantu",
+   "Burung hantu ini suka mengajar dengan sebelah mata terbuka dan sebelah lagi tertutup, namun entah bagaimana ia tidak pernah terlepas pandang seorang pun pelajar yang terlelap."
+  ],
+  [
+   "Singa Cinta",
+   "Ia selalunya senyum, singa ini tiba-tiba jadi begitu gementar apabila menghampiri badak dengan jambak bunga, sehingga ia hanya mampu tersenyum sahaja."
+  ],
+  [
+   "Zebra Cemburu",
+   "Zebra kecil yang cemburu ini menarik-narik tudung lehernya sambil bergumam bahawa jambak bunga itu pun tidak seberapa cantik."
+  ],
+  [
+   "Hulur Leher",
+   "Zirafah ini suka bergosip. Dengan satu regangan leher, ia berjaya mendengar keseluruhan pengakuan cinta itu!"
+  ],
+  [
+   "Gajah Saksi",
+   "Gajah ini paling pandai menyimpan rahsia. Ia diam-diam mencatat tarikh pengakuan cinta itu pada secebis kertas dan menyelitkannya ke dalam poket rompinya."
+  ],
+  [
+   "Dilamun Cinta",
+   "Topi biru dahulunya harta paling berharga badak ini. Tetapi selepas menerima bunga, ia langsung tidak perasan topinya sudah senget."
+  ],
+  [
+   "Bayangan",
+   "Serigala ini tidak dapat menyembunyikan senyuman bangganya di sebalik tudung merahnya. Lagipun, dia sendiri yang memilih lokasi untuk badak itu."
+  ],
+  [
+   "Groovy",
+   "Fon telinga seakan-akan terlekat kekal di kepala gorila ini. Ia amat suka mendengar titisan hujan berdentum di atas daun-daun lebar."
+  ],
+  [
+   "Mengantuk",
+   "Sloth ini amat mementingkan waktu lampu padam, tetapi meskipun semasa pemeriksaan bilik, ia tidak sanggup melepaskan bantal bercorak bulan sabitnya."
+  ],
+  [
+   "Pengintip",
+   "Burung tukan kecil ini suka memimpin jalan dengan topi jeraminya. Ia kenal setiap simpang jalan, tetapi tidak dapat menahan diri untuk mengambil jalan lain demi menikmati pemandangan."
+  ],
+  [
+   "Detektif",
+   "Gogal matanya hampir selalu tersangkut di dahinya. Ia mempunyai tabiat mengikuti dua petunjuk secara serentak, satu untuk setiap mata."
+  ],
+  [
+   "Buaya Tukang",
+   "Buaya kecil ini sentiasa menyimpan alat dalam poket baju luarnya. Setiap kali ia mendengar papan lantai berkeriat-keriut, ia tak dapat menahan diri untuk membaikinya."
+  ],
+  [
+   "Sitrus",
+   "Capybara ini mahir memilih oren paling manis dan suka mengimbangkan yang paling manis itu di atas kepalanya."
+  ],
+  [
+   "Kapten",
+   "Butang emasnya sentiasa digilap berkilat. Ia cuba sedaya upaya untuk nampak tegas, tetapi selalu tersenyum dahulu kepada pengunjung."
+  ],
+  [
+   "Terkedek-kedek",
+   "Penguin maharaja ini suka menyambut tetamu dengan jubah merahnya dan dapat mengingati nama setiap pengunjung."
+  ],
+  [
+   "Pembimbing",
+   "Walrus ini tidak pernah mengembara tanpa kompas emasnya. Walaupun di laluan yang sudah dikenali, ia tetap perlu menunduk untuk memeriksanya."
+  ],
+  [
+   "MC Anjing Laut",
+   "Anjing laut kecil ini suka memakai topi tingginya secara senget, tetapi semasa memperkenalkan persembahan seterusnya, setiap perkataan disebut olehnya dengan jelas dan tepat."
+  ],
+  [
+   "Mamot Lantang",
+   "Sebaik sahaja mamot ini mengikat skarf bandana merahnya, ia bersedia memainkan bes. Ia amat suka melihat barisan hadapan menghentak kaki mengikut rentak bes."
+  ],
+  [
+   "Badak Bising",
+   "Badak ini suka jaket kulit berpaku dan gitar herot-benyot. Tidak kira sekuat mana bunyinya, ia sentiasa berharap ia boleh menguatkan bunyi gitar lagi."
+  ],
+  [
+   "Pekik",
+   "Dengan rambut tirusnya yang berwarna firus, harimau bertaring pedang ini suka melaungkan korus dengan begitu kuat sehingga bergema ke seluruh gua ais."
+  ],
+  [
+   "Nyaring",
+   "Biasanya, sloth ini bergerak begitu perlahan sehingga zip jaket kulitnya hampir tidak berbunyi. Tetapi apabila tiba masanya untuk menyanyi dengan nada tinggi, ia sentiasa bersedia untuk menunjukkan kehebatannya."
+  ],
+  [
+   "Raja T-Rex",
+   "Raja ini amat teliti terhadap setiap perincian jubah merah dan mahkota emasnya. Tiada yang lebih menggembirakannya selain dipuji betapa gagahnya rupanya apabila ia senyum."
+  ],
+  [
+   "Ratu",
+   "Mahkotanya sentiasa dipakai dengan sempurna lurus, dan tiada yang lebih mengganggunya selain napkin yang senget di meja jamuan."
+  ],
+  [
+   "Puteri Leher Panjang",
+   "Ia suka menari dalam gaun berbintangnya dan tidak pernah lupa untuk menunduk menyapa kawan-kawannya yang lebih pendek."
+  ],
+  [
+   "Pecut",
+   "Topi keledar berbulu merahnya tidak pernah senget. Ia suka menjadi yang pertama dalam barisan, tetapi apabila mengawal pintu, ia menunjukkan kesabaran yang luar biasa."
+  ],
+  [
+   "Penyumbang Komuniti (7h)",
+   "Membuka kunci Bingkai Penyumbang Komuniti selama 7 hari."
+  ],
+  [
+   "Penyumbang Komuniti (14h)",
+   "Membuka kunci Bingkai Penyumbang Komuniti selama 14 hari."
+  ],
+  [
+   "Penyumbang Komuniti (90h)",
+   "Membuka kunci Bingkai Penyumbang Komuniti selama 90 hari."
+  ],
+  [
+   "Ombak Mutiara (7h)",
+   "Membuka kunci Bingkai Ombak Mutiara selama 7 hari."
+  ],
+  [
+   "Pinball Krismas",
+   "🎄 Acara · Acara"
+  ],
+  [
+   "Kupon Diskaun Pek Pinbol",
+   "🎄 Acara · Gedung"
+  ],
+  [
+   "Hati halia",
+   "🎄 Acara · Acara"
+  ],
+  [
+   "Karangan Bunga Ceria",
+   "🎄 Acara · Acara"
+  ],
+  [
+   "Peti Penuaian",
+   "Peluang mendapat ganjaran berikut:"
+  ],
+  [
+   "Mata Solo",
+   "Perolehi Mata Solo yang mencukupi dalam Pertembungan Mutiara untuk menuntut ganjaran kemajuan."
+  ],
+  [
+   "Tukul perayaan",
+   "🎄 Acara · Acara"
+  ],
+  [
+   "Kunci bintang",
+   "🎄 Acara · Acara"
+  ],
+  [
+   "Bandar Jamuan Ayam Belanda (Kekal)",
+   "Membuka kunci kulit Loji Kuasa Bandar Jamuan Ayam Belanda secara kekal."
+  ],
+  [
+   "Bandar Jamuan Ayam Belanda (30h)",
+   "Membuka kunci kulit Loji Kuasa Bandar Jamuan Ayam Belanda selama 30 hari."
+  ],
+  [
+   "Bandar Jamuan Ayam Belanda (14h)",
+   "Membuka kunci kulit Loji Kuasa Bandar Jamuan Ayam Belanda selama 14 hari."
+  ],
+  [
+   "Bandar Jamuan Ayam Belanda (7h)",
+   "Membuka kunci kulit Loji Kuasa Bandar Jamuan Ayam Belanda selama 7 hari."
+  ],
+  [
+   "Bandar Jamuan Ayam Belanda (3h)",
+   "Membuka kunci kulit Loji Kuasa Bandar Jamuan Ayam Belanda selama 3 hari."
+  ],
+  [
+   "Bandar Jamuan Ayam Belanda (1h)",
+   "Membuka kunci kulit Loji Kuasa Bandar Jamuan Ayam Belanda selama 1 hari."
+  ],
+  [
+   "Taikun Ayam Belanda (Kekal)",
+   "Membuka kunci kulit Pergerakan Taikun Ayam Belanda secara kekal."
+  ],
+  [
+   "Taikun Ayam Belanda (30h)",
+   "Membuka kunci kulit Pergerakan Taikun Ayam Belanda selama 30 hari."
+  ],
+  [
+   "Taikun Ayam Belanda (14h)",
+   "Membuka kunci kulit Pergerakan Taikun Ayam Belanda selama 14 hari."
+  ],
+  [
+   "Taikun Ayam Belanda (7h)",
+   "Membuka kunci kulit Pergerakan Taikun Ayam Belanda selama 7 hari."
+  ],
+  [
+   "Taikun Ayam Belanda (3h)",
+   "Membuka kunci kulit Pergerakan Taikun Ayam Belanda selama 3 hari."
+  ],
+  [
+   "Taikun Ayam Belanda (1h)",
+   "Membuka kunci kulit Pergerakan Taikun Ayam Belanda selama 1 hari."
+  ],
+  [
+   "Jamuan dari Langit (Kekal)",
+   "Membuka kunci kesan Loji Kuasa Jamuan dari Langit secara kekal."
+  ],
+  [
+   "Jamuan dari Langit (30h)",
+   "Membuka kunci kesan Loji Kuasa Jamuan dari Langit selama 30 hari."
+  ],
+  [
+   "Jamuan dari Langit (14h)",
+   "Membuka kunci kesan Loji Kuasa Jamuan dari Langit selama 14 hari."
+  ],
+  [
+   "Jamuan dari Langit (7h)",
+   "Membuka kunci kesan Loji Kuasa Jamuan dari Langit selama 7 hari."
+  ],
+  [
+   "Jamuan dari Langit (3h)",
+   "Membuka kunci kesan Loji Kuasa Jamuan dari Langit selama 3 hari."
+  ],
+  [
+   "Jamuan dari Langit (1h)",
+   "Membuka kunci kesan Loji Kuasa Jamuan dari Langit selama 1 hari."
+  ],
+  [
+   "Foodie Musim Luruh (Kekal)",
+   "Membuka kunci Bingkai Foodie Musim Luruh secara kekal."
+  ],
+  [
+   "Taikun Penuaian (Kekal)",
+   "Membuka kunci gelaran Taikun Penuaian secara kekal."
+  ],
+  [
+   "Seruan Penuaian (Kekal)",
+   "Membuka kunci gelembung sembang Seruan Penuaian secara kekal."
+  ],
+  [
+   "Ruang Tetamu Penuaian (Kekal)",
+   "Membuka kunci kad nama Ruang Tetamu Penuaian secara kekal."
+  ],
+  [
+   "Mata Air Panas Cendawan (Kekal)",
+   "Membuka kunci kulit Loji Kuasa Mata Air Panas Cendawan secara kekal."
+  ],
+  [
+   "Mata Air Panas Cendawan (30h)",
+   "Membuka kunci kulit Loji Kuasa Mata Air Panas Cendawan selama 30 hari."
+  ],
+  [
+   "Mata Air Panas Cendawan (14h)",
+   "Membuka kunci kulit Loji Kuasa Mata Air Panas Cendawan selama 14 hari."
+  ],
+  [
+   "Mata Air Panas Cendawan (7h)",
+   "Membuka kunci kulit Loji Kuasa Mata Air Panas Cendawan selama 7 hari."
+  ],
+  [
+   "Mata Air Panas Cendawan (3h)",
+   "Membuka kunci kulit Loji Kuasa Mata Air Panas Cendawan selama 3 hari."
+  ],
+  [
+   "Mata Air Panas Cendawan (1h)",
+   "Membuka kunci kulit Loji Kuasa Mata Air Panas Cendawan selama 1 hari."
+  ],
+  [
+   "Cendawan Sauna (Kekal)",
+   "Membuka kunci kulit Pergerakan Cendawan Sauna secara kekal."
+  ],
+  [
+   "Cendawan Sauna (30h)",
+   "Membuka kunci kulit Pergerakan Cendawan Sauna selama 30 hari."
+  ],
+  [
+   "Cendawan Sauna (14h)",
+   "Membuka kunci kulit Pergerakan Cendawan Sauna selama 14 hari."
+  ],
+  [
+   "Cendawan Sauna (7h)",
+   "Membuka kunci kulit Pergerakan Cendawan Sauna selama 7 hari."
+  ],
+  [
+   "Cendawan Sauna (3h)",
+   "Membuka kunci kulit Pergerakan Cendawan Sauna selama 3 hari."
+  ],
+  [
+   "Cendawan Sauna (1h)",
+   "Membuka kunci kulit Pergerakan Cendawan Sauna selama 1 hari."
+  ],
+  [
+   "Rendaman Santai",
+   "Membuka kunci pelekat: Rendaman Santai"
+  ],
+  [
+   "Cef Ayam Belanda",
+   "Membuka kunci pelekat: Cef Ayam Belanda"
+  ],
+  [
+   "Bertubian",
+   "Labu keemasan dan jagung yang harum! Hon Penuaian penuh dengan hasil musim luruh, membawa pulang kegembiraan penuaian!"
+  ],
+  [
+   "Jelajah Hebat Ayam Belanda",
+   "Bulu pelepah keemasan ditiup angin sementara roda membawakan musim luruh. Lagu-lagu penuaian bergema dari ladang hingga ke awan."
+  ],
+  [
+   "Ombak Mutiara (Kekal)",
+   "Membuka kunci Bingkai Ombak Mutiara secara kekal."
+  ],
+  [
+   "Ombak Mutiara (30h)",
+   "Membuka kunci Bingkai Ombak Mutiara selama 30 hari."
+  ],
+  [
+   "Ombak Mutiara (14h)",
+   "Membuka kunci Bingkai Ombak Mutiara selama 14 hari."
+  ],
+  [
+   "Ombak Mutiara (3h)",
+   "Membuka kunci Bingkai Ombak Mutiara selama 3 hari."
+  ],
+  [
+   "Ombak Mutiara (1h)",
+   "Membuka kunci Bingkai Ombak Mutiara selama 1 hari."
+  ],
+  [
+   "Penyumbang Komuniti (3h)",
+   "Membuka kunci Bingkai Penyumbang Komuniti selama 3 hari."
+  ],
+  [
+   "Penyumbang Komuniti (1h)",
+   "Membuka kunci Bingkai Penyumbang Komuniti selama 1 hari."
+  ],
+  [
+   "Frank: Emas!",
+   "Membuka kunci pelekat: Frank: Emas!"
+  ],
+  [
+   "Frank: Mainan!",
+   "Membuka kunci pelekat: Frank: Mainan!"
+  ],
+  [
+   "Frank: Pening",
+   "Membuka kunci pelekat: Frank: Pening"
+  ],
+  [
+   "Frank: Saya Ke Mari",
+   "Membuka kunci pelekat: Frank: Saya Ke Mari"
+  ],
+  [
+   "Frank: Alat Kawalan Rosak",
+   "Membuka kunci pelekat: Frank: Alat Kawalan Rosak"
+  ],
+  [
+   "Makanan kura-kura sentap",
+   "Musim · Musim"
+  ],
+  [
+   "Pensijilan EXP",
+   "Dapatkan EXP Pensijilan untuk meningkatkan Tahap Pensijilan."
+  ],
+  [
+   "Kupon 1+1 / Kupon B1F1 Pek Bola Salji",
+   "Item · Gedung • Gunakan kupon ini untuk mendapat ganjaran tambahan semasa membeli Pek Bola Salji yang layak. • 🎄 Acara · Gedung • Pengawal Penuaian · Gedung"
+  ],
+  [
+   "Kupon 1+3",
+   "Item · Gedung"
+  ],
+  [
+   "Kupon Hadiah Persediaan Jamuan",
+   "Digunakan untuk diskaun khas pada Hadiah Persediaan Jamuan untuk dapatkan ganjaran hebat! Hanya satu kupon boleh ditebus semasa acara. Sebarang kupon yang tidak digunakan akan ditukar selepas acara."
+  ],
+  [
+   "Peti Ekspres Penuaian Tersuai",
+   "Pilih mana-mana satu item berikut sebagai ganjaran anda. Peti ini akan ditukar apabila acara tamat:"
+  ],
+  [
+   "Pelekat Peta: Lari",
+   "Gunakan untuk membuka Pelekat Peta: Lari. (Tidak boleh digunakan dalam Sembang.)"
+  ],
+  [
+   "Pelekat Peta: Gelisah",
+   "Gunakan untuk membuka Pelekat Peta: Gelisah. (Tidak boleh digunakan dalam Sembang.)"
+  ],
+  [
+   "Peti Gelaran Tersuai",
+   "Pilih satu Gelaran atau Tiket Kulit:"
+  ],
+  [
+   "Peti Kulit Pergerakan Tersuai",
+   "Pilih satu Kulit Pergerakan atau Tiket Kulit:"
+  ],
+  [
+   "Planet Anjing (Kekal)",
+   "Membuka kunci Bingkai Planet Anjing secara kekal."
+  ],
+  [
+   "Planet Anjing (30h)",
+   "Membuka kunci Bingkai Planet Anjing selama 30 hari."
+  ],
+  [
+   "Planet Anjing (14h)",
+   "Membuka kunci Bingkai Planet Anjing selama 14 hari."
+  ],
+  [
+   "Planet Anjing (7h)",
+   "Membuka kunci Bingkai Planet Anjing selama 7 hari."
+  ],
+  [
+   "Planet Anjing (3h)",
+   "Membuka kunci Bingkai Planet Anjing selama 3 hari."
+  ],
+  [
+   "Planet Anjing (1h)",
+   "Membuka kunci Bingkai Planet Anjing selama 1 hari."
+  ],
+  [
+   "Pemain Jaguh (Kekal)",
+   "Membuka kunci gelaran Pemain Jaguh secara kekal."
+  ],
+  [
+   "Pemain Jaguh (30h)",
+   "Membuka kunci gelaran Pemain Jaguh selama 30 hari."
+  ],
+  [
+   "Pemain Jaguh (14h)",
+   "Membuka kunci gelaran Pemain Jaguh selama 14 hari."
+  ],
+  [
+   "Pemain Jaguh (7h)",
+   "Membuka kunci gelaran Pemain Jaguh selama 7 hari."
+  ],
+  [
+   "Pemain Jaguh (3h)",
+   "Membuka kunci gelaran Pemain Jaguh selama 3 hari."
+  ],
+  [
+   "Pemain Jaguh (1h)",
+   "Membuka kunci gelaran Pemain Jaguh selama 1 hari."
+  ],
+  [
+   "Ketua Tamadun S3 (Kekal)",
+   "Membuka kunci gelaran Legenda Bangkit S3: Ketua Tamadun S3 secara kekal."
+  ],
+  [
+   "Perintis Tak Gentar S3 (Kekal)",
+   "Membuka kunci gelaran Legenda Bangkit S3: Perintis Tak Gentar S3 secara kekal."
+  ],
+  [
+   "Bintang Meningkat S3 (Kekal)",
+   "Membuka kunci gelaran Legenda Bangkit S3: Bintang Meningkat S3 secara kekal."
+  ],
+  [
+   "Kata-kata Kegemilangan S3 (Kekal)",
+   "Membuka kunci gelembung sembang Legenda Bangkit S3: Kata-kata Kegemilangan S3 secara kekal."
+  ],
+  [
+   "Mahkota Kegemilangan S3 (Kekal)",
+   "Membuka kunci bingkai Legenda Bangkit S3: Mahkota Kegemilangan S3 secara kekal."
+  ],
+  [
+   "Mahkota Terunggul (60h)",
+   "Membuka kunci bingkai Legenda Bangkit: Mahkota Terhebat selama 60 hari."
+  ],
+  [
+   "Pemerintah Cahaya Fros",
+   "Dilahirkan di kedalaman glasier purba, Behemoth perkasa ini telah menyerap kuasa aurora sepanjang bilangan malam kutub yang tidak terkira. Sebagai pemerintah langit kutub yang tiada tandingan, satu kibasan sayapnya cukup untuk menyeru ribut yang menggelapkan langit, manakala rentetan bulu ais yang setajam pisau mencincang barisan musuh dalam sekelip mata. Hanya mereka yang cukup kuat untuk menakluki seratus peringkat baharu Ekspedisi Kehormatan yang dibuka layak meraihkan kesetiaannya dan berjuang bersamanya untuk mengubah arus pertempuran."
+  ],
+  [
+   "Peti Hiasan Tersuai",
+   "Guna untuk pilih salah satu daripada ganjaran berikut."
+  ],
+  [
+   "Peti Pelekat Bandar Mainan Anjing I",
+   "Guna untuk pilih salah satu daripada item berikut."
+  ],
+  [
+   "Peti Pelekat Bandar Mainan Anjing II",
+   "Guna untuk pilih salah satu daripada item berikut."
+  ],
+  [
+   "Tongkat Gula-gula",
+   "🎄 Acara · Acara"
+  ],
+  [
+   "1 Air Tawar",
+   "Memberikan Penempatan anda 1 Air Tawar"
+  ],
+  [
+   "10 Air Tawar",
+   "Memberikan Penempatan anda 10 Air Tawar."
+  ],
+  [
+   "100 Air Tawar",
+   "Memberikan Penempatan anda 100 Air Tawar."
+  ],
+  [
+   "1K Air Tawar",
+   "Memberikan Petempatan anda 1K Air Tawar."
+  ],
+  [
+   "10K Air Tawar",
+   "Memberikan Penempatan anda 10K Air Tawar."
+  ],
+  [
+   "100K Air Tawar",
+   "Memberikan Penempatan anda 100K Air Tawar."
+  ],
+  [
+   "1M Air Tawar",
+   "Memberikan Penempatan anda 1M Air Tawar."
+  ],
+  [
+   "1 Bahan Api",
+   "Memberikan Penempatan anda 1 Bahan Api"
+  ],
+  [
+   "10 Bahan Api",
+   "Memberi Penempatan anda 10 Bahan Api."
+  ],
+  [
+   "100 Bahan Api",
+   "Memberikan Petempatan anda 100 Bahan Api."
+  ],
+  [
+   "1K Bahan Api",
+   "Memberikan Penempatan anda 1K Bahan Api."
+  ],
+  [
+   "10K Bahan Api",
+   "Memberikan Penempatan anda 10K Bahan Api."
+  ],
+  [
+   "100K Bahan Api",
+   "Memberikan Penempatan anda 100K Bahan Api."
+  ],
+  [
+   "1M Bahan Api",
+   "Memberikan Penempatan anda 1M Bahan Api."
+  ],
+  [
+   "Telur Emas Pulau",
+   "Sebuah telur emas istimewa yang dihadiahkan kepada Ketua yang menjadi MVP Angkatan mereka semasa acara Pearl Clash semasa. Ia akan dikongsi secara automatik di sembang Negeri."
+  ],
+  [
+   "Soda emping salji",
+   "🎄 Acara · Acara"
+  ],
+  [
+   "Rangsangan Berganda",
+   "Aktif secara automatik apabila diperoleh, menggandakan jarak perjalanan untuk tempoh terhad."
+  ],
+  [
+   "Peti pilihan Ekspres Krismas",
+   "Pilih mana-mana satu item berikut sebagai ganjaran anda. Peti ini akan ditukar apabila acara tamat:"
+  ],
+  [
+   "Tanda (Unicorn)",
+   "Digunakan untuk melatih Unicorn."
+  ],
+  [
+   "Telur Haiwan Peliharaan (Unicorn)",
+   "Menetaskan Haiwan Peliharaan yang ditetapkan: Unicorn."
+  ],
+  [
+   "Bola Salji",
+   "Lontar Snowball ke arah Snowmite dalam Persemukaan Bola Salji untuk memperoleh ganjaran acara."
+  ],
+  [
+   "Kupon Pek Bola Salji",
+   "Gunakan kupon ini untuk mendapat diskaun semasa membeli Pek Bola Salji yang layak."
+  ],
+  [
+   "Syiling Kristal",
+   "Diperoleh dalam Persemukaan Bola Salji. Boleh ditukar dengan ganjaran di Pasar Kristal."
+  ],
+  [
+   "Tawaran Khas",
+   "Pilih salah satu daripada Ganjaran berikut:"
+  ],
+  [
+   "Pusat hadiah orang salji (Tetap)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Pusat hadiah orang salji (30h)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Pusat hadiah orang salji (14h)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Pusat hadiah orang salji (7h)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Pusat hadiah orang salji (3h)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Pusat hadiah orang salji (1h)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Rusa kutub salji (Tetap)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Rusa kutub salji (30h)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Rusa kutub salji (14h)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Rusa kutub salji (7h)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Rusa kutub salji (3h)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Rusa kutub salji (1h)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Kalungan Krismas (Tetap)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Kalungan Krismas (30h)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Kalungan Krismas (14h)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Kalungan Krismas (7h)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Kalungan Krismas (3h)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Kalungan Krismas (1h)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Loceng Krismas (Tetap)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Bintang parti Krismas (Tetap)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Salam rusa kutub (Tetap)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Krismas yang mesra (Tetap)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Pusat hadiah orang salji · Raja Salji (Tetap)",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Mahkota Raja Salji",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Sedapnya!",
+   "🎄 Acara · Acara • 🎄 Acara · Kulit"
+  ],
+  [
+   "Alamak!",
+   "🎄 Acara · Acara • 🎄 Acara · Kulit"
+  ],
+  [
+   "Pawagam masa (Tetap)",
+   "Hiasan · Kulit"
+  ],
+  [
+   "Pawagam masa (30h)",
+   "Hiasan · Kulit"
+  ],
+  [
+   "Pawagam masa (14h)",
+   "Hiasan · Kulit"
+  ],
+  [
+   "Pawagam masa (7h)",
+   "Hiasan · Kulit"
+  ],
+  [
+   "Pawagam masa (3h)",
+   "Hiasan · Kulit"
+  ],
+  [
+   "Pawagam masa (1h)",
+   "Hiasan · Kulit"
+  ],
+  [
+   "Kapal kruiser bertih jagung (Tetap)",
+   "Hiasan · Kulit"
+  ],
+  [
+   "Kapal kruiser bertih jagung (30h)",
+   "Hiasan · Kulit"
+  ],
+  [
+   "Kapal kruiser bertih jagung (14h)",
+   "Hiasan · Kulit"
+  ],
+  [
+   "Kapal kruiser bertih jagung (7h)",
+   "Hiasan · Kulit"
+  ],
+  [
+   "Kapal kruiser bertih jagung (3h)",
+   "Hiasan · Kulit"
+  ],
+  [
+   "Kapal kruiser bertih jagung (1h)",
+   "Hiasan · Kulit"
+  ],
+  [
+   "Kebangkitan Raja Roti Halia",
+   "🎄 Acara · Hiasan"
+  ],
+  [
+   "Rusa kutub mengamuk",
+   "🎄 Acara · Hiasan"
+  ],
+  [
+   "Hati kerang pelangi (Tetap)",
+   "Musim · Musim"
+  ],
+  [
+   "Hati kerang pelangi (45h)",
+   "Musim · Musim"
+  ],
+  [
+   "Hati kerang pelangi (30h)",
+   "Musim · Musim"
+  ],
+  [
+   "Hati kerang pelangi (14h)",
+   "Musim · Musim"
+  ],
+  [
+   "Hati kerang pelangi (7h)",
+   "Musim · Musim"
+  ],
+  [
+   "Hati kerang pelangi (3h)",
+   "Musim · Musim"
+  ],
+  [
+   "Hati kerang pelangi (1h)",
+   "Musim · Musim"
+  ],
+  [
+   "Parti luncur air pelangi (Tetap)",
+   "Musim · Musim"
+  ],
+  [
+   "Parti luncur air pelangi (45h)",
+   "Musim · Musim"
+  ],
+  [
+   "Parti luncur air pelangi (30h)",
+   "Musim · Musim"
+  ],
+  [
+   "Parti luncur air pelangi (14h)",
+   "Musim · Musim"
+  ],
+  [
+   "Parti luncur air pelangi (7h)",
+   "Musim · Musim"
+  ],
+  [
+   "Parti luncur air pelangi (3h)",
+   "Musim · Musim"
+  ],
+  [
+   "Parti luncur air pelangi (1h)",
+   "Musim · Musim"
+  ],
+  [
+   "Pelayaran legenda (Tetap)",
+   "Musim · Musim"
+  ],
+  [
+   "Pelayaran legenda (45h)",
+   "Musim · Musim"
+  ],
+  [
+   "Pelayaran legenda (30h)",
+   "Musim · Musim"
+  ],
+  [
+   "Pelayaran legenda (14h)",
+   "Musim · Musim"
+  ],
+  [
+   "Pelayaran legenda (7h)",
+   "Musim · Musim"
+  ],
+  [
+   "Pelayaran legenda (3h)",
+   "Musim · Musim"
+  ],
+  [
+   "Pelayaran legenda (1h)",
+   "Musim · Musim"
+  ],
+  [
+   "Seruan jurumudi (Tetap)",
+   "Musim · Musim"
+  ],
+  [
+   "Seruan jurumudi (45h)",
+   "Musim · Musim"
+  ],
+  [
+   "Seruan jurumudi (30h)",
+   "Musim · Musim"
+  ],
+  [
+   "Seruan jurumudi (14h)",
+   "Musim · Musim"
+  ],
+  [
+   "Seruan jurumudi (7h)",
+   "Musim · Musim"
+  ],
+  [
+   "Seruan jurumudi (3h)",
+   "Musim · Musim"
+  ],
+  [
+   "Seruan jurumudi (1h)",
+   "Musim · Musim"
+  ],
+  [
+   "S5 · Pelayaran emas",
+   "Musim · Musim"
+  ],
+  [
+   "Gale",
+   "Item · Wira"
+  ],
+  [
+   "Serpihan Gale",
+   "Item · Wira"
+  ],
+  [
+   "Serpihan payung terjun pulang",
+   "Wira · Gale · Gear Tandatangan"
+  ],
+  [
+   "Peti Gelembung Sembang Tersuai",
+   "Pilih satu Gelembung Sembang atau Tiket Kulit:"
+  ],
+  [
+   "Pelekat peta · Tergelincir",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Pelekat peta · Panik",
+   "🎄 Acara · Kulit"
+  ],
+  [
+   "Kasar Deepsea",
+   "Musim · Musim"
+  ],
+  [
+   "Fragmen Gitar Kiamat",
+   "Meningkatkan Gear Tandatangan Rosie -- Gitar Apocalypse"
+  ],
+  [
+   "Fragmen Busur Tempest",
+   "Meningkatkan Gear Tanda Tangan Maddie -- Tempest Crossbow"
+  ],
+  [
+   "Serpihan Granat Obsidian",
+   "Meningkatkan Gear Tandatangan Ray -- Granat Obsidian"
+  ],
+  [
+   "Fragmen Cambuk Kebangkitan",
+   "Meningkatkan Gear Tanda Tangan Layla -- Cemeti Kebangkitan"
+  ],
+  [
+   "Ribut Volt (Serpihan)",
+   "Digunakan untuk meningkatkan peralatan tanda tangan Nikola, Ribut Volt."
+  ],
+  [
+   "Pemburu Horizon (Serpihan)",
+   "Digunakan untuk meningkatkan peralatan tanda tangan Becca, Pemburu Horizon."
+  ],
+  [
+   "Bara Bintang (Fragmen)",
+   "Digunakan untuk meningkatkan peralatan tandatangan Tony, Bara Bintang."
+  ],
+  [
+   "Serpihan Perisai Petir",
+   "Digunakan untuk mempertingkat Gear Eksklusif Mike: Perisai Petir."
+  ],
+  [
+   "Riak (Fragment)",
+   "Digunakan untuk meningkatkan peralatan tanda tangan Gula-gula, Riak."
+  ],
+  [
+   "Fragmen Penembus Ribut",
+   "Digunakan untuk meningkatkan peralatan tandatangan Wright, Penembus Ribut."
+  ],
+  [
+   "Serpihan Penembak Sharkbite",
+   "Digunakan untuk meningkatkan Gear Eksklusif Kiki, Penembak Sharkbite."
+  ],
+  [
+   "Serpihan Tukul Fenrir",
+   "Digunakan untuk meningkatkan peralatan tanda tangan Tara, Tukul Fenrir."
+  ],
+  [
+   "Serpihan Senjata Ketawa Gila",
+   "Digunakan untuk meningkatkan alat tanda tangan Jacob, Senjata Ketawa Gila."
+  ],
+  [
+   "Serpihan Thunderfist",
+   "Digunakan untuk meningkatkan peralatan tanda tangan Tarzan, Thunderfist."
+  ],
+  [
+   "Serpihan Godpiercer",
+   "Digunakan untuk meningkatkan peralatan tandatangan Chiron, Godpiercer."
+  ],
+  [
+   "Kubu Ais",
+   "Sebuah istana beku abadi yang tetap sejuk walaupun di musim panas yang paling terik."
+  ],
+  [
+   "Pokok Besar Roh",
+   "Akar-akarnya bersambung dengan memori bumi sementara daunnya mencatatkan semua cerita yang telah terungkap di sini."
+  ],
+  [
+   "Portal Suci",
+   "Sebuah batu sempadan misteri yang seolah-olah memisahkan dua dunia berbeza."
+  ],
+  [
+   "Serpihan Sauh Abis",
+   "Boleh digunakan untuk meningkatkan Kelengkapan Shark Sauh Abis"
+  ],
+  [
+   "Serpihan Bilah Air",
+   "Boleh digunakan untuk meningkatkan Gear Eksklusif Ragnar Bilah Air"
+  ],
+  [
+   "Serpihan Lastik Api",
+   "Digunakan untuk mempertingkat Gear Eksklusif Knotty: Lastik Api."
+  ],
+  [
+   "Vox Lautan (Serpihan)",
+   "Digunakan untuk meningkatkan Vox Lautan Gear Eksklusif Undine."
+  ],
+  [
+   "Mahkota Kegemilangan I (Kekal)",
+   "Membuka kunci Bingkai Mahkota Kegemilangan I secara kekal."
+  ],
+  [
+   "Kata-kata Kegemilangan I (Kekal)",
+   "Membuka kunci gelembung sembang Kata-kata Kegemilangan I secara kekal."
+  ],
+  [
+   "Penyembur Tekanan (Serpihan)",
+   "Digunakan untuk mempertingkat Gear Eksklusif Dave: Penyembur Tekanan."
+  ],
+  [
+   "Peti Pilihan",
+   "Pilih satu item sebagai ganjaran anda. Setiap ganjaran hanya boleh dipilih sekali. Kulit Dewa Maut Sayap Kilat hanya boleh dipilih jika anda telah memiliki Dewa Maut Berapi."
+  ],
+  [
+   "Mahkota Kegemilangan II (Kekal)",
+   "Membuka kunci Bingkai Mahkota Kegemilangan II secara kekal."
+  ],
+  [
+   "Kata-kata Kegemilangan II (Kekal)",
+   "Membuka kunci gelembung sembang Kata-kata Kegemilangan II secara kekal."
+  ],
+  [
+   "Serpihan Pencakar Lahar",
+   "Digunakan untuk mempertingkat Gear Eksklusif Lava: Pencakar Lahar."
+  ],
+  [
+   "Telur Haiwan Peliharaan (Chompy)",
+   "Menetaskan Haiwan Peliharaan yang ditetapkan: Chompy."
+  ],
+  [
+   "Telur Haiwan Peliharaan (Hopper)",
+   "Menetaskan Haiwan Peliharaan yang ditetapkan: Hopper."
+  ],
+  [
+   "Serpihan Ragehorn",
+   "Digunakan untuk menaik taraf Gear Eksklusif Furiosa, Ragehorn."
+  ],
+  [
+   "Parti Luncur Air (7h)",
+   "Hiasan · Kulit"
+  ],
+  [
+   "Parti Luncur Air (3h)",
+   "Hiasan · Kulit"
+  ],
+  [
+   "Penyumbang Komuniti (30h)",
+   "Membuka kunci Bingkai Penyumbang Komuniti selama 30 hari."
+  ],
+  [
+   "Telur Haiwan Peliharaan (Bamboo)",
+   "Menetaskan Haiwan Peliharaan yang ditetapkan: Bamboo."
+  ],
+  [
+   "Arnab Jahat Mk. I (Serpihan)",
+   "Digunakan untuk mempertingkat Gear Eksklusif Alita, Arnab Jahat Mk. I."
+  ],
+  [
+   "Pemecah Ombak (Serpihan)",
+   "Digunakan untuk mempertingkat Gear Eksklusif Mitch: Pemecah Ombak."
+  ],
+  [
+   "Baucar Percubaan Pas Mingguan Bahan Api Nuklear",
+   "Guna untuk membuka kunci faedah Pas Mingguan Bahan Api Nuklear selama 7 hari."
+  ]
+ ],
+ "reward": [
+  "Bola Salji",
+  "Kotak Khas Sumber Tahap 2",
+  "1h Peningkatan Kelajuan",
+  "Buku Kemahiran Wira",
+  "Baucar Draf",
+  "Bom Labu",
+  "100 Bahan Api",
+  "100 Air Tawar",
+  "Freja (Fragmen)",
+  "Token Perekrutan Lanjutan",
+  "Pingat Kenaikan Pangkat",
+  "Baucar Perubahan Kelas",
+  "Cetak Biru Ketepatan",
+  "Pingat Pertembungan",
+  "Tukul Tempa Semula",
+  "Hati kerang pelangi (45h)",
+  "Parti luncur air pelangi (45h)",
+  "Seruan jurumudi (45h)",
+  "Token Gear Tandatangan",
+  "Sel Behemoth",
+  "500 Perak Perikatan",
+  "Kotak Sumber Tersuai Thp 1",
+  "Hati kerang pelangi (30h)",
+  "Parti luncur air pelangi (30h)",
+  "Hati kerang pelangi (14h)",
+  "Parti luncur air pelangi (14h)",
+  "Seruan jurumudi (30h)",
+  "Seruan jurumudi (14h)",
+  "Seruan jurumudi (7h)",
+  "Fragmen Legenda Wira",
+  "Koin Kemuliaan",
+  "Permata",
+  "Pemindah Lanjutan",
+  "Pemecutan Mac I",
+  "Mata Haba"
+ ]
+}

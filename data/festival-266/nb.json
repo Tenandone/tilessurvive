@@ -1,0 +1,1552 @@
+{
+ "t": {
+  "rewards": "Belønninger",
+  "day": "Dag {0}",
+  "state": "Stat",
+  "store": "Butikk",
+  "reset": "Nullstill",
+  "personal": "Individuelt",
+  "event": "Arrangementer",
+  "all": "Alle",
+  "items": "Gjenstander",
+  "hero": "Helter",
+  "beast": "Behemoter",
+  "decoration": "Pynt",
+  "duration": "{0} dager",
+  "permanent": "Permanent",
+  "stock": "Tilgjengelig",
+  "rank": "Rangering",
+  "box": "Kister",
+  "skin": "Drakter",
+  "need": "Krav",
+  "season": "Sesong",
+  "pet": "Kjæledyr",
+  "goals": "Mål",
+  "gear": "Signaturutstyr",
+  "points": "Poeng",
+  "alliance": "Allianse",
+  "attack": "Angrep",
+  "main": "Vintereventyret",
+  "winter": "Sju vinterdager",
+  "rules": "Tre oppdragsgrupper åpnes hver dag. Oppgi samlet fremdrift i hver gruppe for å beregne varmepoeng. Oppdragene nullstilles daglig. Uavhentede dagsbelønninger går tapt. Opplåste fremdriftsbelønninger ettersendes i posten.",
+  "harvest": "Forsvar av innhøstingen",
+  "snow": "Snøballkamp",
+  "personDesc": "Oppgrader sesongskipet for bedre korrosjonsmotstand.",
+  "allyDesc": "Delta i sesongaktiviteter for å få råolje fra havdypet.",
+  "progress": "Fremdrift",
+  "resource": "Ressurser",
+  "toy": "Valpenes lekeland",
+  "ranks": [
+   "Utfordrer",
+   "Mester",
+   "Smaragd",
+   "Diamant",
+   "Platina",
+   "Gull",
+   "Sølv",
+   "Bronse"
+  ],
+  "task": [
+   "Bruk {0} snøballer",
+   "Fullfør {0} etterretningsoppdrag",
+   "Delta i {0} samlingsangrep mot smittesjefen",
+   "Hent {0} daglige oppdragskister",
+   "Bruk {0} minutter med tidskutt",
+   "Tren {0} soldater på valgfritt nivå",
+   "Bruk {0} behemotceller på stjerneoppgradering",
+   "Hent {0} daglige oppdragskister",
+   "Utfør {0} avanserte eller målrettede rekrutteringer",
+   "Delta i {0} samlingsangrep mot smittesjefen",
+   "Bruk {0} minutter med tidskutt",
+   "Hent {0} daglige oppdragskister",
+   "Utfordre andre i arenaen {0} ganger"
+  ]
+ },
+ "items": [
+  [
+   "Merke (Pinchy)",
+   "Gjenstander · Kjæledyr"
+  ],
+  [
+   "Kjæledyregg (Pinchy)",
+   "Gjenstander · Kjæledyr"
+  ],
+  [
+   "Energibeholder",
+   "Gjenstander · Arrangementer"
+  ],
+  [
+   "Høstmynt",
+   "Forsvar av innhøstingen · Arrangementer"
+  ],
+  [
+   "Gresskarbombe",
+   "Forsvar av innhøstingen · Arrangementer"
+  ],
+  [
+   "Høstkiste",
+   "Forsvar av innhøstingen · Kister"
+  ],
+  [
+   "Høstdrivstoff",
+   "Forsvar av innhøstingen · Arrangementer"
+  ],
+  [
+   "Ferske forsyninger",
+   "Forsvar av innhøstingen · Arrangementer"
+  ],
+  [
+   "Tomatlefse",
+   "Forsvar av innhøstingen · Arrangementer"
+  ],
+  [
+   "Varmepoeng",
+   "Forsvar av innhøstingen · Arrangementer"
+  ],
+  [
+   "Støttepoeng",
+   "Forsvar av innhøstingen · Arrangementer"
+  ],
+  [
+   "Karnevalskiste",
+   "Forsvar av innhøstingen · Kister"
+  ],
+  [
+   "Valpemynt",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Energibar",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Pipeand",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Vrikkebein",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Merke (Puffy)",
+   "Gjenstander · Kjæledyr"
+  ],
+  [
+   "Kjæledyregg (Puffy)",
+   "Gjenstander · Kjæledyr"
+  ],
+  [
+   "Strålende stein (Puffy)",
+   "Gjenstander · Kjæledyr"
+  ],
+  [
+   "Høstbillett",
+   "Forsvar av innhøstingen · Arrangementer"
+  ],
+  [
+   "Kupong for høstbillettpakke",
+   "Forsvar av innhøstingen · Butikk"
+  ],
+  [
+   "Ekstra brett",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Bland",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Velg utskyter",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Superutskyter",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Gjenoppliving",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Høstkurv",
+   "Forsvar av innhøstingen · Arrangementer"
+  ],
+  [
+   "Vulcan",
+   "Gjenstander · Helter"
+  ],
+  [
+   "Vulcan-fragment",
+   "Gjenstander · Helter"
+  ],
+  [
+   "Himmelbrennerfragment",
+   "Helter · Vulcan · Signaturutstyr"
+  ],
+  [
+   "Drakt · Tordenvingen",
+   "Gjenstander · Behemoter"
+  ],
+  [
+   "Julesnøkule",
+   "🎄 Arrangementer · Arrangementer"
+  ],
+  [
+   "Julestrømpe",
+   "🎄 Arrangementer · Arrangementer"
+  ],
+  [
+   "Ønskelys",
+   "🎄 Arrangementer · Arrangementer"
+  ],
+  [
+   "Legendarisk julekiste",
+   "🎄 Arrangementer · Kister"
+  ],
+  [
+   "Episk julekiste",
+   "🎄 Arrangementer · Kister"
+  ],
+  [
+   "Sjelden julekiste",
+   "🎄 Arrangementer · Kister"
+  ],
+  [
+   "Kupong for mysterieboks",
+   "🎄 Arrangementer · Butikk"
+  ],
+  [
+   "Tyggering",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Godbitball",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Knitrende pose",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Dratau",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Sprettfrosk",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Lekebil",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Minitennisball",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Minifotball",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Minibasketball",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Minibaseball",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Amerikansk fotball",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Piggball",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Beinformet frisbee",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Frisbee med tre grep",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Valpens parasoll",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Andebadering",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Valpens snorkelsett",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Flamingoflåte",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Surfebrett med poteavtrykk",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Beinformet sandbøtte",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Beinformet snøbrett",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Valpens skibriller",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Kjelke med poteavtrykk",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Valpens akering",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Valpens vinterlue",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Valpens snøstøvler",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Valpehinder",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Balansebro",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Agilitytunnel",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Hoppring",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Slalåmstenger",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Beinformet vippe",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Valpens tredemølle",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Valpens lekeplass",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Beinformet vektstativ",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Vippende kyllinglår",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Beinslottets sklie",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Kaptein Pote",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Ballonghuske",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Kongelig trampoline",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Valpens skatepark",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Valpefallskjerm",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Valpens seilbåt",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Valpens dykkerkapsel",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Bunbun",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Curly",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Gaspy",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Hugsy",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Whizzy",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Chirpy",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Ribbit",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Snoozy",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "MooMoo",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Pockets",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Puffball",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "BaaBaa",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Hoppy",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Stompy",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Clucky",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Quacky",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Bowtie",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Dozy",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Buttons",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Rascal",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Satchel",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Prof. Hoot",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Lovey",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Grumpy",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Stretch",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Memo",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Smitten",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Shadow",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Groovy",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Drowsy",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Scout",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Sleuth",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Crafty",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Citrus",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Captain",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Waddles",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Skipper",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Bubbles",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Boomer",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Rumble",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Screech",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Squeaky",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Rexy",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Queenie",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Trixie",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Dash",
+   "Arrangementer · Valpenes lekeland"
+  ],
+  [
+   "Bidragsyter i fellesskapet (7 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Bidragsyter i fellesskapet (14 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Bidragsyter i fellesskapet (90 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Perletidevann (7 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Juleflipperspill",
+   "🎄 Arrangementer · Arrangementer"
+  ],
+  [
+   "Rabattkupong for flipperspillpakken",
+   "🎄 Arrangementer · Butikk"
+  ],
+  [
+   "Pepperkakehjerte",
+   "🎄 Arrangementer · Arrangementer"
+  ],
+  [
+   "Julekrans",
+   "🎄 Arrangementer · Arrangementer"
+  ],
+  [
+   "Høstkiste",
+   "Forsvar av innhøstingen · Kister"
+  ],
+  [
+   "Solopoeng",
+   "Gjenstander · Arrangementer"
+  ],
+  [
+   "Festhammer",
+   "🎄 Arrangementer · Arrangementer"
+  ],
+  [
+   "Stjernenøkkel",
+   "🎄 Arrangementer · Arrangementer"
+  ],
+  [
+   "Kalkunfestbyen (Permanent)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Kalkunfestbyen (30 dager)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Kalkunfestbyen (14 dager)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Kalkunfestbyen (7 dager)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Kalkunfestbyen (3 dager)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Kalkunfestbyen (1 dager)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Kalkunmagnat (Permanent)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Kalkunmagnat (30 dager)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Kalkunmagnat (14 dager)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Kalkunmagnat (7 dager)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Kalkunmagnat (3 dager)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Kalkunmagnat (1 dager)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Fest fra oven (Permanent)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Fest fra oven (30 dager)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Fest fra oven (14 dager)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Fest fra oven (7 dager)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Fest fra oven (3 dager)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Fest fra oven (1 dager)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Høstgourmet (Permanent)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Høstmagnat (Permanent)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Høstens kall (Permanent)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Høstsalong (Permanent)",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Soppkilder (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Soppkilder (30 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Soppkilder (14 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Soppkilder (7 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Soppkilder (3 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Soppkilder (1 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Badstuesopp (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Badstuesopp (30 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Badstuesopp (14 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Badstuesopp (7 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Badstuesopp (3 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Badstuesopp (1 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Lunt bad",
+   "Forsvar av innhøstingen · Arrangementer • Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Kalkunkokk",
+   "Forsvar av innhøstingen · Arrangementer • Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Overflødighetshorn",
+   "Forsvar av innhøstingen · Pynt"
+  ],
+  [
+   "Kalkunens rundreise",
+   "Forsvar av innhøstingen · Pynt"
+  ],
+  [
+   "Perletidevann (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Perletidevann (30 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Perletidevann (14 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Perletidevann (3 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Perletidevann (1 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Bidragsyter i fellesskapet (3 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Bidragsyter i fellesskapet (1 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Frank · Gull!",
+   "Gjenstander · Arrangementer • Pynt · Drakter"
+  ],
+  [
+   "Frank · Leke!",
+   "Gjenstander · Arrangementer • Pynt · Drakter"
+  ],
+  [
+   "Frank · Svimmel",
+   "Gjenstander · Arrangementer • Pynt · Drakter"
+  ],
+  [
+   "Frank · Her kommer jeg",
+   "Gjenstander · Arrangementer • Pynt · Drakter"
+  ],
+  [
+   "Frank · Fjernkontrolltrøbbel",
+   "Gjenstander · Arrangementer • Pynt · Drakter"
+  ],
+  [
+   "Fôr til snappskilpadde",
+   "Sesong · Sesong"
+  ],
+  [
+   "Sertifiseringserfaring",
+   "Gjenstander · Kjæledyr"
+  ],
+  [
+   "Kupong 1+1 / To for én på snøballpakken",
+   "Gjenstander · Butikk • Vintereventyret · Butikk • 🎄 Arrangementer · Butikk • Forsvar av innhøstingen · Butikk"
+  ],
+  [
+   "Kupong 1+3",
+   "Gjenstander · Butikk"
+  ],
+  [
+   "Kupong for festgaver",
+   "Forsvar av innhøstingen · Butikk"
+  ],
+  [
+   "Valgfri høstekspresskiste",
+   "Forsvar av innhøstingen · Kister"
+  ],
+  [
+   "Kartmerke · Flukt",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Kartmerke · Nervøs",
+   "Forsvar av innhøstingen · Drakter"
+  ],
+  [
+   "Valgfri tittelkiste",
+   "Belønninger · Kister"
+  ],
+  [
+   "Valgfri marsjdraktkiste",
+   "Belønninger · Kister"
+  ],
+  [
+   "Poteplaneten (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Poteplaneten (30 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Poteplaneten (14 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Poteplaneten (7 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Poteplaneten (3 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Poteplaneten (1 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Ess-spiller (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Ess-spiller (30 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Ess-spiller (14 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Ess-spiller (7 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Ess-spiller (3 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Ess-spiller (1 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Sivilisasjonens hersker S3 (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Fryktløs pioner S3 (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Stjerneskudd S3 (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Ærens ord S3 (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Ærens krone S3 (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Den ypperste kronen (60 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Frostlysets hersker",
+   "Gjenstander · Behemoter"
+  ],
+  [
+   "Valgfri dekorasjonskiste",
+   "Belønninger · Kister"
+  ],
+  [
+   "Lekelands merkekiste I",
+   "Belønninger · Kister"
+  ],
+  [
+   "Lekelands merkekiste II",
+   "Belønninger · Kister"
+  ],
+  [
+   "Sukkerstang",
+   "🎄 Arrangementer · Arrangementer"
+  ],
+  [
+   "1 Ferskvann",
+   "Sesong · Sesong"
+  ],
+  [
+   "10 Ferskvann",
+   "Sesong · Sesong"
+  ],
+  [
+   "100 Ferskvann",
+   "Sesong · Sesong"
+  ],
+  [
+   "1K Ferskvann",
+   "Sesong · Sesong"
+  ],
+  [
+   "10K Ferskvann",
+   "Sesong · Sesong"
+  ],
+  [
+   "100K Ferskvann",
+   "Sesong · Sesong"
+  ],
+  [
+   "1M Ferskvann",
+   "Sesong · Sesong"
+  ],
+  [
+   "1 Drivstoff",
+   "Sesong · Sesong"
+  ],
+  [
+   "10 Drivstoff",
+   "Sesong · Sesong"
+  ],
+  [
+   "100 Drivstoff",
+   "Sesong · Sesong"
+  ],
+  [
+   "1K Drivstoff",
+   "Sesong · Sesong"
+  ],
+  [
+   "10K Drivstoff",
+   "Sesong · Sesong"
+  ],
+  [
+   "100K Drivstoff",
+   "Sesong · Sesong"
+  ],
+  [
+   "1M Drivstoff",
+   "Sesong · Sesong"
+  ],
+  [
+   "Øyas gullegg",
+   "Gjenstander · Arrangementer"
+  ],
+  [
+   "Snøfnuggbrus",
+   "🎄 Arrangementer · Arrangementer"
+  ],
+  [
+   "Dobbel økning",
+   "🎄 Arrangementer · Arrangementer"
+  ],
+  [
+   "Valgfri kiste fra juleekspressen",
+   "🎄 Arrangementer · Kister"
+  ],
+  [
+   "Merke (Stellar)",
+   "Gjenstander · Kjæledyr"
+  ],
+  [
+   "Kjæledyregg (Stellar)",
+   "Gjenstander · Kjæledyr"
+  ],
+  [
+   "Snøball",
+   "Vintereventyret · Arrangementer"
+  ],
+  [
+   "Kupong for snøballpakke",
+   "Vintereventyret · Butikk"
+  ],
+  [
+   "Krystallmynt",
+   "Vintereventyret · Arrangementer"
+  ],
+  [
+   "Valgfrie tilbud",
+   "Belønninger · Kister"
+  ],
+  [
+   "Snømannens gavesenter (Permanent)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Snømannens gavesenter (30 dager)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Snømannens gavesenter (14 dager)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Snømannens gavesenter (7 dager)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Snømannens gavesenter (3 dager)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Snømannens gavesenter (1 dager)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Snøreinsdyr (Permanent)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Snøreinsdyr (30 dager)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Snøreinsdyr (14 dager)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Snøreinsdyr (7 dager)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Snøreinsdyr (3 dager)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Snøreinsdyr (1 dager)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Julekrans (Permanent)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Julekrans (30 dager)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Julekrans (14 dager)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Julekrans (7 dager)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Julekrans (3 dager)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Julekrans (1 dager)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Julebjeller (Permanent)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Julefestens stjerne (Permanent)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Hilsen fra reinsdyret (Permanent)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Lun jul (Permanent)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Snømannens gavesenter · Snøkongen (Permanent)",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Snøkongens krone",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Nam!",
+   "🎄 Arrangementer · Arrangementer • 🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Oi!",
+   "🎄 Arrangementer · Arrangementer • 🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Tidens kino (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Tidens kino (30 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Tidens kino (14 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Tidens kino (7 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Tidens kino (3 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Tidens kino (1 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Popkornkrysser (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Popkornkrysser (30 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Popkornkrysser (14 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Popkornkrysser (7 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Popkornkrysser (3 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Popkornkrysser (1 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Pepperkakekongens vekst",
+   "🎄 Arrangementer · Pynt"
+  ],
+  [
+   "Løpsk reinsdyr",
+   "🎄 Arrangementer · Pynt"
+  ],
+  [
+   "Regnbuefarget skjellhjerte (Permanent)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Regnbuefarget skjellhjerte (45 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Regnbuefarget skjellhjerte (30 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Regnbuefarget skjellhjerte (14 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Regnbuefarget skjellhjerte (7 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Regnbuefarget skjellhjerte (3 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Regnbuefarget skjellhjerte (1 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Fargerik surfefest (Permanent)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Fargerik surfefest (45 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Fargerik surfefest (30 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Fargerik surfefest (14 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Fargerik surfefest (7 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Fargerik surfefest (3 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Fargerik surfefest (1 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Legendarisk avreise (Permanent)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Legendarisk avreise (45 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Legendarisk avreise (30 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Legendarisk avreise (14 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Legendarisk avreise (7 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Legendarisk avreise (3 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Legendarisk avreise (1 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Navigatørens rop (Permanent)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Navigatørens rop (45 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Navigatørens rop (30 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Navigatørens rop (14 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Navigatørens rop (7 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Navigatørens rop (3 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "Navigatørens rop (1 dager)",
+   "Sesong · Sesong"
+  ],
+  [
+   "S5 · Gyllen sjøreise",
+   "Sesong · Sesong"
+  ],
+  [
+   "Gale",
+   "Gjenstander · Helter"
+  ],
+  [
+   "Gale-fragment",
+   "Gjenstander · Helter"
+  ],
+  [
+   "Fragment av fallskjerm for hjemreisen",
+   "Helter · Gale · Signaturutstyr"
+  ],
+  [
+   "Valgfri snakkeboblekiste",
+   "Forsvar av innhøstingen · Kister"
+  ],
+  [
+   "Kartmerke · Glipp",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Kartmerke · Sammenbrudd",
+   "🎄 Arrangementer · Drakter"
+  ],
+  [
+   "Råolje fra havdypet",
+   "Sesong · Sesong"
+  ],
+  [
+   "Dommedagsgitarfragment",
+   "Helter · Rosie · Signaturutstyr"
+  ],
+  [
+   "Stormarmbrøstfragment",
+   "Helter · Maddie · Signaturutstyr"
+  ],
+  [
+   "Obsidiangranatfragment",
+   "Helter · Ray · Signaturutstyr"
+  ],
+  [
+   "Fragment av gjenfødelsens pisk",
+   "Helter · Layla · Signaturutstyr"
+  ],
+  [
+   "Lynstormfragment",
+   "Helter · Nikola · Signaturutstyr"
+  ],
+  [
+   "Horisontjegerfragment",
+   "Helter · Becca · Signaturutstyr"
+  ],
+  [
+   "Stjerneildfragment",
+   "Helter · Tony · Signaturutstyr"
+  ],
+  [
+   "Tordenskjoldfragment",
+   "Helter · Mike · Signaturutstyr"
+  ],
+  [
+   "Krusningsfragment",
+   "Helter · Candy · Signaturutstyr"
+  ],
+  [
+   "Stormbryterfragment",
+   "Helter · Wright · Signaturutstyr"
+  ],
+  [
+   "Haibittfragment",
+   "Helter · Tithi · Signaturutstyr"
+  ],
+  [
+   "Fenrishammerfragment",
+   "Helter · Tara · Signaturutstyr"
+  ],
+  [
+   "Latterpistolfragment",
+   "Helter · Jacob · Signaturutstyr"
+  ],
+  [
+   "Tordennevefragment",
+   "Helter · Tarzan · Signaturutstyr"
+  ],
+  [
+   "Gudespydfragment",
+   "Helter · Chiron · Signaturutstyr"
+  ],
+  [
+   "Isfestning",
+   "Gjenstander · Pynt"
+  ],
+  [
+   "Åndenes store tre",
+   "Gjenstander · Pynt"
+  ],
+  [
+   "Hellig portal",
+   "Gjenstander · Pynt"
+  ],
+  [
+   "Avgrunnsankerfragment",
+   "Helter · Shark · Signaturutstyr"
+  ],
+  [
+   "Vannbladfragment",
+   "Helter · Ragnar · Signaturutstyr"
+  ],
+  [
+   "Ildslyngefragment",
+   "Helter · Knotty · Signaturutstyr"
+  ],
+  [
+   "Havstemmefragment",
+   "Helter · Undine · Signaturutstyr"
+  ],
+  [
+   "Ærens krone I (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Ærens ord I (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Høytrykksspylerfragment",
+   "Helter · Dave · Signaturutstyr"
+  ],
+  [
+   "Valgkister",
+   "Belønninger · Kister"
+  ],
+  [
+   "Ærens krone II (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Ærens ord II (Permanent)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Lavaklofragment",
+   "Helter · Lava · Signaturutstyr"
+  ],
+  [
+   "Kjæledyregg (Chompy)",
+   "Gjenstander · Kjæledyr"
+  ],
+  [
+   "Kjæledyregg (Hopper)",
+   "Gjenstander · Kjæledyr"
+  ],
+  [
+   "Raserihornfragment",
+   "Helter · Furiosa · Signaturutstyr"
+  ],
+  [
+   "Surfefest (7 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Surfefest (3 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Bidragsyter i fellesskapet (30 dager)",
+   "Pynt · Drakter"
+  ],
+  [
+   "Kjæledyregg (Bamboo)",
+   "Gjenstander · Kjæledyr"
+  ],
+  [
+   "Slem kanin I-fragment",
+   "Helter · Alita · Signaturutstyr"
+  ],
+  [
+   "Bølgebryterfragment",
+   "Helter · Mitch · Signaturutstyr"
+  ],
+  [
+   "Prøvepass for ukentlig kjernebrensel",
+   "Gjenstander · Butikk"
+  ]
+ ],
+ "reward": [
+  "Snøball",
+  "Valgfri ressurskiste 2",
+  "1 t tidskutt",
+  "Ferdighetsbok for helter",
+  "Rekrutteringskupong",
+  "Gresskarbombe",
+  "100 Drivstoff",
+  "100 Ferskvann",
+  "Freja-fragment",
+  "Avansert rekrutteringsmerke",
+  "Forfremmelsesmedalje",
+  "Kupong for klassebytte",
+  "Presisjonstegning",
+  "Kampmedalje",
+  "Omsmiingshammer",
+  "Regnbuefarget skjellhjerte (45 dager)",
+  "Fargerik surfefest (45 dager)",
+  "Navigatørens rop (45 dager)",
+  "Merke for signaturutstyr",
+  "Behemotceller",
+  "500 alliansesølv",
+  "Valgfri ressurskiste 1",
+  "Regnbuefarget skjellhjerte (30 dager)",
+  "Fargerik surfefest (30 dager)",
+  "Regnbuefarget skjellhjerte (14 dager)",
+  "Fargerik surfefest (14 dager)",
+  "Navigatørens rop (30 dager)",
+  "Navigatørens rop (14 dager)",
+  "Navigatørens rop (7 dager)",
+  "Legendarisk heltefragment",
+  "Æresmynt",
+  "Edelsten",
+  "Avansert flytting",
+  "Marsjfart I",
+  "Varmepoeng"
+ ]
+}

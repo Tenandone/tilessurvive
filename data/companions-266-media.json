@@ -1,0 +1,565 @@
+{
+  "sourceVersion": "2.6.600.347",
+  "assetIndexSHA256": "6646494dafa30ea21b461b39e6e6d149226dffbd14c2a8bfe34db2fbbf13d1d9",
+  "bundleIndexSHA256": "7b5184eb3278c109021e8e2cc9c686d24bfa891f394647ee6884eca417ff2d44",
+  "images": {
+    "sp_icon_titan_skill_fire_dragon_4": {
+      "src": "/img/game-26600/companions/sp_icon_titan_skill_fire_dragon_4.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "364d5876042cd48818054f7df8e9145a7fdbc09ce80763535649f123d9508ae5",
+      "type": "Sprite",
+      "pathId": -5911949171902798000,
+      "bundleId": 208067
+    },
+    "sp_monster_npp_pve_only_behemoth_ice_phoenix_head": {
+      "src": "/img/game-26600/companions/sp_monster_npp_pve_only_behemoth_ice_phoenix_head.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "e03169745343dde49a1f4f958a6589472abd7e1e2e07921ba911676fcf8a6ea5",
+      "type": "Sprite",
+      "pathId": -5264170520866098000,
+      "bundleId": 208067
+    },
+    "sp_icon_titan_only_behemoth_skill_ice_phoenix_04": {
+      "src": "/img/game-26600/companions/sp_icon_titan_only_behemoth_skill_ice_phoenix_04.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "2f9bee655a88ec58b0792c181cbd96ee715fa2c3777b364e974ba4c4fca6506d",
+      "type": "Sprite",
+      "pathId": -5237948996436232000,
+      "bundleId": 208067
+    },
+    "sp_icon_titan_skill_fire_dragon_2": {
+      "src": "/img/game-26600/companions/sp_icon_titan_skill_fire_dragon_2.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "58c5136c60d3d66a107514f20be2f1d10ccc4ab9871381d16498af24f87d9b7a",
+      "type": "Sprite",
+      "pathId": -4886122308446897000,
+      "bundleId": 208067
+    },
+    "sp_icon_titan_skill_fire_dragon_1": {
+      "src": "/img/game-26600/companions/sp_icon_titan_skill_fire_dragon_1.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "57cd4bbcc3eb24eb9a7edfe0ad64584c117e4d05a2e2c14c4861705b0137f9ae",
+      "type": "Sprite",
+      "pathId": -3766982556894771000,
+      "bundleId": 208067
+    },
+    "sp_icon_titan_only_behemoth_skill_ice_phoenix_01": {
+      "src": "/img/game-26600/companions/sp_icon_titan_only_behemoth_skill_ice_phoenix_01.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "11bd33ad089822e9971f412cd0215de670c36118acd4f8fb25a6e79074872446",
+      "type": "Sprite",
+      "pathId": -2411091270151571500,
+      "bundleId": 208067
+    },
+    "sp_icon_titan_only_behemoth_skill_ice_phoenix_05": {
+      "src": "/img/game-26600/companions/sp_icon_titan_only_behemoth_skill_ice_phoenix_05.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "de1dc34dc29aa7dc769ca97197042175d952c51ee16e9b971236035aee8ce356",
+      "type": "Sprite",
+      "pathId": -358986614546818500,
+      "bundleId": 208067
+    },
+    "sp_icon_titan_skill_fire_dragon_3": {
+      "src": "/img/game-26600/companions/sp_icon_titan_skill_fire_dragon_3.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "d12ff8a09530ab9ab0fc7d934c54488aa970d69a81d4e06eec575d841a8e8a4d",
+      "type": "Sprite",
+      "pathId": 2140565644478862000,
+      "bundleId": 208067
+    },
+    "sp_icon_titan_only_behemoth_skill_ice_phoenix_02": {
+      "src": "/img/game-26600/companions/sp_icon_titan_only_behemoth_skill_ice_phoenix_02.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "79e067da6220da25ba94c4ca0baada0507157dfee940c481694a4852468d0ceb",
+      "type": "Sprite",
+      "pathId": 2760326879648643600,
+      "bundleId": 208067
+    },
+    "sp_icon_titan_only_behemoth_skill_ice_phoenix_03": {
+      "src": "/img/game-26600/companions/sp_icon_titan_only_behemoth_skill_ice_phoenix_03.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "ab9078bc5ef095b488647589c78c7c0695634b337cda62414c342e00f2ea5e5b",
+      "type": "Sprite",
+      "pathId": 6088913540079891000,
+      "bundleId": 208067
+    },
+    "sp_icon_titan_skill_fire_dragon_5": {
+      "src": "/img/game-26600/companions/sp_icon_titan_skill_fire_dragon_5.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "ea15cad6f5cd0093e61d9ed83bb9d71555803055fffa906f8d997a8d92106c0b",
+      "type": "Sprite",
+      "pathId": 8568100955981711000,
+      "bundleId": 208067
+    },
+    "sp_monster_npp_pve_fire_dragon": {
+      "src": "/img/game-26600/companions/sp_monster_npp_pve_fire_dragon.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "2ebdc066ee44de0c523d6d5d4e97cc4cbe97c5b90e9d1b3fd23a41da15f54ae8",
+      "type": "Texture2D",
+      "pathId": -2318915535872309000,
+      "bundleId": 208293
+    },
+    "sp_base_ice_phoenix_tips": {
+      "src": "/img/game-26600/companions/sp_base_ice_phoenix_tips.png",
+      "width": 484,
+      "height": 184,
+      "sha256": "d0ca688e3ee96ce44dff968395e5328b3e5f3358963abf21592be1258718402a",
+      "type": "Texture2D",
+      "pathId": 1746837142598851300,
+      "bundleId": 208293
+    },
+    "sp_monster_npp_pve_only_behemoth_ice_phoenix": {
+      "src": "/img/game-26600/companions/sp_monster_npp_pve_only_behemoth_ice_phoenix.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "425901abe8cac95caec4abf8593e8e807c632cdd88c73b577675f4378c70dc87",
+      "type": "Sprite",
+      "pathId": -3429756540441430000,
+      "bundleId": 208293
+    },
+    "sp_monster_npp_pve_water_dragon": {
+      "src": "/img/game-26600/companions/sp_monster_npp_pve_water_dragon.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "f29efd5254471d9079117fed42359f68cb585c38fab383c2f001d888656623d8",
+      "type": "Sprite",
+      "pathId": 7810562041416424000,
+      "bundleId": 208294
+    },
+    "sp_monster_npp_pve_griffon_eagle": {
+      "src": "/img/game-26600/companions/sp_monster_npp_pve_griffon_eagle.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "1f06a8b7b785a6e7a7c3ff95c56f697eb2262171fd1e15949c6f808d33612aee",
+      "type": "Texture2D",
+      "pathId": 2506194021211083300,
+      "bundleId": 208294
+    },
+    "sp_icon_pet_head_seal": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_seal.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "7d252088da3a44709a08f773d0acd74ad4157abb096139e4aadc937a62fb09b7",
+      "type": "Sprite",
+      "pathId": -8430145299384926000,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_turtle": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_turtle.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "5c8ff44d3050b3443c684a94fdf6411e1d824eca887d6f28561f030d15268567",
+      "type": "Sprite",
+      "pathId": -8252650966555096000,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_alaska": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_alaska.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "b51d3e02b1bc69f5706e5ecdadf87ef091bfb4de25f3ad7c9aa9f3bdc954f615",
+      "type": "Sprite",
+      "pathId": -8173478151291820000,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_wolfhound": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_wolfhound.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "aaa2abe00a94540e39227225fa4bb1ae1b14e7131f3e8c24b6f2858dcfc39b71",
+      "type": "Sprite",
+      "pathId": -6297359819730089000,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_crocodile": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_crocodile.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "58394634eff3ca162e8114b511b5bb73adb7f2af30b62563e6ebd05873367f72",
+      "type": "Sprite",
+      "pathId": -5385256417334222000,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_crab_color": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_crab_color.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "305cc0d15070c1bf8a18bb6acfb6c21d66de56bb0e4932b1d8dcd22f7d680a2e",
+      "type": "Sprite",
+      "pathId": -4599530987639234000,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_panda": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_panda.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "fecd9d93804d1bc6545e17ecf2100a19ae39280ee9d3eb69140e398e49ca6284",
+      "type": "Sprite",
+      "pathId": -3931272477421846500,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_crab": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_crab.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "1d75beabc36d9450ad1eb19545059e63c58c44fc2ab12e2cfbb8f54c104fb717",
+      "type": "Sprite",
+      "pathId": -2655955368970464000,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_starlight_deer": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_starlight_deer.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "45279ee9d55996499105c95b589bd15361192841334c62b56990f190ef7c1576",
+      "type": "Sprite",
+      "pathId": -2055636569924617200,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_boar": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_boar.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "5f24c88bf24d886818bb934d681146addfc2789a95fd5abe992c91df97db4344",
+      "type": "Sprite",
+      "pathId": -2026598273445208000,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_white_bear": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_white_bear.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "cb85fb1db6ad783169d711d856e9a0220f4bdf4e7f23ec06d68330585cb05f60",
+      "type": "Sprite",
+      "pathId": 151691004514255680,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_sheep": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_sheep.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "f4efed8439262ebe8a1c6751bbf65b6b7d5e3df5c4576910c493ef817581cbd6",
+      "type": "Sprite",
+      "pathId": 1956919895849291500,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_alaska_color": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_alaska_color.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "7e820c2ca0cdacd9b537b652ba2bb070d9d81365b602ddbe8c80b26a4a4d24f7",
+      "type": "Sprite",
+      "pathId": 2390297035917643300,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_unicorn_color": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_unicorn_color.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "4c6c055e9cc3bdca350ea982370386f4338a4c7007c4296061e85b09720b6ec3",
+      "type": "Sprite",
+      "pathId": 2499431321481697300,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_raccoon": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_raccoon.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "25b535c8369d3eb74d740c0b181ac4da0b1dfcf2320aa264f78f13d78a1bcf97",
+      "type": "Sprite",
+      "pathId": 2752319730938897400,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_fox": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_fox.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "8b767b52fa2206df5b483a33710d98ac709496bafe954f4feeab74b4f7551ea9",
+      "type": "Sprite",
+      "pathId": 7003798926601996000,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_head_unicorn": {
+      "src": "/img/game-26600/companions/sp_icon_pet_head_unicorn.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "317b9d30e9468a12e4d701f87b1b36228ef413612a4124258d20cc1a2c34a1bf",
+      "type": "Sprite",
+      "pathId": 8470117366478126000,
+      "bundleId": 208871
+    },
+    "sp_icon_pet_crab_skill4": {
+      "src": "/img/game-26600/companions/sp_icon_pet_crab_skill4.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "b917fd2613860dc37c4bf1c6e0f1a66a3f38a42293e4014b849960f22a5301b3",
+      "type": "Sprite",
+      "pathId": -8535423543538777000,
+      "bundleId": 208875
+    },
+    "sp_icon_pet_crab_skill2": {
+      "src": "/img/game-26600/companions/sp_icon_pet_crab_skill2.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "83ea8843ebacd49dbd776985b089f2b9d7900c672e1ac5b9b2f99594e0f8653a",
+      "type": "Sprite",
+      "pathId": -8509928630716464000,
+      "bundleId": 208875
+    },
+    "sp_icon_pet_crab_skill1": {
+      "src": "/img/game-26600/companions/sp_icon_pet_crab_skill1.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "10134b4315f31fdd2019f4af80dca6837030ddbfc5bc2ed064d554764e12b52e",
+      "type": "Sprite",
+      "pathId": -6795595654474817000,
+      "bundleId": 208875
+    },
+    "sp_icon_pet_unicorn_skill4": {
+      "src": "/img/game-26600/companions/sp_icon_pet_unicorn_skill4.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "68790cbfcca294a02c80a5b00374a93c79dcce3df251d048d11560a5eee6edb7",
+      "type": "Sprite",
+      "pathId": -5243509415868978000,
+      "bundleId": 208875
+    },
+    "sp_icon_pet_unicorn_skill3": {
+      "src": "/img/game-26600/companions/sp_icon_pet_unicorn_skill3.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "d77e71f4e9287f72892f6d094541fc7aea5b814cf954c2864d733cc3c3f93e60",
+      "type": "Sprite",
+      "pathId": -4592051385903931000,
+      "bundleId": 208875
+    },
+    "sp_icon_pet_crab_skill3": {
+      "src": "/img/game-26600/companions/sp_icon_pet_crab_skill3.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "e0e9294940bb91cd83468a5bd145c2c782ad129dc26849a81ee7bf700cfa77d1",
+      "type": "Sprite",
+      "pathId": -4587872980772137000,
+      "bundleId": 208875
+    },
+    "sp_icon_pet_unicorn_skill1": {
+      "src": "/img/game-26600/companions/sp_icon_pet_unicorn_skill1.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "64cb5b8f638ca2df44462a396b56a13f599ad8bbe55502a54cd9fa30f368e0ed",
+      "type": "Sprite",
+      "pathId": -2748690200035474000,
+      "bundleId": 208875
+    },
+    "sp_icon_pet_alaska_skill1": {
+      "src": "/img/game-26600/companions/sp_icon_pet_alaska_skill1.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "28951162856e3a190eddd5e632f07a505972be4c8b3a60456d797d350e874b1c",
+      "type": "Sprite",
+      "pathId": 4408786483993437000,
+      "bundleId": 208875
+    },
+    "sp_icon_pet_alaska_skill4": {
+      "src": "/img/game-26600/companions/sp_icon_pet_alaska_skill4.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "85ca3bea371fe05bcca3fe4b6634620a08a6313c8a5d4659b4c7f70a506c75f8",
+      "type": "Sprite",
+      "pathId": 5907042846981729000,
+      "bundleId": 208875
+    },
+    "sp_icon_pet_unicorn_skill2": {
+      "src": "/img/game-26600/companions/sp_icon_pet_unicorn_skill2.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "cfab97421a91af3587b3fae92baf8a762caeacae4c0098fa0c346ff713c1b66c",
+      "type": "Sprite",
+      "pathId": 6337432011673207000,
+      "bundleId": 208875
+    },
+    "sp_icon_pet_alaska_skill2": {
+      "src": "/img/game-26600/companions/sp_icon_pet_alaska_skill2.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "2a9c6715d96199c97f128fb61b5caaa6a118efb49c54e0fa61b2977f9eefab9a",
+      "type": "Sprite",
+      "pathId": 7234889728050284000,
+      "bundleId": 208875
+    },
+    "sp_icon_pet_alaska_skill3": {
+      "src": "/img/game-26600/companions/sp_icon_pet_alaska_skill3.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "a08c7a6fb30e69f00079a5299e7b4a366946efb9e84664de5c44ab230f9e7c77",
+      "type": "Sprite",
+      "pathId": 7868197030054583000,
+      "bundleId": 208875
+    },
+    "sp_icon_pet_full_raccoon": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_raccoon.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "33d0d4d49bd8ac2e717eecf5824c43740c0c53aa1a351e94e202bc1b6c60ae6e",
+      "type": "Sprite",
+      "pathId": 3501204412303576000,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_crocodile": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_crocodile.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "05502ff9910f7449b2a4709bc47dd7e889ed7ce396ba43e9659ba285315901fb",
+      "type": "Sprite",
+      "pathId": -6805083321127794000,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_unicorn": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_unicorn.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "393886e759cdfdb7664c2ed484e5ca8218d3fb9241702a5521d0a7377cf851e7",
+      "type": "Texture2D",
+      "pathId": 5983102171611588000,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_white_bear": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_white_bear.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "7e53ae6a2207e70c0e8c04024ccb559c7281de5a3649af9069c52340acc2b3fc",
+      "type": "Sprite",
+      "pathId": 6774974194708926000,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_panda": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_panda.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "9eb83db7e973593c59630d2d6e92d1708552ecc381f8530a631729ac70767f51",
+      "type": "Sprite",
+      "pathId": -1042305921355611000,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_crab_color": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_crab_color.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "47f05e7e5fd9e37e588d0ca62012c16baa989006c1d2249bf0f4b6450207fa55",
+      "type": "Sprite",
+      "pathId": 924652545680134700,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_crab": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_crab.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "28e35858b4079d58da659c41d4b555ac64a6ffaf37fee31ac844ee56e664066a",
+      "type": "Sprite",
+      "pathId": 1875950461382032000,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_alaska_color": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_alaska_color.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "c27166d4d7a5015503c57d6a052d1bf515d613c4afd3f6447bd5691a08fe1616",
+      "type": "Texture2D",
+      "pathId": 1172398588666459600,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_unicorn_color": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_unicorn_color.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "510a91d619669d9def53603587146f221f75d85bd78741d56eb89ef70e1f0f62",
+      "type": "Texture2D",
+      "pathId": -1913026062314467300,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_sheep": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_sheep.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "f37bc8c313b70da264cc47424836c1a2a1432b46812a99daa5c866d42a426837",
+      "type": "Sprite",
+      "pathId": 7848775363321602000,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_starlight_deer": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_starlight_deer.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "da33bcc4a7f3d26b3016ecab390bbc881e7a7d4f45bdbbc35a99964c688a4007",
+      "type": "Sprite",
+      "pathId": 4677147583300439000,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_alaska": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_alaska.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "27923fc67a977829e8eb47a662b4ac8f034de948b8da2ea8762ffe4b87a3a10f",
+      "type": "Texture2D",
+      "pathId": -1774199825196599300,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_boar": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_boar.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "577bc3c96eecd56b0e684a9a71c030dfcb7b2582b84a8baf8f127d7058a0349b",
+      "type": "Sprite",
+      "pathId": 588669734492949900,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_turtle": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_turtle.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "2e2fbf9c4811adc5c2a9a3a11b3b82bc843e0bf05d40bbff9fd795904693a2c4",
+      "type": "Texture2D",
+      "pathId": 3269986490224676400,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_seal": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_seal.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "8107abfbe89e339383a953b49c05f8c5f072d2865cab9f005705c304446739c6",
+      "type": "Sprite",
+      "pathId": 7080739469194733000,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_fox": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_fox.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "c45fec2052f64bf558eafa3d0690c891075da795e9a3bf92b837fef56e413181",
+      "type": "Sprite",
+      "pathId": 8728649970297964000,
+      "bundleId": 208876
+    },
+    "sp_icon_pet_full_wolfhound": {
+      "src": "/img/game-26600/companions/sp_icon_pet_full_wolfhound.png",
+      "width": 360,
+      "height": 492,
+      "sha256": "78f0b627e329d2218f69a406de1a90783ff5fe54407d1f7cc8095ce5d041b495",
+      "type": "Sprite",
+      "pathId": 8246264963465190000,
+      "bundleId": 208876
+    }
+  }
+}

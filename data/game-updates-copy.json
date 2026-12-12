@@ -5,11 +5,11 @@
     "source": "Official notice",
     "related": "Related guide",
     "readMore": "All game updates",
-    "legacyGear": "This table retains the earlier level-based client snapshot. Version 2.6.600 uses stars; level numbers are not star numbers. Exact star costs and revised skill values have not yet been obtained.",
+    "legacyGear": "X-SSR · Signature Gear · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "Signature Gear now uses stars",
-        "Version 2.6.600 converts gear according to fragments already spent, preserving progress, stats and unlocked skills. Total fragments for skill unlocks and maximum growth stay unchanged. All gear skills are enhanced; X-SSR gear gains an extra effect at 10 stars. Individual star costs are not published here.\nFrom Hero Attributes, open each piece’s unique illustration and upgrade screen to check the next star’s stat changes, materials and skill requirements."
+        "Version 2.6.600 converts gear according to fragments already spent, preserving progress, stats and unlocked skills. Total fragments for skill unlocks and maximum growth stay unchanged. All gear skills are enhanced; X-SSR gear gains an extra effect at 10 stars.\nFrom Hero Attributes, open each piece’s unique illustration and upgrade screen to check the next star’s stat changes, materials and skill requirements."
       ],
       "faction": [
         "Mariner Faction Enhancement",
@@ -25,7 +25,7 @@
       ],
       "events": [
         "Revised event scoring objectives",
-        "Turbo Turtle removes research from stage 1 and Hero Gear from stage 2; spending Signature Gear Fragments counts in stages 1, 5 and 7. Alliance Duel adds training/fragments on Monday, Nuclear Fuel on Tuesday, gear/collections/fragments on Friday, and Behemoth/hero/research/fuel objectives on Saturday. Exact point rates remain unverified.\nVersion 2.6.500 adds exclusive Rising Legend Season 3 rewards, including the Ultimate Crown frame and Thunderwing Reaper skin, with stat bonuses and cosmetic effects."
+        "Turbo Turtle removes research from stage 1 and Hero Gear from stage 2; spending Signature Gear Fragments counts in stages 1, 5 and 7. Alliance Duel adds training/fragments on Monday, Nuclear Fuel on Tuesday, gear/collections/fragments on Friday, and Behemoth/hero/research/fuel objectives on Saturday.\nVersion 2.6.500 adds exclusive Rising Legend Season 3 rewards, including the Ultimate Crown frame and Thunderwing Reaper skin, with stat bonuses and cosmetic effects."
       ],
       "nuclear": [
         "Nuclear Age progression",
@@ -36,11 +36,23 @@
         "Lost Frontier supports 3 simultaneous monsters and manual reward collection. Pawsome Toyland and its toy collection add a pixel puzzle; Pearl Clash uses adjacent tiles and Force Points. Reservoir Raid tests capture time from 180 to 5 seconds; this beta rule may change. Blizzard Era raises its Commander cap and mastery effects; Gravekeeper HP increases. Relocation gains a manual Alliance/Advanced choice.\nIn 2.6.400, unclaimed Lost Frontier chest rewards are sent by mail when the event ends. In Dragon Isle Clash, Clash of Light and Night, and Clash of Frost and Fire, friendly bombing zones are blue when relocation is blocked and green when it is allowed.\nDeveloper notes describe planned improvements to World Map march-status and building-durability updates (2026-10-30), an upper-right Reservoir Raid shortcut during its Battle Phase (2026-11-13), and high-damage displays in reports and rankings (2026-11-27). These plans are distinct from confirmed patch changes."
       ]
     },
-    "legacyEvent": "The calculator below retains the earlier scoring table. It is not a current 2.6.500 event score estimate: removed objectives and new fragment or fuel rates are not recalculated. Unknown rates are not zero.",
+    "legacyEvent": "Reference rules and personal plans in one place. Check the event screen in your game before spending items. · Turbo Turtle / Alliance Duel · 2.6.600",
     "heroExp": [
       "Hero level cap and EXP table coverage",
-      "The maximum hero level verified in client version 2.6.400 is 165. The retained EXP table covers levels 1–150 only. EXP requirements and totals for levels 151–165 remain unverified and are not included in the total."
-    ]
+      "The maximum hero level verified in client version 2.6.600 is 165. The retained EXP table covers levels 1–150 only. EXP requirements and totals for levels 151–165 remain unverified and are not included in the total."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "Developer plans · 2026-12-12",
+        "lead": "The December 11 developer feedback was published on 2026-12-12. These are plans; availability and release dates remain unconfirmed.",
+        "paragraphs": [
+          "Ocean Trade: planned cargo trading between 4 ports, with advance consignment, Fame progression and Warehouse expansion. Access will follow each State’s season progress.",
+          "Pearl Clash: planned Force Chat, target-tile marks and coordinated Assaults.",
+          "Pawsome Toyland: planned blocking walls, frozen launchers and progress saving when returning normally to the event screen.",
+          "Gem Pop: a planned match-3 game with special pieces and Energy help between allies."
+        ]
+      }
+    }
   },
   "ko": {
     "title": "최신 게임 업데이트: 영웅·전용 장비·성장",
@@ -48,11 +60,11 @@
     "source": "공식 공지",
     "related": "관련 공략",
     "readMore": "전체 게임 업데이트",
-    "legacyGear": "이 표는 이전 클라이언트의 레벨형 전용 장비 자료입니다. 2.6.600은 성급 방식이며 기존 레벨 숫자는 성급이 아닙니다. 정확한 성급별 비용과 개편된 스킬 수치는 아직 확보하지 못했습니다.",
+    "legacyGear": "X-SSR · 전용 장비 · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "전용 장비 성급 개편",
-        "2.6.600은 이미 소모한 조각 누적량을 기준으로 성급을 전환하며 기존 성장 진행도·속성·해금 스킬을 유지합니다. 스킬 해금과 최대 성장에 필요한 총 조각량은 그대로입니다. 모든 영웅의 장비 스킬이 강화되며 X-SSR은 10성에 추가 효과를 얻습니다. 성급별 비용은 확인 전까지 제시하지 않습니다.\n영웅 속성에서 각 장비의 고유 일러스트와 육성 화면을 열어 다음 성급의 속성 변화, 필요 재료, 스킬 해금 조건을 확인할 수 있습니다."
+        "2.6.600은 이미 소모한 조각 누적량을 기준으로 성급을 전환하며 기존 성장 진행도·속성·해금 스킬을 유지합니다. 스킬 해금과 최대 성장에 필요한 총 조각량은 그대로입니다. 모든 영웅의 장비 스킬이 강화되며 X-SSR은 10성에 추가 효과를 얻습니다.\n영웅 속성에서 각 장비의 고유 일러스트와 육성 화면을 열어 다음 성급의 속성 변화, 필요 재료, 스킬 해금 조건을 확인할 수 있습니다."
       ],
       "faction": [
         "바다 진영 강화 트리",
@@ -68,7 +80,7 @@
       ],
       "events": [
         "이벤트 점수 조건 변경",
-        "거북이 경주 1단계 연구 점수와 2단계 영웅 장비 점수가 삭제되고 1·5·7단계에 전용 장비 조각 소모가 추가됩니다. 동맹 대결은 월요일 병사 훈련·조각, 화요일 핵연료, 금요일 영웅 장비·영주 소장품·조각, 토요일 베헤모스·영웅·연구·핵연료 미션이 추가됩니다. 정확한 배점은 미확보입니다.\n2.6.500에서는 제3회 전설적인 전투의 서막 보상에 최후의 왕관 프레임과 뇌광의 사신 스킨이 추가됩니다. 대회 전용 외형과 속성 보너스를 제공하는 보상입니다."
+        "거북이 경주 1단계 연구 점수와 2단계 영웅 장비 점수가 삭제되고 1·5·7단계에 전용 장비 조각 소모가 추가됩니다. 동맹 대결은 월요일 병사 훈련·조각, 화요일 핵연료, 금요일 영웅 장비·영주 소장품·조각, 토요일 베헤모스·영웅·연구·핵연료 미션이 추가됩니다.\n2.6.500에서는 제3회 전설적인 전투의 서막 보상에 최후의 왕관 프레임과 뇌광의 사신 스킨이 추가됩니다. 대회 전용 외형과 속성 보너스를 제공하는 보상입니다."
       ],
       "nuclear": [
         "원자력 시대 성장",
@@ -79,11 +91,23 @@
         "잊혀진 전쟁터는 몬스터 3마리를 동시에 소환하고 보상을 수동 수령합니다. 멍멍 토이랜드는 픽셀 퍼즐과 장난감 수집, 바다섬 진주 쟁탈은 인접 타일 점령과 세력 포인트를 다룹니다. 저수지 레이드 점령 180초→5초는 변경 가능한 베타 규칙입니다. 폭설 시대 통솔관 상한·마스터리 및 묘지기 HP가 늘어나고 동맹 위치 이전·고급 이전을 직접 선택할 수 있습니다.\n2.6.400부터 잊혀진 전쟁터에서 받지 않은 상자 보상은 이벤트 종료 후 우편으로 지급됩니다. 드래곤 섬 쟁탈·빛과 어둠의 격돌·서리불꽃 쟁탈전의 아군 폭격 구역은 이전이 불가능하면 파랑, 가능하면 초록으로 표시됩니다.\n개발자 일지에는 월드맵 행군 상태·건물 내구도 표시 갱신 개선(2026-10-30), 저수지 레이드 전투 단계의 우측 상단 빠른 입장(2026-11-13), 전투 보고서·랭킹의 높은 대미지 표시 개선(2026-11-27)이 계획으로 소개됩니다. 적용이 확인된 패치 변경과 구분해 참고하세요."
       ]
     },
-    "legacyEvent": "아래 계산기는 이전 배점표를 보존한 자료입니다. 삭제된 항목과 새 조각·핵연료 배점이 반영되지 않아 2.6.500 이후 현재 이벤트 예상 점수로 사용할 수 없습니다. 미확인 배점은 0점이 아닙니다.",
+    "legacyEvent": "참고 규칙과 개인 계획을 함께 확인하세요. 아이템을 사용하기 전에 게임의 이벤트 화면을 확인하세요. · 거북이 경주 / 동맹 대결 · 2.6.600",
     "heroExp": [
       "영웅 최고 레벨과 EXP 표의 범위",
-      "클라이언트 2.6.400에서 검증된 영웅 최고 레벨은 165입니다. 기존 EXP 표는 1–150레벨 범위만 다룹니다. 151–165레벨의 필요 EXP와 총량은 확인되지 않아 합산하지 않습니다."
-    ]
+      "클라이언트 2.6.600에서 검증된 영웅 최고 레벨은 165입니다. 기존 EXP 표는 1–150레벨 범위만 다룹니다. 151–165레벨의 필요 EXP와 총량은 확인되지 않아 합산하지 않습니다."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "개발 예정 내용 · 2026-12-12",
+        "lead": "12월 11일 개발자 일지가 2026-12-12에 게시되었습니다. 아래 내용은 계획이며 실제 적용 여부와 출시일은 확인되지 않았습니다.",
+        "paragraphs": [
+          "원양 교역: 4개 항구의 화물 거래, 사전 위탁 판매, 명성 성장과 창고 확장이 예고되었습니다. 각 스테이트의 시즌 진행도에 따라 오픈될 예정입니다.",
+          "바다섬 진주 쟁탈: 세력 채팅, 목표 타일 표시와 총공격 기능이 예정되어 있습니다.",
+          "멍멍 토이랜드: 벽 장애물과 발사기 동결, 이벤트 화면으로 정상 복귀할 때의 진행 상태 저장이 예고되었습니다.",
+          "쥬얼 팡팡: 특수 블록과 동맹원 간 에너지 도움 기능을 포함한 매치3 콘텐츠가 예정되어 있습니다."
+        ]
+      }
+    }
   },
   "ja": {
     "title": "最新更新：英雄・専用装備・育成",
@@ -91,11 +115,11 @@
     "source": "公式告知",
     "related": "関連ガイド",
     "readMore": "すべての更新",
-    "legacyGear": "この表は旧クライアントのレベル式装備データです。2.6.600は星ランク式のため、レベルをそのまま星数に置き換えることはできません。星別コストと改定後のスキル数値は未取得です。",
+    "legacyGear": "X-SSR · 専用装備 · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "専用装備が星ランク式に",
-        "2.6.600では消費済み欠片の累計から星ランクへ換算し、育成状況・能力値・解放済みスキルを維持します。スキル解放と最大育成までの欠片総数は変わりません。全英雄の装備スキルが強化され、X-SSRは10星で追加効果を獲得。星別コストは未確定です。\n英雄の属性画面から各装備の専用イラストと育成画面を開き、次の星で変わる能力値、必要素材、スキル解放条件を確認できます。"
+        "2.6.600では消費済み欠片の累計から星ランクへ換算し、育成状況・能力値・解放済みスキルを維持します。スキル解放と最大育成までの欠片総数は変わりません。全英雄の装備スキルが強化され、X-SSRは10星で追加効果を獲得。\n英雄の属性画面から各装備の専用イラストと育成画面を開き、次の星で変わる能力値、必要素材、スキル解放条件を確認できます。"
       ],
       "faction": [
         "海洋陣営の強化ルート",
@@ -111,7 +135,7 @@
       ],
       "events": [
         "イベント得点条件の変更",
-        "カメレースは段階1の研究、段階2の英雄装備を得点対象から除外し、段階1・5・7に専用装備欠片消費を追加。同盟対決は月曜に訓練・欠片、火曜に核燃料、金曜に装備・コレクション・欠片、土曜にベヒーモス・英雄・研究・燃料を追加。正確な配点は未取得です。\n2.6.500では、第3回「伝説の幕開け」の限定報酬にフレーム「至高の宝冠」とスキン「雷翼の死神」が追加されます。外観に加え、ステータスボーナスも得られます。"
+        "カメレースは段階1の研究、段階2の英雄装備を得点対象から除外し、段階1・5・7に専用装備欠片消費を追加。同盟対決は月曜に訓練・欠片、火曜に核燃料、金曜に装備・コレクション・欠片、土曜にベヒーモス・英雄・研究・燃料を追加。\n2.6.500では、第3回「伝説の幕開け」の限定報酬にフレーム「至高の宝冠」とスキン「雷翼の死神」が追加されます。外観に加え、ステータスボーナスも得られます。"
       ],
       "nuclear": [
         "原子力時代の育成",
@@ -122,11 +146,23 @@
         "失われた戦場は敵3体の同時召喚と報酬の手動受領に対応。わんこトイランドはピクセルパズルと玩具収集、真珠争奪戦は隣接マスと勢力ポイントを使用します。水源争奪戦の占領180秒→5秒は変更可能なベータ仕様です。氷雪紀元の司令官上限・熟達効果と墓所の守護者のHPが増加。同盟・上級移転を手動選択できます。\n2.6.400では、「失われた戦場」で受け取っていない宝箱報酬はイベント終了後にメールで届きます。「竜島戦記」「光と闇の激突」「霜火決戦」の味方の爆撃エリアは、移転できない場合は青、移転できる場合は緑で示されます。\n開発者報告では、ワールドマップの行軍状態・建築耐久値の更新改善（2026-10-30）、水源争奪戦の戦闘段階で右上に表示する入口（2026-11-13）、戦闘報告・ランキングの高ダメージ表示改善（2026-11-27）が計画として説明されています。適用が確認されたパッチ内容とは区別してください。"
       ]
     },
-    "legacyEvent": "以下の計算機は以前の配点表を保持しています。削除対象や新しい欠片・燃料の配点を再計算していないため、2.6.500以降の現在の得点予測には使えません。不明な配点は0点ではありません。",
+    "legacyEvent": "参考ルールと個人の予定をまとめて確認できます。アイテムを使う前にゲーム内のイベント画面を確認してください。 · 走るカメさん / 同盟対決 · 2.6.600",
     "heroExp": [
       "英雄の上限レベルと経験値表の範囲",
-      "クライアント2.6.400で確認できた英雄の上限レベルは165です。既存の経験値表はレベル1–150のみを対象としています。レベル151–165の必要経験値と合計は未確認のため、総量に含めていません。"
-    ]
+      "クライアント2.6.600で確認できた英雄の上限レベルは165です。既存の経験値表はレベル1–150のみを対象としています。レベル151–165の必要経験値と合計は未確認のため、総量に含めていません。"
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "開発予定の内容 · 2026-12-12",
+        "lead": "12月11日分の開発者日誌は2026-12-12に公開されました。以下は予定であり、実装状況と開催日は未確認です。",
+        "paragraphs": [
+          "遠洋貿易：4つの港での交易、委託販売、名声の成長と倉庫拡張が予定されています。地区ごとのシーズン進行に合わせて解放予定です。",
+          "真珠争奪戦：陣営専用チャット、目標マスのマークと総攻撃が予定されています。",
+          "わんこトイランド：弾を遮る壁、発射装置の凍結、通常操作でイベント画面に戻った際の進行保存が予定されています。",
+          "ジェムポップ：特殊ピースと同盟仲間による活力ポイントの支援を備えたマッチ3パズルが予定されています。"
+        ]
+      }
+    }
   },
   "zh-tw": {
     "title": "最新更新：英雄、專屬裝備與成長",
@@ -134,11 +170,11 @@
     "source": "官方公告",
     "related": "相關攻略",
     "readMore": "所有遊戲更新",
-    "legacyGear": "此表保留舊客戶端的等級制裝備資料。2.6.600採星級制，舊等級不等於星數。尚未取得每星消耗與調整後的技能數值。",
+    "legacyGear": "X-SSR · 專屬裝備 · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "專屬裝備改為星級制",
-        "2.6.600依已消耗碎片總數換算星級，保留培養進度、屬性與已解鎖技能。解鎖技能及升至上限的碎片總量不變。全英雄裝備技能增強，X-SSR裝備10星新增效果。每星消耗尚未確認。\n從英雄屬性頁可開啟每件裝備的專屬插畫與培養介面，查看下一星的屬性變化、所需材料及技能解鎖條件。"
+        "2.6.600依已消耗碎片總數換算星級，保留培養進度、屬性與已解鎖技能。解鎖技能及升至上限的碎片總量不變。全英雄裝備技能增強，X-SSR裝備10星新增效果。\n從英雄屬性頁可開啟每件裝備的專屬插畫與培養介面，查看下一星的屬性變化、所需材料及技能解鎖條件。"
       ],
       "faction": [
         "海洋陣營強化分支",
@@ -154,7 +190,7 @@
       ],
       "events": [
         "活動積分條件更新",
-        "烏龜賽跑移除第1階段研究與第2階段英雄裝備積分，第1、5、7階段新增專屬裝備碎片消耗。同盟對決週一新增訓練及碎片，週二核燃料，週五裝備、收藏品及碎片，週六巨獸、英雄、研究及燃料。實際分值尚未取得。\n2.6.500為第三屆崛起傳奇之戰加入賽事專屬獎勵，包括「終極冠冕」頭像框與「雷翼死神」外觀，兼具造型與屬性加成。"
+        "烏龜賽跑移除第1階段研究與第2階段英雄裝備積分，第1、5、7階段新增專屬裝備碎片消耗。同盟對決週一新增訓練及碎片，週二核燃料，週五裝備、收藏品及碎片，週六巨獸、英雄、研究及燃料。\n2.6.500為第三屆崛起傳奇之戰加入賽事專屬獎勵，包括「終極冠冕」頭像框與「雷翼死神」外觀，兼具造型與屬性加成。"
       ],
       "nuclear": [
         "核能時代成長",
@@ -165,11 +201,23 @@
         "遺落戰境可同時召喚3隻怪物並手動領獎。汪汪玩具城新增像素消除及玩具收藏；海島奪珠以相鄰地塊及勢力積分展開爭奪。水源之戰佔領180秒改5秒是可調整的測試規則。暴雪紀元提高統帥上限與專精效果，守墓人HP增加；可手動選擇聯盟或高級遷城。\n2.6.400中，遺落戰境未領取的寶箱獎勵會在活動結束後以郵件補發。龍島爭霸、光夜爭霸與霜火爭霸的己方轟炸區，無法遷城時顯示藍色，可以遷城時顯示綠色。\n開發者日誌提出大地圖行軍狀態與建築耐久度顯示更新（2026-10-30）、水源之戰戰鬥階段右上方快捷入口（2026-11-13），以及戰報和排行榜的高傷害顯示改善（2026-11-27）。這些計畫應與已確認的版本變更分開理解。"
       ]
     },
-    "legacyEvent": "下方計算器保留舊積分表，尚未重算已移除項目及新增碎片、燃料積分，不能當作2.6.500之後的現行活動預估。未知分值不等於0。",
+    "legacyEvent": "集中查看參考規則與個人計畫。使用道具前，請先確認遊戲內的活動畫面。 · 小龜快跑 / 聯盟對決 · 2.6.600",
     "heroExp": [
       "英雄等級上限與經驗值表範圍",
-      "在2.6.400客戶端中確認的英雄等級上限為165。保留的經驗值表僅涵蓋1–150級。151–165級所需經驗值及總量尚未確認，因此未計入總量。"
-    ]
+      "在2.6.600客戶端中確認的英雄等級上限為165。保留的經驗值表僅涵蓋1–150級。151–165級所需經驗值及總量尚未確認，因此未計入總量。"
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "開發計畫 · 2026-12-12",
+        "lead": "12月11日開發者日誌於2026-12-12發布。以下為預告計畫，實際上線情況與日期尚未確認。",
+        "paragraphs": [
+          "遠洋貿易：預計可在4座港口交易貨物、預設寄售，並提升名望及擴展倉庫。將依戰區賽季進度開放。",
+          "海島奪珠：預計加入勢力聊天、目標地塊標記與總攻功能。",
+          "汪汪玩具城：預計增加牆體遮擋、發射器凍結，以及正常返回活動畫面時儲存進度。",
+          "寶石消消樂：預計推出含特殊棋子與盟友活力點互助的三消玩法。"
+        ]
+      }
+    }
   },
   "zh-cn": {
     "title": "最新更新：英雄、专属装备与成长",
@@ -177,11 +225,11 @@
     "source": "官方公告",
     "related": "相关攻略",
     "readMore": "所有游戏更新",
-    "legacyGear": "此表保留旧客户端的等级制装备资料。2.6.600采用星级制，旧等级不等于星数。尚未取得每星消耗与调整后的技能数值。",
+    "legacyGear": "X-SSR · 专属装备 · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "专属装备改为星级制",
-        "2.6.600按已消耗碎片总数换算星级，保留培养进度、属性与已解锁技能。解锁技能及升至上限的碎片总量不变。所有英雄的装备技能增强，X-SSR装备10星新增效果。每星消耗尚未确认。\n从英雄属性页可打开每件装备的专属插画和培养界面，查看下一星的属性变化、所需材料及技能解锁条件。"
+        "2.6.600按已消耗碎片总数换算星级，保留培养进度、属性与已解锁技能。解锁技能及升至上限的碎片总量不变。所有英雄的装备技能增强，X-SSR装备10星新增效果。\n从英雄属性页可打开每件装备的专属插画和培养界面，查看下一星的属性变化、所需材料及技能解锁条件。"
       ],
       "faction": [
         "海洋阵营强化分支",
@@ -197,7 +245,7 @@
       ],
       "events": [
         "活动积分条件更新",
-        "乌龟赛跑移除第1阶段研究与第2阶段英雄装备积分，第1、5、7阶段新增专属装备碎片消耗。同盟对决周一新增训练及碎片，周二核燃料，周五装备、收藏品及碎片，周六巨兽、英雄、研究及燃料。实际分值尚未取得。\n2.6.500为第三届崛起传奇之战加入赛事专属奖励，包括“终极冠冕”头像框与“雷翼死神”外观，兼具造型与属性加成。"
+        "乌龟赛跑移除第1阶段研究与第2阶段英雄装备积分，第1、5、7阶段新增专属装备碎片消耗。同盟对决周一新增训练及碎片，周二核燃料，周五装备、收藏品及碎片，周六巨兽、英雄、研究及燃料。\n2.6.500为第三届崛起传奇之战加入赛事专属奖励，包括“终极冠冕”头像框与“雷翼死神”外观，兼具造型与属性加成。"
       ],
       "nuclear": [
         "核能时代成长",
@@ -208,11 +256,23 @@
         "失落战场可同时召唤3只怪物并手动领奖。汪汪玩具城新增像素消除及玩具收藏；Pearl Clash以相邻地块及势力积分展开争夺。水库战占领180秒改5秒是可调整的测试规则。暴雪赛季提高统领上限与专精效果，墓守HP增加；可手动选择同盟或高级迁城。\n2.6.400中，遗落战境未领取的宝箱奖励会在活动结束后通过邮件补发。龙岛争霸、光夜争霸与霜火争霸的己方轰炸区，无法迁城时显示蓝色，可以迁城时显示绿色。\n开发者日志提出大地图行军状态与建筑耐久度显示更新（2026-10-30）、水源之战战斗阶段右上方快捷入口（2026-11-13），以及战报和排行榜的高伤害显示改善（2026-11-27）。这些计划应与已确认的版本变更分开理解。"
       ]
     },
-    "legacyEvent": "下方计算器保留旧积分表，尚未重算已移除项目及新增碎片、燃料积分，不能当作2.6.500之后的现行活动预估。未知分值不等于0。",
+    "legacyEvent": "集中查看参考规则与个人计划。使用道具前，请先确认游戏内的活动界面。 · 小龟快跑 / 联盟对决 · 2.6.600",
     "heroExp": [
       "英雄等级上限与经验值表范围",
-      "在2.6.400客户端中确认的英雄等级上限为165。保留的经验值表仅涵盖1–150级。151–165级所需经验值及总量尚未确认，因此未计入总量。"
-    ]
+      "在2.6.600客户端中确认的英雄等级上限为165。保留的经验值表仅涵盖1–150级。151–165级所需经验值及总量尚未确认，因此未计入总量。"
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "开发计划 · 2026-12-12",
+        "lead": "12月11日开发者日志于2026-12-12发布。以下为预告计划，实际上线情况和日期尚未确认。",
+        "paragraphs": [
+          "远洋贸易：计划在4座港口交易货物、预设寄售，并提升名望及扩展仓库。将按战区赛季进度开放。",
+          "海岛夺珠：计划加入势力聊天、目标地块标记和总攻功能。",
+          "汪汪玩具城：计划增加墙体遮挡、发射器冻结，以及正常返回活动界面时保存进度。",
+          "宝石消消乐：计划推出包含特殊棋子和盟友活力点互助的三消玩法。"
+        ]
+      }
+    }
   },
   "de": {
     "title": "Spielupdates: Helden, Ausrüstung und Fortschritt",
@@ -220,11 +280,11 @@
     "source": "Offizielle Mitteilung",
     "related": "Passender Leitfaden",
     "readMore": "Alle Spielupdates",
-    "legacyGear": "Diese Tabelle zeigt das frühere Stufensystem des Clients. 2.6.600 verwendet Sterne; Stufen sind keine Sternränge. Genaue Sternkosten und überarbeitete Fähigkeitswerte liegen noch nicht vor.",
+    "legacyGear": "X-SSR · Prestige-Ausrüstung · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "Signaturausrüstung mit Sternen",
-        "2.6.600 rechnet anhand bereits verbrauchter Fragmente um und bewahrt Fortschritt, Werte und freigeschaltete Fähigkeiten. Die Gesamtmenge für Freischaltungen und maximale Entwicklung bleibt gleich. Alle Ausrüstungsfähigkeiten werden verstärkt; X-SSR erhält bei 10 Sternen einen Zusatzeffekt. Einzelne Sternkosten sind noch unbekannt.\nUnter den Heldenattributen zeigt jedes Ausrüstungsteil eine eigene Illustration und eine Ansicht mit Attributänderungen, Materialbedarf und Freischaltbedingungen für den nächsten Stern."
+        "2.6.600 rechnet anhand bereits verbrauchter Fragmente um und bewahrt Fortschritt, Werte und freigeschaltete Fähigkeiten. Die Gesamtmenge für Freischaltungen und maximale Entwicklung bleibt gleich. Alle Ausrüstungsfähigkeiten werden verstärkt; X-SSR erhält bei 10 Sternen einen Zusatzeffekt.\nUnter den Heldenattributen zeigt jedes Ausrüstungsteil eine eigene Illustration und eine Ansicht mit Attributänderungen, Materialbedarf und Freischaltbedingungen für den nächsten Stern."
       ],
       "faction": [
         "Verbesserungszweig der Seefahrthelden",
@@ -240,7 +300,7 @@
       ],
       "events": [
         "Neue Aufgaben für Eventpunkte",
-        "Turbo Turtle entfernt Forschung aus Phase 1 und Heldenausrüstung aus Phase 2; Ausrüstungsfragmente zählen in 1, 5 und 7. Allianzduell ergänzt montags Training/Fragmente, dienstags Kernbrennstoff, freitags Ausrüstung/Sammlungen/Fragmente und samstags Behemoths/Helden/Forschung/Brennstoff. Genaue Punktwerte sind noch unbestätigt.\nVersion 2.6.500 ergänzt exklusive Belohnungen für Legendenaufstieg Saison 3: den Rahmen „Ultimative Krone“ und den Skin „Donnerflügel-Schlächter“ mit Werteboni und besonderen Designs."
+        "Turbo Turtle entfernt Forschung aus Phase 1 und Heldenausrüstung aus Phase 2; Ausrüstungsfragmente zählen in 1, 5 und 7. Allianzduell ergänzt montags Training/Fragmente, dienstags Kernbrennstoff, freitags Ausrüstung/Sammlungen/Fragmente und samstags Behemoths/Helden/Forschung/Brennstoff.\nVersion 2.6.500 ergänzt exklusive Belohnungen für Legendenaufstieg Saison 3: den Rahmen „Ultimative Krone“ und den Skin „Donnerflügel-Schlächter“ mit Werteboni und besonderen Designs."
       ],
       "nuclear": [
         "Fortschritt im Nuklearzeitalter",
@@ -251,11 +311,23 @@
         "Verlorene Grenze erlaubt 3 Monster gleichzeitig und manuelle Belohnungsabholung. Pfotastisches Spielzeugland ergänzt Pixelrätsel und Spielzeugsammlung; Perlenkampf nutzt benachbarte Felder und Fraktionspunkte. Reservoirraid testet 5 statt 180 Sekunden Eroberungszeit; die Betaregel kann sich ändern. Blizzard Era erhöht Kommandantenlimit und Meisterschaften, der Gravekeeper erhält mehr HP. Allianz- und fortgeschrittene Versetzung sind manuell wählbar.\nSeit 2.6.400 werden nicht abgeholte Truhenbelohnungen aus „Verlorene Grenze“ nach dem Event per Post zugestellt. Eigene Bombardierungszonen in „Dracheninselkampf“, „Kampf von Licht und Nacht“ und „Kampf von Frost und Feuer“ sind blau, wenn eine Verlegung gesperrt ist, und grün, wenn sie möglich ist.\nEntwicklerberichte nennen geplante Verbesserungen an Marschstatus und Gebäudehaltbarkeit auf der Weltkarte (2026-10-30), einen Schnellzugriff oben rechts während der Kampfphase des Reservoirraids (2026-11-13) sowie die Anzeige hoher Schadenswerte in Berichten und Ranglisten (2026-11-27). Diese Pläne sind von bestätigten Patchänderungen zu unterscheiden."
       ]
     },
-    "legacyEvent": "Der Rechner bewahrt die frühere Punktetabelle. Entfernte Ziele sowie neue Fragment- und Brennstoffwerte sind nicht neu berechnet: Dies ist keine aktuelle Schätzung für 2.6.500. Unbekannte Werte sind nicht null.",
+    "legacyEvent": "Referenzregeln und persönliche Pläne an einem Ort. Prüfe das Event im Spiel, bevor du Gegenstände einsetzt. · Turbo-Schildkröte / Allianzkampf · 2.6.600",
     "heroExp": [
       "Helden-Levelgrenze und Umfang der EP-Tabelle",
-      "Die in Client-Version 2.6.400 bestätigte maximale Heldenstufe beträgt 165. Die beibehaltene EP-Tabelle umfasst nur die Stufen 1–150. Der EP-Bedarf und die Gesamtkosten für die Stufen 151–165 sind nicht bestätigt und werden nicht zur Summe addiert."
-    ]
+      "Die in Client-Version 2.6.600 bestätigte maximale Heldenstufe beträgt 165. Die beibehaltene EP-Tabelle umfasst nur die Stufen 1–150. Der EP-Bedarf und die Gesamtkosten für die Stufen 151–165 sind nicht bestätigt und werden nicht zur Summe addiert."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "Entwicklungspläne · 2026-12-12",
+        "lead": "Das Entwickler-Feedback vom 11. Dezember erschien am 2026-12-12. Es beschreibt Pläne; Verfügbarkeit und Veröffentlichungstermine sind noch unbestätigt.",
+        "paragraphs": [
+          "Seehandel: Geplant sind Warenhandel zwischen 4 Häfen, vorab festgelegter Kommissionsverkauf, Ruhmfortschritt und Lagerausbau. Die Freischaltung soll dem Saisonfortschritt des Staates folgen.",
+          "Perlenkampf: Geplant sind ein Fraktionschat, Markierungen für Zielfelder und gemeinsame Angriffe.",
+          "Pfotastisches Spielzeugland: Geplant sind blockierende Wände, eingefrorene Werfer und das Speichern des Fortschritts bei normaler Rückkehr zur Eventansicht.",
+          "Edelstein-Pop: Geplant ist ein Match-3-Spiel mit Spezialsteinen und gegenseitiger Energiehilfe unter Verbündeten."
+        ]
+      }
+    }
   },
   "ru": {
     "title": "Обновления: герои, снаряжение и развитие",
@@ -263,11 +335,11 @@
     "source": "Официальная новость",
     "related": "Руководство",
     "readMore": "Все обновления",
-    "legacyGear": "Здесь сохранена старая уровневая система клиента. В 2.6.600 используются звёзды: номера уровней не равны звёздам. Точные затраты на звёзды и новые значения навыков пока не получены.",
+    "legacyGear": "X-SSR · Особое снаряжение · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "Звёзды эксклюзивного снаряжения",
-        "В 2.6.600 звёзды рассчитываются по уже потраченным фрагментам; прогресс, характеристики и открытые навыки сохраняются. Общая стоимость открытия навыков и максимального развития не меняется. Все навыки снаряжения усилены, а X-SSR получает новый эффект на 10 звёздах. Стоимость отдельных звёзд пока неизвестна.\nВ атрибутах героя откройте вкладку с уникальной иллюстрацией снаряжения. Там указаны изменения характеристик на следующей звезде, материалы и условия открытия навыков."
+        "В 2.6.600 звёзды рассчитываются по уже потраченным фрагментам; прогресс, характеристики и открытые навыки сохраняются. Общая стоимость открытия навыков и максимального развития не меняется. Все навыки снаряжения усилены, а X-SSR получает новый эффект на 10 звёздах.\nВ атрибутах героя откройте вкладку с уникальной иллюстрацией снаряжения. Там указаны изменения характеристик на следующей звезде, материалы и условия открытия навыков."
       ],
       "faction": [
         "Усиление мореплавателей",
@@ -283,7 +355,7 @@
       ],
       "events": [
         "Изменения заданий на очки",
-        "Turbo Turtle убирает исследования из этапа 1 и снаряжение героев из этапа 2; фрагменты снаряжения учитываются в 1, 5 и 7. Дуэль альянсов добавляет обучение/фрагменты в понедельник, ядерное топливо во вторник, снаряжение/коллекции/фрагменты в пятницу и бегемотов/героев/исследования/топливо в субботу. Точные очки не подтверждены.\nВ 2.6.500 добавлены особые награды 3-го сезона «Рождения легенды»: рамка «Величайшая корона» и облик «Грозокрылый жнец». Помимо оформления, они дают бонусы к характеристикам."
+        "Turbo Turtle убирает исследования из этапа 1 и снаряжение героев из этапа 2; фрагменты снаряжения учитываются в 1, 5 и 7. Дуэль альянсов добавляет обучение/фрагменты в понедельник, ядерное топливо во вторник, снаряжение/коллекции/фрагменты в пятницу и бегемотов/героев/исследования/топливо в субботу.\nВ 2.6.500 добавлены особые награды 3-го сезона «Рождения легенды»: рамка «Величайшая корона» и облик «Грозокрылый жнец». Помимо оформления, они дают бонусы к характеристикам."
       ],
       "nuclear": [
         "Ядерная эпоха",
@@ -294,11 +366,23 @@
         "«Затерянный рубеж» позволяет призвать 3 монстров и вручную забрать награды. «Лапотрясающая Страна игрушек» добавляет пиксельную головоломку и игрушки; «Схватка за жемчуг» использует соседние клетки и очки силы. «Рейд на резервуар» тестирует захват за 5 вместо 180 секунд; правило может измениться. Растут предел командира и мастерства сезона «Эра метели», а также HP Могильщика. Доступен ручной выбор перемещения альянса или продвинутого перемещения.\nВ 2.6.400 неполученные награды из сундуков «Затерянного рубежа» приходят по почте после завершения события. В «Схватке на драконьем острове», «Схватке света и ночи» и «Битве льда и пламени» зоны дружественных бомбардировок синие, если перемещение запрещено, и зелёные, если оно разрешено.\nВ дневниках описаны планы улучшить обновление статуса марша и прочности зданий на карте мира (2026-10-30), добавить вход в «Рейд на резервуар» справа вверху во время боя (2026-11-13) и отображение высокого урона в отчётах и рейтингах (2026-11-27). Эти планы следует отличать от подтверждённых изменений патча."
       ]
     },
-    "legacyEvent": "Калькулятор сохраняет прежнюю таблицу очков. Удалённые цели и новые ставки фрагментов и топлива не пересчитаны: это не прогноз текущих событий 2.6.500. Неизвестные очки не равны нулю.",
+    "legacyEvent": "Справочные правила и личные планы в одном месте. Перед расходованием предметов проверьте экран события в игре. · Турбочерепашка / Дуэль союза · 2.6.600",
     "heroExp": [
       "Максимальный уровень героя и диапазон таблицы опыта",
-      "В клиенте версии 2.6.400 подтверждён максимальный уровень героя 165. Сохранённая таблица опыта охватывает только уровни 1–150. Требования и общая сумма опыта для уровней 151–165 не подтверждены и не включены в итог."
-    ]
+      "В клиенте версии 2.6.600 подтверждён максимальный уровень героя 165. Сохранённая таблица опыта охватывает только уровни 1–150. Требования и общая сумма опыта для уровней 151–165 не подтверждены и не включены в итог."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "Планы разработчиков · 2026-12-12",
+        "lead": "Обратная связь от разработчиков за 11 декабря опубликована 2026-12-12. Это планы: доступность и даты запуска пока не подтверждены.",
+        "paragraphs": [
+          "Океанская торговля: планируются торговля между 4 портами, предварительная отправка товаров на продажу, рост славы и расширение склада. Доступ будет зависеть от сезонного прогресса штата.",
+          "Схватка за жемчуг: планируются чат стороны, отметки целевых клеток и совместные штурмы.",
+          "Лапотрясающая Страна игрушек: планируются стены, замороженные пусковые устройства и сохранение прогресса при обычном возврате на экран события.",
+          "Алмазные комбинации: планируется игра «три в ряд» с особыми фишками и помощью союзников в получении энергии."
+        ]
+      }
+    }
   },
   "es": {
     "title": "Actualizaciones: héroes, equipo y progreso",
@@ -306,11 +390,11 @@
     "source": "Anuncio oficial",
     "related": "Guía relacionada",
     "readMore": "Todas las actualizaciones",
-    "legacyGear": "Esta tabla conserva el antiguo sistema de niveles. La versión 2.6.600 usa estrellas; los niveles no equivalen a estrellas. Aún faltan los costes por estrella y los nuevos valores de habilidades.",
+    "legacyGear": "X-SSR · Equipo característico · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "Equipo exclusivo por estrellas",
-        "2.6.600 convierte los fragmentos ya gastados en estrellas y mantiene progreso, atributos y habilidades desbloqueadas. Los fragmentos totales para habilidades y desarrollo máximo no cambian. Todas las habilidades de equipo mejoran; X-SSR obtiene un efecto a 10 estrellas. Los costes intermedios siguen sin confirmar.\nDesde los atributos del héroe, abre la ilustración y la pantalla de mejora de cada pieza para ver los cambios de la siguiente estrella, los materiales y las condiciones de desbloqueo de habilidades."
+        "2.6.600 convierte los fragmentos ya gastados en estrellas y mantiene progreso, atributos y habilidades desbloqueadas. Los fragmentos totales para habilidades y desarrollo máximo no cambian. Todas las habilidades de equipo mejoran; X-SSR obtiene un efecto a 10 estrellas.\nDesde los atributos del héroe, abre la ilustración y la pantalla de mejora de cada pieza para ver los cambios de la siguiente estrella, los materiales y las condiciones de desbloqueo de habilidades."
       ],
       "faction": [
         "Mejora de la facción Marinero",
@@ -326,7 +410,7 @@
       ],
       "events": [
         "Objetivos de puntuación revisados",
-        "Turbo Turtle elimina investigación en etapa 1 y equipo de héroe en etapa 2; los fragmentos exclusivos puntúan en 1, 5 y 7. Duelo de alianzas añade entrenamiento/fragmentos el lunes, combustible nuclear el martes, equipo/colecciones/fragmentos el viernes y behemots/héroes/investigación/combustible el sábado. Faltan las tasas exactas.\nLa versión 2.6.500 añade recompensas exclusivas de la temporada 3 de Rising Legend, como el marco Ultimate Crown y el aspecto Thunderwing Reaper, con bonificaciones de atributos y una apariencia propia."
+        "Turbo Turtle elimina investigación en etapa 1 y equipo de héroe en etapa 2; los fragmentos exclusivos puntúan en 1, 5 y 7. Duelo de alianzas añade entrenamiento/fragmentos el lunes, combustible nuclear el martes, equipo/colecciones/fragmentos el viernes y behemots/héroes/investigación/combustible el sábado.\nLa versión 2.6.500 añade recompensas exclusivas de la temporada 3 de Rising Legend, como el marco Ultimate Crown y el aspecto Thunderwing Reaper, con bonificaciones de atributos y una apariencia propia."
       ],
       "nuclear": [
         "Progreso de la era nuclear",
@@ -337,11 +421,23 @@
         "Lost Frontier permite 3 monstruos simultáneos y recompensas manuales. Pawsome Toyland añade puzles de píxeles y juguetes; Pearl Clash usa casillas adyacentes y puntos de fuerza. Reservoir Raid prueba capturas de 5 en vez de 180 segundos, una regla beta modificable. Blizzard Era aumenta el límite y maestrías del comandante; suben los PV de Gravekeeper. Se puede elegir el tipo de traslado.\nEn la 2.6.400, las recompensas de cofres de Lost Frontier sin reclamar se envían por correo al finalizar el evento. En Dragon Isle Clash, Clash of Light and Night y Clash of Frost and Fire, las zonas bombardeadas por aliados son azules cuando no se permite el traslado y verdes cuando sí se permite.\nLos diarios describen mejoras previstas en el estado de las marchas y la durabilidad de edificios del mapa mundial (2026-10-30), un acceso arriba a la derecha durante la fase de batalla de Reservoir Raid (2026-11-13) y la visualización de daño elevado en informes y clasificaciones (2026-11-27). Estos planes deben distinguirse de los cambios de parche confirmados."
       ]
     },
-    "legacyEvent": "La calculadora conserva la tabla anterior. Los objetivos retirados y las nuevas tasas de fragmentos o combustible no se recalculan: no es una estimación actual de 2.6.500. Un valor desconocido no es cero.",
+    "legacyEvent": "Reglas de referencia y planes personales en un mismo lugar. Revisa el evento dentro del juego antes de gastar objetos. · Turbotortuga / Enfrentamiento de alianzas · 2.6.600",
     "heroExp": [
       "Nivel máximo de héroes y alcance de la tabla de EXP",
-      "El nivel máximo de héroes verificado en el cliente 2.6.400 es 165. La tabla de EXP conservada solo abarca los niveles 1–150. Los requisitos y el total de EXP de los niveles 151–165 no están verificados y no se suman al total."
-    ]
+      "El nivel máximo de héroes verificado en el cliente 2.6.600 es 165. La tabla de EXP conservada solo abarca los niveles 1–150. Los requisitos y el total de EXP de los niveles 151–165 no están verificados y no se suman al total."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "Planes de desarrollo · 2026-12-12",
+        "lead": "Los comentarios de los desarrolladores del 11 de diciembre se publicaron el 2026-12-12. Son planes; su disponibilidad y sus fechas de lanzamiento siguen sin confirmarse.",
+        "paragraphs": [
+          "Comercio oceánico: se prevén intercambios entre 4 puertos, consignación anticipada, progresión de fama y ampliación del almacén. El acceso seguirá el avance de temporada de cada estado.",
+          "Disputa por las perlas: se prevén chat de fuerza, marcas de casillas objetivo y asaltos coordinados.",
+          "País de los juguetes: se prevén muros, lanzadores congelados y guardado del progreso al volver normalmente a la pantalla del evento.",
+          "Explosión de gemas: se prevé un juego de combinar tres con piezas especiales y ayuda energética entre aliados."
+        ]
+      }
+    }
   },
   "pt": {
     "title": "Atualizações: heróis, equipamento e evolução",
@@ -349,11 +445,11 @@
     "source": "Aviso oficial",
     "related": "Guia relacionado",
     "readMore": "Todas as atualizações",
-    "legacyGear": "Esta tabela mantém o antigo sistema de níveis. A versão 2.6.600 usa estrelas; níveis não correspondem a estrelas. Ainda faltam os custos por estrela e os novos valores das habilidades.",
+    "legacyGear": "X-SSR · Equipamento Característico · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "Equipamento exclusivo por estrelas",
-        "2.6.600 converte os fragmentos já gastos em estrelas, preservando evolução, atributos e habilidades desbloqueadas. O total de fragmentos para habilidades e evolução máxima não muda. Todas as habilidades de equipamento melhoram; X-SSR ganha um efeito com 10 estrelas. Custos intermediários não estão confirmados.\nNos atributos do herói, abra a tela ilustrada de cada equipamento para consultar as mudanças na próxima estrela, os materiais e os requisitos para liberar habilidades."
+        "2.6.600 converte os fragmentos já gastos em estrelas, preservando evolução, atributos e habilidades desbloqueadas. O total de fragmentos para habilidades e evolução máxima não muda. Todas as habilidades de equipamento melhoram; X-SSR ganha um efeito com 10 estrelas.\nNos atributos do herói, abra a tela ilustrada de cada equipamento para consultar as mudanças na próxima estrela, os materiais e os requisitos para liberar habilidades."
       ],
       "faction": [
         "Aprimoramento dos Marinheiros",
@@ -369,7 +465,7 @@
       ],
       "events": [
         "Objetivos de pontuação atualizados",
-        "Turbo Turtle remove pesquisa da etapa 1 e equipamento de herói da 2; fragmentos exclusivos pontuam em 1, 5 e 7. Duelo de alianças acrescenta treino/fragmentos na segunda, combustível nuclear na terça, equipamento/coleções/fragmentos na sexta e behemoths/heróis/pesquisa/combustível no sábado. Pontuações exatas ainda não foram confirmadas.\nA versão 2.6.500 adiciona recompensas exclusivas da temporada 3 de Rising Legend, incluindo a moldura Ultimate Crown e a skin Thunderwing Reaper, com bônus de atributos e visual próprio."
+        "Turbo Turtle remove pesquisa da etapa 1 e equipamento de herói da 2; fragmentos exclusivos pontuam em 1, 5 e 7. Duelo de alianças acrescenta treino/fragmentos na segunda, combustível nuclear na terça, equipamento/coleções/fragmentos na sexta e behemoths/heróis/pesquisa/combustível no sábado.\nA versão 2.6.500 adiciona recompensas exclusivas da temporada 3 de Rising Legend, incluindo a moldura Ultimate Crown e a skin Thunderwing Reaper, com bônus de atributos e visual próprio."
       ],
       "nuclear": [
         "Evolução na era nuclear",
@@ -380,11 +476,23 @@
         "Lost Frontier permite 3 monstros simultâneos e recompensas manuais. Pawsome Toyland traz quebra-cabeças de pixels e brinquedos; Pearl Clash usa casas vizinhas e pontos de força. Reservoir Raid testa captura em 5 em vez de 180 segundos, regra beta sujeita a ajustes. Blizzard Era aumenta o limite e maestrias do comandante; Gravekeeper ganha PV. O tipo de realocação pode ser escolhido.\nNa 2.6.400, as recompensas de baús de Lost Frontier não resgatadas são enviadas por correio após o evento. Em Dragon Isle Clash, Clash of Light and Night e Clash of Frost and Fire, as zonas bombardeadas por aliados ficam azuis quando a realocação é bloqueada e verdes quando é permitida.\nOs diários descrevem melhorias planejadas na atualização das marchas e da durabilidade de edifícios no mapa mundial (2026-10-30), um atalho no canto superior direito durante a fase de batalha de Reservoir Raid (2026-11-13) e a exibição de dano elevado em relatórios e rankings (2026-11-27). Esses planos são distintos das mudanças confirmadas nas atualizações."
       ]
     },
-    "legacyEvent": "A calculadora mantém a tabela anterior. Objetivos removidos e novas taxas de fragmentos ou combustível não foram recalculados: não é uma previsão atual de 2.6.500. Valor desconhecido não é zero.",
+    "legacyEvent": "Regras de referência e planos pessoais no mesmo lugar. Confira o evento no jogo antes de gastar itens. · Tartaruga Turbo / Confronto de Alianças · 2.6.600",
     "heroExp": [
       "Nível máximo dos heróis e alcance da tabela de EXP",
-      "O nível máximo dos heróis verificado no cliente 2.6.400 é 165. A tabela de EXP preservada abrange apenas os níveis 1–150. Os requisitos e o total de EXP dos níveis 151–165 não foram verificados e não são incluídos na soma."
-    ]
+      "O nível máximo dos heróis verificado no cliente 2.6.600 é 165. A tabela de EXP preservada abrange apenas os níveis 1–150. Os requisitos e o total de EXP dos níveis 151–165 não foram verificados e não são incluídos na soma."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "Planos dos desenvolvedores · 2026-12-12",
+        "lead": "O feedback dos desenvolvedores de 11 de dezembro foi publicado em 2026-12-12. São planos; a disponibilidade e as datas de lançamento ainda não foram confirmadas.",
+        "paragraphs": [
+          "Comércio oceânico: estão previstos negócios entre 4 portos, consignação antecipada, progressão de fama e expansão do armazém. O acesso seguirá o progresso sazonal de cada estado.",
+          "Disputa das pérolas: estão previstos chat da força, marcação de alvos e ataques coordenados.",
+          "Terra dos brinquedos: estão previstos muros, lançadores congelados e salvamento do progresso ao voltar normalmente à tela do evento.",
+          "Explosão de gemas: está previsto um jogo de combinar três com peças especiais e ajuda de energia entre aliados."
+        ]
+      }
+    }
   },
   "it": {
     "title": "Aggiornamenti: eroi, equipaggiamento e crescita",
@@ -392,11 +500,11 @@
     "source": "Annuncio ufficiale",
     "related": "Guida collegata",
     "readMore": "Tutti gli aggiornamenti",
-    "legacyGear": "La tabella conserva il precedente sistema a livelli. La 2.6.600 usa stelle: i livelli non equivalgono a stelle. Costi per stella e nuovi valori delle abilità non sono ancora disponibili.",
+    "legacyGear": "X-SSR · Equipaggiamento speciale · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "Equipaggiamento esclusivo a stelle",
-        "La 2.6.600 converte i frammenti già spesi in stelle mantenendo progresso, statistiche e abilità sbloccate. Il totale per abilità e crescita massima resta invariato. Tutte le abilità dell’equipaggiamento migliorano; X-SSR ottiene un effetto a 10 stelle. I costi intermedi non sono confermati.\nNegli attributi dell’eroe, apri la schermata illustrata di ogni equipaggiamento per vedere le modifiche alla prossima stella, i materiali e i requisiti per sbloccare le abilità."
+        "La 2.6.600 converte i frammenti già spesi in stelle mantenendo progresso, statistiche e abilità sbloccate. Il totale per abilità e crescita massima resta invariato. Tutte le abilità dell’equipaggiamento migliorano; X-SSR ottiene un effetto a 10 stelle.\nNegli attributi dell’eroe, apri la schermata illustrata di ogni equipaggiamento per vedere le modifiche alla prossima stella, i materiali e i requisiti per sbloccare le abilità."
       ],
       "faction": [
         "Potenziamento dei Marinai",
@@ -412,7 +520,7 @@
       ],
       "events": [
         "Nuovi obiettivi per i punti",
-        "Turbo Turtle rimuove ricerca dalla fase 1 ed equipaggiamento eroi dalla 2; i frammenti esclusivi contano in 1, 5 e 7. Il duello alleanze aggiunge addestramento/frammenti lunedì, combustibile nucleare martedì, equipaggiamento/collezioni/frammenti venerdì e behemoth/eroi/ricerca/combustibile sabato. I punteggi esatti non sono verificati.\nLa versione 2.6.500 aggiunge ricompense esclusive per la stagione 3 di Rising Legend, tra cui la cornice Ultimate Crown e la skin Thunderwing Reaper, con bonus alle statistiche e un aspetto dedicato."
+        "Turbo Turtle rimuove ricerca dalla fase 1 ed equipaggiamento eroi dalla 2; i frammenti esclusivi contano in 1, 5 e 7. Il duello alleanze aggiunge addestramento/frammenti lunedì, combustibile nucleare martedì, equipaggiamento/collezioni/frammenti venerdì e behemoth/eroi/ricerca/combustibile sabato.\nLa versione 2.6.500 aggiunge ricompense esclusive per la stagione 3 di Rising Legend, tra cui la cornice Ultimate Crown e la skin Thunderwing Reaper, con bonus alle statistiche e un aspetto dedicato."
       ],
       "nuclear": [
         "Progressione nucleare",
@@ -423,11 +531,23 @@
         "Lost Frontier consente 3 mostri simultanei e ricompense manuali. Pawsome Toyland aggiunge puzzle di pixel e giocattoli; Pearl Clash usa caselle adiacenti e punti forza. Reservoir Raid prova catture da 5 invece di 180 secondi, regola beta modificabile. Blizzard Era alza limite e maestrie del comandante; aumentano i PS di Gravekeeper. Si può scegliere il tipo di trasferimento.\nNella 2.6.400, le ricompense dei forzieri di Lost Frontier non ritirate vengono inviate per posta al termine dell’evento. In Dragon Isle Clash, Clash of Light and Night e Clash of Frost and Fire, le zone bombardate dagli alleati sono blu quando il trasferimento non è possibile e verdi quando è consentito.\nI diari descrivono miglioramenti previsti per stato delle marce e resistenza degli edifici sulla mappa mondiale (2026-10-30), una scorciatoia in alto a destra durante la fase di battaglia di Reservoir Raid (2026-11-13) e la visualizzazione dei danni elevati in rapporti e classifiche (2026-11-27). Questi progetti sono distinti dalle modifiche confermate delle patch."
       ]
     },
-    "legacyEvent": "Il calcolatore conserva la vecchia tabella. Obiettivi rimossi e nuovi valori di frammenti o combustibile non sono ricalcolati: non è una stima attuale della 2.6.500. Un valore ignoto non è zero.",
+    "legacyEvent": "Regole di riferimento e programmi personali in un unico posto. Controlla l’evento nel gioco prima di spendere oggetti. · Turbo tartaruga / Scontro tra Alleanze · 2.6.600",
     "heroExp": [
       "Livello massimo degli eroi e ambito della tabella EXP",
-      "Il livello massimo degli eroi verificato nel client 2.6.400 è 165. La tabella EXP conservata copre solo i livelli 1–150. I requisiti e il totale di EXP per i livelli 151–165 non sono verificati e non vengono aggiunti al totale."
-    ]
+      "Il livello massimo degli eroi verificato nel client 2.6.600 è 165. La tabella EXP conservata copre solo i livelli 1–150. I requisiti e il totale di EXP per i livelli 151–165 non sono verificati e non vengono aggiunti al totale."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "Piani degli sviluppatori · 2026-12-12",
+        "lead": "Il feedback degli sviluppatori dell’11 dicembre è stato pubblicato il 2026-12-12. Sono progetti: disponibilità e date di uscita non sono ancora confermate.",
+        "paragraphs": [
+          "Commercio oceanico: sono previsti scambi tra 4 porti, vendita in conto deposito anticipata, crescita della fama e ampliamento del magazzino. L’accesso seguirà i progressi stagionali di ogni stato.",
+          "Scontro delle perle: sono previste chat di schieramento, caselle bersaglio contrassegnate e assalti coordinati.",
+          "Paese dei giocattoli: sono previsti muri, lanciatori congelati e salvataggio dei progressi tornando normalmente alla schermata dell’evento.",
+          "Scoppio di gemme: è previsto un gioco di abbinamenti a tre con pezzi speciali e aiuti energetici tra alleati."
+        ]
+      }
+    }
   },
   "nl": {
     "title": "Spelupdates: helden, uitrusting en groei",
@@ -435,11 +555,11 @@
     "source": "Officieel bericht",
     "related": "Bijbehorende gids",
     "readMore": "Alle spelupdates",
-    "legacyGear": "Deze tabel bewaart het eerdere niveausysteem. 2.6.600 gebruikt sterren; niveaus zijn geen sterrangen. Kosten per ster en aangepaste vaardigheidswaarden zijn nog niet verkregen.",
+    "legacyGear": "X-SSR · Speciale uitrusting · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "Exclusieve uitrusting met sterren",
-        "2.6.600 rekent reeds bestede fragmenten om naar sterren en behoudt groei, eigenschappen en vrijgespeelde vaardigheden. Het totaal voor vaardigheden en maximale groei blijft gelijk. Alle uitrustingsvaardigheden worden versterkt; X-SSR krijgt bij 10 sterren een extra effect. Tussenkosten zijn onbekend.\nOpen via de heldenattributen het upgradescherm met de eigen illustratie van elk voorwerp. Bekijk de veranderingen bij de volgende ster, de materialen en de vereisten voor vaardigheden."
+        "2.6.600 rekent reeds bestede fragmenten om naar sterren en behoudt groei, eigenschappen en vrijgespeelde vaardigheden. Het totaal voor vaardigheden en maximale groei blijft gelijk. Alle uitrustingsvaardigheden worden versterkt; X-SSR krijgt bij 10 sterren een extra effect.\nOpen via de heldenattributen het upgradescherm met de eigen illustratie van elk voorwerp. Bekijk de veranderingen bij de volgende ster, de materialen en de vereisten voor vaardigheden."
       ],
       "faction": [
         "Versterking voor zeehelden",
@@ -455,7 +575,7 @@
       ],
       "events": [
         "Aangepaste puntendoelen",
-        "Turbo Turtle verwijdert onderzoek uit fase 1 en heldenuitrusting uit fase 2; exclusieve fragmenten tellen in 1, 5 en 7. Alliantieduel voegt maandag training/fragmenten, dinsdag kernbrandstof, vrijdag uitrusting/collecties/fragmenten en zaterdag behemoths/helden/onderzoek/brandstof toe. Exacte punten zijn onbevestigd.\nVersie 2.6.500 voegt exclusieve beloningen toe voor Rising Legend seizoen 3, waaronder het Ultimate Crown-frame en de Thunderwing Reaper-skin, met statbonussen en een eigen uiterlijk."
+        "Turbo Turtle verwijdert onderzoek uit fase 1 en heldenuitrusting uit fase 2; exclusieve fragmenten tellen in 1, 5 en 7. Alliantieduel voegt maandag training/fragmenten, dinsdag kernbrandstof, vrijdag uitrusting/collecties/fragmenten en zaterdag behemoths/helden/onderzoek/brandstof toe.\nVersie 2.6.500 voegt exclusieve beloningen toe voor Rising Legend seizoen 3, waaronder het Ultimate Crown-frame en de Thunderwing Reaper-skin, met statbonussen en een eigen uiterlijk."
       ],
       "nuclear": [
         "Groei in het nucleaire tijdperk",
@@ -466,11 +586,23 @@
         "Lost Frontier laat 3 gelijktijdige monsters en handmatig beloningen ophalen toe. Pawsome Toyland voegt pixelpuzzels en speelgoed toe; Pearl Clash gebruikt aangrenzende tegels en machtspunten. Reservoir Raid test 5 in plaats van 180 seconden veroveringstijd; deze bèta kan veranderen. Blizzard Era verhoogt commandantenlimiet en meesterschappen, Gravekeeper krijgt meer HP. Verplaatsingstype is handmatig te kiezen.\nIn 2.6.400 worden niet opgehaalde kistbeloningen uit Lost Frontier na afloop van het evenement per post verstuurd. In Dragon Isle Clash, Clash of Light and Night en Clash of Frost and Fire zijn bevriende bombardementszones blauw als verplaatsen niet kan en groen als het wel kan.\nOntwikkelaarsberichten beschrijven geplande verbeteringen aan marsstatus en gebouwduurzaamheid op de wereldkaart (2026-10-30), een snelkoppeling rechtsboven tijdens de gevechtsfase van Reservoir Raid (2026-11-13) en de weergave van hoge schade in verslagen en ranglijsten (2026-11-27). Maak onderscheid tussen deze plannen en bevestigde patchwijzigingen."
       ]
     },
-    "legacyEvent": "De calculator bewaart de oude puntentabel. Verwijderde doelen en nieuwe fragment- of brandstofwaarden zijn niet herberekend: dit is geen actuele 2.6.500-schatting. Onbekende waarden zijn niet nul.",
+    "legacyEvent": "Referentieregels en persoonlijke plannen op één plek. Controleer het evenement in het spel voordat je items uitgeeft. · Turboschildpad / Alliantiestrijd · 2.6.600",
     "heroExp": [
       "Maximaal heldenniveau en bereik van de EXP-tabel",
-      "Het maximale heldenniveau dat in clientversie 2.6.400 is bevestigd, is 165. De behouden EXP-tabel omvat alleen niveaus 1–150. De EXP-vereisten en totalen voor niveaus 151–165 zijn niet bevestigd en worden niet bij het totaal opgeteld."
-    ]
+      "Het maximale heldenniveau dat in clientversie 2.6.600 is bevestigd, is 165. De behouden EXP-tabel omvat alleen niveaus 1–150. De EXP-vereisten en totalen voor niveaus 151–165 zijn niet bevestigd en worden niet bij het totaal opgeteld."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "Ontwikkelaarsplannen · 2026-12-12",
+        "lead": "De ontwikkelaarsfeedback van 11 december is gepubliceerd op 2026-12-12. Dit zijn plannen; beschikbaarheid en releasedata zijn nog niet bevestigd.",
+        "paragraphs": [
+          "Oceaanhandel: gepland zijn handel tussen 4 havens, vooraf ingestelde consignatie, roemgroei en magazijnuitbreiding. Toegang volgt de seizoensvoortgang van elke staat.",
+          "Parelstrijd: gepland zijn groepschat, markeringen van doelvakken en gezamenlijke aanvallen.",
+          "Speels Speelgoedland: gepland zijn blokkerende muren, bevroren lanceerders en voortgang opslaan bij normaal terugkeren naar het evenementenscherm.",
+          "Edelsteenpret: een gepland match-3-spel met speciale stukken en energiehulp tussen bondgenoten."
+        ]
+      }
+    }
   },
   "pl": {
     "title": "Aktualizacje: bohaterowie, sprzęt i rozwój",
@@ -478,11 +610,11 @@
     "source": "Oficjalny komunikat",
     "related": "Powiązany poradnik",
     "readMore": "Wszystkie aktualizacje",
-    "legacyGear": "Tabela zachowuje dawny system poziomów. Wersja 2.6.600 używa gwiazdek; poziomy nie są gwiazdkami. Dokładne koszty gwiazdek i nowe wartości umiejętności pozostają nieznane.",
+    "legacyGear": "X-SSR · Sprzęt rozpoznawczy · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "Wyjątkowy sprzęt z gwiazdkami",
-        "Wersja 2.6.600 przelicza wydane fragmenty na gwiazdki, zachowując postęp, statystyki i odblokowane umiejętności. Łączny koszt odblokowania i maksimum pozostaje taki sam. Wszystkie umiejętności sprzętu są wzmocnione; X-SSR otrzymuje efekt przy 10 gwiazdkach. Koszty pośrednie nie są potwierdzone.\nW atrybutach bohatera otwórz ekran rozwoju z osobną ilustracją każdego przedmiotu. Sprawdź zmiany przy następnej gwiazdce, potrzebne materiały i warunki odblokowania umiejętności."
+        "Wersja 2.6.600 przelicza wydane fragmenty na gwiazdki, zachowując postęp, statystyki i odblokowane umiejętności. Łączny koszt odblokowania i maksimum pozostaje taki sam. Wszystkie umiejętności sprzętu są wzmocnione; X-SSR otrzymuje efekt przy 10 gwiazdkach.\nW atrybutach bohatera otwórz ekran rozwoju z osobną ilustracją każdego przedmiotu. Sprawdź zmiany przy następnej gwiazdce, potrzebne materiały i warunki odblokowania umiejętności."
       ],
       "faction": [
         "Wzmocnienie frakcji morskiej",
@@ -498,7 +630,7 @@
       ],
       "events": [
         "Nowe zadania punktowe",
-        "Turbo Turtle usuwa badania z etapu 1 i sprzęt bohaterów z etapu 2; fragmenty wyjątkowego sprzętu liczą się w 1, 5 i 7. Pojedynek sojuszy dodaje trening/fragmenty w poniedziałek, paliwo jądrowe we wtorek, sprzęt/kolekcje/fragmenty w piątek oraz behemoty/bohaterów/badania/paliwo w sobotę. Dokładna punktacja nie jest potwierdzona.\nWersja 2.6.500 dodaje wyjątkowe nagrody 3. sezonu Rising Legend, w tym ramkę Ultimate Crown i skórkę Thunderwing Reaper, zapewniające premie do statystyk i specjalny wygląd."
+        "Turbo Turtle usuwa badania z etapu 1 i sprzęt bohaterów z etapu 2; fragmenty wyjątkowego sprzętu liczą się w 1, 5 i 7. Pojedynek sojuszy dodaje trening/fragmenty w poniedziałek, paliwo jądrowe we wtorek, sprzęt/kolekcje/fragmenty w piątek oraz behemoty/bohaterów/badania/paliwo w sobotę.\nWersja 2.6.500 dodaje wyjątkowe nagrody 3. sezonu Rising Legend, w tym ramkę Ultimate Crown i skórkę Thunderwing Reaper, zapewniające premie do statystyk i specjalny wygląd."
       ],
       "nuclear": [
         "Rozwój ery jądrowej",
@@ -509,11 +641,23 @@
         "Lost Frontier pozwala na 3 potwory jednocześnie i ręczny odbiór nagród. Pawsome Toyland dodaje pikselowe łamigłówki i zabawki; Pearl Clash używa sąsiednich pól i punktów siły. Reservoir Raid testuje przejęcie w 5 zamiast 180 sekund; reguła beta może się zmienić. Blizzard Era zwiększa limit i mistrzostwa dowódcy, Gravekeeper zyskuje HP. Typ relokacji można wybrać ręcznie.\nW 2.6.400 nieodebrane nagrody ze skrzyń Lost Frontier trafiają pocztą po zakończeniu wydarzenia. W Dragon Isle Clash, Clash of Light and Night oraz Clash of Frost and Fire strefy bombardowań sojuszników są niebieskie, gdy przeniesienie jest niemożliwe, i zielone, gdy jest dozwolone.\nDzienniki opisują planowane usprawnienia aktualizacji stanu marszu i wytrzymałości budynków na mapie świata (2026-10-30), skrót w prawym górnym rogu podczas fazy walki Reservoir Raid (2026-11-13) oraz wyświetlanie wysokich obrażeń w raportach i rankingach (2026-11-27). Należy je odróżniać od potwierdzonych zmian aktualizacji."
       ]
     },
-    "legacyEvent": "Kalkulator zachowuje poprzednią tabelę. Usunięte cele i nowe stawki fragmentów lub paliwa nie są przeliczone: to nie jest prognoza obecnych wydarzeń 2.6.500. Nieznana wartość nie oznacza zera.",
+    "legacyEvent": "Zasady referencyjne i własne plany w jednym miejscu. Przed użyciem przedmiotów sprawdź wydarzenie w grze. · Turbożółw / Starcie Sojuszu · 2.6.600",
     "heroExp": [
       "Maksymalny poziom bohatera i zakres tabeli EXP",
-      "Maksymalny poziom bohatera zweryfikowany w kliencie 2.6.400 wynosi 165. Zachowana tabela EXP obejmuje tylko poziomy 1–150. Wymagania i łączna ilość EXP dla poziomów 151–165 nie zostały zweryfikowane i nie są doliczane do sumy."
-    ]
+      "Maksymalny poziom bohatera zweryfikowany w kliencie 2.6.600 wynosi 165. Zachowana tabela EXP obejmuje tylko poziomy 1–150. Wymagania i łączna ilość EXP dla poziomów 151–165 nie zostały zweryfikowane i nie są doliczane do sumy."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "Plany twórców · 2026-12-12",
+        "lead": "Odpowiedzi twórców z 11 grudnia opublikowano 2026-12-12. To plany; ich dostępność i terminy premiery nie zostały jeszcze potwierdzone.",
+        "paragraphs": [
+          "Handel oceaniczny: planowane są handel między 4 portami, sprzedaż komisowa ustalana z wyprzedzeniem, rozwój sławy i rozbudowa magazynu. Dostęp będzie zależał od postępów sezonu w stanie.",
+          "Starcie o perły: planowane są czat stronnictwa, oznaczanie pól docelowych i wspólne szturmy.",
+          "Kraina zabawek: planowane są ściany blokujące strzały, zamrożone wyrzutnie oraz zapis postępów przy zwykłym powrocie do ekranu wydarzenia.",
+          "Klejnotowe kombinacje: planowana jest gra typu dopasuj trzy ze specjalnymi elementami i pomocą energetyczną między sojusznikami."
+        ]
+      }
+    }
   },
   "sv": {
     "title": "Speluppdateringar: hjältar, utrustning och utveckling",
@@ -521,11 +665,11 @@
     "source": "Officiellt meddelande",
     "related": "Relaterad guide",
     "readMore": "Alla uppdateringar",
-    "legacyGear": "Tabellen behåller det äldre nivåsystemet. 2.6.600 använder stjärnor; nivåer är inte stjärnor. Exakta stjärnkostnader och ändrade färdighetsvärden saknas ännu.",
+    "legacyGear": "X-SSR · Signaturutrustning · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "Signaturutrustning får stjärnor",
-        "2.6.600 räknar om redan använda fragment och behåller utveckling, egenskaper och upplåsta färdigheter. Totalt antal fragment för färdigheter och maximal utveckling är oförändrat. Alla utrustningsfärdigheter förbättras; X-SSR får extra effekt vid 10 stjärnor. Mellankostnader är inte verifierade.\nÖppna varje föremåls unika illustration och uppgraderingsvy under hjältens egenskaper för att se ändringar vid nästa stjärna, material och villkor för att låsa upp färdigheter."
+        "2.6.600 räknar om redan använda fragment och behåller utveckling, egenskaper och upplåsta färdigheter. Totalt antal fragment för färdigheter och maximal utveckling är oförändrat. Alla utrustningsfärdigheter förbättras; X-SSR får extra effekt vid 10 stjärnor.\nÖppna varje föremåls unika illustration och uppgraderingsvy under hjältens egenskaper för att se ändringar vid nästa stjärna, material och villkor för att låsa upp färdigheter."
       ],
       "faction": [
         "Förstärkning för sjöhjältar",
@@ -541,7 +685,7 @@
       ],
       "events": [
         "Ändrade poängmål",
-        "Turbo Turtle tar bort forskning i fas 1 och hjälteutrustning i fas 2; signaturfragment räknas i 1, 5 och 7. Alliansduell lägger till träning/fragment måndag, kärnbränsle tisdag, utrustning/samlingar/fragment fredag och behemother/hjältar/forskning/bränsle lördag. Exakta poäng är obekräftade.\nVersion 2.6.500 lägger till exklusiva belöningar för Rising Legend säsong 3, bland annat ramen Ultimate Crown och utseendet Thunderwing Reaper, med attributbonusar och särskild formgivning."
+        "Turbo Turtle tar bort forskning i fas 1 och hjälteutrustning i fas 2; signaturfragment räknas i 1, 5 och 7. Alliansduell lägger till träning/fragment måndag, kärnbränsle tisdag, utrustning/samlingar/fragment fredag och behemother/hjältar/forskning/bränsle lördag.\nVersion 2.6.500 lägger till exklusiva belöningar för Rising Legend säsong 3, bland annat ramen Ultimate Crown och utseendet Thunderwing Reaper, med attributbonusar och särskild formgivning."
       ],
       "nuclear": [
         "Utveckling under kärnkraftseran",
@@ -552,11 +696,23 @@
         "Lost Frontier tillåter 3 samtidiga monster och manuell belöningshämtning. Pawsome Toyland ger pixelpussel och leksaker; Pearl Clash använder angränsande rutor och styrkepoäng. Reservoir Raid testar 5 i stället för 180 sekunders erövringstid; betaregeln kan ändras. Blizzard Era höjer befälhavargräns och mästerskap, Gravekeeper får mer HP. Förflyttningstyp kan väljas manuellt.\nI 2.6.400 skickas outtagna kistbelöningar från Lost Frontier med post när evenemanget slutar. I Dragon Isle Clash, Clash of Light and Night och Clash of Frost and Fire är allierades bombzoner blå när förflyttning är spärrad och gröna när den är tillåten.\nUtvecklaranteckningar beskriver planerade förbättringar av marschstatus och byggnaders hållbarhet på världskartan (2026-10-30), en genväg uppe till höger under stridsfasen i Reservoir Raid (2026-11-13) och visning av hög skada i rapporter och rankningar (2026-11-27). Skilj dessa planer från bekräftade patchändringar."
       ]
     },
-    "legacyEvent": "Kalkylatorn behåller den tidigare poängtabellen. Borttagna mål och nya fragment- eller bränslevärden är inte omräknade: detta är ingen aktuell prognos för 2.6.500. Okända värden är inte noll.",
+    "legacyEvent": "Referensregler och personliga planer på ett ställe. Kontrollera evenemanget i spelet innan du använder föremål. · Turbosköldpaddan / Allianskonflikt · 2.6.600",
     "heroExp": [
       "Hjältarnas maxnivå och EXP-tabellens omfattning",
-      "Den högsta hjältenivån som har verifierats i klientversion 2.6.400 är 165. Den bevarade EXP-tabellen omfattar endast nivåerna 1–150. EXP-kraven och totalsumman för nivåerna 151–165 är inte verifierade och räknas inte in i totalen."
-    ]
+      "Den högsta hjältenivån som har verifierats i klientversion 2.6.600 är 165. Den bevarade EXP-tabellen omfattar endast nivåerna 1–150. EXP-kraven och totalsumman för nivåerna 151–165 är inte verifierade och räknas inte in i totalen."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "Utvecklingsplaner · 2026-12-12",
+        "lead": "Utvecklarresponsen för den 11 december publicerades 2026-12-12. Detta är planer; tillgänglighet och lanseringsdatum är ännu inte bekräftade.",
+        "paragraphs": [
+          "Havshandel: handel mellan 4 hamnar, förinställd kommissionsförsäljning, berömmelseutveckling och större lager planeras. Tillgången ska följa statens säsongsframsteg.",
+          "Pärlstriden: gruppchatt, markeringar av målrutor och samordnade anfall planeras.",
+          "Leksakslandet: blockerande väggar, frusna avfyrare och sparade framsteg vid normal återgång till evenemangsskärmen planeras.",
+          "Ädelstenspop: ett matcha-tre-spel med specialbrickor och energihjälp mellan allierade planeras."
+        ]
+      }
+    }
   },
   "nb": {
     "title": "Spilloppdateringer: helter, utstyr og utvikling",
@@ -564,11 +720,11 @@
     "source": "Offisiell kunngjøring",
     "related": "Tilhørende veiledning",
     "readMore": "Alle oppdateringer",
-    "legacyGear": "Tabellen beholder det tidligere nivåsystemet. 2.6.600 bruker stjerner; nivåer er ikke stjerner. Nøyaktige stjernekostnader og endrede ferdighetsverdier er ennå ikke hentet inn.",
+    "legacyGear": "X-SSR · Signaturutstyr · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "Signaturutstyr bruker stjerner",
-        "2.6.600 omregner brukte fragmenter og beholder fremgang, egenskaper og opplåste ferdigheter. Totalt antall fragmenter for ferdigheter og maksimal utvikling er uendret. Alle utstyrsferdigheter forbedres; X-SSR får ekstra effekt ved 10 stjerner. Mellomkostnader er ikke bekreftet.\nFra heltens egenskaper kan du åpne utstyrets egen illustrasjon og oppgraderingsside for å se endringer ved neste stjerne, materialbehov og krav for å låse opp ferdigheter."
+        "2.6.600 omregner brukte fragmenter og beholder fremgang, egenskaper og opplåste ferdigheter. Totalt antall fragmenter for ferdigheter og maksimal utvikling er uendret. Alle utstyrsferdigheter forbedres; X-SSR får ekstra effekt ved 10 stjerner.\nFra heltens egenskaper kan du åpne utstyrets egen illustrasjon og oppgraderingsside for å se endringer ved neste stjerne, materialbehov og krav for å låse opp ferdigheter."
       ],
       "faction": [
         "Forsterkning for sjøhelter",
@@ -584,7 +740,7 @@
       ],
       "events": [
         "Endrede poengmål",
-        "Turbo Turtle fjerner forskning fra fase 1 og helteutstyr fra fase 2; signaturfragmenter teller i 1, 5 og 7. Allianseduell legger til trening/fragmenter mandag, kjernebrensel tirsdag, utstyr/samlinger/fragmenter fredag og behemother/helter/forskning/brensel lørdag. Nøyaktige poeng er ubekreftet.\nVersjon 2.6.500 legger til eksklusive belønninger i Rising Legend sesong 3, blant annet Ultimate Crown-rammen og Thunderwing Reaper-utseendet, med egenskapsbonuser og egen utforming."
+        "Turbo Turtle fjerner forskning fra fase 1 og helteutstyr fra fase 2; signaturfragmenter teller i 1, 5 og 7. Allianseduell legger til trening/fragmenter mandag, kjernebrensel tirsdag, utstyr/samlinger/fragmenter fredag og behemother/helter/forskning/brensel lørdag.\nVersjon 2.6.500 legger til eksklusive belønninger i Rising Legend sesong 3, blant annet Ultimate Crown-rammen og Thunderwing Reaper-utseendet, med egenskapsbonuser og egen utforming."
       ],
       "nuclear": [
         "Utvikling i atomalderen",
@@ -595,11 +751,23 @@
         "Lost Frontier tillater 3 samtidige monstre og manuell belønningshenting. Pawsome Toyland legger til pikselpuslespill og leker; Pearl Clash bruker nabofelt og styrkepoeng. Reservoir Raid tester 5 i stedet for 180 sekunders erobring; betaregelen kan endres. Blizzard Era hever kommandantgrensen og mestringer, Gravekeeper får mer HP. Flyttetype kan velges manuelt.\nI 2.6.400 sendes uhentede kistebelønninger fra Lost Frontier i posten når arrangementet slutter. I Dragon Isle Clash, Clash of Light and Night og Clash of Frost and Fire er allierte bombesoner blå når flytting er sperret og grønne når den er tillatt.\nUtviklernotater beskriver planlagte forbedringer av marsjstatus og bygningers holdbarhet på verdenskartet (2026-10-30), en snarvei øverst til høyre i kampfasen av Reservoir Raid (2026-11-13) og visning av høy skade i rapporter og rangeringer (2026-11-27). Skill disse planene fra bekreftede endringer i oppdateringer."
       ]
     },
-    "legacyEvent": "Kalkulatoren beholder den tidligere poengtabellen. Fjernede mål og nye fragment- eller brenselverdier er ikke omregnet: dette er ingen aktuell 2.6.500-prognose. Ukjente verdier er ikke null.",
+    "legacyEvent": "Referanseregler og personlige planer på ett sted. Kontroller hendelsen i spillet før du bruker gjenstander. · Skilpaddeløp / Allianseduell · 2.6.600",
     "heroExp": [
       "Heltenes maksnivå og EXP-tabellens omfang",
-      "Det høyeste heltenivået som er bekreftet i klientversjon 2.6.400, er 165. Den bevarte EXP-tabellen dekker bare nivåene 1–150. EXP-kravene og totalsummen for nivåene 151–165 er ikke bekreftet og legges ikke til totalen."
-    ]
+      "Det høyeste heltenivået som er bekreftet i klientversjon 2.6.600, er 165. Den bevarte EXP-tabellen dekker bare nivåene 1–150. EXP-kravene og totalsummen for nivåene 151–165 er ikke bekreftet og legges ikke til totalen."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "Utviklingsplaner · 2026-12-12",
+        "lead": "Utviklernes tilbakemelding for 11. desember ble publisert 2026-12-12. Dette er planer; tilgjengelighet og lanseringsdatoer er ennå ikke bekreftet.",
+        "paragraphs": [
+          "Havhandel: handel mellom 4 havner, forhåndsavtalt kommisjonssalg, økt berømmelse og større lager er planlagt. Tilgangen skal følge statens sesongfremdrift.",
+          "Perlekampen: gruppechat, markering av målruter og samordnede angrep er planlagt.",
+          "Lekelandet: blokkerende vegger, frosne utskytere og lagring av fremdrift ved vanlig retur til arrangementsskjermen er planlagt.",
+          "Edelsteinpop: et tre-på-rad-spill med spesialbrikker og energihjelp mellom allierte er planlagt."
+        ]
+      }
+    }
   },
   "tr": {
     "title": "Oyun güncellemeleri: kahramanlar, ekipman ve gelişim",
@@ -607,11 +775,11 @@
     "source": "Resmî duyuru",
     "related": "İlgili rehber",
     "readMore": "Tüm güncellemeler",
-    "legacyGear": "Bu tablo önceki seviye sistemini korur. 2.6.600 yıldız kullanır; seviyeler yıldız sayısı değildir. Yıldız başına maliyetler ve güncellenmiş beceri değerleri henüz elde edilmedi.",
+    "legacyGear": "X-SSR · İmza Teçhizat · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "Özel ekipmanda yıldız sistemi",
-        "2.6.600 harcanmış parçaları yıldızlara dönüştürür; gelişim, nitelikler ve açılmış beceriler korunur. Becerileri açmak ve en yüksek gelişim için toplam parça sayısı değişmez. Tüm ekipman becerileri güçlenir; X-SSR 10 yıldızda ek etki kazanır. Ara yıldız maliyetleri doğrulanmadı.\nKahraman özelliklerinden her ekipmanın özel görselini ve geliştirme ekranını açarak sonraki yıldızın özellik değişimlerini, gerekli malzemeleri ve beceri açma koşullarını görebilirsin."
+        "2.6.600 harcanmış parçaları yıldızlara dönüştürür; gelişim, nitelikler ve açılmış beceriler korunur. Becerileri açmak ve en yüksek gelişim için toplam parça sayısı değişmez. Tüm ekipman becerileri güçlenir; X-SSR 10 yıldızda ek etki kazanır.\nKahraman özelliklerinden her ekipmanın özel görselini ve geliştirme ekranını açarak sonraki yıldızın özellik değişimlerini, gerekli malzemeleri ve beceri açma koşullarını görebilirsin."
       ],
       "faction": [
         "Denizci fraksiyonu güçlendirmesi",
@@ -627,7 +795,7 @@
       ],
       "events": [
         "Etkinlik puan hedefleri değişti",
-        "Turbo Turtle aşama 1’den araştırmayı, aşama 2’den kahraman ekipmanını kaldırır; özel ekipman parçaları 1, 5 ve 7’de sayılır. İttifak düellosuna pazartesi eğitim/parça, salı nükleer yakıt, cuma ekipman/koleksiyon/parça ve cumartesi behemot/kahraman/araştırma/yakıt eklenir. Kesin puan oranları doğrulanmadı.\n2.6.500 sürümü, Rising Legend 3. Sezon’a Ultimate Crown çerçevesi ve Thunderwing Reaper görünümü gibi özel ödüller ekler. Bu ödüller özel görsellerin yanında nitelik bonusları sağlar."
+        "Turbo Turtle aşama 1’den araştırmayı, aşama 2’den kahraman ekipmanını kaldırır; özel ekipman parçaları 1, 5 ve 7’de sayılır. İttifak düellosuna pazartesi eğitim/parça, salı nükleer yakıt, cuma ekipman/koleksiyon/parça ve cumartesi behemot/kahraman/araştırma/yakıt eklenir.\n2.6.500 sürümü, Rising Legend 3. Sezon’a Ultimate Crown çerçevesi ve Thunderwing Reaper görünümü gibi özel ödüller ekler. Bu ödüller özel görsellerin yanında nitelik bonusları sağlar."
       ],
       "nuclear": [
         "Nükleer Çağ gelişimi",
@@ -638,11 +806,23 @@
         "Lost Frontier aynı anda 3 canavar ve elle ödül almayı destekler. Pawsome Toyland piksel bulmacası ve oyuncaklar ekler; Pearl Clash bitişik kareler ve güç puanlarını kullanır. Reservoir Raid 180 yerine 5 saniyelik ele geçirmeyi dener; beta kuralı değişebilir. Blizzard Era komutan sınırını ve ustalıkları, Gravekeeper ise HP’sini artırır. Yer değiştirme türü elle seçilebilir.\n2.6.400’de Lost Frontier etkinliğinde alınmayan sandık ödülleri etkinlik bitince postayla gönderilir. Dragon Isle Clash, Clash of Light and Night ve Clash of Frost and Fire’da müttefik bombardıman bölgeleri, taşınma engelliyse mavi, mümkünse yeşil görünür.\nGeliştirici notlarında dünya haritasında yürüyüş durumu ve bina dayanıklılığı güncellemeleri (2026-10-30), Reservoir Raid savaş aşamasında sağ üstte hızlı erişim (2026-11-13), rapor ve sıralamalarda yüksek hasar gösterimi (2026-11-27) planlanır. Bu planları doğrulanmış yama değişikliklerinden ayrı değerlendirin."
       ]
     },
-    "legacyEvent": "Hesaplayıcı eski puan tablosunu korur. Kaldırılan hedefler ve yeni parça veya yakıt oranları yeniden hesaplanmadığından güncel 2.6.500 tahmini değildir. Bilinmeyen değer sıfır değildir.",
+    "legacyEvent": "Referans kuralları ve kişisel planlar tek yerde. Eşya harcamadan önce oyundaki etkinlik ekranını kontrol edin. · Turbo Kaplumbağa / İttifak Düellosu · 2.6.600",
     "heroExp": [
       "Kahraman seviye sınırı ve EXP tablosunun kapsamı",
-      "2.6.400 istemci sürümünde doğrulanan en yüksek kahraman seviyesi 165’tir. Korunan EXP tablosu yalnızca 1–150 seviyelerini kapsar. 151–165 seviyelerinin EXP gereksinimleri ve toplamı doğrulanmadığından toplama eklenmez."
-    ]
+      "2.6.600 istemci sürümünde doğrulanan en yüksek kahraman seviyesi 165’tir. Korunan EXP tablosu yalnızca 1–150 seviyelerini kapsar. 151–165 seviyelerinin EXP gereksinimleri ve toplamı doğrulanmadığından toplama eklenmez."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "Geliştirici planları · 2026-12-12",
+        "lead": "11 Aralık geliştirici geri bildirimi 2026-12-12 tarihinde yayımlandı. Bunlar planlardır; kullanılabilirlik ve çıkış tarihleri henüz doğrulanmadı.",
+        "paragraphs": [
+          "Okyanus Ticareti: 4 liman arasında ticaret, önceden ayarlanan konsinye satış, şöhret gelişimi ve depo genişletme planlanıyor. Erişim, eyaletin sezon ilerlemesine göre açılacak.",
+          "İnci Çatışması: birlik sohbeti, hedef kare işaretleri ve koordineli taarruzlar planlanıyor.",
+          "Oyuncak Diyarı: engelleyici duvarlar, donmuş fırlatıcılar ve etkinlik ekranına normal dönüşte ilerlemenin kaydedilmesi planlanıyor.",
+          "Mücevher Patlaması: özel taşlar ve müttefikler arasında enerji yardımı içeren bir üçlü eşleştirme oyunu planlanıyor."
+        ]
+      }
+    }
   },
   "id": {
     "title": "Pembaruan: hero, perlengkapan, dan perkembangan",
@@ -650,11 +830,11 @@
     "source": "Pengumuman resmi",
     "related": "Panduan terkait",
     "readMore": "Semua pembaruan",
-    "legacyGear": "Tabel ini mempertahankan sistem level klien lama. Versi 2.6.600 memakai bintang; angka level bukan jumlah bintang. Biaya setiap bintang dan nilai skill terbaru belum diperoleh.",
+    "legacyGear": "X-SSR · Perlengkapan Signature · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "Perlengkapan khas memakai bintang",
-        "2.6.600 mengonversi fragmen yang sudah dipakai menjadi bintang tanpa menghapus perkembangan, atribut, atau skill terbuka. Total fragmen untuk skill dan perkembangan maksimum tetap sama. Semua skill perlengkapan diperkuat; X-SSR memperoleh efek tambahan pada 10 bintang. Biaya tiap tahap belum terverifikasi.\nDari atribut hero, buka ilustrasi khusus dan layar peningkatan tiap perlengkapan untuk melihat perubahan atribut bintang berikutnya, kebutuhan bahan, dan syarat membuka skill."
+        "2.6.600 mengonversi fragmen yang sudah dipakai menjadi bintang tanpa menghapus perkembangan, atribut, atau skill terbuka. Total fragmen untuk skill dan perkembangan maksimum tetap sama. Semua skill perlengkapan diperkuat; X-SSR memperoleh efek tambahan pada 10 bintang.\nDari atribut hero, buka ilustrasi khusus dan layar peningkatan tiap perlengkapan untuk melihat perubahan atribut bintang berikutnya, kebutuhan bahan, dan syarat membuka skill."
       ],
       "faction": [
         "Penguatan faksi Pelaut",
@@ -670,7 +850,7 @@
       ],
       "events": [
         "Perubahan sasaran poin acara",
-        "Turbo Turtle menghapus riset di tahap 1 dan perlengkapan hero di tahap 2; fragmen khas dihitung di 1, 5, dan 7. Duel aliansi menambah latihan/fragmen Senin, bahan bakar nuklir Selasa, perlengkapan/koleksi/fragmen Jumat, serta behemoth/hero/riset/bahan bakar Sabtu. Nilai poin tepat belum terverifikasi.\nVersi 2.6.500 menambahkan hadiah eksklusif Rising Legend Musim 3, termasuk bingkai Ultimate Crown dan skin Thunderwing Reaper, dengan bonus atribut dan tampilan khusus."
+        "Turbo Turtle menghapus riset di tahap 1 dan perlengkapan hero di tahap 2; fragmen khas dihitung di 1, 5, dan 7. Duel aliansi menambah latihan/fragmen Senin, bahan bakar nuklir Selasa, perlengkapan/koleksi/fragmen Jumat, serta behemoth/hero/riset/bahan bakar Sabtu.\nVersi 2.6.500 menambahkan hadiah eksklusif Rising Legend Musim 3, termasuk bingkai Ultimate Crown dan skin Thunderwing Reaper, dengan bonus atribut dan tampilan khusus."
       ],
       "nuclear": [
         "Perkembangan Zaman Nuklir",
@@ -681,11 +861,23 @@
         "Lost Frontier mendukung 3 monster sekaligus dan pengambilan hadiah manual. Pawsome Toyland menambah puzzle piksel dan mainan; Pearl Clash memakai petak bersebelahan dan poin kekuatan. Reservoir Raid menguji waktu penguasaan 5 alih-alih 180 detik; aturan beta dapat berubah. Blizzard Era menaikkan batas komandan dan mastery; HP Gravekeeper bertambah. Jenis relokasi bisa dipilih manual.\nPada 2.6.400, hadiah peti Lost Frontier yang belum diklaim dikirim lewat surat setelah acara berakhir. Di Dragon Isle Clash, Clash of Light and Night, dan Clash of Frost and Fire, zona pengeboman sekutu berwarna biru jika relokasi tidak tersedia dan hijau jika tersedia.\nCatatan pengembang memuat rencana pembaruan status perjalanan dan ketahanan bangunan di Peta Dunia (2026-10-30), pintasan kanan atas saat Fase Pertempuran Reservoir Raid (2026-11-13), serta tampilan damage tinggi dalam laporan dan peringkat (2026-11-27). Bedakan rencana ini dari perubahan patch yang telah dikonfirmasi."
       ]
     },
-    "legacyEvent": "Kalkulator mempertahankan tabel poin lama. Sasaran yang dihapus serta nilai fragmen atau bahan bakar baru belum dihitung ulang, sehingga bukan perkiraan acara 2.6.500 saat ini. Nilai belum diketahui bukan nol.",
+    "legacyEvent": "Aturan referensi dan rencana pribadi di satu tempat. Periksa layar acara di dalam game sebelum memakai item. · Kura-Kura Turbo / Duel Aliansi · 2.6.600",
     "heroExp": [
       "Level maksimum hero dan cakupan tabel EXP",
-      "Level maksimum hero yang terverifikasi pada klien versi 2.6.400 adalah 165. Tabel EXP lama hanya mencakup level 1–150. Kebutuhan dan total EXP untuk level 151–165 belum terverifikasi sehingga tidak dimasukkan ke total."
-    ]
+      "Level maksimum hero yang terverifikasi pada klien versi 2.6.600 adalah 165. Tabel EXP lama hanya mencakup level 1–150. Kebutuhan dan total EXP untuk level 151–165 belum terverifikasi sehingga tidak dimasukkan ke total."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "Rencana pengembang · 2026-12-12",
+        "lead": "Masukan pengembang edisi 11 Desember diterbitkan pada 2026-12-12. Ini masih berupa rencana; ketersediaan dan tanggal rilis belum dikonfirmasi.",
+        "paragraphs": [
+          "Perdagangan Samudra: direncanakan perdagangan antara 4 pelabuhan, penitipan barang untuk dijual, peningkatan ketenaran, dan perluasan gudang. Akses mengikuti kemajuan musim setiap negara bagian.",
+          "Perebutan Mutiara: direncanakan obrolan kelompok, penanda petak sasaran, dan serangan terkoordinasi.",
+          "Negeri Mainan Ceria: direncanakan tembok penghalang, peluncur beku, dan penyimpanan progres saat kembali secara normal ke layar acara.",
+          "Ledakan Permata: permainan mencocokkan tiga yang direncanakan dengan keping khusus dan bantuan energi antarsekutu."
+        ]
+      }
+    }
   },
   "ms": {
     "title": "Kemas kini: wira, kelengkapan dan perkembangan",
@@ -693,11 +885,11 @@
     "source": "Pengumuman rasmi",
     "related": "Panduan berkaitan",
     "readMore": "Semua kemas kini",
-    "legacyGear": "Jadual ini mengekalkan sistem tahap klien terdahulu. Versi 2.6.600 menggunakan bintang; nombor tahap bukan bilangan bintang. Kos setiap bintang dan nilai kemahiran baharu belum diperoleh.",
+    "legacyGear": "X-SSR · Gear Tandatangan · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "Kelengkapan khas menggunakan bintang",
-        "2.6.600 menukar serpihan yang telah digunakan kepada bintang, sambil mengekalkan perkembangan, atribut dan kemahiran terbuka. Jumlah serpihan untuk kemahiran dan perkembangan maksimum tidak berubah. Semua kemahiran kelengkapan dipertingkat; X-SSR mendapat kesan tambahan pada 10 bintang. Kos pertengahan belum disahkan.\nDaripada atribut hero, buka ilustrasi khas dan skrin naik taraf setiap peralatan untuk melihat perubahan atribut bintang seterusnya, bahan dan syarat membuka kemahiran."
+        "2.6.600 menukar serpihan yang telah digunakan kepada bintang, sambil mengekalkan perkembangan, atribut dan kemahiran terbuka. Jumlah serpihan untuk kemahiran dan perkembangan maksimum tidak berubah. Semua kemahiran kelengkapan dipertingkat; X-SSR mendapat kesan tambahan pada 10 bintang.\nDaripada atribut hero, buka ilustrasi khas dan skrin naik taraf setiap peralatan untuk melihat perubahan atribut bintang seterusnya, bahan dan syarat membuka kemahiran."
       ],
       "faction": [
         "Pengukuhan puak Pelaut",
@@ -713,7 +905,7 @@
       ],
       "events": [
         "Sasaran mata acara berubah",
-        "Turbo Turtle membuang penyelidikan pada peringkat 1 dan kelengkapan wira pada peringkat 2; serpihan khas dikira pada 1, 5 dan 7. Duel pakatan menambah latihan/serpihan Isnin, bahan api nuklear Selasa, kelengkapan/koleksi/serpihan Jumaat serta behemoth/wira/penyelidikan/bahan api Sabtu. Kadar mata tepat belum disahkan.\nVersi 2.6.500 menambah ganjaran eksklusif Rising Legend Musim 3, termasuk bingkai Ultimate Crown dan penampilan Thunderwing Reaper, dengan bonus atribut serta rupa khas."
+        "Turbo Turtle membuang penyelidikan pada peringkat 1 dan kelengkapan wira pada peringkat 2; serpihan khas dikira pada 1, 5 dan 7. Duel pakatan menambah latihan/serpihan Isnin, bahan api nuklear Selasa, kelengkapan/koleksi/serpihan Jumaat serta behemoth/wira/penyelidikan/bahan api Sabtu.\nVersi 2.6.500 menambah ganjaran eksklusif Rising Legend Musim 3, termasuk bingkai Ultimate Crown dan penampilan Thunderwing Reaper, dengan bonus atribut serta rupa khas."
       ],
       "nuclear": [
         "Perkembangan Zaman Nuklear",
@@ -724,11 +916,23 @@
         "Lost Frontier membenarkan 3 raksasa serentak dan tuntutan ganjaran manual. Pawsome Toyland menambah teka-teki piksel dan mainan; Pearl Clash menggunakan petak bersebelahan serta mata kuasa. Reservoir Raid menguji penawanan 5 berbanding 180 saat; peraturan beta boleh berubah. Blizzard Era menaikkan had komander dan penguasaan; HP Gravekeeper meningkat. Jenis perpindahan boleh dipilih secara manual.\nDalam 2.6.400, ganjaran peti Lost Frontier yang belum dituntut dihantar melalui mel selepas acara tamat. Di Dragon Isle Clash, Clash of Light and Night dan Clash of Frost and Fire, zon pengeboman sekutu berwarna biru jika perpindahan disekat dan hijau jika dibenarkan.\nCatatan pembangun menerangkan rancangan kemas kini status perarakan dan ketahanan bangunan pada Peta Dunia (2026-10-30), pintasan kanan atas ketika Fasa Pertempuran Reservoir Raid (2026-11-13), serta paparan kerosakan tinggi dalam laporan dan kedudukan (2026-11-27). Bezakan rancangan ini daripada perubahan tampalan yang disahkan."
       ]
     },
-    "legacyEvent": "Kalkulator mengekalkan jadual mata lama. Sasaran dibuang serta kadar serpihan atau bahan api baharu belum dikira semula, jadi ini bukan anggaran acara 2.6.500 semasa. Nilai tidak diketahui bukan sifar.",
+    "legacyEvent": "Peraturan rujukan dan rancangan peribadi di satu tempat. Semak skrin acara dalam permainan sebelum menggunakan item. · Penyu Turbo / Duel Pakatan · 2.6.600",
     "heroExp": [
       "Tahap maksimum wira dan skop jadual EXP",
-      "Tahap maksimum wira yang disahkan dalam klien versi 2.6.400 ialah 165. Jadual EXP terdahulu hanya merangkumi tahap 1–150. Keperluan dan jumlah EXP bagi tahap 151–165 belum disahkan dan tidak ditambah kepada jumlah keseluruhan."
-    ]
+      "Tahap maksimum wira yang disahkan dalam klien versi 2.6.600 ialah 165. Jadual EXP terdahulu hanya merangkumi tahap 1–150. Keperluan dan jumlah EXP bagi tahap 151–165 belum disahkan dan tidak ditambah kepada jumlah keseluruhan."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "Rancangan pembangun · 2026-12-12",
+        "lead": "Maklum balas pembangun bertarikh 11 Disember diterbitkan pada 2026-12-12. Ini ialah rancangan; ketersediaan dan tarikh pelancaran belum disahkan.",
+        "paragraphs": [
+          "Perdagangan Lautan: perdagangan antara 4 pelabuhan, konsainan awal, peningkatan kemasyhuran dan peluasan gudang dirancang. Akses akan mengikut kemajuan musim setiap negeri.",
+          "Perebutan Mutiara: sembang pihak, tanda petak sasaran dan serangan terselaras dirancang.",
+          "Dunia Mainan: dinding penghalang, pelancar beku dan penyimpanan kemajuan apabila kembali secara biasa ke skrin acara dirancang.",
+          "Letupan Permata: permainan padanan tiga dengan kepingan khas dan bantuan tenaga antara sekutu dirancang."
+        ]
+      }
+    }
   },
   "vi": {
     "title": "Cập nhật: anh hùng, trang bị và phát triển",
@@ -736,11 +940,11 @@
     "source": "Thông báo chính thức",
     "related": "Hướng dẫn liên quan",
     "readMore": "Tất cả cập nhật",
-    "legacyGear": "Bảng này giữ hệ thống cấp độ của máy khách cũ. Bản 2.6.600 dùng sao; số cấp không phải số sao. Chưa có chi phí từng sao và giá trị kỹ năng sau điều chỉnh.",
+    "legacyGear": "X-SSR · Trang bị độc quyền · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "Trang bị riêng chuyển sang sao",
-        "2.6.600 đổi theo tổng mảnh đã dùng và giữ tiến độ, thuộc tính, kỹ năng đã mở. Tổng mảnh để mở kỹ năng và đạt mức tối đa không đổi. Tất cả kỹ năng trang bị được tăng cường; X-SSR có hiệu ứng thêm ở 10 sao. Chi phí từng mốc chưa được xác nhận.\nTừ thuộc tính anh hùng, mở hình minh họa riêng và màn hình nâng cấp của từng trang bị để xem thay đổi ở sao tiếp theo, nguyên liệu và điều kiện mở kỹ năng."
+        "2.6.600 đổi theo tổng mảnh đã dùng và giữ tiến độ, thuộc tính, kỹ năng đã mở. Tổng mảnh để mở kỹ năng và đạt mức tối đa không đổi. Tất cả kỹ năng trang bị được tăng cường; X-SSR có hiệu ứng thêm ở 10 sao.\nTừ thuộc tính anh hùng, mở hình minh họa riêng và màn hình nâng cấp của từng trang bị để xem thay đổi ở sao tiếp theo, nguyên liệu và điều kiện mở kỹ năng."
       ],
       "faction": [
         "Nhánh tăng cường phe biển",
@@ -756,7 +960,7 @@
       ],
       "events": [
         "Thay đổi mục tiêu tính điểm",
-        "Turbo Turtle bỏ nghiên cứu ở giai đoạn 1 và trang bị anh hùng ở giai đoạn 2; dùng mảnh trang bị riêng được tính ở 1, 5, 7. Đấu liên minh thêm huấn luyện/mảnh vào thứ Hai, nhiên liệu hạt nhân thứ Ba, trang bị/bộ sưu tập/mảnh thứ Sáu và cự thú/anh hùng/nghiên cứu/nhiên liệu thứ Bảy. Chưa xác nhận điểm chính xác.\nBản 2.6.500 bổ sung phần thưởng riêng cho Rising Legend Mùa 3, gồm khung Ultimate Crown và ngoại hình Thunderwing Reaper, kèm hiệu ứng hình ảnh và thưởng chỉ số."
+        "Turbo Turtle bỏ nghiên cứu ở giai đoạn 1 và trang bị anh hùng ở giai đoạn 2; dùng mảnh trang bị riêng được tính ở 1, 5, 7. Đấu liên minh thêm huấn luyện/mảnh vào thứ Hai, nhiên liệu hạt nhân thứ Ba, trang bị/bộ sưu tập/mảnh thứ Sáu và cự thú/anh hùng/nghiên cứu/nhiên liệu thứ Bảy.\nBản 2.6.500 bổ sung phần thưởng riêng cho Rising Legend Mùa 3, gồm khung Ultimate Crown và ngoại hình Thunderwing Reaper, kèm hiệu ứng hình ảnh và thưởng chỉ số."
       ],
       "nuclear": [
         "Phát triển thời đại hạt nhân",
@@ -767,11 +971,23 @@
         "Lost Frontier hỗ trợ 3 quái cùng lúc và nhận thưởng thủ công. Pawsome Toyland thêm giải đố điểm ảnh và đồ chơi; Pearl Clash dùng ô kề nhau cùng điểm phe. Reservoir Raid thử thời gian chiếm 5 thay vì 180 giây; quy tắc thử nghiệm có thể đổi. Blizzard Era tăng giới hạn chỉ huy và thông thạo, HP Gravekeeper tăng. Có thể tự chọn loại di dời.\nTrong 2.6.400, thưởng rương Lost Frontier chưa nhận sẽ được gửi qua thư khi sự kiện kết thúc. Tại Dragon Isle Clash, Clash of Light and Night và Clash of Frost and Fire, vùng đồng minh ném bom có màu xanh dương khi không thể di dời vào và màu xanh lá khi được phép.\nNhật ký nêu kế hoạch cải thiện cập nhật trạng thái hành quân và độ bền công trình trên bản đồ thế giới (2026-10-30), lối vào nhanh góc trên bên phải trong giai đoạn chiến đấu Reservoir Raid (2026-11-13), cùng hiển thị sát thương cao ở báo cáo và bảng xếp hạng (2026-11-27). Cần phân biệt các kế hoạch này với thay đổi bản vá đã được xác nhận."
       ]
     },
-    "legacyEvent": "Máy tính giữ bảng điểm cũ. Mục tiêu đã bỏ cùng mức điểm mảnh hoặc nhiên liệu mới chưa được tính lại nên đây không phải dự báo sự kiện hiện tại 2.6.500. Chưa biết không có nghĩa là 0.",
+    "legacyEvent": "Xem quy tắc tham khảo và kế hoạch cá nhân tại một nơi. Kiểm tra màn hình sự kiện trong trò chơi trước khi dùng vật phẩm. · Đua rùa / Đối đầu liên minh · 2.6.600",
     "heroExp": [
       "Cấp tối đa của anh hùng và phạm vi bảng EXP",
-      "Cấp tối đa của anh hùng đã được xác minh trong phiên bản máy khách 2.6.400 là 165. Bảng EXP cũ chỉ bao gồm các cấp 1–150. Yêu cầu và tổng EXP cho các cấp 151–165 chưa được xác minh nên không được cộng vào tổng."
-    ]
+      "Cấp tối đa của anh hùng đã được xác minh trong phiên bản máy khách 2.6.600 là 165. Bảng EXP cũ chỉ bao gồm các cấp 1–150. Yêu cầu và tổng EXP cho các cấp 151–165 chưa được xác minh nên không được cộng vào tổng."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "Kế hoạch của nhà phát triển · 2026-12-12",
+        "lead": "Phản hồi của nhà phát triển ngày 11 tháng 12 được đăng vào 2026-12-12. Đây là kế hoạch; tình trạng áp dụng và ngày ra mắt chưa được xác nhận.",
+        "paragraphs": [
+          "Thương mại đại dương: dự kiến giao dịch giữa 4 cảng, ký gửi trước, tăng danh vọng và mở rộng kho. Tính năng sẽ mở theo tiến độ mùa của từng bang.",
+          "Tranh đoạt ngọc trai: dự kiến có trò chuyện phe, đánh dấu ô mục tiêu và tổng tấn công phối hợp.",
+          "Xứ sở đồ chơi: dự kiến có tường chắn, bệ phóng đóng băng và lưu tiến độ khi trở về màn hình sự kiện theo cách thông thường.",
+          "Bùng nổ đá quý: dự kiến có trò chơi ghép ba với mảnh đặc biệt và hỗ trợ năng lượng giữa đồng minh."
+        ]
+      }
+    }
   },
   "th": {
     "title": "อัปเดตเกม: ฮีโร่ อุปกรณ์ และการเติบโต",
@@ -779,11 +995,11 @@
     "source": "ประกาศทางการ",
     "related": "คู่มือที่เกี่ยวข้อง",
     "readMore": "อัปเดตทั้งหมด",
-    "legacyGear": "ตารางนี้เก็บระบบเลเวลของไคลเอนต์เดิม เวอร์ชัน 2.6.600 ใช้ดาว เลเวลเดิมจึงไม่ใช่จำนวนดาว ยังไม่มีข้อมูลค่าใช้จ่ายแต่ละดาวและค่าสกิลหลังปรับปรุง",
+    "legacyGear": "X-SSR · อุปกรณ์ลายเซ็น · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "อุปกรณ์เฉพาะเปลี่ยนเป็นระบบดาว",
-        "2.6.600 แปลงตามชิ้นส่วนสะสมที่ใช้แล้ว โดยคงความคืบหน้า ค่าสถานะ และสกิลที่ปลดล็อก จำนวนชิ้นส่วนรวมเพื่อปลดสกิลและเติบโตสูงสุดเท่าเดิม สกิลอุปกรณ์ทุกฮีโร่แข็งแกร่งขึ้น และ X-SSR ได้ผลเพิ่มเติมที่ 10 ดาว ค่าใช้จ่ายแต่ละขั้นยังไม่ยืนยัน\nเปิดหน้าคุณสมบัติฮีโร่เพื่อดูภาพเฉพาะและหน้าพัฒนาอุปกรณ์แต่ละชิ้น ตรวจสอบค่าสถานะของดาวถัดไป วัสดุที่ต้องใช้ และเงื่อนไขปลดล็อกสกิลได้ที่นี่"
+        "2.6.600 แปลงตามชิ้นส่วนสะสมที่ใช้แล้ว โดยคงความคืบหน้า ค่าสถานะ และสกิลที่ปลดล็อก จำนวนชิ้นส่วนรวมเพื่อปลดสกิลและเติบโตสูงสุดเท่าเดิม สกิลอุปกรณ์ทุกฮีโร่แข็งแกร่งขึ้น และ X-SSR ได้ผลเพิ่มเติมที่ 10 ดาว\nเปิดหน้าคุณสมบัติฮีโร่เพื่อดูภาพเฉพาะและหน้าพัฒนาอุปกรณ์แต่ละชิ้น ตรวจสอบค่าสถานะของดาวถัดไป วัสดุที่ต้องใช้ และเงื่อนไขปลดล็อกสกิลได้ที่นี่"
       ],
       "faction": [
         "เสริมแกร่งฝ่ายทะเล",
@@ -799,7 +1015,7 @@
       ],
       "events": [
         "เงื่อนไขคะแนนกิจกรรมใหม่",
-        "Turbo Turtle ตัดวิจัยจากขั้น 1 และอุปกรณ์ฮีโร่จากขั้น 2 พร้อมเพิ่มใช้ชิ้นส่วนอุปกรณ์เฉพาะในขั้น 1, 5, 7 ศึกพันธมิตรเพิ่มฝึก/ชิ้นส่วนวันจันทร์ เชื้อเพลิงนิวเคลียร์วันอังคาร อุปกรณ์/ของสะสม/ชิ้นส่วนวันศุกร์ และเบฮีมอธ/ฮีโร่/วิจัย/เชื้อเพลิงวันเสาร์ อัตราคะแนนแน่นอนยังไม่ยืนยัน\nเวอร์ชัน 2.6.500 เพิ่มรางวัลเฉพาะ Rising Legend ซีซัน 3 เช่น กรอบ Ultimate Crown และสกิน Thunderwing Reaper ซึ่งมีทั้งรูปลักษณ์พิเศษและโบนัสค่าสถานะ"
+        "Turbo Turtle ตัดวิจัยจากขั้น 1 และอุปกรณ์ฮีโร่จากขั้น 2 พร้อมเพิ่มใช้ชิ้นส่วนอุปกรณ์เฉพาะในขั้น 1, 5, 7 ศึกพันธมิตรเพิ่มฝึก/ชิ้นส่วนวันจันทร์ เชื้อเพลิงนิวเคลียร์วันอังคาร อุปกรณ์/ของสะสม/ชิ้นส่วนวันศุกร์ และเบฮีมอธ/ฮีโร่/วิจัย/เชื้อเพลิงวันเสาร์\nเวอร์ชัน 2.6.500 เพิ่มรางวัลเฉพาะ Rising Legend ซีซัน 3 เช่น กรอบ Ultimate Crown และสกิน Thunderwing Reaper ซึ่งมีทั้งรูปลักษณ์พิเศษและโบนัสค่าสถานะ"
       ],
       "nuclear": [
         "การเติบโตยุคนิวเคลียร์",
@@ -810,11 +1026,23 @@
         "Lost Frontier เรียกมอนสเตอร์พร้อมกันได้ 3 ตัวและรับรางวัลด้วยตนเอง Pawsome Toyland เพิ่มปริศนาพิกเซลและของเล่น ส่วน Pearl Clash ใช้ช่องติดกันและคะแนนฝ่าย Reservoir Raid ทดสอบยึด 5 แทน 180 วินาที กฎเบตานี้อาจเปลี่ยนได้ Blizzard Era เพิ่มเพดานและความเชี่ยวชาญผู้บัญชาการ พร้อมเพิ่ม HP ของ Gravekeeper เลือกชนิดย้ายเมืองเองได้\nใน 2.6.400 รางวัลหีบ Lost Frontier ที่ยังไม่ได้รับจะส่งทางจดหมายเมื่อกิจกรรมสิ้นสุด ใน Dragon Isle Clash, Clash of Light and Night และ Clash of Frost and Fire เขตทิ้งระเบิดของฝ่ายเราจะแสดงเป็นสีน้ำเงินเมื่อย้ายเข้าไม่ได้ และสีเขียวเมื่อย้ายเข้าได้\nบันทึกผู้พัฒนาระบุแผนปรับการอัปเดตสถานะเดินทัพและความทนทานอาคารบนแผนที่โลก (2026-10-30) ทางเข้ามุมขวาบนระหว่างช่วงต่อสู้ของ Reservoir Raid (2026-11-13) และการแสดงความเสียหายสูงในรายงานกับอันดับ (2026-11-27) ควรแยกแผนเหล่านี้จากการเปลี่ยนแปลงแพตช์ที่ยืนยันแล้ว"
       ]
     },
-    "legacyEvent": "เครื่องคำนวณเก็บตารางคะแนนเดิม ยังไม่คำนวณรายการที่ถูกตัดและอัตราชิ้นส่วนหรือเชื้อเพลิงใหม่ จึงไม่ใช่คะแนนคาดการณ์กิจกรรมปัจจุบัน 2.6.500 ค่าที่ยังไม่ทราบไม่เท่ากับศูนย์",
+    "legacyEvent": "รวมกฎอ้างอิงและแผนส่วนตัวไว้ในที่เดียว ตรวจสอบหน้ากิจกรรมในเกมก่อนใช้ไอเทม · เต่าเทอร์โบ / การต่อสู้ของพันธมิตร · 2.6.600",
     "heroExp": [
       "เลเวลสูงสุดของฮีโร่และขอบเขตตาราง EXP",
-      "เลเวลสูงสุดของฮีโร่ที่ตรวจสอบได้ในไคลเอนต์เวอร์ชัน 2.6.400 คือ 165 ตาราง EXP เดิมครอบคลุมเฉพาะเลเวล 1–150 ยังไม่ยืนยัน EXP ที่ต้องใช้และยอดรวมสำหรับเลเวล 151–165 จึงไม่นำมารวมในยอดรวม"
-    ]
+      "เลเวลสูงสุดของฮีโร่ที่ตรวจสอบได้ในไคลเอนต์เวอร์ชัน 2.6.600 คือ 165 ตาราง EXP เดิมครอบคลุมเฉพาะเลเวล 1–150 ยังไม่ยืนยัน EXP ที่ต้องใช้และยอดรวมสำหรับเลเวล 151–165 จึงไม่นำมารวมในยอดรวม"
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "แผนของผู้พัฒนา · 2026-12-12",
+        "lead": "บันทึกคำตอบจากผู้พัฒนาฉบับวันที่ 11 ธันวาคมเผยแพร่เมื่อ 2026-12-12 เนื้อหานี้เป็นแผนงาน ยังไม่ยืนยันการเปิดใช้งานหรือวันเปิดตัว",
+        "paragraphs": [
+          "การค้าทางทะเล: มีแผนซื้อขายสินค้าระหว่างท่าเรือ 4 แห่ง ฝากขายล่วงหน้า เพิ่มชื่อเสียง และขยายคลังสินค้า โดยจะเปิดตามความคืบหน้าของฤดูกาลแต่ละรัฐ",
+          "ศึกชิงไข่มุก: มีแผนเพิ่มแชตของฝ่าย การทำเครื่องหมายช่องเป้าหมาย และการโจมตีร่วมกัน",
+          "ดินแดนของเล่น: มีแผนเพิ่มกำแพงกีดขวาง เครื่องยิงที่ถูกแช่แข็ง และการบันทึกความคืบหน้าเมื่อกลับสู่หน้ากิจกรรมตามปกติ",
+          "ระเบิดอัญมณี: มีแผนเพิ่มเกมจับคู่สามชิ้นพร้อมชิ้นพิเศษ และการช่วยเหลือพลังงานระหว่างพันธมิตร"
+        ]
+      }
+    }
   },
   "ar": {
     "title": "تحديثات اللعبة: الأبطال والمعدات والتقدم",
@@ -822,11 +1050,11 @@
     "source": "الإعلان الرسمي",
     "related": "دليل مرتبط",
     "readMore": "جميع التحديثات",
-    "legacyGear": "يحتفظ هذا الجدول بنظام المستويات القديم. يستخدم الإصدار 2.6.600 النجوم، وأرقام المستويات ليست أعداد النجوم. لم نحصل بعد على تكلفة كل نجمة وقيم المهارات المعدلة.",
+    "legacyGear": "X-SSR · المعدات الخاصة · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "المعدات الخاصة بنظام النجوم",
-        "يحوّل 2.6.600 الشظايا المستهلكة إلى نجوم مع حفظ التقدم والسمات والمهارات المفتوحة. إجمالي الشظايا لفتح المهارات وبلوغ الحد الأقصى لا يتغير. تتحسن مهارات معدات جميع الأبطال، وتحصل معدات X-SSR على أثر إضافي عند 10 نجوم. تكاليف المراحل لم تتأكد بعد.\nمن صفحة سمات البطل، افتح شاشة تطوير كل قطعة لمشاهدة رسمها الخاص وتغييرات السمات عند النجمة التالية والمواد المطلوبة وشروط فتح المهارات."
+        "يحوّل 2.6.600 الشظايا المستهلكة إلى نجوم مع حفظ التقدم والسمات والمهارات المفتوحة. إجمالي الشظايا لفتح المهارات وبلوغ الحد الأقصى لا يتغير. تتحسن مهارات معدات جميع الأبطال، وتحصل معدات X-SSR على أثر إضافي عند 10 نجوم.\nمن صفحة سمات البطل، افتح شاشة تطوير كل قطعة لمشاهدة رسمها الخاص وتغييرات السمات عند النجمة التالية والمواد المطلوبة وشروط فتح المهارات."
       ],
       "faction": [
         "تعزيز فصيل البحارة",
@@ -842,7 +1070,7 @@
       ],
       "events": [
         "تعديل أهداف نقاط الأحداث",
-        "يزيل Turbo Turtle البحث من المرحلة 1 ومعدات الأبطال من المرحلة 2، ويحتسب شظايا المعدات الخاصة في 1 و5 و7. يضيف مبارزة التحالف التدريب والشظايا يوم الاثنين، والوقود النووي الثلاثاء، والمعدات والمجموعات والشظايا الجمعة، والوحوش والأبطال والبحث والوقود السبت. معدلات النقاط الدقيقة غير مؤكدة.\nيضيف الإصدار 2.6.500 مكافآت حصرية للموسم الثالث من Rising Legend، منها إطار Ultimate Crown ومظهر Thunderwing Reaper، مع مكافآت للخصائص وتأثيرات شكلية."
+        "يزيل Turbo Turtle البحث من المرحلة 1 ومعدات الأبطال من المرحلة 2، ويحتسب شظايا المعدات الخاصة في 1 و5 و7. يضيف مبارزة التحالف التدريب والشظايا يوم الاثنين، والوقود النووي الثلاثاء، والمعدات والمجموعات والشظايا الجمعة، والوحوش والأبطال والبحث والوقود السبت.\nيضيف الإصدار 2.6.500 مكافآت حصرية للموسم الثالث من Rising Legend، منها إطار Ultimate Crown ومظهر Thunderwing Reaper، مع مكافآت للخصائص وتأثيرات شكلية."
       ],
       "nuclear": [
         "تقدم العصر النووي",
@@ -853,11 +1081,23 @@
         "يدعم Lost Frontier ثلاثة وحوش معًا واستلام المكافآت يدويًا. يضيف Pawsome Toyland ألغاز البكسل والألعاب، ويستخدم Pearl Clash الخانات المجاورة ونقاط القوة. يختبر Reservoir Raid احتلالًا خلال 5 بدل 180 ثانية؛ وقد تتغير قاعدة الاختبار. يرفع Blizzard Era سقف القائد وإتقان المهارات، وتزيد صحة Gravekeeper. يمكن اختيار نوع الانتقال يدويًا.\nفي 2.6.400 تُرسل مكافآت صناديق Lost Frontier غير المستلمة بالبريد بعد انتهاء الحدث. في Dragon Isle Clash وClash of Light and Night وClash of Frost and Fire، تظهر مناطق قصف الحلفاء بالأزرق عندما يتعذر الانتقال، وبالأخضر عندما يكون ممكنًا.\nتتناول خطط المطورين تحسين تحديث حالة المسير ومتانة المباني على خريطة العالم (2026-10-30)، واختصار Reservoir Raid أعلى اليمين أثناء مرحلة القتال (2026-11-13)، وعرض الضرر المرتفع في التقارير والترتيب (2026-11-27). يجب تمييز هذه الخطط عن تغييرات التحديث المؤكدة."
       ]
     },
-    "legacyEvent": "تحتفظ الحاسبة بجدول النقاط السابق. لم تُعد حسابات الأهداف المحذوفة ومعدلات الشظايا والوقود الجديدة، لذا ليست تقديرًا لأحداث 2.6.500 الحالية. القيمة غير المعروفة لا تساوي صفرًا.",
+    "legacyEvent": "القواعد المرجعية والخطط الشخصية في مكان واحد. تحقّق من شاشة الفعالية داخل اللعبة قبل إنفاق العناصر. · سباق السلاحف / مواجهة التحالفات · 2.6.600",
     "heroExp": [
       "الحد الأقصى لمستوى البطل ونطاق جدول الخبرة",
-      "الحد الأقصى لمستوى البطل الذي تم التحقق منه في إصدار العميل 2.6.400 هو 165. يغطي جدول الخبرة المحفوظ المستويات 1–150 فقط. لم يتم التحقق من متطلبات الخبرة وإجماليها للمستويات 151–165، ولذلك لا تُضاف إلى المجموع."
-    ]
+      "الحد الأقصى لمستوى البطل الذي تم التحقق منه في إصدار العميل 2.6.600 هو 165. يغطي جدول الخبرة المحفوظ المستويات 1–150 فقط. لم يتم التحقق من متطلبات الخبرة وإجماليها للمستويات 151–165، ولذلك لا تُضاف إلى المجموع."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "خطط المطورين · 2026-12-12",
+        "lead": "نُشرت ملاحظات المطورين الخاصة بيوم 11 ديسمبر في 2026-12-12. هذه خطط، ولم يتأكد توفرها أو موعد إطلاقها بعد.",
+        "paragraphs": [
+          "تجارة المحيط: يجري التخطيط لتجارة البضائع بين 4 موانئ، والبيع بالوكالة مسبقًا، وتطوير الشهرة وتوسيع المستودع. سيتبع الفتح تقدم موسم الولاية.",
+          "صراع اللؤلؤ: يجري التخطيط لدردشة القوة، وتحديد الخلايا المستهدفة، والهجمات المنسقة.",
+          "أرض الألعاب المرحة: يجري التخطيط لجدران تعيق التصويب وقاذفات متجمدة وحفظ التقدم عند العودة العادية إلى شاشة الحدث.",
+          "فرقعة الجواهر: لعبة مطابقة ثلاثية مخطط لها، تتضمن قطعًا خاصة ومساعدة الحلفاء بعضهم بعضًا بالطاقة."
+        ]
+      }
+    }
   },
   "fr": {
     "title": "Mises à jour : héros, équipement et progression",
@@ -865,11 +1105,11 @@
     "source": "Annonce officielle",
     "related": "Guide associé",
     "readMore": "Toutes les mises à jour",
-    "legacyGear": "Ce tableau conserve l’ancien système de niveaux du client. La version 2.6.600 utilise des étoiles : les niveaux ne sont pas des étoiles. Les coûts par étoile et les nouvelles valeurs des compétences restent inconnus.",
+    "legacyGear": "X-SSR · Équipement spécial · 8★ 400 → 9★ 480 → 10★ 650",
     "sections": {
       "gear": [
         "L’équipement signature passe aux étoiles",
-        "La version 2.6.600 convertit les fragments déjà dépensés en étoiles, en conservant progression, statistiques et compétences débloquées. Le total nécessaire aux compétences et au maximum reste identique. Toutes les compétences d’équipement sont renforcées ; les X-SSR gagnent un effet à 10 étoiles. Les coûts intermédiaires ne sont pas encore connus.\nDepuis les attributs du héros, ouvrez la fiche illustrée de chaque équipement pour voir les bonus de la prochaine étoile, les matériaux et les conditions de déblocage des compétences."
+        "La version 2.6.600 convertit les fragments déjà dépensés en étoiles, en conservant progression, statistiques et compétences débloquées. Le total nécessaire aux compétences et au maximum reste identique. Toutes les compétences d’équipement sont renforcées ; les X-SSR gagnent un effet à 10 étoiles.\nDepuis les attributs du héros, ouvrez la fiche illustrée de chaque équipement pour voir les bonus de la prochaine étoile, les matériaux et les conditions de déblocage des compétences."
       ],
       "faction": [
         "Branche d’optimisation Marin",
@@ -885,7 +1125,7 @@
       ],
       "events": [
         "Nouveaux objectifs de points",
-        "Turbo Turtle retire la recherche à l’étape 1 et l’équipement de héros à l’étape 2 ; les fragments signature comptent aux étapes 1, 5 et 7. Le duel d’alliances ajoute entraînement/fragments lundi, combustible nucléaire mardi, équipement/collections/fragments vendredi et béhémoths/héros/recherche/combustible samedi. Les barèmes exacts ne sont pas confirmés.\nLa version 2.6.500 ajoute des récompenses exclusives à la saison 3 de la Légende montante, dont le cadre d’avatar « Couronne suprême » et l’apparence « Moissonneur Aile-du-tonnerre », avec des bonus de stats et un habillage distinctif."
+        "Turbo Turtle retire la recherche à l’étape 1 et l’équipement de héros à l’étape 2 ; les fragments signature comptent aux étapes 1, 5 et 7. Le duel d’alliances ajoute entraînement/fragments lundi, combustible nucléaire mardi, équipement/collections/fragments vendredi et béhémoths/héros/recherche/combustible samedi.\nLa version 2.6.500 ajoute des récompenses exclusives à la saison 3 de la Légende montante, dont le cadre d’avatar « Couronne suprême » et l’apparence « Moissonneur Aile-du-tonnerre », avec des bonus de stats et un habillage distinctif."
       ],
       "nuclear": [
         "Progression de l’ère nucléaire",
@@ -896,10 +1136,22 @@
         "Frontière perdue autorise 3 monstres simultanés et la collecte manuelle des récompenses. Pays des jouets chienpathiques ajoute puzzle de pixels et jouets ; Clash perlé repose sur les cases adjacentes et points de force. Assaut du réservoir teste une capture de 5 au lieu de 180 secondes, règle bêta modifiable. L’Ère du blizzard relève le plafond du commandant et ses maîtrises ; les PV du Fossoyeur augmentent. Le type de repositionnement devient sélectionnable.\nEn 2.6.400, les récompenses de coffres non récupérées dans Frontière perdue sont envoyées par courrier à la fin de l’événement. Dans Conquête de l’Île du Dragon, Clash de la lumière et de la nuit et Clash du givre et du feu, les zones bombardées par les alliés sont bleues si le déplacement est impossible et vertes s’il est autorisé.\nLes journaux présentent des améliorations prévues : actualisation des marches et de la durabilité des bâtiments sur la carte du monde (2026-10-30), raccourci en haut à droite pendant la phase de combat de l’Assaut du réservoir (2026-11-13), et affichage des dégâts élevés dans les rapports et classements (2026-11-27). Ces projets sont distincts des changements de patch confirmés."
       ]
     },
-    "legacyEvent": "Le calculateur conserve l’ancien barème. Les objectifs retirés et nouveaux taux de fragments ou combustible ne sont pas recalculés : ce n’est pas une estimation actuelle pour 2.6.500. Une valeur inconnue ne vaut pas zéro.",
+    "legacyEvent": "Règles de référence et projets personnels au même endroit. Consultez l’événement dans le jeu avant de dépenser des objets. · Tortue turbo / Clash des Alliances · 2.6.600",
     "heroExp": [
       "Niveau maximal des héros et portée du tableau d’EXP",
-      "Le niveau maximal des héros vérifié dans le client 2.6.400 est 165. Le tableau d’EXP conservé couvre uniquement les niveaux 1–150. Les besoins et le total d’EXP des niveaux 151–165 ne sont pas vérifiés et ne sont pas ajoutés au total."
-    ]
+      "Le niveau maximal des héros vérifié dans le client 2.6.600 est 165. Le tableau d’EXP conservé couvre uniquement les niveaux 1–150. Les besoins et le total d’EXP des niveaux 151–165 ne sont pas vérifiés et ne sont pas ajoutés au total."
+    ],
+    "plannedNotices": {
+      "developer-plans-20261212": {
+        "title": "Projets des développeurs · 2026-12-12",
+        "lead": "Le feedback des devs du 11 décembre a été publié le 2026-12-12. Il présente des projets ; leur disponibilité et leurs dates de sortie restent à confirmer.",
+        "paragraphs": [
+          "Commerce océanique : échanges entre 4 ports, consignation anticipée, progression de renommée et agrandissement de l’entrepôt sont prévus. L’accès suivra la progression saisonnière de chaque État.",
+          "Clash perlé : un chat de force, des marqueurs de cases cibles et des assauts coordonnés sont prévus.",
+          "Pays des jouets chienpathiques : des murs, des lanceurs gelés et la sauvegarde de progression lors du retour normal à l’écran d’événement sont prévus.",
+          "Match-Gemmes : un jeu de match-3 avec pièces spéciales et entraide énergétique entre alliés est prévu."
+        ]
+      }
+    }
   }
 }

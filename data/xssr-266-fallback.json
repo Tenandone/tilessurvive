@@ -1,0 +1,113 @@
+{
+  "ar": {
+    "heroNames": {
+      "lava": "لافا",
+      "furiosa": "فيوريوسا",
+      "alita": "أليتا",
+      "mitch": "ميتش",
+      "vulcan": "فولكان"
+    },
+    "skillNames": {
+      "lava": [
+        "سلسلة المخالب",
+        "هياج منصهر",
+        "ازدواجية الصهارة",
+        "قلب منصهر"
+      ],
+      "furiosa": [
+        "وابل قاتل",
+        "هياج قرن الغضب",
+        "معاً في المعركة",
+        "قلب القفار"
+      ],
+      "alita": [
+        "وابل الليزر",
+        "الجزرة العملاقة، أطلقي!",
+        "معايرة القوة النارية",
+        "خبيرة الاختراعات"
+      ],
+      "vulcan": [
+        "وابل الحريق",
+        "سهم الانفجار الملتهب",
+        "روح متقدة",
+        "قلب اللهب"
+      ]
+    },
+    "vulcanTemplates": [
+      "يسبب ضرراً يعادل {0} من الهجوم ويترك أرضاً مشتعلة مدة {1} ثوانٍ. تطبق الأرض شحنة احتراق كل ثانية على الأعداء داخلها. كل شحنة تسبب ضرراً يعادل {2} من الهجوم كل ثانية مدة {3} ثوانٍ، حتى 5 شحنات.",
+      "يسبب ضرراً جماعياً يعادل {0} من الهجوم. تزيد كل شحنة احتراق على الهدف ضرر هذه المهارة ضده بنسبة {1}، حتى زيادة قصوى قدرها {2}.",
+      "يزيد سرعة الهجوم بنسبة {0} والهجوم بنسبة {1}.",
+      "يزيد جميع خصائص فولكان بنسبة {0}."
+    ]
+  },
+  "vi": {
+    "heroNames": {},
+    "skillNames": {
+      "lava": [
+        "Liên Kích Vuốt",
+        "Cuồng Nộ Dung Nham",
+        "Hai Mặt Dung Nham",
+        "Trái Tim Dung Nham"
+      ],
+      "furiosa": [
+        "Loạt Đạn Chí Mạng",
+        "Sừng Cuồng Nộ Xung Phong",
+        "Cùng Nhau Chiến Đấu",
+        "Trái Tim Hoang Địa"
+      ],
+      "alita": [
+        "Loạt Tia Laser",
+        "Siêu Cà Rốt, Khai Hỏa!",
+        "Hiệu Chỉnh Hỏa Lực",
+        "Bậc Thầy Chế Tạo"
+      ],
+      "vulcan": [
+        "Loạt Tên Hỏa Hoạn",
+        "Mũi Tên Bùng Nổ",
+        "Tinh Thần Rực Cháy",
+        "Trái Tim Ngọn Lửa"
+      ]
+    },
+    "vulcanTemplates": [
+      "Gây sát thương bằng {0} Tấn Công và tạo vùng cháy trong {1} giây. Vùng cháy áp dụng 1 tầng Thiêu Đốt mỗi giây lên địch bên trong. Mỗi tầng gây sát thương bằng {2} Tấn Công mỗi giây trong {3} giây, cộng dồn tối đa 5 tầng.",
+      "Gây sát thương diện rộng bằng {0} Tấn Công. Mỗi tầng Thiêu Đốt trên mục tiêu tăng {1} sát thương của kỹ năng lên mục tiêu đó, tối đa {2}.",
+      "Tăng {0} Tốc Đánh và {1} Tấn Công.",
+      "Tăng {0} toàn bộ chỉ số của Vulcan."
+    ]
+  },
+  "nb": {
+    "heroNames": {},
+    "skillNames": {
+      "lava": [
+        "Klokombinasjon",
+        "Smeltet raseri",
+        "Smeltet dualitet",
+        "Smeltet hjerte"
+      ],
+      "furiosa": [
+        "Dødelig sperreild",
+        "Ragehorns herjing",
+        "Sammen i kamp",
+        "Ødemarkens hjerte"
+      ],
+      "alita": [
+        "Lasersalve",
+        "Megagulrot, fyr!",
+        "Kalibrering av ildkraft",
+        "Mestermekaniker"
+      ],
+      "vulcan": [
+        "Villbrannsalve",
+        "Flammende eksplosjonspil",
+        "Brennende ånd",
+        "Flammens hjerte"
+      ]
+    },
+    "vulcanTemplates": [
+      "Gir skade tilsvarende {0} av angrepet og etterlater brennende grunn i {1} sekunder. Bakken påfører fiender ett lag brann hvert sekund. Hvert lag gir skade tilsvarende {2} av angrepet hvert sekund i {3} sekunder, opptil 5 lag.",
+      "Gir områdeskade tilsvarende {0} av angrepet. Hvert brannlag på målet øker ferdighetens skade mot dette målet med {1}, opptil {2}.",
+      "Øker angrepshastigheten med {0} og angrepet med {1}.",
+      "Øker alle Vulcans egenskaper med {0}."
+    ]
+  }
+}

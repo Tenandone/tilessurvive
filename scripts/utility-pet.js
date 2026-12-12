@@ -5,9 +5,16 @@ const assert = require('node:assert/strict');
 const pet = require('../data/utility-pet.json');
 const items = require('../data/items-26400.json');
 const ui = require('../data/xssr-detail-copy.json').locales;
+function count() {
+  const model=require('../data/companions-266.json');
+  const ids=model.pets.map(p=>p.clientId);
+  assert.equal(new Set(ids).size,ids.length,'Duplicate pet identity');
+  assert.deepEqual(ids,model.registry.petIds,'Pet registry differs from verified profiles');
+  return ids.length;
+}
 const esc = value => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 function metadata(locale) {
-  const c=pet.locales[locale], title=pet.directory[locale]+' · 11 | TilesSurvive.net';
+  const c=pet.locales[locale], title=pet.directory[locale]+' · '+count()+' | TilesSurvive.net';
   const description=(c.name+' · '+c.type+' — '+c.description+' '+c.skills[0].effect.split(/[.。]/)[0]+'.').replace(/\s+/gu,' ').trim();
   return {title,description,'og:title':title,'og:description':description};
 }
@@ -16,7 +23,8 @@ function validate(codes) {
   assert.deepEqual(Object.keys(items).sort(),[...codes].sort());
   assert.deepEqual(pet.version,{game:'2.6.400',build:1546});
   assert.equal(pet.provenance.pet,173800011);
-  assert.equal(new Set(pet.provenance.itemIds).size,25);
+  assert.deepEqual(pet.provenance.itemIds,[210616,210617,210636,210655,210656,210657,210658,210659,210660,210664,210665,210666,210667,210696,210697,210698,210699,210700,210701,210702,210703,210704,210705,210706,210707,210729,210730,210731,210732,210887,210888,210889,210890,210891,210892,210893,210894]);
+  assert.deepEqual(pet.provenance.itemCatalogueCohorts,[{"version":{"game":"2.6.400","build":1546},"indexSHA256":"be9a0a4e51fc7b79456695f571a8a8799af2543891136a019b66a1a4451f09bc","itemTableSHA256":"94949537395a907e35a8e9b60e5e3a9ff399d3fe6e8d5b022f6e951269bb2157","itemIds":[210616,210617,210636,210655,210656,210657,210658,210659,210660,210664,210665,210666,210667,210696,210697,210698,210699,210700,210701,210702,210703,210704,210705,210706,210707]},{"version":{"game":"2.6.400","build":1546},"capturedAt":"2026-12-12","indexSHA256":"2cdf370be9390b6a78d8340f552b49adf4f111d22955c916fc15b0dd370d6f9b","itemTableSHA256":"c0987e072bcc5c29e949ce7a934718d66e796a9cb6753043f1e39efe518f8e82","itemIds":[210729,210730,210731,210732,210887,210888,210889,210890,210891,210892,210893,210894],"nativeLocales":["en","ko","ja","zh-tw","de","ru","zh-cn","nl","fr","id","it","pl","pt","es","sv","th","tr","ms"],"siteTranslationLocales":["ar","vi","nb"]}]);
   assert.deepEqual(pet.unlockStages,[0,2,4,5]);
   assert.deepEqual(pet.training.map(t=>t.marks),[100,200,400,600,700,0]);
   assert.equal(pet.levels.length,100);
@@ -28,7 +36,7 @@ function validate(codes) {
   for (const code of codes) {
     const c=pet.locales[code];
     assert.equal(c.skills.length,4);
-    assert.equal(items[code].length,25);
+    assert.equal(items[code].length,37);
     const strings=[...Object.values(c.handbook).filter(v=>typeof v==='string'),...Object.values(c.handbook.stageTitles),c.name,c.type,c.story,c.description,c.egg,c.mark,c.stage,c.items,c.hatch,...c.skills.flatMap(s=>[s.name,s.effect]),...items[code].flatMap(i=>[i.name,i.description])];
     assert(strings.every(v=>typeof v==='string'&&v.trim()&&!/[<>]|\{\d+\}|undefined|\uFFFD/.test(v)),'Invalid localized pet or item '+code);
   }
@@ -65,4 +73,4 @@ function link(locale) {
   return '<a href="/'+locale+'/database/pet-system/#bamboo">'+esc(pet.locales[locale].name)+' · '+esc(pet.locales[locale].type)+'</a>';
 }
 const style='<style>.game-updates .utility-profile{margin-bottom:1rem;scroll-margin-top:6rem}.game-updates .utility-profile h3{font-size:1.45rem}.game-updates .utility-skills{display:grid;gap:.7rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}.game-updates .utility-skills article{padding:1rem;border-radius:.7rem;background:#eef6f0;color:#1b3e32;overflow-wrap:anywhere}.game-updates .utility-skills h4{margin:.3rem 0;font-size:1.1rem}.game-updates .utility-skills p{margin:0;line-height:1.6}.game-updates details{margin:.7rem 0;border-block-start:1px solid #ccd9d3;overflow-wrap:anywhere}.game-updates summary{cursor:pointer;padding:.75rem 0;font-weight:700}.game-updates .utility-scroll{max-height:25rem;overflow:auto}.game-updates table{width:100%;text-align:start}.game-updates :is(td,th){padding:.55rem;text-align:start}.game-updates dt{font-weight:700}.game-updates dd{margin:0 0 .7rem}</style>';
-module.exports={profile,catalogue,metadata,validate,link,style};
+module.exports={profile,catalogue,metadata,validate,link,style,count};

@@ -1,0 +1,547 @@
+{
+  "survivor_lucky_attack_name_newse": {
+    "ar": "صدمة كهربائية",
+    "vi": "Sốc Điện",
+    "nb": "Elektrisk støt"
+  },
+  "survivor_lucky_skill_1_name_newse": {
+    "ar": "تيار زائد",
+    "vi": "Dòng Điện Quá Tải",
+    "nb": "Overbelastet strøm"
+  },
+  "survivor_travis_skill_2_name_newse": {
+    "ar": "الصيد البري",
+    "vi": "Săn Hoang Dã",
+    "nb": "Vill jakt"
+  },
+  "survivor_lucky_skill_3_name_newse": {
+    "ar": "حظ لا يخيب",
+    "vi": "May Mắn Bất Tận",
+    "nb": "Ufeilbarlig hell"
+  },
+  "survivor_tony_attack_name_newse": {
+    "ar": "انفجار نبضي",
+    "vi": "Vụ Nổ Xung",
+    "nb": "Pulsutbrudd"
+  },
+  "survivor_tony_skill_1_name_newse": {
+    "ar": "حان وقت العرض",
+    "vi": "Giờ Biểu Diễn",
+    "nb": "Tid for forestilling"
+  },
+  "survivor_tony_skill_2_name_newse": {
+    "ar": "درع الوحدة",
+    "vi": "Khiên Đoàn Kết",
+    "nb": "Samholdets skjold"
+  },
+  "survivor_tony_skill_3_name_newse": {
+    "ar": "ذروة الأداء",
+    "vi": "Phong Độ Đỉnh Cao",
+    "nb": "Topp ytelse"
+  },
+  "survivor_maddie_attack_name_newse": {
+    "ar": "طلقة سريعة",
+    "vi": "Bắn Nhanh",
+    "nb": "Hurtigskudd"
+  },
+  "survivor_maddie_skill_1_name_newse": {
+    "ar": "ريح حارقة",
+    "vi": "Gió Rực Cháy",
+    "nb": "Brennende vind"
+  },
+  "survivor_maddie_skill_2_name_newse": {
+    "ar": "ملاك الحرب",
+    "vi": "Thiên Thần Chiến Tranh",
+    "nb": "Krigsengel"
+  },
+  "survivor_maddie_skill_3_name_newse": {
+    "ar": "تكتيكات النجاة",
+    "vi": "Chiến Thuật Sinh Tồn",
+    "nb": "Overlevelsestaktikk"
+  },
+  "survivor_rosie_attack_name_newse": {
+    "ar": "موجة صوتية",
+    "vi": "Sóng Âm",
+    "nb": "Lydbølge"
+  },
+  "survivor_rosie_skill_1_name_newse": {
+    "ar": "لحن الصدع",
+    "vi": "Giai Điệu Rạn Nứt",
+    "nb": "Riftens riff"
+  },
+  "survivor_rosie_skill_2_name_newse": {
+    "ar": "إيقاع الدم",
+    "vi": "Nhịp Máu",
+    "nb": "Blodrytme"
+  },
+  "survivor_rosie_skill_3_name_newse": {
+    "ar": "متعقبة الأبطال",
+    "vi": "Kẻ Săn Nhà Vô Địch",
+    "nb": "Mesterjegeren"
+  },
+  "survivor_nikola_attack_name_newse": {
+    "ar": "اندفاع كهربائي",
+    "vi": "Dòng Điện Dâng Trào",
+    "nb": "Elektrisk bølge"
+  },
+  "survivor_nikola_skill_1_name_newse": {
+    "ar": "درع الصدمة",
+    "vi": "Khiên Điện Giật",
+    "nb": "Støtskjold"
+  },
+  "survivor_nikola_skill_2_name_newse": {
+    "ar": "وقفة حازمة",
+    "vi": "Lập Trường Kiên Định",
+    "nb": "Besluttsomt forsvar"
+  },
+  "survivor_nikola_skill_3_name_newse": {
+    "ar": "درع الرعد",
+    "vi": "Giáp Sấm",
+    "nb": "Tordenkledd"
+  },
+  "survivor_ray_attack_name_newse": {
+    "ar": "نشيد المقذوفات",
+    "vi": "Khúc Ca Đạn Đạo",
+    "nb": "Ballistisk hymne"
+  },
+  "survivor_ray_skill_1_name_newse": {
+    "ar": "عصا الانفجار",
+    "vi": "Súng Nổ",
+    "nb": "Smellstokk"
+  },
+  "survivor_ray_skill_2_name_newse": {
+    "ar": "ضربة الجارح",
+    "vi": "Đòn Chim Săn Mồi",
+    "nb": "Rovfuglslag"
+  },
+  "survivor_ray_skill_3_name_newse": {
+    "ar": "جاهزية للقتال",
+    "vi": "Sẵn Sàng Chiến Đấu",
+    "nb": "Kampklar"
+  },
+  "survivor_becca_attack_name_newse": {
+    "ar": "منظار العاصفة",
+    "vi": "Ống Ngắm Bão Tố",
+    "nb": "Stormsikte"
+  },
+  "survivor_becca_skill_1_name_newse": {
+    "ar": "طالبة القلوب",
+    "vi": "Truy Tâm",
+    "nb": "Hjertesøker"
+  },
+  "survivor_becca_skill_2_name_newse": {
+    "ar": "استشراف",
+    "vi": "Tiên Đoán",
+    "nb": "Fremsyn"
+  },
+  "survivor_becca_skill_3_name_newse": {
+    "ar": "منفذة من حديد",
+    "vi": "Người Chấp Pháp Sắt",
+    "nb": "Jernhåndhever"
+  },
+  "survivor_layla_attack_name_newse": {
+    "ar": "سوط العقاب",
+    "vi": "Roi Trừng Phạt",
+    "nb": "Straffende pisk"
+  },
+  "survivor_layla_skill_1_name_newse": {
+    "ar": "تجدد",
+    "vi": "Hồi Xuân",
+    "nb": "Fornyelse"
+  },
+  "survivor_layla_skill_2_name_newse": {
+    "ar": "ينبوع الحياة",
+    "vi": "Suối Nguồn Sự Sống",
+    "nb": "Livets kilde"
+  },
+  "survivor_layla_skill_3_name_newse": {
+    "ar": "حيوية أبدية",
+    "vi": "Sức Sống Vĩnh Cửu",
+    "nb": "Evig livskraft"
+  },
+  "survivor_candy_attack_name_newse": {
+    "ar": "طلقة السكر",
+    "vi": "Phát Bắn Ngọt Ngào",
+    "nb": "Sukkerskudd"
+  },
+  "survivor_candy_skill_1_name_newse": {
+    "ar": "ابتسامة شافية",
+    "vi": "Nụ Cười Chữa Lành",
+    "nb": "Helbredende smil"
+  },
+  "survivor_candy_skill_2_name_newse": {
+    "ar": "هالة مبهرة",
+    "vi": "Hào Quang Rực Rỡ",
+    "nb": "Blendende aura"
+  },
+  "survivor_candy_skill_3_name_newse": {
+    "ar": "طاقة الشباب",
+    "vi": "Năng Lượng Tuổi Trẻ",
+    "nb": "Ungdommelig energi"
+  },
+  "survivor_sarge_attack_name_newse": {
+    "ar": "مطر الرصاص",
+    "vi": "Mưa Đạn",
+    "nb": "Kuleregn"
+  },
+  "survivor_sarge_skill_1_name_newse": {
+    "ar": "هجوم القنابل",
+    "vi": "Đột Kích Lựu Đạn",
+    "nb": "Granatstorm"
+  },
+  "survivor_sarge_skill_2_name_econ": {
+    "ar": "خبير الأخشاب",
+    "vi": "Chuyên Gia Gỗ",
+    "nb": "Tømmerekspert"
+  },
+  "survivor_sarge_skill_3_name_newse": {
+    "ar": "بسالة المخضرم",
+    "vi": "Dũng Khí Lão Binh",
+    "nb": "Veteranens mot"
+  },
+  "survivor_mike_attack_name_newse": {
+    "ar": "ضربة الرعد",
+    "vi": "Cú Đánh Sấm Sét",
+    "nb": "Tordenslag"
+  },
+  "survivor_mike_skill_1_name_newse": {
+    "ar": "منطقة القمع",
+    "vi": "Vùng Áp Chế",
+    "nb": "Undertrykkelsessone"
+  },
+  "survivor_mike_skill_2_name_newse": {
+    "ar": "تدريب دفاعي",
+    "vi": "Huấn Luyện Phòng Thủ",
+    "nb": "Forsvarstrening"
+  },
+  "survivor_mike_skill_3_name_newse": {
+    "ar": "دفاع لا يهاب",
+    "vi": "Phòng Thủ Bất Khuất",
+    "nb": "Fryktløst forsvar"
+  },
+  "survivor_tuilagi_attack_name_newse": {
+    "ar": "ضربة القدر",
+    "vi": "Quét Nồi",
+    "nb": "Grytesveip"
+  },
+  "survivor_tuilagi_skill_1_name_newse": {
+    "ar": "إغراء الذواقة",
+    "vi": "Cám Dỗ Mỹ Vị",
+    "nb": "Gourmetfristelse"
+  },
+  "survivor_tuilagi_skill_2_name_econ": {
+    "ar": "أصابع خضراء",
+    "vi": "Bàn Tay Làm Vườn",
+    "nb": "Grønne fingre"
+  },
+  "survivor_tuilagi_skill_3_name_newse": {
+    "ar": "متعة دسمة",
+    "vi": "Niềm Vui Thịnh Soạn",
+    "nb": "Hjertelig glede"
+  },
+  "survivor_freja_attack_name_newse": {
+    "ar": "وابل مزدوج",
+    "vi": "Liên Kích Kép",
+    "nb": "Dobbelt virvelslag"
+  },
+  "survivor_freja_skill_1_name_newse": {
+    "ar": "شاقّة الأمواج",
+    "vi": "Chẻ Sóng",
+    "nb": "Bølgesplitter"
+  },
+  "survivor_freja_skill_2_name_econ": {
+    "ar": "حفارة الأعماق",
+    "vi": "Khoan Sâu",
+    "nb": "Dypborer"
+  },
+  "survivor_freja_skill_3_name_newse": {
+    "ar": "حارسة الظل",
+    "vi": "Vệ Binh Bóng Tối",
+    "nb": "Skyggevakt"
+  },
+  "survivor_travis_attack_name_newse": {
+    "ar": "دقة قاتلة",
+    "vi": "Chuẩn Xác Chí Mạng",
+    "nb": "Dødelig presisjon"
+  },
+  "survivor_travis_skill_1_name_newse": {
+    "ar": "طلقة فتاكة",
+    "vi": "Phát Bắn Chí Tử",
+    "nb": "Dødelig skudd"
+  },
+  "survivor_travis_skill_2_name_econ": {
+    "ar": "خبير الحدادة",
+    "vi": "Bậc Thầy Lò Rèn",
+    "nb": "Smimester"
+  },
+  "survivor_travis_skill_3_name_newse": {
+    "ar": "غريزة المفترس",
+    "vi": "Bản Năng Săn Mồi",
+    "nb": "Rovdyrinstinkt"
+  },
+  "survivor_eva_attack_name_newse": {
+    "ar": "طوفان",
+    "vi": "Đại Hồng Thủy",
+    "nb": "Flom"
+  },
+  "survivor_eva_skill_1_name_newse": {
+    "ar": "تلقيم واستعداد",
+    "vi": "Nạp Đạn Sẵn Sàng",
+    "nb": "Lås og lad"
+  },
+  "survivor_eva_skill_2_name_econ": {
+    "ar": "جامعة الخردة",
+    "vi": "Người Nhặt Phế Liệu",
+    "nb": "Skrotsanker"
+  },
+  "survivor_eva_skill_3_name_newse": {
+    "ar": "هيكل فولاذي",
+    "vi": "Khung Thép",
+    "nb": "Stålramme"
+  },
+  "survivor_rusty_attack_name_newse": {
+    "ar": "قوة غاشمة",
+    "vi": "Sức Mạnh Thô Bạo",
+    "nb": "Rå kraft"
+  },
+  "survivor_rusty_skill_1_name_newse": {
+    "ar": "قنبلة أعماق",
+    "vi": "Bom Chìm",
+    "nb": "Dypvannsbombe"
+  },
+  "survivor_rusty_skill_2_name_newse": {
+    "ar": "صلابة المسامير",
+    "vi": "Cứng Như Thép",
+    "nb": "Hard som stål"
+  },
+  "survivor_ghost_attack_name_newse": {
+    "ar": "رش عشوائي",
+    "vi": "Xả Đạn Cầu May",
+    "nb": "Spray og be"
+  },
+  "survivor_ghost_skill_1_name_newse": {
+    "ar": "منطقة الرسوم",
+    "vi": "Vùng Vẽ Đường Phố",
+    "nb": "Graffitisone"
+  },
+  "survivor_ghost_skill_2_name_newse": {
+    "ar": "خبير الرسوم",
+    "vi": "Bậc Thầy Vẽ Đường Phố",
+    "nb": "Graffitimester"
+  },
+  "survivor_wright_attack_name_newse": {
+    "ar": "صاعقة الرعد",
+    "vi": "Đòn Sấm Sét",
+    "nb": "Tordenangrep"
+  },
+  "survivor_wright_skill_1_name_newse": {
+    "ar": "وابل الأجنحة",
+    "vi": "Loạt Đạn Đôi Cánh",
+    "nb": "Vingesperreild"
+  },
+  "survivor_wright_skill_2_name_newse": {
+    "ar": "دعم جوي",
+    "vi": "Hỗ Trợ Trên Không",
+    "nb": "Luftbåren støtte"
+  },
+  "survivor_wright_skill_3_name_newse": {
+    "ar": "مجال السماء",
+    "vi": "Trường Không Trung",
+    "nb": "Himmelfelt"
+  },
+  "survivor_tithi_attack_name_newse": {
+    "ar": "شعاع فائق",
+    "vi": "Siêu Tia Sáng",
+    "nb": "Hyperstråle"
+  },
+  "survivor_tithi_skill_1_name_newse": {
+    "ar": "تفريغ الليزر",
+    "vi": "Phóng Laser",
+    "nb": "Laserutladning"
+  },
+  "survivor_tithi_skill_2_name_newse": {
+    "ar": "اندفاع الفوتونات",
+    "vi": "Sóng Photon",
+    "nb": "Fotonbølge"
+  },
+  "survivor_tithi_skill_3_name_newse": {
+    "ar": "صانعة الأسلحة",
+    "vi": "Thợ Rèn Vũ Khí",
+    "nb": "Våpensmed"
+  },
+  "survivor_tara_attack_name_newse": {
+    "ar": "عاصفة مطرقة النجوم",
+    "vi": "Cuồng Phong Búa Sao",
+    "nb": "Stjernehammerstorm"
+  },
+  "survivor_tara_skill_1_name_newse": {
+    "ar": "ضربة زلزال الذئب",
+    "vi": "Cú Đập Chấn Động Sói",
+    "nb": "Ulveskjelvslag"
+  },
+  "survivor_tara_skill_2_name_newse": {
+    "ar": "حماية الناب الحديدي",
+    "vi": "Hộ Vệ Nanh Sắt",
+    "nb": "Jerntannvern"
+  },
+  "survivor_tara_skill_3_name_newse": {
+    "ar": "زئير طبول الذئب",
+    "vi": "Tiếng Gầm Trống Sói",
+    "nb": "Ulvetrommebrøl"
+  },
+  "survivor_jacob_attack_name_newse": {
+    "ar": "لهيب هائج",
+    "vi": "Lửa Cuồng Nộ",
+    "nb": "Rasende flammer"
+  },
+  "survivor_jacob_skill_1_name_newse": {
+    "ar": "كرنفال القنابل",
+    "vi": "Lễ Hội Bom",
+    "nb": "Bombekarneval"
+  },
+  "survivor_jacob_skill_2_name_newse": {
+    "ar": "المقلب الأكبر",
+    "vi": "Trò Đùa Tối Thượng",
+    "nb": "Den ultimate spøken"
+  },
+  "survivor_jacob_skill_3_name_newse": {
+    "ar": "وليمة مجنونة",
+    "vi": "Bữa Tiệc Điên Rồ",
+    "nb": "Vill fest"
+  },
+  "survivor_tarzan_attack_name_newse": {
+    "ar": "ضربة القبضة الحديدية",
+    "vi": "Quét Thiết Quyền",
+    "nb": "Jernnevesveip"
+  },
+  "survivor_tarzan_skill_1_name_newse": {
+    "ar": "ضربة ساحقة",
+    "vi": "Cú Đánh Nghiền Nát",
+    "nb": "Knusende slag"
+  },
+  "survivor_tarzan_skill_2_name_newse": {
+    "ar": "روح الدم الحديدي",
+    "vi": "Tinh Thần Thiết Huyết",
+    "nb": "Jernblodsånd"
+  },
+  "survivor_tarzan_skill_3_name_newse": {
+    "ar": "عزيمة حديدية",
+    "vi": "Ý Chí Sắt Đá",
+    "nb": "Jernvilje"
+  },
+  "survivor_chiron_attack_name_newse": {
+    "ar": "تصويب قاتل",
+    "vi": "Xạ Kích Chí Mạng",
+    "nb": "Dødsskytter"
+  },
+  "survivor_chiron_skill_1_name_newse": {
+    "ar": "عاصفة السهام",
+    "vi": "Bão Tên",
+    "nb": "Pilstorm"
+  },
+  "survivor_chiron_skill_2_name_newse": {
+    "ar": "رنين خارق",
+    "vi": "Cộng Hưởng Xuyên Phá",
+    "nb": "Gjennomtrengende resonans"
+  },
+  "survivor_chiron_skill_3_name_newse": {
+    "ar": "عين الصقر وذراع الحديد",
+    "vi": "Mắt Ưng Tay Sắt",
+    "nb": "Haukeøye og jernarm"
+  },
+  "survivor_shark_attack_name_newse": {
+    "ar": "موجة متلاطمة",
+    "vi": "Sóng Va Đập",
+    "nb": "Knusende bølge"
+  },
+  "survivor_shark_skill_1_name_newse": {
+    "ar": "اندفاع القرش",
+    "vi": "Cá Mập Xung Kích",
+    "nb": "Haibølge"
+  },
+  "survivor_shark_skill_2_name_newse": {
+    "ar": "دعم الطليعة",
+    "vi": "Hỗ Trợ Tiên Phong",
+    "nb": "Fortroppsstøtte"
+  },
+  "survivor_shark_skill_3_name_newse": {
+    "ar": "قوة المحيط",
+    "vi": "Uy Lực Đại Dương",
+    "nb": "Havets kraft"
+  },
+  "survivor_ragnar_attack_name_newse": {
+    "ar": "ضربة النصل المائي",
+    "vi": "Đòn Lưỡi Đao Nước",
+    "nb": "Vannbladslag"
+  },
+  "survivor_ragnar_skill_1_name_newse": {
+    "ar": "سفينة دعم",
+    "vi": "Chiến Hạm Hỗ Trợ",
+    "nb": "Støttekrigsskip"
+  },
+  "survivor_ragnar_skill_2_name_newse": {
+    "ar": "روح لا تلين",
+    "vi": "Tinh Thần Bất Khuất",
+    "nb": "Ubøyelig ånd"
+  },
+  "survivor_ragnar_skill_3_name_newse": {
+    "ar": "صقلته الحرب",
+    "vi": "Tôi Luyện Chiến Tranh",
+    "nb": "Krigssmidd"
+  },
+  "survivor_knotty_attack_name_newse": {
+    "ar": "قنبلة مشاكسة",
+    "vi": "Bom Tinh Nghịch",
+    "nb": "Rampete bombe"
+  },
+  "survivor_knotty_skill_1_name_newse": {
+    "ar": "وقت الاحتفال",
+    "vi": "Giờ Tiệc Tùng",
+    "nb": "Tid for fest"
+  },
+  "survivor_knotty_skill_2_name_newse": {
+    "ar": "جامحة بالفطرة",
+    "vi": "Hoang Dã Bẩm Sinh",
+    "nb": "Født vill"
+  },
+  "survivor_knotty_skill_3_name_newse": {
+    "ar": "طاقة فائقة",
+    "vi": "Siêu Năng Lượng",
+    "nb": "Hyperenergi"
+  },
+  "survivor_undine_attack_name_newse": {
+    "ar": "ارتداد التموجات",
+    "vi": "Gợn Sóng Nảy Bật",
+    "nb": "Rikosjetterende krusning"
+  },
+  "survivor_undine_skill_1_name_newse": {
+    "ar": "نشيد الزرقة",
+    "vi": "Khúc Ca Xanh Thẳm",
+    "nb": "Asurblå hymne"
+  },
+  "survivor_undine_skill_3_name_newse": {
+    "ar": "أنشودة الأعماق",
+    "vi": "Khúc Hát Vực Sâu",
+    "nb": "Avgrunnsarie"
+  },
+  "survivor_dave_attack_name_newse": {
+    "ar": "مضخة مائية",
+    "vi": "Bơm Thủy Lực",
+    "nb": "Vannpumpe"
+  },
+  "survivor_dave_skill_1_name_newse": {
+    "ar": "وابل مائي",
+    "vi": "Loạt Bắn Thủy Lực",
+    "nb": "Vannsperreild"
+  },
+  "survivor_dave_skill_2_name_newse": {
+    "ar": "ماء قارس",
+    "vi": "Nước Lạnh Giá",
+    "nb": "Iskaldt vann"
+  },
+  "survivor_dave_skill_3_name_newse": {
+    "ar": "حماية الغوص العميق",
+    "vi": "Bảo Hộ Lặn Sâu",
+    "nb": "Dypdykkvern"
+  }
+}

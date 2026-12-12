@@ -1,6 +1,10 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),{parseHTML}=require('linkedom');
 const D=require('./xssr-details-data'),R=require('./xssr-detail-content'),Calc=require('../js/xssr-growth-calculator');
+test('selected PC hero fragments use bound authentic artwork and Gale has no visible English material fallback',()=>{
+ const crypto=require('node:crypto'),P=require('../data/xssr-presentation.json'),copy=require('../data/xssr-detail-copy.json').locales;
+ for(const id of ['mitch','vulcan','gale']){const h=D.record(id),item=D.data.items[h.recruitment.cost.itemId],art=item.icon;assert.equal(art.nativeKey,'sp_avatar_survivor_'+id+'_debris');assert.deepEqual(P.heroes[id].fragmentIcon,art);assert.deepEqual(P.byNativeKey[art.nativeKey],art);assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(__dirname,'..',art.src))).digest('hex'),art.sha256);for(const l of Object.keys(copy)){const d=parseHTML(R.render(h,l)).document,img=d.querySelector('[data-xssr-fragment]');assert.equal(img.getAttribute('src'),art.src);assert.equal(img.getAttribute('alt'),item.names[l]);if(id==='gale'&&!['en','ko','zh-cn'].includes(l))assert.equal(item.names[l],h.names[l]+' · '+copy[l].ui.fragments);}}
+});
 test('All numerically documented heroes render localized data and only verified images',()=>{
  assert(R.validate());
  for(const locale of Object.keys(require('../data/xssr-detail-copy.json').locales))for(const h of D.heroes()){
@@ -8,7 +12,7 @@ test('All numerically documented heroes render localized data and only verified 
   assert.equal(doc.querySelectorAll('[data-xssr-skill]').length,4);
   assert.equal(doc.querySelectorAll('[data-xssr-skill-level]').length,4);
   assert.equal(doc.querySelectorAll('[data-xssr-table="rank"] tbody tr').length,10);
-  assert.equal(doc.querySelectorAll('[data-xssr-table="gear"] tbody tr').length,20);
+  assert.equal(doc.querySelectorAll('[data-gear-profile="'+h.id+'"] tbody tr').length,61);
   assert.equal(doc.querySelectorAll('[data-hp-pair]').length,require('./hero-guide-pet-cards').groupsForHero(h.id).length);
   assert.equal(doc.querySelectorAll('#hero-pet-connections').length,1);assert(doc.getElementById(h.id+'-pets'));
   assert(doc.querySelector('[data-xssr-universal]'));
@@ -20,14 +24,12 @@ test('All numerically documented heroes render localized data and only verified 
 });
 test('Growth ranges exclude recruitment and already-completed stages',()=>{
  for(const h of D.heroes()){
-  const rank=R.calculatorConfig(h,'rank','en'),gear=R.calculatorConfig(h,'gear','en');
+  const rank=R.calculatorConfig(h,'rank','en');
   assert.equal(Calc.calculate(rank.rows,0,10),3049);
   assert.equal(Calc.calculate(rank.rows,0,1),24);
   assert.equal(Calc.calculate(rank.rows,2,3),165);
   assert.equal(Calc.calculate(rank.rows,10,10),0);
-  assert.equal(Calc.calculate(gear.rows,0,20),650);
-  assert.equal(Calc.calculate(gear.rows,1,2),5);
-  assert.equal(Calc.calculate(gear.rows,0,1),10);
+  const gear=require('../data/exclusive-gear-266.json').profiles.find(p=>p.heroId===h.id);assert.equal(gear.states.at(-1).cumulative,650);assert.equal(gear.states[0].cost,10);assert.equal(gear.maxStars,10);
   assert.throws(()=>Calc.calculate(rank.rows,8,7));
   assert.throws(()=>Calc.calculate(rank.rows,-1,1));
   assert.throws(()=>Calc.calculate(rank.rows,0,11));

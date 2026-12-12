@@ -100,6 +100,22 @@
         "starhorn": "The pet raises Attack in this row, and the hero’s skill scales with their own Attack.",
         "chompy": "Extra Crit supports damage; the opening attack targets the enemy with the lowest Health.",
         "sustain": "Healing and Health support help Furiosa hold the front row."
+      },
+      "skillNames": {
+        "gale": [
+          "Sandstorm Waltz",
+          "Sandstorm Shelter",
+          "Reassuring Voice",
+          "Windchaser's Resolve"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "Gale swings her parachute to summon a tornado, dealing damage equal to <color=#5cfe23>{0}</color> of her Attack to enemies within range, with a <color=#5cfe23>{1}</color> chance to Blind them for <color=#5cfe23>{2}</color> sec. While Blinded, their attacks have a <color=#5cfe23>{3}</color> chance to deal no damage.",
+          "\"Don't be afraid. Follow my voice!\" \nGale summons a sandstorm centered on herself, immediately dealing damage equal to <color=#5cfe23>{0}</color> of her Attack to enemies within range. The sandstorm lasts <color=#5cfe23>{1}</color> sec, reducing Damage Received by all allies by <color=#5cfe23>{2}</color>.",
+          "Increases Gale’s Max Health by <color=#5cfe23>{0}</color> and the Crit Resistance of front-row allies by <color=#5cfe23>{1}</color>.",
+          "Gale's all Stats +<color=#5cfe23>{0}</color>."
+        ]
       }
     },
     "ko": {
@@ -193,6 +209,22 @@
         "starhorn": "펫이 해당 열의 공격력을 높이고, 영웅 스킬은 자신의 공격력에 비례합니다.",
         "chompy": "치명타 지원과 함께 전투 시작 시 체력이 가장 낮은 적을 공격합니다.",
         "sustain": "회복과 체력 지원으로 퓨리오사가 전방에서 버티도록 돕습니다."
+      },
+      "skillNames": {
+        "gale": [
+          "모래폭풍의 춤",
+          "모래폭풍 대피소",
+          "안심되는 목소리",
+          "바람을 쫓는 의지"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "우산을 휘둘러 회오리바람을 일으켜 범위 내 적에게 자신의 공격력 <color=#5cfe23>{0}</color>만큼의 대미지를 입히고, <color=#5cfe23>{1}</color> 확률로 <color=#5cfe23>{2}</color>초 동안 실명 상태로 만듭니다. 실명 상태인 목표는 <color=#5cfe23>{3}</color>의 확률로 공격이 빗나갑니다.",
+          "\"무서워하지 말고, 내 목소리를 따라와!\"\n자신을 중심으로 모래폭풍을 일으켜 범위 내 적에게 즉시 자신의 공격력 <color=#5cfe23>{0}</color>만큼의 대미지를 1회 입힙니다. 모래폭풍은 <color=#5cfe23>{1}</color>초 동안 지속되며, 지속 시간 동안에 아군 전체가 받는 모든 대미지가 <color=#5cfe23>{2}</color> 감소합니다.",
+          "자신의 최대 체력이 <color=#5cfe23>{0}</color> 증가하고, 전방 아군의 치명타 저항이 <color=#5cfe23>{1}</color> 증가합니다.",
+          "자신의 모든 속성이 <color=#5cfe23>{0}</color> 증가합니다."
+        ]
       }
     },
     "ja": {
@@ -286,6 +318,22 @@
         "starhorn": "ペットは対象の列の攻撃力を高め、英雄のスキルは自身の攻撃力に比例します。",
         "chompy": "クリティカルを支援し、開幕に最もHPの低い敵を攻撃します。",
         "sustain": "回復とHP支援でFuriosaが前列に留まれるよう助けます。"
+      },
+      "skillNames": {
+        "gale": [
+          "砂嵐のワルツ",
+          "砂嵐の守護",
+          "安心を届ける声",
+          "風を追う決意"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "範囲内の敵に攻撃力の{0}のダメージを与え、{1}の確率で{2}秒間暗闇にします。暗闇中の攻撃は{3}の確率でダメージを与えません。",
+          "範囲内に攻撃力の{0}のダメージを与え、{1}秒間砂嵐を起こします。味方全体の被ダメージを{2}軽減します。",
+          "ゲイルの最大HPが{0}、前列の味方の会心耐性が{1}上昇します。",
+          "ゲイルの全能力値が{0}上昇します。"
+        ]
       }
     },
     "zh-tw": {
@@ -379,6 +427,22 @@
         "starhorn": "寵物提升該排攻擊力，英雄技能則依自身攻擊力計算。",
         "chompy": "提供暴擊支援，並在開場攻擊生命最低的敵人。",
         "sustain": "治療與生命支援有助於Furiosa在前排持續作戰。"
+      },
+      "skillNames": {
+        "gale": [
+          "沙暴華爾滋",
+          "沙暴庇護",
+          "安心之聲",
+          "追風決意"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "對範圍內敵人造成攻擊力{0}的傷害，有{1}機率致盲{2}秒。致盲期間，攻擊有{3}機率無法造成傷害。",
+          "對範圍內敵人造成攻擊力{0}的傷害，並形成持續{1}秒的沙暴，使全體友方所受傷害降低{2}。",
+          "沙嵐的最大生命值提升{0}，前排友方的暴擊抗性提升{1}。",
+          "沙嵐的所有屬性提升{0}。"
+        ]
       }
     },
     "zh-cn": {
@@ -472,6 +536,22 @@
         "starhorn": "宠物提升该排攻击力，英雄技能则按自身攻击力计算。",
         "chompy": "提供暴击支持，并在开场攻击生命最低的敌人。",
         "sustain": "治疗与生命支持有助于Furiosa在前排坚持作战。"
+      },
+      "skillNames": {
+        "gale": [
+          "伞舞扬沙",
+          "沙暴庇护",
+          "安心之声",
+          "逐风意志"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "挥伞卷起龙卷风，对范围内的敌人造成相当于自身攻击力<color=#5cfe23>{0}</color>的伤害，并有<color=#5cfe23>{1}</color>的概率使其失明，持续<color=#5cfe23>{2}</color>秒。失明期间，目标的攻击有<color=#5cfe23>{3}</color>的概率无法造成伤害。",
+          "“别怕，跟着我的声音走！”\n以自身为中心掀起沙暴，立即对范围内的敌人造成一次相当于自身攻击力<color=#5cfe23>{0}</color>的伤害。沙暴持续<color=#5cfe23>{1}</color>秒，期间己方全军受到的所有伤害降低<color=#5cfe23>{2}</color>。",
+          "自身最大生命值提升<color=#5cfe23>{0}</color>，前排友军暴击抵抗提升<color=#5cfe23>{1}</color>。",
+          "自身全属性+<color=#5cfe23>{0}</color>。"
+        ]
       }
     },
     "de": {
@@ -565,6 +645,22 @@
         "starhorn": "Der Begleiter erhöht den Angriff in dieser Reihe; die Heldenfähigkeit hängt vom eigenen Angriff ab.",
         "chompy": "Zusätzlicher kritischer Wert unterstützt den Schaden; der Eröffnungsangriff trifft den Gegner mit der niedrigsten Gesundheit.",
         "sustain": "Heilung und Gesundheit helfen Furiosa, die Frontreihe zu halten."
+      },
+      "skillNames": {
+        "gale": [
+          "Sandsturmwalzer",
+          "Schutz des Sandsturms",
+          "Beruhigende Stimme",
+          "Entschlossenheit der Windjägerin"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "Verursacht Flächenschaden in Höhe von {0} des Angriffs. Blendet Gegner mit {1} Wahrscheinlichkeit für {2} Sekunden; ihre Angriffe verursachen dann mit {3} Wahrscheinlichkeit keinen Schaden.",
+          "Verursacht Flächenschaden in Höhe von {0} des Angriffs. Ein Sandsturm verringert für {1} Sekunden den erlittenen Schaden aller Verbündeten um {2}.",
+          "Erhöht Gales maximale Gesundheit um {0} und die Krit-Resistenz der vorderen Reihe um {1}.",
+          "Erhöht alle Werte von Gale um {0}."
+        ]
       }
     },
     "ru": {
@@ -658,6 +754,22 @@
         "starhorn": "Питомец повышает атаку в этом ряду, а навык героя зависит от его собственной атаки.",
         "chompy": "Критический показатель поддерживает урон; первый удар направлен на врага с наименьшим здоровьем.",
         "sustain": "Лечение и здоровье помогают Фуриосе удерживать передний ряд."
+      },
+      "skillNames": {
+        "gale": [
+          "Вальс песчаной бури",
+          "Укрытие песчаной бури",
+          "Ободряющий голос",
+          "Решимость ловца ветра"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "Наносит урон по области, равный {0} атаки. С вероятностью {1} ослепляет врагов на {2} сек.; их атаки с вероятностью {3} не наносят урона.",
+          "Наносит урон по области, равный {0} атаки, и создаёт песчаную бурю на {1} сек., снижая получаемый всеми союзниками урон на {2}.",
+          "Повышает максимальное здоровье Гейл на {0}, а сопротивление критическим ударам союзников переднего ряда — на {1}.",
+          "Повышает все характеристики Гейл на {0}."
+        ]
       }
     },
     "fr": {
@@ -751,6 +863,22 @@
         "starhorn": "Le familier augmente l’attaque de cette rangée ; la compétence du héros dépend de sa propre attaque.",
         "chompy": "Le critique soutient les dégâts ; l’attaque initiale vise l’ennemi avec le moins de santé.",
         "sustain": "Les soins et la santé aident Furiosa à tenir la première ligne."
+      },
+      "skillNames": {
+        "gale": [
+          "Valse de sable",
+          "Abri de la tempête",
+          "Voix rassurante",
+          "Résolution de la chasseuse de vent"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "Inflige des dégâts de zone égaux à {0} de l’attaque. A {1} de chances d’aveugler les ennemis pendant {2} s ; leurs attaques ont alors {3} de chances de n’infliger aucun dégât.",
+          "Inflige des dégâts de zone égaux à {0} de l’attaque et crée une tempête de sable pendant {1} s, réduisant les dégâts subis par tous les alliés de {2}.",
+          "Augmente les PV max de Gale de {0} et la résistance critique des alliés en première ligne de {1}.",
+          "Augmente toutes les statistiques de Gale de {0}."
+        ]
       }
     },
     "es": {
@@ -844,6 +972,22 @@
         "starhorn": "La mascota aumenta el Ataque en esta fila y la habilidad del héroe depende de su propio Ataque.",
         "chompy": "El crítico favorece el daño; el ataque inicial apunta al enemigo con menos salud.",
         "sustain": "La curación y la salud ayudan a Furiosa a resistir en primera fila."
+      },
+      "skillNames": {
+        "gale": [
+          "Vals de la tormenta de arena",
+          "Refugio en la tormenta",
+          "Voz tranquilizadora",
+          "Voluntad de la cazavientos"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "Inflige daño de área equivalente al {0} del Ataque. Tiene un {1} de probabilidad de cegar durante {2} s; los ataques de los enemigos cegados tienen un {3} de probabilidad de no infligir daño.",
+          "Inflige daño de área equivalente al {0} del Ataque y crea una tormenta durante {1} s, reduciendo el daño recibido por todos los aliados en un {2}.",
+          "Aumenta la Salud máxima de Gale un {0} y la Resistencia Crítica de los aliados de la primera fila en {1}.",
+          "Aumenta todos los atributos de Gale un {0}."
+        ]
       }
     },
     "pt": {
@@ -937,6 +1081,22 @@
         "starhorn": "O mascote aumenta o Ataque nesta linha, e a habilidade do herói depende do próprio Ataque.",
         "chompy": "O crítico favorece o dano; o ataque inicial mira o inimigo com menos Vida.",
         "sustain": "Cura e Vida ajudam Furiosa a resistir na linha de frente."
+      },
+      "skillNames": {
+        "gale": [
+          "Valsa da Tempestade de Areia",
+          "Abrigo da Tempestade",
+          "Voz Reconfortante",
+          "Determinação da Caçadora do Vento"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "Causa dano em área equivalente a {0} do Ataque. Tem {1} de chance de cegar inimigos por {2} s; os ataques deles passam a ter {3} de chance de não causar dano.",
+          "Causa dano em área equivalente a {0} do Ataque e cria uma tempestade por {1} s, reduzindo o dano recebido por todos os aliados em {2}.",
+          "Aumenta a Vida máxima de Gale em {0} e a Resistência Crítica dos aliados da linha da frente em {1}.",
+          "Aumenta todos os atributos de Gale em {0}."
+        ]
       }
     },
     "it": {
@@ -1030,6 +1190,22 @@
         "starhorn": "Il famiglio aumenta l’Attacco in questa fila; l’abilità dell’eroe dipende dal proprio Attacco.",
         "chompy": "Il critico sostiene i danni; l’attacco iniziale colpisce il nemico con meno salute.",
         "sustain": "Cure e salute aiutano Furiosa a resistere in prima linea."
+      },
+      "skillNames": {
+        "gale": [
+          "Valzer della tempesta di sabbia",
+          "Riparo nella tempesta",
+          "Voce rassicurante",
+          "Determinazione della cacciatrice del vento"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "Infligge danni ad area pari al {0} dell’attacco. Ha il {1} di probabilità di accecare i nemici per {2} secondi; i loro attacchi hanno allora il {3} di probabilità di non infliggere danni.",
+          "Infligge danni ad area pari al {0} dell’attacco e crea una tempesta per {1} secondi, riducendo del {2} i danni subiti da tutti gli alleati.",
+          "Aumenta la salute massima di Gale del {0} e la resistenza critica degli alleati in prima fila di {1}.",
+          "Aumenta tutte le statistiche di Gale del {0}."
+        ]
       }
     },
     "nl": {
@@ -1123,6 +1299,22 @@
         "starhorn": "Het huisdier verhoogt de aanval in deze rij; de vaardigheid van de held schaalt met diens eigen aanval.",
         "chompy": "Extra kritieke waarde ondersteunt schade; de openingsaanval richt zich op de vijand met de minste gezondheid.",
         "sustain": "Genezing en gezondheid helpen Furiosa in de voorste rij stand te houden."
+      },
+      "skillNames": {
+        "gale": [
+          "Zandstormwals",
+          "Zandstormschuilplaats",
+          "Geruststellende stem",
+          "Vastberaden windjager"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "Brengt gebiedsschade toe gelijk aan {0} van de aanval. Heeft {1} kans om vijanden {2} seconden te verblinden; hun aanvallen hebben dan {3} kans om geen schade toe te brengen.",
+          "Brengt gebiedsschade toe gelijk aan {0} van de aanval en roept {1} seconden een zandstorm op die de ontvangen schade van alle bondgenoten met {2} vermindert.",
+          "Verhoogt Gales maximale gezondheid met {0} en de kritieke weerstand van bondgenoten op de voorste rij met {1}.",
+          "Verhoogt alle eigenschappen van Gale met {0}."
+        ]
       }
     },
     "pl": {
@@ -1216,6 +1408,22 @@
         "starhorn": "Zwierzak zwiększa Atak w tym rzędzie, a umiejętność bohatera zależy od jego własnego Ataku.",
         "chompy": "Wartość krytyczna wspiera obrażenia; atak otwierający trafia wroga z najmniejszą ilością zdrowia.",
         "sustain": "Leczenie i zdrowie pomagają Furiosie utrzymać przedni szereg."
+      },
+      "skillNames": {
+        "gale": [
+          "Walc burzy piaskowej",
+          "Schronienie w burzy",
+          "Kojący głos",
+          "Determinacja łowczyni wiatru"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "Zadaje obrażenia obszarowe równe {0} ataku. Ma {1} szans na oślepienie wrogów na {2} s; ich ataki mają wtedy {3} szans na niezadanie obrażeń.",
+          "Zadaje obrażenia obszarowe równe {0} ataku i tworzy burzę piaskową na {1} s, zmniejszając obrażenia otrzymywane przez wszystkich sojuszników o {2}.",
+          "Zwiększa maksymalne zdrowie Gale o {0}, a odporność sojuszników w przednim rzędzie na trafienia krytyczne o {1}.",
+          "Zwiększa wszystkie statystyki Gale o {0}."
+        ]
       }
     },
     "sv": {
@@ -1309,6 +1517,22 @@
         "starhorn": "Husdjuret ökar attacken i denna rad, och hjältens färdighet bygger på den egna attacken.",
         "chompy": "Kritiskt värde stödjer skadan; öppningsanfallet riktas mot fienden med lägst hälsa.",
         "sustain": "Läkning och hälsa hjälper Furiosa att hålla främre raden."
+      },
+      "skillNames": {
+        "gale": [
+          "Sandstormsvals",
+          "Skydd i sandstormen",
+          "Lugnande röst",
+          "Vindjägarens beslutsamhet"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "Ger områdesskada motsvarande {0} av attacken. Har {1} chans att blända fiender i {2} sekunder; deras attacker har då {3} chans att inte ge någon skada.",
+          "Ger områdesskada motsvarande {0} av attacken och skapar en sandstorm i {1} sekunder som minskar alla allierades mottagna skada med {2}.",
+          "Ökar Gales maximala hälsa med {0} och främre radens motstånd mot kritiska träffar med {1}.",
+          "Ökar alla Gales attribut med {0}."
+        ]
       }
     },
     "nb": {
@@ -1421,6 +1645,18 @@
           "Stormer frem på en bølge og gjør skade tilsvarende {0} av angrep på fiender i veien. Går inn i Rasende tidevann i {3} sekunder, med {1} mer automatisk angrepsskade og {2} større angrepsrekkevidde.",
           "Når han bruker en aktiv ferdighet, gir han seg selv og den allierte helten med lavest helseandel et skjold tilsvarende {0} av Mitchs angrep i {1} sekunder.",
           "Øker alle egne egenskaper med {0}."
+        ],
+        "vulcan": [
+          "Gir skade tilsvarende {0} av angrepet og etterlater brennende grunn i {1} sekunder. Bakken påfører fiender ett lag brann hvert sekund. Hvert lag gir skade tilsvarende {2} av angrepet hvert sekund i {3} sekunder, opptil 5 lag.",
+          "Gir områdeskade tilsvarende {0} av angrepet. Hvert brannlag på målet øker ferdighetens skade mot dette målet med {1}, opptil {2}.",
+          "Øker angrepshastigheten med {0} og angrepet med {1}.",
+          "Øker alle Vulcans egenskaper med {0}."
+        ],
+        "gale": [
+          "Gir områdeskade tilsvarende {0} av angrepet. Har {1} sjanse til å blende fiender i {2} sekunder; angrepene deres har da {3} sjanse til å ikke gjøre skade.",
+          "Gir områdeskade tilsvarende {0} av angrepet og skaper en sandstorm i {1} sekunder som reduserer skaden alle allierte mottar med {2}.",
+          "Øker Gales maksimale helse med {0} og fremste rads motstand mot kritiske treff med {1}.",
+          "Øker alle Gales egenskaper med {0}."
         ]
       },
       "skillNames": {
@@ -1429,6 +1665,36 @@
           "Bølgebryterangrep",
           "Tidevannsvern",
           "Det rasende havets hjerte"
+        ],
+        "lava": [
+          "Klokombinasjon",
+          "Smeltet raseri",
+          "Smeltet dualitet",
+          "Smeltet hjerte"
+        ],
+        "furiosa": [
+          "Dødelig sperreild",
+          "Ragehorns herjing",
+          "Sammen i kamp",
+          "Ødemarkens hjerte"
+        ],
+        "alita": [
+          "Lasersalve",
+          "Megagulrot, fyr!",
+          "Kalibrering av ildkraft",
+          "Mestermekaniker"
+        ],
+        "vulcan": [
+          "Villbrannsalve",
+          "Flammende eksplosjonspil",
+          "Brennende ånd",
+          "Flammens hjerte"
+        ],
+        "gale": [
+          "Sandstormvals",
+          "Ly i sandstormen",
+          "Beroligende stemme",
+          "Vindjegerens besluttsomhet"
         ]
       },
       "gearNames": {
@@ -1529,6 +1795,22 @@
         "starhorn": "Evcil hayvan bu sıranın Saldırısını artırır; kahramanın becerisi kendi Saldırısına bağlıdır.",
         "chompy": "Kritik değeri hasarı destekler; açılış saldırısı Sağlığı en düşük düşmanı hedefler.",
         "sustain": "İyileştirme ve Sağlık desteği Furiosa’nın ön sırada dayanmasına yardımcı olur."
+      },
+      "skillNames": {
+        "gale": [
+          "Kum Fırtınası Valsi",
+          "Kum Fırtınası Sığınağı",
+          "Güven Veren Ses",
+          "Rüzgâr Avcısının Kararlılığı"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "Saldırının {0} değeri kadar alan hasarı verir. {1} ihtimalle düşmanları {2} saniye kör eder; bu sırada saldırılarının hasar vermeme ihtimali {3} olur.",
+          "Saldırının {0} değeri kadar alan hasarı verir ve {1} saniyelik kum fırtınası oluşturur; tüm müttefiklerin aldığı hasarı {2} azaltır.",
+          "Gale’in azami Sağlığını {0}, ön sıradaki müttefiklerin Kritik Direncini {1} artırır.",
+          "Gale’in tüm niteliklerini {0} artırır."
+        ]
       }
     },
     "id": {
@@ -1622,6 +1904,22 @@
         "starhorn": "Pet meningkatkan Serangan di baris ini, dan skill hero bergantung pada Serangannya sendiri.",
         "chompy": "Crit mendukung kerusakan; serangan pembuka menargetkan musuh dengan Kesehatan terendah.",
         "sustain": "Pemulihan dan Kesehatan membantu Furiosa bertahan di baris depan."
+      },
+      "skillNames": {
+        "gale": [
+          "Wals Badai Pasir",
+          "Perlindungan Badai Pasir",
+          "Suara Menenangkan",
+          "Tekad Pemburu Angin"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "Memberikan kerusakan area sebesar {0} Serangan, dengan peluang {1} membutakan musuh selama {2} detik. Saat buta, serangan mereka memiliki peluang {3} tidak memberikan kerusakan.",
+          "Memberikan kerusakan area sebesar {0} Serangan dan menciptakan badai pasir selama {1} detik, mengurangi kerusakan yang diterima semua sekutu sebesar {2}.",
+          "Meningkatkan Kesehatan maksimum Gale sebesar {0} dan Ketahanan Kritis sekutu baris depan sebesar {1}.",
+          "Meningkatkan semua atribut Gale sebesar {0}."
+        ]
       }
     },
     "ms": {
@@ -1715,6 +2013,22 @@
         "starhorn": "Haiwan peliharaan meningkatkan Serangan dalam barisan ini, dan kemahiran wira bergantung pada Serangannya sendiri.",
         "chompy": "Crit menyokong kerosakan; serangan pembukaan menyasarkan musuh dengan Kesihatan terendah.",
         "sustain": "Pemulihan dan Kesihatan membantu Furiosa bertahan di barisan hadapan."
+      },
+      "skillNames": {
+        "gale": [
+          "Tarian Ribut Pasir",
+          "Perlindungan Ribut Pasir",
+          "Suara Menenangkan",
+          "Tekad Pemburu Angin"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "Mengenakan kerosakan kawasan bersamaan {0} Serangan, dengan peluang {1} membutakan musuh selama {2} saat. Ketika buta, serangan mereka mempunyai peluang {3} untuk tidak mengenakan kerosakan.",
+          "Mengenakan kerosakan kawasan bersamaan {0} Serangan dan menghasilkan ribut pasir selama {1} saat, mengurangkan kerosakan diterima semua sekutu sebanyak {2}.",
+          "Meningkatkan Kesihatan maksimum Gale sebanyak {0} dan Rintangan Kritikal sekutu barisan hadapan sebanyak {1}.",
+          "Meningkatkan semua atribut Gale sebanyak {0}."
+        ]
       }
     },
     "vi": {
@@ -1827,6 +2141,18 @@
           "Lướt sóng lao về phía trước, gây sát thương bằng {0} Tấn công cho kẻ địch trên đường. Vào trạng thái Sóng cuồng nộ trong {3} giây, tăng sát thương đòn đánh tự động {1} và tầm đánh {2}.",
           "Khi dùng kỹ năng chủ động, tạo khiên bằng {0} Tấn công của Mitch cho bản thân và anh hùng đồng minh có tỷ lệ Sinh lực thấp nhất trong {1} giây.",
           "Tăng mọi chỉ số của bản thân {0}."
+        ],
+        "vulcan": [
+          "Gây sát thương bằng {0} Tấn Công và tạo vùng cháy trong {1} giây. Vùng cháy áp dụng 1 tầng Thiêu Đốt mỗi giây lên địch bên trong. Mỗi tầng gây sát thương bằng {2} Tấn Công mỗi giây trong {3} giây, cộng dồn tối đa 5 tầng.",
+          "Gây sát thương diện rộng bằng {0} Tấn Công. Mỗi tầng Thiêu Đốt trên mục tiêu tăng {1} sát thương của kỹ năng lên mục tiêu đó, tối đa {2}.",
+          "Tăng {0} Tốc Đánh và {1} Tấn Công.",
+          "Tăng {0} toàn bộ chỉ số của Vulcan."
+        ],
+        "gale": [
+          "Gây sát thương diện rộng bằng {0} Tấn Công, có {1} xác suất gây mù trong {2} giây. Khi bị mù, đòn đánh có {3} xác suất không gây sát thương.",
+          "Gây sát thương diện rộng bằng {0} Tấn Công và tạo bão cát trong {1} giây, giảm {2} sát thương tất cả đồng minh phải chịu.",
+          "Tăng {0} Máu tối đa của Gale và {1} Kháng Chí Mạng cho đồng minh hàng trước.",
+          "Tăng {0} toàn bộ chỉ số của Gale."
         ]
       },
       "skillNames": {
@@ -1835,6 +2161,36 @@
           "Xung kích phá sóng",
           "Thủy triều bảo hộ",
           "Trái tim biển cả cuồng nộ"
+        ],
+        "lava": [
+          "Liên Kích Vuốt",
+          "Cuồng Nộ Dung Nham",
+          "Hai Mặt Dung Nham",
+          "Trái Tim Dung Nham"
+        ],
+        "furiosa": [
+          "Loạt Đạn Chí Mạng",
+          "Sừng Cuồng Nộ Xung Phong",
+          "Cùng Nhau Chiến Đấu",
+          "Trái Tim Hoang Địa"
+        ],
+        "alita": [
+          "Loạt Tia Laser",
+          "Siêu Cà Rốt, Khai Hỏa!",
+          "Hiệu Chỉnh Hỏa Lực",
+          "Bậc Thầy Chế Tạo"
+        ],
+        "vulcan": [
+          "Loạt Tên Hỏa Hoạn",
+          "Mũi Tên Bùng Nổ",
+          "Tinh Thần Rực Cháy",
+          "Trái Tim Ngọn Lửa"
+        ],
+        "gale": [
+          "Vũ Điệu Bão Cát",
+          "Nơi Trú Bão Cát",
+          "Giọng Nói Trấn An",
+          "Ý Chí Đuổi Gió"
         ]
       },
       "gearNames": {
@@ -1935,6 +2291,22 @@
         "starhorn": "สัตว์เลี้ยงเพิ่มพลังโจมตีให้แถวนี้ ส่วนทักษะของวีรชนขึ้นอยู่กับพลังโจมตีของตนเอง",
         "chompy": "ค่าคริติคอลช่วยเสริมความเสียหาย และโจมตีเปิดศึกใส่ศัตรูที่มีพลังชีวิตต่ำสุด",
         "sustain": "การรักษาและพลังชีวิตช่วยให้ Furiosa ยืนแนวหน้าได้นานขึ้น"
+      },
+      "skillNames": {
+        "gale": [
+          "ระบำพายุทราย",
+          "ที่กำบังพายุทราย",
+          "เสียงปลอบใจ",
+          "ปณิธานผู้ไล่ลม"
+        ]
+      },
+      "skillTemplates": {
+        "gale": [
+          "สร้างความเสียหายในพื้นที่เท่ากับ {0} ของพลังโจมตี มีโอกาส {1} ทำให้ศัตรูตาบอด {2} วินาที ขณะตาบอด การโจมตีมีโอกาส {3} ที่จะไม่สร้างความเสียหาย",
+          "สร้างความเสียหายในพื้นที่เท่ากับ {0} ของพลังโจมตี และสร้างพายุทราย {1} วินาที ลดความเสียหายที่พันธมิตรทั้งหมดได้รับ {2}",
+          "เพิ่มพลังชีวิตสูงสุดของเกล {0} และความต้านทานคริติคอลของพันธมิตรแถวหน้า {1}",
+          "เพิ่มค่าสถานะทั้งหมดของเกล {0}"
+        ]
       }
     },
     "ar": {
@@ -2047,6 +2419,18 @@
           "يندفع على موجة، مسببًا ضررًا يعادل {0} من الهجوم للأعداء في طريقه. يدخل حالة المد الهائج لمدة {3} ثوانٍ، فتزداد أضرار هجماته التلقائية بمقدار {1} ومدى هجومه بمقدار {2}.",
           "عند استخدام المهارة النشطة، يمنح نفسه والبطل الحليف صاحب أدنى نسبة صحة درعًا يعادل {0} من هجوم ميتش لمدة {1} ثوانٍ.",
           "يزيد جميع سماته بمقدار {0}."
+        ],
+        "vulcan": [
+          "يسبب ضرراً يعادل {0} من الهجوم ويترك أرضاً مشتعلة مدة {1} ثوانٍ. تطبق الأرض شحنة احتراق كل ثانية على الأعداء داخلها. كل شحنة تسبب ضرراً يعادل {2} من الهجوم كل ثانية مدة {3} ثوانٍ، حتى 5 شحنات.",
+          "يسبب ضرراً جماعياً يعادل {0} من الهجوم. تزيد كل شحنة احتراق على الهدف ضرر هذه المهارة ضده بنسبة {1}، حتى زيادة قصوى قدرها {2}.",
+          "يزيد سرعة الهجوم بنسبة {0} والهجوم بنسبة {1}.",
+          "يزيد جميع خصائص فولكان بنسبة {0}."
+        ],
+        "gale": [
+          "تسبب ضرراً جماعياً يعادل {0} من الهجوم، مع احتمال {1} لإعماء الأعداء مدة {2} ثوانٍ. أثناء العمى، يصبح احتمال ألا تسبب هجماتهم ضرراً {3}.",
+          "تسبب ضرراً جماعياً يعادل {0} من الهجوم وتستدعي عاصفة رملية مدة {1} ثوانٍ، فتخفض الضرر الذي يتلقاه جميع الحلفاء بنسبة {2}.",
+          "تزيد صحة غايل القصوى بنسبة {0} ومقاومة الضربات الحرجة لحلفاء الصف الأمامي بمقدار {1}.",
+          "تزيد جميع خصائص غايل بنسبة {0}."
         ]
       },
       "skillNames": {
@@ -2055,6 +2439,36 @@
           "اندفاع كاسر الأمواج",
           "حماية المد",
           "قلب البحر الهائج"
+        ],
+        "lava": [
+          "سلسلة المخالب",
+          "هياج منصهر",
+          "ازدواجية الصهارة",
+          "قلب منصهر"
+        ],
+        "furiosa": [
+          "وابل قاتل",
+          "هياج قرن الغضب",
+          "معاً في المعركة",
+          "قلب القفار"
+        ],
+        "alita": [
+          "وابل الليزر",
+          "الجزرة العملاقة، أطلقي!",
+          "معايرة القوة النارية",
+          "خبيرة الاختراعات"
+        ],
+        "vulcan": [
+          "وابل الحريق",
+          "سهم الانفجار الملتهب",
+          "روح متقدة",
+          "قلب اللهب"
+        ],
+        "gale": [
+          "رقصة العاصفة الرملية",
+          "ملاذ العاصفة الرملية",
+          "صوت مطمئن",
+          "عزيمة مطاردة الرياح"
         ]
       },
       "gearNames": {

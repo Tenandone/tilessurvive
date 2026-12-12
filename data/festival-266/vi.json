@@ -1,0 +1,1552 @@
+{
+ "t": {
+  "rewards": "Phần thưởng",
+  "day": "Ngày {0}",
+  "state": "Bang",
+  "store": "Cửa hàng",
+  "reset": "Đặt lại",
+  "personal": "Cá nhân",
+  "event": "Sự kiện",
+  "all": "Tất cả",
+  "items": "Vật phẩm",
+  "hero": "Anh hùng",
+  "beast": "Cự thú",
+  "decoration": "Trang trí",
+  "duration": "{0} ngày",
+  "permanent": "Vĩnh viễn",
+  "stock": "Đang có",
+  "rank": "Xếp hạng",
+  "box": "Rương",
+  "skin": "Trang phục",
+  "need": "Cần",
+  "season": "Mùa",
+  "pet": "Thú cưng",
+  "goals": "Mục tiêu",
+  "gear": "Trang bị độc quyền",
+  "points": "Điểm",
+  "alliance": "Liên minh",
+  "attack": "Tấn công",
+  "main": "Phiêu lưu mùa đông",
+  "winter": "Bảy ngày mùa đông",
+  "rules": "Mỗi ngày mở ba nhóm nhiệm vụ. Nhập tổng tiến độ từng nhóm để tính điểm nhiệt. Nhiệm vụ đặt lại hằng ngày, phần thưởng ngày chưa nhận sẽ mất. Phần thưởng tiến độ đã mở sẽ được gửi qua thư sau sự kiện.",
+  "harvest": "Bảo vệ mùa màng",
+  "snow": "Đại chiến cầu tuyết",
+  "personDesc": "Nâng cấp tàu mùa giải để tăng kháng ăn mòn.",
+  "allyDesc": "Tham gia hoạt động mùa giải để nhận dầu thô biển sâu.",
+  "progress": "Tiến độ",
+  "resource": "Tài nguyên",
+  "toy": "Xứ đồ chơi cún con",
+  "ranks": [
+   "Thách đấu",
+   "Cao thủ",
+   "Lục bảo",
+   "Kim cương",
+   "Bạch kim",
+   "Vàng",
+   "Bạc",
+   "Đồng"
+  ],
+  "task": [
+   "Dùng {0} quả cầu tuyết",
+   "Hoàn thành {0} nhiệm vụ tình báo",
+   "Tham gia {0} lần tập kết đánh trùm lây nhiễm",
+   "Nhận {0} rương nhiệm vụ ngày",
+   "Dùng {0} phút tăng tốc",
+   "Huấn luyện {0} lính cấp bất kỳ",
+   "Dùng {0} tế bào để nâng sao cự thú",
+   "Nhận {0} rương nhiệm vụ ngày",
+   "Chiêu mộ cao cấp hoặc giới hạn {0} lần",
+   "Tham gia {0} lần tập kết đánh trùm lây nhiễm",
+   "Dùng {0} phút tăng tốc",
+   "Nhận {0} rương nhiệm vụ ngày",
+   "Thách đấu {0} lần trong đấu trường"
+  ]
+ },
+ "items": [
+  [
+   "Dấu ấn Pinchy",
+   "Vật phẩm · Thú cưng"
+  ],
+  [
+   "Trứng Pinchy",
+   "Vật phẩm · Thú cưng"
+  ],
+  [
+   "Bình năng lượng",
+   "Vật phẩm · Sự kiện"
+  ],
+  [
+   "Xu mùa gặt",
+   "Bảo vệ mùa màng · Sự kiện"
+  ],
+  [
+   "Bom bí ngô",
+   "Bảo vệ mùa màng · Sự kiện"
+  ],
+  [
+   "Rương mùa gặt",
+   "Bảo vệ mùa màng · Rương"
+  ],
+  [
+   "Nhiên liệu mùa gặt",
+   "Bảo vệ mùa màng · Sự kiện"
+  ],
+  [
+   "Tiếp tế mới",
+   "Bảo vệ mùa màng · Sự kiện"
+  ],
+  [
+   "Bánh cuộn cà chua",
+   "Bảo vệ mùa màng · Sự kiện"
+  ],
+  [
+   "Điểm nhiệt",
+   "Bảo vệ mùa màng · Sự kiện"
+  ],
+  [
+   "Điểm hỗ trợ",
+   "Bảo vệ mùa màng · Sự kiện"
+  ],
+  [
+   "Rương lễ hội",
+   "Bảo vệ mùa màng · Rương"
+  ],
+  [
+   "Xu cún",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Thanh năng lượng",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Vịt kêu",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Xương lắc",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Dấu ấn Puffy",
+   "Vật phẩm · Thú cưng"
+  ],
+  [
+   "Trứng Puffy",
+   "Vật phẩm · Thú cưng"
+  ],
+  [
+   "Đá rực rỡ Puffy",
+   "Vật phẩm · Thú cưng"
+  ],
+  [
+   "Vé mùa gặt",
+   "Bảo vệ mùa màng · Sự kiện"
+  ],
+  [
+   "Phiếu gói vé mùa gặt",
+   "Bảo vệ mùa màng · Cửa hàng"
+  ],
+  [
+   "Khay phụ",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Xáo trộn",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Chọn máy phóng",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Siêu máy phóng",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Hồi sinh",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Giỏ mùa gặt",
+   "Bảo vệ mùa màng · Sự kiện"
+  ],
+  [
+   "Vulcan",
+   "Vật phẩm · Anh hùng"
+  ],
+  [
+   "Mảnh Vulcan",
+   "Vật phẩm · Anh hùng"
+  ],
+  [
+   "Mảnh Thiên Hỏa",
+   "Anh hùng · Vulcan · Trang bị độc quyền"
+  ],
+  [
+   "Trang phục Tử thần sấm sét",
+   "Vật phẩm · Cự thú"
+  ],
+  [
+   "Quả cầu tuyết Giáng sinh",
+   "🎄 Sự kiện · Sự kiện"
+  ],
+  [
+   "Tất Giáng sinh",
+   "🎄 Sự kiện · Sự kiện"
+  ],
+  [
+   "Nến điều ước",
+   "🎄 Sự kiện · Sự kiện"
+  ],
+  [
+   "Rương Giáng sinh huyền thoại",
+   "🎄 Sự kiện · Rương"
+  ],
+  [
+   "Rương Giáng sinh sử thi",
+   "🎄 Sự kiện · Rương"
+  ],
+  [
+   "Rương Giáng sinh hiếm",
+   "🎄 Sự kiện · Rương"
+  ],
+  [
+   "Phiếu hộp bí ẩn",
+   "🎄 Sự kiện · Cửa hàng"
+  ],
+  [
+   "Vòng gặm",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Bóng đựng thức ăn",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Túi sột soạt",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Dây kéo",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Ếch nhảy",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Ô tô đồ chơi",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Bóng quần vợt nhỏ",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Bóng đá nhỏ",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Bóng rổ nhỏ",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Bóng chày nhỏ",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Bóng bầu dục",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Bóng gai",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Đĩa bay hình xương",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Đĩa bay ba tay cầm",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Ô biển cún con",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Phao vịt",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Bộ lặn cún con",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Phao hồng hạc",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Ván lướt sóng dấu chân",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Xô cát hình xương",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Ván tuyết hình xương",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Kính trượt tuyết cún con",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Xe trượt dấu chân",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Phao trượt tuyết cún con",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Mũ mùa đông cún con",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Ủng tuyết cún con",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Rào nhảy cún con",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Cầu thăng bằng",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Đường hầm vận động",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Vòng nhảy cún con",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Cọc luồn lách",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Bập bênh hình xương",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Máy chạy cún con",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Khu vận động cún con",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Giá tạ hình xương",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Lật đật đùi gà",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Cầu trượt lâu đài xương",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Thuyền trưởng Chân Xinh",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Xích đu bóng bay",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Bạt nhún hoàng gia",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Sân trượt ván cún con",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Dù cún con",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Thuyền buồm cún con",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Khoang lặn cún con",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Bunbun",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Curly",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Gaspy",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Hugsy",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Whizzy",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Chirpy",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Ribbit",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Snoozy",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "MooMoo",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Pockets",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Puffball",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "BaaBaa",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Hoppy",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Stompy",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Clucky",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Quacky",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Bowtie",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Dozy",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Buttons",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Rascal",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Satchel",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Prof. Hoot",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Lovey",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Grumpy",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Stretch",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Memo",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Smitten",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Shadow",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Groovy",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Drowsy",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Scout",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Sleuth",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Crafty",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Citrus",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Captain",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Waddles",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Skipper",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Bubbles",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Boomer",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Rumble",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Screech",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Squeaky",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Rexy",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Queenie",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Trixie",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Dash",
+   "Sự kiện · Xứ đồ chơi cún con"
+  ],
+  [
+   "Người đóng góp cộng đồng (7 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Người đóng góp cộng đồng (14 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Người đóng góp cộng đồng (90 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Thủy triều ngọc trai (7 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Pinball Giáng sinh",
+   "🎄 Sự kiện · Sự kiện"
+  ],
+  [
+   "Phiếu giảm giá gói pinball",
+   "🎄 Sự kiện · Cửa hàng"
+  ],
+  [
+   "Trái tim bánh gừng",
+   "🎄 Sự kiện · Sự kiện"
+  ],
+  [
+   "Vòng hoa Giáng sinh",
+   "🎄 Sự kiện · Sự kiện"
+  ],
+  [
+   "Rương mùa gặt",
+   "Bảo vệ mùa màng · Rương"
+  ],
+  [
+   "Điểm cá nhân",
+   "Vật phẩm · Sự kiện"
+  ],
+  [
+   "Búa lễ hội",
+   "🎄 Sự kiện · Sự kiện"
+  ],
+  [
+   "Chìa khóa sao",
+   "🎄 Sự kiện · Sự kiện"
+  ],
+  [
+   "Thị trấn tiệc gà tây (Vĩnh viễn)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Thị trấn tiệc gà tây (30 ngày)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Thị trấn tiệc gà tây (14 ngày)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Thị trấn tiệc gà tây (7 ngày)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Thị trấn tiệc gà tây (3 ngày)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Thị trấn tiệc gà tây (1 ngày)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Ông trùm gà tây (Vĩnh viễn)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Ông trùm gà tây (30 ngày)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Ông trùm gà tây (14 ngày)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Ông trùm gà tây (7 ngày)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Ông trùm gà tây (3 ngày)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Ông trùm gà tây (1 ngày)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Đại tiệc trên trời (Vĩnh viễn)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Đại tiệc trên trời (30 ngày)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Đại tiệc trên trời (14 ngày)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Đại tiệc trên trời (7 ngày)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Đại tiệc trên trời (3 ngày)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Đại tiệc trên trời (1 ngày)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Thực khách mùa thu (Vĩnh viễn)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Ông trùm mùa gặt (Vĩnh viễn)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Tiếng gọi mùa gặt (Vĩnh viễn)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Phòng nghỉ mùa gặt (Vĩnh viễn)",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Suối nấm (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Suối nấm (30 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Suối nấm (14 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Suối nấm (7 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Suối nấm (3 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Suối nấm (1 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Nấm xông hơi (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Nấm xông hơi (30 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Nấm xông hơi (14 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Nấm xông hơi (7 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Nấm xông hơi (3 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Nấm xông hơi (1 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Tắm thư giãn",
+   "Bảo vệ mùa màng · Sự kiện • Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Đầu bếp gà tây",
+   "Bảo vệ mùa màng · Sự kiện • Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Sừng sung túc",
+   "Bảo vệ mùa màng · Trang trí"
+  ],
+  [
+   "Chuyến đi của gà tây",
+   "Bảo vệ mùa màng · Trang trí"
+  ],
+  [
+   "Thủy triều ngọc trai (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Thủy triều ngọc trai (30 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Thủy triều ngọc trai (14 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Thủy triều ngọc trai (3 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Thủy triều ngọc trai (1 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Người đóng góp cộng đồng (3 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Người đóng góp cộng đồng (1 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Frank · Vàng!",
+   "Vật phẩm · Sự kiện • Trang trí · Trang phục"
+  ],
+  [
+   "Frank · Đồ chơi!",
+   "Vật phẩm · Sự kiện • Trang trí · Trang phục"
+  ],
+  [
+   "Frank · Chóng mặt",
+   "Vật phẩm · Sự kiện • Trang trí · Trang phục"
+  ],
+  [
+   "Frank · Tôi đến đây",
+   "Vật phẩm · Sự kiện • Trang trí · Trang phục"
+  ],
+  [
+   "Frank · Hỏng điều khiển",
+   "Vật phẩm · Sự kiện • Trang trí · Trang phục"
+  ],
+  [
+   "Thức ăn cho rùa cá sấu",
+   "Mùa · Mùa"
+  ],
+  [
+   "Kinh nghiệm chứng nhận",
+   "Vật phẩm · Thú cưng"
+  ],
+  [
+   "Phiếu 1+1 / Phiếu mua một tặng một gói cầu tuyết",
+   "Vật phẩm · Cửa hàng • Phiêu lưu mùa đông · Cửa hàng • 🎄 Sự kiện · Cửa hàng • Bảo vệ mùa màng · Cửa hàng"
+  ],
+  [
+   "Phiếu 1+3",
+   "Vật phẩm · Cửa hàng"
+  ],
+  [
+   "Phiếu quà chuẩn bị tiệc",
+   "Bảo vệ mùa màng · Cửa hàng"
+  ],
+  [
+   "Rương tự chọn mùa gặt",
+   "Bảo vệ mùa màng · Rương"
+  ],
+  [
+   "Nhãn bản đồ · Chạy trốn",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Nhãn bản đồ · Lo lắng",
+   "Bảo vệ mùa màng · Trang phục"
+  ],
+  [
+   "Rương tự chọn danh hiệu",
+   "Phần thưởng · Rương"
+  ],
+  [
+   "Rương tự chọn trang phục hành quân",
+   "Phần thưởng · Rương"
+  ],
+  [
+   "Hành tinh cún (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Hành tinh cún (30 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Hành tinh cún (14 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Hành tinh cún (7 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Hành tinh cún (3 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Hành tinh cún (1 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Cao thủ (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Cao thủ (30 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Cao thủ (14 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Cao thủ (7 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Cao thủ (3 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Cao thủ (1 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Chúa tể văn minh S3 (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Tiên phong quả cảm S3 (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Ngôi sao đang lên S3 (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Lời vinh quang S3 (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Vương miện vinh quang S3 (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Vương miện tối thượng (60 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Chúa tể Băng Quang",
+   "Vật phẩm · Cự thú"
+  ],
+  [
+   "Rương tự chọn trang trí",
+   "Phần thưởng · Rương"
+  ],
+  [
+   "Rương nhãn xứ đồ chơi I",
+   "Phần thưởng · Rương"
+  ],
+  [
+   "Rương nhãn xứ đồ chơi II",
+   "Phần thưởng · Rương"
+  ],
+  [
+   "Kẹo gậy",
+   "🎄 Sự kiện · Sự kiện"
+  ],
+  [
+   "1 Nước ngọt",
+   "Mùa · Mùa"
+  ],
+  [
+   "10 Nước ngọt",
+   "Mùa · Mùa"
+  ],
+  [
+   "100 Nước ngọt",
+   "Mùa · Mùa"
+  ],
+  [
+   "1K Nước ngọt",
+   "Mùa · Mùa"
+  ],
+  [
+   "10K Nước ngọt",
+   "Mùa · Mùa"
+  ],
+  [
+   "100K Nước ngọt",
+   "Mùa · Mùa"
+  ],
+  [
+   "1M Nước ngọt",
+   "Mùa · Mùa"
+  ],
+  [
+   "1 Nhiên liệu",
+   "Mùa · Mùa"
+  ],
+  [
+   "10 Nhiên liệu",
+   "Mùa · Mùa"
+  ],
+  [
+   "100 Nhiên liệu",
+   "Mùa · Mùa"
+  ],
+  [
+   "1K Nhiên liệu",
+   "Mùa · Mùa"
+  ],
+  [
+   "10K Nhiên liệu",
+   "Mùa · Mùa"
+  ],
+  [
+   "100K Nhiên liệu",
+   "Mùa · Mùa"
+  ],
+  [
+   "1M Nhiên liệu",
+   "Mùa · Mùa"
+  ],
+  [
+   "Trứng vàng trên đảo",
+   "Vật phẩm · Sự kiện"
+  ],
+  [
+   "Soda bông tuyết",
+   "🎄 Sự kiện · Sự kiện"
+  ],
+  [
+   "Tăng gấp đôi",
+   "🎄 Sự kiện · Sự kiện"
+  ],
+  [
+   "Rương tự chọn Chuyển phát Giáng sinh",
+   "🎄 Sự kiện · Rương"
+  ],
+  [
+   "Dấu ấn Stellar",
+   "Vật phẩm · Thú cưng"
+  ],
+  [
+   "Trứng Stellar",
+   "Vật phẩm · Thú cưng"
+  ],
+  [
+   "Cầu tuyết",
+   "Phiêu lưu mùa đông · Sự kiện"
+  ],
+  [
+   "Phiếu gói cầu tuyết",
+   "Phiêu lưu mùa đông · Cửa hàng"
+  ],
+  [
+   "Xu pha lê",
+   "Phiêu lưu mùa đông · Sự kiện"
+  ],
+  [
+   "Ưu đãi tự chọn",
+   "Phần thưởng · Rương"
+  ],
+  [
+   "Trung tâm quà người tuyết (Vĩnh viễn)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Trung tâm quà người tuyết (30 ngày)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Trung tâm quà người tuyết (14 ngày)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Trung tâm quà người tuyết (7 ngày)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Trung tâm quà người tuyết (3 ngày)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Trung tâm quà người tuyết (1 ngày)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Tuần lộc tuyết (Vĩnh viễn)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Tuần lộc tuyết (30 ngày)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Tuần lộc tuyết (14 ngày)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Tuần lộc tuyết (7 ngày)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Tuần lộc tuyết (3 ngày)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Tuần lộc tuyết (1 ngày)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Vòng hoa Giáng sinh (Vĩnh viễn)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Vòng hoa Giáng sinh (30 ngày)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Vòng hoa Giáng sinh (14 ngày)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Vòng hoa Giáng sinh (7 ngày)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Vòng hoa Giáng sinh (3 ngày)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Vòng hoa Giáng sinh (1 ngày)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Chuông Giáng sinh (Vĩnh viễn)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Ngôi sao tiệc Giáng sinh (Vĩnh viễn)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Lời chào tuần lộc (Vĩnh viễn)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Giáng sinh ấm áp (Vĩnh viễn)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Trung tâm quà người tuyết · Vua Tuyết (Vĩnh viễn)",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Vương miện Vua Tuyết",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Ngon quá!",
+   "🎄 Sự kiện · Sự kiện • 🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Ôi!",
+   "🎄 Sự kiện · Sự kiện • 🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Rạp phim thời gian (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Rạp phim thời gian (30 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Rạp phim thời gian (14 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Rạp phim thời gian (7 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Rạp phim thời gian (3 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Rạp phim thời gian (1 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Tuần dương hạm bỏng ngô (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Tuần dương hạm bỏng ngô (30 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Tuần dương hạm bỏng ngô (14 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Tuần dương hạm bỏng ngô (7 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Tuần dương hạm bỏng ngô (3 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Tuần dương hạm bỏng ngô (1 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Sự trỗi dậy của Vua Bánh Gừng",
+   "🎄 Sự kiện · Trang trí"
+  ],
+  [
+   "Tuần lộc nổi loạn",
+   "🎄 Sự kiện · Trang trí"
+  ],
+  [
+   "Trái tim vỏ sò ngũ sắc (Vĩnh viễn)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Trái tim vỏ sò ngũ sắc (45 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Trái tim vỏ sò ngũ sắc (30 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Trái tim vỏ sò ngũ sắc (14 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Trái tim vỏ sò ngũ sắc (7 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Trái tim vỏ sò ngũ sắc (3 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Trái tim vỏ sò ngũ sắc (1 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Tiệc lướt sóng ngũ sắc (Vĩnh viễn)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Tiệc lướt sóng ngũ sắc (45 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Tiệc lướt sóng ngũ sắc (30 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Tiệc lướt sóng ngũ sắc (14 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Tiệc lướt sóng ngũ sắc (7 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Tiệc lướt sóng ngũ sắc (3 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Tiệc lướt sóng ngũ sắc (1 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Khởi hành huyền thoại (Vĩnh viễn)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Khởi hành huyền thoại (45 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Khởi hành huyền thoại (30 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Khởi hành huyền thoại (14 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Khởi hành huyền thoại (7 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Khởi hành huyền thoại (3 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Khởi hành huyền thoại (1 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Tiếng gọi hoa tiêu (Vĩnh viễn)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Tiếng gọi hoa tiêu (45 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Tiếng gọi hoa tiêu (30 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Tiếng gọi hoa tiêu (14 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Tiếng gọi hoa tiêu (7 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Tiếng gọi hoa tiêu (3 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "Tiếng gọi hoa tiêu (1 ngày)",
+   "Mùa · Mùa"
+  ],
+  [
+   "S5 · Hải trình vàng",
+   "Mùa · Mùa"
+  ],
+  [
+   "Gale",
+   "Vật phẩm · Anh hùng"
+  ],
+  [
+   "Mảnh Gale",
+   "Vật phẩm · Anh hùng"
+  ],
+  [
+   "Mảnh dù hồi hương",
+   "Anh hùng · Gale · Trang bị độc quyền"
+  ],
+  [
+   "Rương tự chọn bong bóng chat",
+   "Bảo vệ mùa màng · Rương"
+  ],
+  [
+   "Nhãn bản đồ · Trượt chân",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Nhãn bản đồ · Suy sụp",
+   "🎄 Sự kiện · Trang phục"
+  ],
+  [
+   "Dầu thô biển sâu",
+   "Mùa · Mùa"
+  ],
+  [
+   "Mảnh đàn tận thế",
+   "Anh hùng · Rosie · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh nỏ bão tố",
+   "Anh hùng · Maddie · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh lựu đạn hắc diện",
+   "Anh hùng · Ray · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh roi hồi sinh",
+   "Anh hùng · Layla · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh bão điện",
+   "Anh hùng · Nikola · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh thợ săn chân trời",
+   "Anh hùng · Becca · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh lửa sao",
+   "Anh hùng · Tony · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh khiên sấm",
+   "Anh hùng · Mike · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh gợn sóng",
+   "Anh hùng · Candy · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh xuyên bão",
+   "Anh hùng · Wright · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh súng cá mập",
+   "Anh hùng · Tithi · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh búa Fenrir",
+   "Anh hùng · Tara · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh súng cười",
+   "Anh hùng · Jacob · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh nắm đấm sấm",
+   "Anh hùng · Tarzan · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh xuyên thần",
+   "Anh hùng · Chiron · Trang bị độc quyền"
+  ],
+  [
+   "Pháo đài băng",
+   "Vật phẩm · Trang trí"
+  ],
+  [
+   "Đại thụ linh hồn",
+   "Vật phẩm · Trang trí"
+  ],
+  [
+   "Cổng thiêng",
+   "Vật phẩm · Trang trí"
+  ],
+  [
+   "Mảnh neo vực sâu",
+   "Anh hùng · Shark · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh thủy đao",
+   "Anh hùng · Ragnar · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh ná lửa",
+   "Anh hùng · Knotty · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh tiếng biển",
+   "Anh hùng · Undine · Trang bị độc quyền"
+  ],
+  [
+   "Vương miện vinh quang I (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Lời vinh quang I (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Mảnh máy phun áp lực",
+   "Anh hùng · Dave · Trang bị độc quyền"
+  ],
+  [
+   "Rương tự chọn",
+   "Phần thưởng · Rương"
+  ],
+  [
+   "Vương miện vinh quang II (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Lời vinh quang II (Vĩnh viễn)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Mảnh vuốt dung nham",
+   "Anh hùng · Lava · Trang bị độc quyền"
+  ],
+  [
+   "Trứng Chompy",
+   "Vật phẩm · Thú cưng"
+  ],
+  [
+   "Trứng Hopper",
+   "Vật phẩm · Thú cưng"
+  ],
+  [
+   "Mảnh sừng cuồng nộ",
+   "Anh hùng · Furiosa · Trang bị độc quyền"
+  ],
+  [
+   "Tiệc lướt sóng (7 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Tiệc lướt sóng (3 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Người đóng góp cộng đồng (30 ngày)",
+   "Trang trí · Trang phục"
+  ],
+  [
+   "Trứng Bamboo",
+   "Vật phẩm · Thú cưng"
+  ],
+  [
+   "Mảnh Thỏ Hư I",
+   "Anh hùng · Alita · Trang bị độc quyền"
+  ],
+  [
+   "Mảnh phá sóng",
+   "Anh hùng · Mitch · Trang bị độc quyền"
+  ],
+  [
+   "Dùng thử vé tuần nhiên liệu hạt nhân",
+   "Vật phẩm · Cửa hàng"
+  ]
+ ],
+ "reward": [
+  "Cầu tuyết",
+  "Rương tài nguyên tự chọn cấp 2",
+  "Tăng tốc 1 giờ",
+  "Sổ kỹ năng anh hùng",
+  "Vé chiêu mộ",
+  "Bom bí ngô",
+  "100 Nhiên liệu",
+  "100 Nước ngọt",
+  "Mảnh Freja",
+  "Thẻ chiêu mộ cao cấp",
+  "Huy chương thăng cấp",
+  "Vé đổi nghề",
+  "Bản vẽ chính xác",
+  "Huy chương đối đầu",
+  "Búa rèn lại",
+  "Trái tim vỏ sò ngũ sắc (45 ngày)",
+  "Tiệc lướt sóng ngũ sắc (45 ngày)",
+  "Tiếng gọi hoa tiêu (45 ngày)",
+  "Xu trang bị độc quyền",
+  "Tế bào cự thú",
+  "500 bạc liên minh",
+  "Rương tài nguyên tự chọn cấp 1",
+  "Trái tim vỏ sò ngũ sắc (30 ngày)",
+  "Tiệc lướt sóng ngũ sắc (30 ngày)",
+  "Trái tim vỏ sò ngũ sắc (14 ngày)",
+  "Tiệc lướt sóng ngũ sắc (14 ngày)",
+  "Tiếng gọi hoa tiêu (30 ngày)",
+  "Tiếng gọi hoa tiêu (14 ngày)",
+  "Tiếng gọi hoa tiêu (7 ngày)",
+  "Mảnh anh hùng huyền thoại",
+  "Xu vinh quang",
+  "Đá quý",
+  "Dịch chuyển cao cấp",
+  "Tăng tốc hành quân I",
+  "Điểm nhiệt"
+ ]
+}

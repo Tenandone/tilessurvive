@@ -7,7 +7,7 @@
   'use strict';
   const metrics = ['attack', 'defense', 'hp', 'power'];
   function compare(curve, from, to) {
-    if (!Array.isArray(curve) || curve.length !== 15 || !Number.isInteger(from) || !Number.isInteger(to) || from < 1 || to > 15 || from > to) throw new RangeError('Invalid gear level range');
+    if (!Array.isArray(curve) || curve.length === 0 || !Number.isInteger(from) || !Number.isInteger(to) || from < 1 || to > curve.length || from > to) throw new RangeError('Invalid gear level range');
     curve.forEach((row, i) => {
       if (row.level !== i + 1 || metrics.some(k => !Number.isSafeInteger(row[k]) || row[k] < 0)) throw new TypeError('Invalid explicit gear curve');
     });
@@ -46,5 +46,6 @@
       update();
     });
   }
-  return {compare, mount, metrics};
+  function compareStars(profile,from,to){const api=typeof require==='function'?require('./exclusive-gear-266'):globalThis.TS_GEAR_266;if(!api)throw new Error('Gear calculator unavailable');return api.comparison(profile,from*6,to*6);}
+  return {compare, compareLegacy:compare, compareStars, mount, metrics};
 });

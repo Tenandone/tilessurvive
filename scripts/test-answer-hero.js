@@ -40,11 +40,11 @@ test('skill costs use destination rows and exclude the automatic skill',()=>{
 });
 test('gear intervals include destination costs and distinguish acquisition from existing gear',()=>{
  for(const h of D.heroes()){
-  const p=M.projectHero(h.id);assert.equal(p.gear.total.value,650);assert.equal(p.gear.fromOne.value,640);assert.equal(p.gear.example.value,430);
-  assert.equal(M.gearRange(h,0,1).value,10);assert.equal(M.gearRange(h,1,2).value,5);
-  assert.deepEqual(p.gear.fromOne.recordIds,h.exclusiveGear.levels.slice(1).map(r=>r.clientRowId));
+  const p=M.projectHero(h.id);assert.equal(p.gear.total.value,650);assert.equal(p.gear.activated.value,640);assert.equal(p.gear.fromOne.value,610);assert.equal(p.gear.example.value,250);
+  assert.equal(M.gearRange(h,null,0).value,10);assert.equal(M.gearRange(h,0,1).value,30);assert.equal(M.gearRange(h,1,2).value,30);
+  assert.deepEqual(p.gear.fromOne.recordIds,h.exclusiveGear.levels.slice(7).map(r=>r.clientRowId));
   assert.equal(p.gear.unchanged.value,0);assert.equal(p.gear.unchanged.status,'confirmed-zero');assert.deepEqual(p.gear.unchanged.recordIds,[]);
-  assert.throws(()=>M.gearRange(h,5,4),/Invalid hero/);assert.throws(()=>M.gearRange(h,0,21),/Invalid hero/);assert.throws(()=>M.gearRange(h,0.5,1),/Invalid hero/);
+  assert.throws(()=>M.gearRange(h,5,4),/invalid/);assert.throws(()=>M.gearRange(h,0,21),/invalid/);assert.throws(()=>M.gearRange(h,0.5,1),/invalid/);
  }
 });
 test('unknown requirements remain partial and never become a zero or complete total',()=>{
@@ -53,7 +53,7 @@ test('unknown requirements remain partial and never become a zero or complete to
  const p=M.projectHero('lava',data);
  assert.equal(p.growth[0].cumulative.status,'partial');assert.equal(p.growth[0].cumulative.value,null);assert.equal(p.growth[0].cumulative.knownSubtotal,21);
  assert.deepEqual(p.growth[0].cumulative.unknownRecordIds,[h.growth.rankRows[0].clientRowId]);
- assert.equal(p.skills[0].example.value,null);assert.equal(p.skills[0].example.knownSubtotal,229);assert.equal(p.gear.example.value,null);assert.equal(p.gear.example.knownSubtotal,400);
+ assert.equal(p.skills[0].example.value,null);assert.equal(p.skills[0].example.knownSubtotal,229);assert.equal(p.gear.example.value,250,'Gear comes from its separate current star model');const gear=structuredClone(require('../data/exclusive-gear-266.json').profiles.find(p=>p.heroId==='lava'));gear.states[10].cost=null;assert.throws(()=>require('../js/exclusive-gear-266').validate(gear));
  assert.equal(M.gearRange(h,10,10).status,'confirmed-zero');
  const onlyUnknown=M.interval([{level:1,quantity:null,recordId:7}],0,1);assert.equal(onlyUnknown.value,null);assert.equal(onlyUnknown.status,'partial');
  assert.throws(()=>M.interval([{level:1,quantity:-1,recordId:7}],0,1),/Invalid material/);
@@ -72,11 +72,11 @@ test('skill effect answers preserve native units and existing localized formatte
 test('gear effects retain source attributes and every answer identifies its actual client cohort',()=>{
  for(const g of A.guides('ko')){
   const h=D.heroes().find(h=>h.clientId===g.targetId),a=g.answers[4];
-  assert.deepEqual(a.model.attributes.map(r=>[r.attack,r.defense,r.health,r.power]),[[3600,720,240000,98880],[30960,6190,2064000,977876]]);
+  assert.deepEqual(a.model.attributes.map(r=>[r.attack,r.defense,r.health,r.power]),[h.exclusiveGear.levels[0],h.exclusiveGear.levels.at(-1)].map(r=>[r.attack,r.defense,r.health,r.power]));
   assert.deepEqual(a.model.source.recordIds,[h.exclusiveGear.levels[0].clientRowId,h.exclusiveGear.levels.at(-1).clientRowId]);
   const version=h.version||D.data.version;for(const answer of g.answers){assert(!Object.hasOwn(answer.model.scope,'releaseStatus'));assert.deepEqual(answer.model.source.version,{game:version.game,build:version.build});assert.equal(answer.model.source.verifiedAt,version.reviewedOn);}
  }
- for(const guide of A.guides('ko')){assert(!guide.basis.text.includes(C.locales.ko.preview));assert(guide.answers[3].paragraphs[0].includes('2.6.600'),'Historical level costs must be distinguished from the current star system');}
+ for(const guide of A.guides('ko')){assert(!guide.basis.text.includes(C.locales.ko.preview));assert.equal(guide.answers[3].model.target.gearStars,10);assert.equal(guide.answers[3].model.start.owned,true);assert.equal(guide.answers[3].model.source.file,'data/exclusive-gear-266.json');}
 });
 test('all answer links reuse existing localized canonical pages and anchors without a new calculator',()=>{
  for(const locale of codes)for(const g of A.guides(locale)){

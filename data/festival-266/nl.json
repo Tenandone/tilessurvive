@@ -1,0 +1,1552 @@
+{
+ "t": {
+  "rewards": "Beloningen",
+  "day": "Dag {0}",
+  "state": "Staat",
+  "store": "Winkel",
+  "reset": "Opnieuw starten",
+  "personal": "Solo",
+  "event": "Evenementen",
+  "all": "Alles",
+  "items": "Item",
+  "hero": "Helden",
+  "beast": "Kolos",
+  "decoration": "Decoratie",
+  "duration": "{0}d",
+  "permanent": "Permanent",
+  "stock": "In bezit",
+  "rank": "Nr.",
+  "box": "Kratten",
+  "skin": "Skin",
+  "need": "Vereisten",
+  "season": "Seizoen",
+  "pet": "Huisdieren",
+  "goals": "Doelwit",
+  "gear": "Speciale uitrusting",
+  "points": "Punten",
+  "alliance": "Alliantie",
+  "attack": "Aanvallen",
+  "main": "Winterwonderland",
+  "winter": "Winterweek",
+  "rules": "'Winterweek' duurt 7 dagen, met elke dag 3 sets taken die worden ontgrendeld. Voltooi de taken van die dag om hittepunten te verdienen waarmee je de heteluchtballon hoger laat stijgen en voortgangsbeloningen ontgrendelt. Taken worden dagelijks gereset en niet-geclaimde beloningen voor dagelijkse taken worden niet alsnog verzonden. Niet-geclaimde voortgangsbeloningen worden na afloop van het evenement per bericht verzonden.",
+  "harvest": "Oogstbewakers",
+  "snow": "Sneeuwballengevecht",
+  "personDesc": "Upgrade je seizoensschip om je corrosieweerstand te verhogen.",
+  "allyDesc": "Doe mee aan seizoensevenementen om diepzeeolie te claimen",
+  "progress": "Voortgang:",
+  "resource": "Hulpbronnen",
+  "toy": "Pootjesland",
+  "ranks": [
+   "Legende",
+   "Meester",
+   "Jade",
+   "Diamant",
+   "Platina",
+   "Goud",
+   "Zilver",
+   "Brons"
+  ],
+  "task": [
+   "Gebruik {0} sneeuwballen",
+   "Voltooi {0} inlichtingenmissie(s)",
+   "Voltooi {0} groepsaanvallen tegen geïnfecteerde maniakken",
+   "Claim {0} dagelijkse taken-kratten",
+   "Gebruik {0} min. aan versnellers",
+   "Train {0} troepen van willekeurige levels",
+   "Gebruik koloscel ×{0} voor kolosverbetering",
+   "Claim {0} dagelijkse taken-kratten",
+   "Voer {0} keer geavanceerde werving of doelgerichte werving uit",
+   "Voltooi {0} groepsaanvallen tegen geïnfecteerde maniakken",
+   "Gebruik {0} min. aan versnellers",
+   "Claim {0} dagelijkse taken-kratten",
+   "Daag {0} keer andere bazen in de Arena uit"
+  ]
+ },
+ "items": [
+  [
+   "Markering (Knipper)",
+   "Gebruikt om Knipper te trainen."
+  ],
+  [
+   "Huisdierenei (Knipper)",
+   "Broedt het aangewezen huisdier uit: Knipper."
+  ],
+  [
+   "Energiebus",
+   "Gebruik tijdens de 'Parelstrijd' om de kracht van je team te verhogen. Verloopt zodra het evenement eindigt."
+  ],
+  [
+   "Oogstmunt",
+   "Exclusieve munteenheid verdiend tijdens het evenement 'Thanksgivingfeestmaal'. Kan worden ingewisseld voor beloningen in de oogstmarkt."
+  ],
+  [
+   "Pompoenbom",
+   "Gebruik de pompoenbom tijdens het evenement 'Oogstbewakers' om geïnfecteerden aan te vallen voor evenementbeloningen."
+  ],
+  [
+   "Oogstkist",
+   "Een kist verkregen door deel te nemen aan evenementen. Open deze om beloningen te ontvangen."
+  ],
+  [
+   "Oogstbrandstof",
+   "Houdt de vrachtwagen voorzien van brandstof en in beweging, met een volle lading vers geoogste gewassen!"
+  ],
+  [
+   "Verse voorraden",
+   "Deze glanzende gouden kist zit vol feestelijke lekkernijen! Gebruik hem om je vrachtwagen een snelheidsboost te geven en vol oogstlekkernijen vooruit te laten racen."
+  ],
+  [
+   "Tomatenwrap",
+   "Tortilla's gevuld met tomaten, groenten en garnering. Een geliefd handelswaar."
+  ],
+  [
+   "Hittepunten",
+   "Gebruik dit tijdens het evenement 'Zevendaagse opgang' om de heteluchtballon hoger te laten stijgen."
+  ],
+  [
+   "Ondersteuningspunt",
+   "Voltooi ondersteuningstaken om ondersteuningspunten te verdienen. Bereik mijlpalen in staatbrede ondersteuningspunten om ondersteuningsbonussen vrij te spelen."
+  ],
+  [
+   "Carnavalskist",
+   "Een kist uit het Carnavalsverrassingen-evenement. Open deze voor verrassingsbeloningen en energiedrankjes."
+  ],
+  [
+   "Hondenmunt",
+   "Evenementvaluta waarmee je aan het geluksrad kunt draaien. Je puppymunten record bepaalt je rang. Ongebruikte puppymunten worden omgezet wanneer het ‘Pootjesstad’-evenement afloopt."
+  ],
+  [
+   "Energiereep",
+   "Een botvormige energiereep die stamina geeft. Gebruik er één om elke ronde te starten. Ongebruikte energierepen worden gewist wanneer het ‘Pootjesstad’-evenement afloopt."
+  ],
+  [
+   "Piepende eend",
+   "Eén hap en hij kwaakt! Je puppy zal het geweldig vinden om ermee rond te lopen."
+  ],
+  [
+   "Wiebelbot",
+   "Een kronkelig botje waar je puppy naar hartenlust op kan kauwen!"
+  ],
+  [
+   "Markering (Pluisje)",
+   "Gebruikt om Pluisje te trainen."
+  ],
+  [
+   "Huisdierenei (Pluisje)",
+   "Broedt het aangewezen huisdier uit: Pluisje."
+  ],
+  [
+   "Stralende steen (Pluisje)",
+   "Een zeldzaam materiaal waarmee je de stralende vorm van Pluisje kunt ontgrendelen."
+  ],
+  [
+   "Oogstkaart",
+   "Wordt gebruikt om deel te nemen aan ‘Duw & oogst’. Elke poging verbruikt een bepaald aantal oogstkaarten."
+  ],
+  [
+   "Kortingsbon voor oogstbonnenpakket",
+   "Geeft korting bij aankoop van een oogstbonnenpakket. Tijdens het evenement kan slechts één bon worden gebruikt, kies dus zorgvuldig welk pakket je koopt. Deze bon wordt omgezet zodra het evenement afloopt."
+  ],
+  [
+   "Extra dienblad",
+   "Voegt een extra dienblad toe aan de lopende band."
+  ],
+  [
+   "Schudden",
+   "Schudt de lanceerders in de wachtrij."
+  ],
+  [
+   "Lanceerderkiezer",
+   "Hiermee kun je elke lanceerder in de wachtrij selecteren."
+  ],
+  [
+   "Superlanceerder",
+   "Selecteer een kleur om een superlanceerder op te roepen en alle vakjes van die kleur te wissen."
+  ],
+  [
+   "Opwekken",
+   "Wek op en keer het tij om te blijven spelen!"
+  ],
+  [
+   "Oogstmand",
+   "Doneer oogstmanden om je alliantie wat liefde te tonen en de feestvoorbereidingen te bevorderen."
+  ],
+  [
+   "Vulcan",
+   "Gebruikt om de held Vulcan te werven en te upgraden"
+  ],
+  [
+   "Vulcan (fragment)",
+   "Gebruikt om de held Vulcan te werven en te upgraden"
+  ],
+  [
+   "Hemelverschroeier (fragment)",
+   "Wordt gebruikt om de speciale uitrusting van Vulcan, de Hemelverschroeier, te verbeteren."
+  ],
+  [
+   "Dondervleugel-reaper",
+   "Verkregen tijdens het 'Opkomende legende'-evenement."
+  ],
+  [
+   "Kerstsneeuwbol",
+   "🎄 Evenementen · Evenementen"
+  ],
+  [
+   "Kerstsok",
+   "🎄 Evenementen · Evenementen"
+  ],
+  [
+   "Wenskaars",
+   "🎄 Evenementen · Evenementen"
+  ],
+  [
+   "Legendarisch · Kratten 🎄",
+   "🎄 Evenementen · Kratten"
+  ],
+  [
+   "Episch · Kratten 🎄",
+   "🎄 Evenementen · Kratten"
+  ],
+  [
+   "Zeldzaam · Kratten 🎄",
+   "🎄 Evenementen · Kratten"
+  ],
+  [
+   "Kortingsbon voor verrassingskisten",
+   "Gebruikt voor speciale korting op verrassingskist-pakketten met geweldige beloningen! Wordt omgezet wanneer het evenement afloopt."
+  ],
+  [
+   "Bijtring",
+   "Kauwen, rollen, achtervolgen! Eindeloos plezier voor je puppy."
+  ],
+  [
+   "Snoepbal",
+   "Eén en de snoepjes rollen eruit!"
+  ],
+  [
+   "Ritselzakje",
+   "Ritsel, ritsel! Dat geritsel vraagt gewoon om een speelse aanval!"
+  ],
+  [
+   "Trektouw",
+   "Pak het ene uiteinde vast en laat je puppy het andere grijpen. Laat het trekspel beginnen!"
+  ],
+  [
+   "Springkikker",
+   "Dit kleine kikkertje huppelt rond, en je puppy springt erachteraan!"
+  ],
+  [
+   "Speelgoedauto",
+   "Kijk hoe het autootje vooruit scheurt, terwijl je puppy erachteraan racet!"
+  ],
+  [
+   "Mini-tennisbal",
+   "Een stuiterend tennisballetje om door je puppy te laten apporteren."
+  ],
+  [
+   "Mini-voetbal",
+   "Een duwtje met de neus, een tikje met de poot. Tijd voor puppyvoetbal!"
+  ],
+  [
+   "Mini-basketbal",
+   "Het balletje stuitert, en je puppy springt erachteraan!"
+  ],
+  [
+   "Mini-honkbal",
+   "Gooi het balletje weg en wacht tot je puppy het terugbrengt."
+  ],
+  [
+   "Rugbybal",
+   "Het rolt alle kanten op en stuurt je puppy op een speelse achtervolging!"
+  ],
+  [
+   "Stekelbal",
+   "Zachte, ronde stekels maken deze bal leuk om op te kauwen en mee te spelen."
+  ],
+  [
+   "Botten-vliegschijf",
+   "Gooi de botvormige vliegschijf weg en kijk hoe je puppy hem opvangt en terugbrengt!"
+  ],
+  [
+   "Drieblad-vliegschijf",
+   "Dankzij de drie handige uitsparingen kan je puppy deze vliegschijf moeiteloos oppakken!"
+  ],
+  [
+   "Puppy-strandparasol",
+   "Een schaduwrijk plekje waar je puppy kan uitrusten aan het strand."
+  ],
+  [
+   "Eendenzwemband",
+   "Laat je puppy aan boord stappen van het coole eendenbandje en lekker ronddrijven!"
+  ],
+  [
+   "Puppy-snorkelset",
+   "Duikbril op, snorkel klaar! Een hele onderwaterwereld wacht op je puppy!"
+  ],
+  [
+   "Flamingo-zwemband",
+   "Laat je puppy languit liggen op het flamingo-drijfbed en zachtjes meedeinen op de golven."
+  ],
+  [
+   "Pootafdruksurfplank",
+   "Kijk hoe je puppy op een pootafdruksurfplank over de golven rijdt!"
+  ],
+  [
+   "Botten-zandemmer",
+   "Schep zand, verstop schatten en graaf verrassingen op met je puppy!"
+  ],
+  [
+   "Botten-snowboard",
+   "Kijk hoe je puppy op een snowboard de besneeuwde helling af glijdt!"
+  ],
+  [
+   "Puppy-skibril",
+   "Bril op! Je puppy is klaar voor sneeuwpret, in weer en wind!"
+  ],
+  [
+   "Pootafdruk-slee",
+   "Allemaal aan boord! Neem je puppy mee op een besneeuwde sleetocht."
+  ],
+  [
+   "Puppy-sneeuwband",
+   "Kijk hoe je puppy in een sneeuwband de besneeuwde helling af tolt!"
+  ],
+  [
+   "Puppy-wintermuts",
+   "Een knusse muts om de oren van je puppy warm te houden tijdens besneeuwde avonturen."
+  ],
+  [
+   "Puppy-sneeuwlaarzen",
+   "Doe deze schattige laarsjes aan bij je puppy en laat het sneeuwavontuur beginnen!"
+  ],
+  [
+   "Puppy-hindernis",
+   "Met een sprongetje springt je puppy over de hindernis!"
+  ],
+  [
+   "Puppy-balansbrug",
+   "Stap voor stap! Lukt het je puppy om over te steken zonder te wiebelen?"
+  ],
+  [
+   "Puppy-behendigheidstunnel",
+   "Erin gaat je puppy, en eruit komt een blij snoetje!"
+  ],
+  [
+   "Puppy-springring",
+   "Kijk hoe je puppy moeiteloos door de bandenring springt!"
+  ],
+  [
+   "Puppy-slalompalen",
+   "Slalom naar links en rechts tussen de palen door met slimme, snelle bochten!"
+  ],
+  [
+   "Botten-wip",
+   "Stap voor stap laat je puppy de botvormige wip op en neer wiebelen!"
+  ],
+  [
+   "Puppy-loopband",
+   "Laat die pootjes bewegen! Laat je puppy lekker binnen rennen."
+  ],
+  [
+   "Puppy-speelrek",
+   "Vol met bungelend speelgoed waar je puppy op kan springen en in kan bijten!"
+  ],
+  [
+   "Botten-halterrek",
+   "Drie rijen botvormige gewichten! Welke pakt je puppy het eerst?"
+  ],
+  [
+   "Drumstick-wiebelpop",
+   "Spring boven op de drumstick en kijk hoe hij direct weer terugwiebelt!"
+  ],
+  [
+   "Botkasteelglijbaan",
+   "Klim het bottenkasteel op en zoef naar beneden via de glijbaan!"
+  ],
+  [
+   "Kapitein Poot",
+   "Allemaal aan boord van de Pootjeskapitein! Je puppy is de kapitein van dit wiegende scheepje!"
+  ],
+  [
+   "Puppy-ballonschommel",
+   "Laat je puppy door de lucht zwieren en dromen dat hij kan vliegen!"
+  ],
+  [
+   "Koninklijke trampoline",
+   "Een kleine trampoline in de vorm van een kroon, zodat je puppy vrolijk kan springen!"
+  ],
+  [
+   "Puppy-skatepark",
+   "Het skateboard ligt klaar! Kijk hoe je puppy de hellingen af rolt!"
+  ],
+  [
+   "Puppy-parachute",
+   "Laat je puppy de wind vangen en door de lucht zweven!"
+  ],
+  [
+   "Puppy-zeilboot",
+   "Zeil weg met je puppy en verken waar de wind je heen brengt!"
+  ],
+  [
+   "Puppy-duikcapsule",
+   "Duikhelm op! Je puppy gaat de wonderen van de diepzee verkennen!"
+  ],
+  [
+   "Bunbun",
+   "Een ondeugend en schattig konijntje dat dol is op alles versieren met bloemen."
+  ],
+  [
+   "Krulletje",
+   "De tuinbroek van deze eekhoorn heeft twee zakken: één voor dennenappels, en de andere voor dennenappels die te kostbaar zijn om op te eten."
+  ],
+  [
+   "Gaspy",
+   "Een hamstertje dat snel verbaasd is en de neiging heeft overal overdreven op te reageren."
+  ],
+  [
+   "Hugsy",
+   "Een warme en vriendelijke egel die zijn stekels regelmatig verzacht, zodat hij zijn vrienden kan knuffelen."
+  ],
+  [
+   "Whizzy",
+   "Wat is de eerlijkste manier om een traktatie te delen? Eén duwtje tegen die bril en het antwoord is duidelijk!"
+  ],
+  [
+   "Chirpy",
+   "Een mus die dol is op roddels en elk sappig nieuwtje omzet in een pakkend rijmpje."
+  ],
+  [
+   "Ribbit",
+   "Een kikkertje dat dol is op er mooi uitzien. Voor elke theevisite controleert het of zijn bloemenkraag perfect recht zit."
+  ],
+  [
+   "Snoozy",
+   "Dit katje geeft om slechts om twee dingen: of zijn kattenkoekjes knapperig genoeg zijn en of zijn kussen genoeg zon krijgt."
+  ],
+  [
+   "MooMoo",
+   "De hele boerderij wakker maken met één machtige boe, dat is waar MooMoo het beste in is."
+  ],
+  [
+   "Pockets",
+   "Dit varkentje stopt graag van alles in zijn zakken van zijn tuinbroek, vooral die ronde knopen waar hij erg aan gehecht is."
+  ],
+  [
+   "Puffball",
+   "Een pluizig schaapje dat zichzelf graag opkrult tot een bolletje en geniet van de zon."
+  ],
+  [
+   "BaaBaa",
+   "Dit geitje heeft slecht zicht. Zelfs met een bril op moet het nog dichterbij komen om dingen duidelijk te zien."
+  ],
+  [
+   "Hoppy",
+   "Een vrolijk paardje dat graag ronddartelt en onderweg altijd zijn hoedje kwijtraakt."
+  ],
+  [
+   "Stompy",
+   "Een koppig ezeltje dat zijn geliefde wortel niet wil loslaten, zelfs niet als het tijd is om te slapen."
+  ],
+  [
+   "Clucky",
+   "Zodra het zijn schort omdoet, is het klaar om het ontbijt te bereiden. En als het ontbijt klaar is, kondigt het dit aan met drie enthousiaste tok-tok-tokken!"
+  ],
+  [
+   "Quacky",
+   "Een trotse kleine zeeman met een ankerhoedje, die gevallen bladeren aanstuurt om bij de rand van de vijver aan te meren."
+  ],
+  [
+   "Bowtie",
+   "Deze kleine vleermuis houdt zijn gele vlinderdas altijd perfect recht. Hij houdt er vooral van om ondersteboven de les te volgen."
+  ],
+  [
+   "Dozy",
+   "Deze beer voelt zich alleen veilig met zijn slaapmuts op. Hij is er het beste in om te doen alsof hij luistert terwijl zijn ogen dicht zijn."
+  ],
+  [
+   "Buttons",
+   "Deze kleine das heeft altijd krijt in zijn zak van zijn tuinbroek. Zijn favoriete bezigheid is van ondergrondse tunnels lastige doolhoven maken."
+  ],
+  [
+   "Rascal",
+   "Hoe netter deze vos zijn vest dichtknoopt, hoe groter de kans dat hij al een grap aan het beramen is."
+  ],
+  [
+   "Satchel",
+   "Schoolboeken nemen maar één hoekje in van de tas van deze wasbeer. De rest is strikt gereserveerd voor snacks."
+  ],
+  [
+   "Prof. Hoot",
+   "Deze uil geeft graag les met één oog open en één dicht, maar mist toch nooit een leerling die zit te dutten."
+  ],
+  [
+   "Lovey",
+   "Normaal gesproken altijd aan het lachen, maar deze leeuw wordt plotseling nerveus als hij met een boeket naar het nijlpaard loopt, dat hij alleen nog maar kan glimlachen."
+  ],
+  [
+   "Grumpy",
+   "Dit jaloerse zebraatje trekt aan zijn halsdoek en mompelt dat dat boeket toch niet zo mooi is."
+  ],
+  [
+   "Stretch",
+   "Deze giraffe houdt wel van een beetje roddelen. Met één strek van zijn nek wist hij de hele liefdesverklaring op te vangen!"
+  ],
+  [
+   "Memo",
+   "Deze olifant is de beste in het bewaren van geheimen. Stilletjes schrijft hij de datum van de liefdesverklaring op een briefje en stopt het in zijn vestzak."
+  ],
+  [
+   "Smitten",
+   "De blauwe hoed was ooit het meest waardevolle bezit van dit nijlpaard. Maar nadat het bloemen heeft ontvangen, merkt het niet eens meer dat zijn hoed scheef staat."
+  ],
+  [
+   "Shadow",
+   "Deze wolf kan zijn zelfvoldane grijns niet verbergen onder zijn rode kap. Hij was het immers die de plek voor het nijlpaard heeft uitgekozen."
+  ],
+  [
+   "Groovy",
+   "Een koptelefoon zit bijna permanent op het hoofd van deze gorilla. Hij houdt ervan om te luisteren naar regendruppels die op brede bladeren trommelen."
+  ],
+  [
+   "Drowsy",
+   "Deze luiaard neemt het tijdstip van lichten-uit zeer serieus, maar zelfs tijdens kamercontroles kan hij het niet opbrengen zijn kussen met halvemaanontwerp neer te leggen."
+  ],
+  [
+   "Scout",
+   "Deze kleine toekan houdt ervan de weg te wijzen met zijn strohoed op. Hij kent elke splitsing, maar kiest vaak de langere weg om van het uitzicht te genieten."
+  ],
+  [
+   "Sleuth",
+   "Zijn beschermbril rust bijna altijd op zijn voorhoofd. Hij heeft de gewoonte om twee aanwijzingen tegelijk te volgen, met elk oog één."
+  ],
+  [
+   "Crafty",
+   "Deze kleine krokodil heeft altijd gereedschap in de zakken van zijn tuinbroek. Zodra hij een plank hoort kraken, kan hij het niet laten om deze te repareren."
+  ],
+  [
+   "Citrus",
+   "Deze capibara heeft een talent voor het uitkiezen van de zoetste sinaasappels en houdt ervan de allerzoetste op zijn hoofd te balanceren."
+  ],
+  [
+   "Captain",
+   "Zijn gouden knopen zijn altijd blinkend gepoetst. Hij doet zijn best om streng en waardig over te komen, maar glimlacht toch altijd als eerste naar bezoekers."
+  ],
+  [
+   "Waddles",
+   "Deze keizerspinguïn houdt ervan gasten te verwelkomen in zijn rode cape en kan de naam van elke bezoeker onthouden."
+  ],
+  [
+   "Skipper",
+   "Deze walrus gaat nooit op pad zonder zijn gouden kompas. Zelfs op de meest bekende route moet hij nog even naar beneden kijken om het te checken."
+  ],
+  [
+   "Bubbles",
+   "Dit zeehondje houdt ervan zijn hoge hoed schuin te dragen, maar bij het aankondigen van het volgende optreden spreekt het elk woord duidelijk uit."
+  ],
+  [
+   "Boomer",
+   "Zodra deze mammoet zijn rode bandana omdoet, is hij klaar om bas te spelen. Hij houdt ervan de eerste rij mee te laten stampen op de baslijn."
+  ],
+  [
+   "Rumble",
+   "Deze neushoorn houdt van gespijkerde leren jassen en vervormde gitaren. Hoe hard het volume ook staat, hij wenst altijd dat het nog harder kon."
+  ],
+  [
+   "Screech",
+   "Met zijn stekelige blauwgroene haar houdt deze sabeltandtijger ervan het refrein zo hard te zingen dat zelfs de ijsgrotten een echo teruggeven."
+  ],
+  [
+   "Squeaky",
+   "Normaal beweegt deze luiaard zo langzaam dat zelfs zijn de ritssluiting van zijn leren jas nauwelijks geluid maakt. Maar als het op hoge noten aankomt, is hij altijd klaar om te schitteren."
+  ],
+  [
+   "Rexy",
+   "Deze koning hecht veel waarde aan elk detail van zijn rode gewaad en gouden kroon. Niets maakt hem blijer dan te horen hoe majestueus hij eruitziet als hij lacht."
+  ],
+  [
+   "Queenie",
+   "Haar kroon zit altijd perfect recht, en niets stoort haar meer dan een scheef servet op de banket tafel."
+  ],
+  [
+   "Trixie",
+   "Ze danst graag in haar sterrenjurk en is altijd bereid te bukken om haar kleinere vrienden te begroeten."
+  ],
+  [
+   "Dash",
+   "Zijn rode verenhelm zit nooit scheef. Hij staat graag vooraan in de rij, maar toont opmerkelijk geduld wanneer hij op wacht staat."
+  ],
+  [
+   "Communitybijdrager (7d)",
+   "Ontgrendelt 7 dagen lang de lijstskin Communitybijdrager."
+  ],
+  [
+   "Communitybijdrager (14d)",
+   "Ontgrendelt 14 dagen lang de lijstskin Communitybijdrager."
+  ],
+  [
+   "Communitybijdrager (90d)",
+   "Ontgrendelt 90 dagen lang de lijstskin Communitybijdrager."
+  ],
+  [
+   "Parelgetij (7d)",
+   "Ontgrendelt de lijstskin 'Parelgetij' 7 dagen lang."
+  ],
+  [
+   "Kerstflipperkast",
+   "🎄 Evenementen · Evenementen"
+  ],
+  [
+   "Kortingsbon voor flipperkogelpakket",
+   "🎄 Evenementen · Winkel"
+  ],
+  [
+   "Peperkoekhart",
+   "🎄 Evenementen · Evenementen"
+  ],
+  [
+   "Zegeningtak",
+   "🎄 Evenementen · Evenementen"
+  ],
+  [
+   "Oogstkist",
+   "Kans op de volgende beloningen:"
+  ],
+  [
+   "Solopunten",
+   "Verzamel genoeg solopunten in 'Parelstrijd' om voortgangsbeloningen te claimen."
+  ],
+  [
+   "Feesthamer",
+   "🎄 Evenementen · Evenementen"
+  ],
+  [
+   "Sterrensleutel",
+   "🎄 Evenementen · Evenementen"
+  ],
+  [
+   "Kalkoenfeeststad (permanent)",
+   "Ontgrendelt de energiecentraleskin 'Kalkoenfeeststad' permanent."
+  ],
+  [
+   "Kalkoenfeeststad (30d)",
+   "Ontgrendelt de energiecentraleskin 'Kalkoenfeeststad' 30 dagen lang."
+  ],
+  [
+   "Kalkoenfeeststad (14d)",
+   "Ontgrendelt de energiecentraleskin 'Kalkoenfeeststad' 14 dagen lang."
+  ],
+  [
+   "Kalkoenfeeststad (7d)",
+   "Ontgrendelt de energiecentraleskin 'Kalkoenfeeststad' 7 dagen lang."
+  ],
+  [
+   "Kalkoenfeeststad (3d)",
+   "Ontgrendelt de energiecentraleskin 'Kalkoenfeeststad' 3 dagen lang."
+  ],
+  [
+   "Kalkoenfeeststad (1d)",
+   "Ontgrendelt de energiecentraleskin 'Kalkoenfeeststad' 1 dag lang."
+  ],
+  [
+   "Kalkoenmagnaat (permanent)",
+   "Ontgrendelt de marsskin 'Kalkoenmagnaat' permanent."
+  ],
+  [
+   "Kalkoenmagnaat (30d)",
+   "Ontgrendelt de marsskin 'Kalkoenmagnaat' 30 dagen lang."
+  ],
+  [
+   "Kalkoenmagnaat (14d)",
+   "Ontgrendelt de marsskin 'Kalkoenmagnaat' 14 dagen lang."
+  ],
+  [
+   "Kalkoenmagnaat (7d)",
+   "Ontgrendelt de marsskin 'Kalkoenmagnaat' 7 dagen lang."
+  ],
+  [
+   "Kalkoenmagnaat (3d)",
+   "Ontgrendelt de marsskin 'Kalkoenmagnaat' 3 dagen lang."
+  ],
+  [
+   "Kalkoenmagnaat (1d)",
+   "Ontgrendelt de marsskin 'Kalkoenmagnaat' 1 dag lang."
+  ],
+  [
+   "Feestmaal uit de hemel (permanent)",
+   "Ontgrendelt het energiecentrale-effect 'Feestmaal uit de hemel' permanent."
+  ],
+  [
+   "Feestmaal uit de hemel (30d)",
+   "Ontgrendelt het energiecentrale-effect 'Feestmaal uit de hemel' 30 dagen lang."
+  ],
+  [
+   "Feestmaal uit de hemel (14d)",
+   "Ontgrendelt het energiecentrale-effect 'Feestmaal uit de hemel' 14 dagen lang."
+  ],
+  [
+   "Feestmaal uit de hemel (7d)",
+   "Ontgrendelt het energiecentrale-effect 'Feestmaal uit de hemel' 7 dagen lang."
+  ],
+  [
+   "Feestmaal uit de hemel (3d)",
+   "Ontgrendelt het energiecentrale-effect 'Feestmaal uit de hemel' 3 dagen lang."
+  ],
+  [
+   "Feestmaal uit de hemel (1d)",
+   "Ontgrendelt het energiecentrale-effect 'Feestmaal uit de hemel' 1 dag lang."
+  ],
+  [
+   "Herfstsmulpaap (permanent)",
+   "Ontgrendelt de lijstskin 'Herfstsmulpaap' permanent."
+  ],
+  [
+   "Oogstmagnaat (permanent)",
+   "Ontgrendelt de titel 'Oogstmagnaat' permanent."
+  ],
+  [
+   "Oogstoproep (permanent)",
+   "Ontgrendelt de chatwolk 'Oogstoproep' permanent."
+  ],
+  [
+   "Oogstlounge (permanent)",
+   "Ontgrendelt het naamkaartje 'Oogstlounge' permanent."
+  ],
+  [
+   "Paddenstoelenbron (permanent)",
+   "Ontgrendelt de energiecentraleskin 'Paddenstoelenbron' permanent."
+  ],
+  [
+   "Paddenstoelenbron (30d)",
+   "Ontgrendelt de energiecentraleskin 'Paddenstoelenbron' 30 dagen lang."
+  ],
+  [
+   "Paddenstoelenbron (14d)",
+   "Ontgrendelt de energiecentraleskin 'Paddenstoelenbron' 14 dagen lang."
+  ],
+  [
+   "Paddenstoelenbron (7d)",
+   "Ontgrendelt de energiecentraleskin 'Paddenstoelenbron' 7 dagen lang."
+  ],
+  [
+   "Paddenstoelenbron (3d)",
+   "Ontgrendelt de energiecentraleskin 'Paddenstoelenbron' 3 dagen lang."
+  ],
+  [
+   "Paddenstoelenbron (1d)",
+   "Ontgrendelt de energiecentraleskin 'Paddenstoelenbron' 1 dag lang."
+  ],
+  [
+   "Saunapaddenstoel (permanent)",
+   "Ontgrendelt de marsskin 'Saunapaddenstoel' permanent."
+  ],
+  [
+   "Saunapaddenstoel (30d)",
+   "Ontgrendelt de marsskin 'Saunapaddenstoel' 30 dagen lang."
+  ],
+  [
+   "Saunapaddenstoel (14d)",
+   "Ontgrendelt de marsskin 'Saunapaddenstoel' 14 dagen lang."
+  ],
+  [
+   "Saunapaddenstoel (7d)",
+   "Ontgrendelt de marsskin 'Saunapaddenstoel' 7 dagen lang."
+  ],
+  [
+   "Saunapaddenstoel (3d)",
+   "Ontgrendelt de marsskin 'Saunapaddenstoel' 3 dagen lang."
+  ],
+  [
+   "Saunapaddenstoel (1d)",
+   "Ontgrendelt de marsskin 'Saunapaddenstoel' 1 dag lang."
+  ],
+  [
+   "Heerlijk bad",
+   "Ontgrendelt de volgende sticker: Heerlijk bad"
+  ],
+  [
+   "Kalkoenchef",
+   "Ontgrendelt de volgende sticker: Kalkoenchef"
+  ],
+  [
+   "Hoorn des overvloeds",
+   "Gouden pompoenen en geurige maïs! De hoorn des overvloeds zit boordevol met de rijkdom van de herfst, en brengt de vreugde van de oogst in huis!"
+  ],
+  [
+   "Kalkoens grote rondreis",
+   "Gouden veren vangen de wind terwijl de wielen de herfst met zich meevoeren. Liederen van de oogst weerklinken van de velden helemaal tot aan de wolken."
+  ],
+  [
+   "Parelgetij (permanent)",
+   "Ontgrendelt de lijstskin 'Parelgetij' permanent."
+  ],
+  [
+   "Parelgetij (30d)",
+   "Ontgrendelt de lijstskin 'Parelgetij' 30 dagen lang."
+  ],
+  [
+   "Parelgetij (14d)",
+   "Ontgrendelt de lijstskin 'Parelgetij' 14 dagen lang."
+  ],
+  [
+   "Parelgetij (3d)",
+   "Ontgrendelt de lijstskin 'Parelgetij' 3 dagen lang."
+  ],
+  [
+   "Parelgetij (1d)",
+   "Ontgrendelt de lijstskin 'Parelgetij' 1 dag lang."
+  ],
+  [
+   "Communitybijdrager (3d)",
+   "Ontgrendelt 3 dagen lang de lijstskin Communitybijdrager."
+  ],
+  [
+   "Communitybijdrager (1d)",
+   "Ontgrendelt 1 dag lang de lijstskin Communitybijdrager."
+  ],
+  [
+   "Frank: Goud!",
+   "Ontgrendelt de volgende sticker: Frank: Goud!"
+  ],
+  [
+   "Frank: Speelgoed!",
+   "Ontgrendelt de volgende sticker: Frank: Speelgoed!"
+  ],
+  [
+   "Frank: Duizelig",
+   "Ontgrendelt de volgende sticker: Frank: Duizelig"
+  ],
+  [
+   "Frank: Daar ben ik!",
+   "Ontgrendelt de volgende sticker: Frank: Daar ben ik!"
+  ],
+  [
+   "Frank: Stuurfout",
+   "Ontgrendelt de volgende sticker: Frank: Stuurfout"
+  ],
+  [
+   "Voer voor bijtschildpadden",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Certificatie-EXP",
+   "Verzamel certificatie-EXP om het certificatielevel te verhogen."
+  ],
+  [
+   "1+1-bon / 1+1-bon voor sneeuwbalpakket",
+   "Item · Winkel • Gebruik deze bon om een extra beloning te claimen bij de aankoop van een geselecteerd sneeuwbalpakket. • 🎄 Evenementen · Winkel • Oogstbewakers · Winkel"
+  ],
+  [
+   "1+3-bon",
+   "Item · Winkel"
+  ],
+  [
+   "Kortingsbon voor feestvoorbereiding",
+   "Gebruikt voor speciale korting op geschenken voor ‘Feestvoorbereiding’ om geweldige beloningen te krijgen! Tijdens het evenement kan er slechts één coupon worden ingewisseld. Ongebruikte coupons worden na het evenement omgezet."
+  ],
+  [
+   "Aangepast oogstexpres-krat",
+   "Kies een van de volgende items als beloning. Deze kist wordt omgezet wanneer het evenement afloopt:"
+  ],
+  [
+   "Kaartsticker: Vluchten",
+   "Gebruik dit om de kaartsticker 'Vluchten' te ontgrendelen. (Kan niet in de chat worden gebruikt.)"
+  ],
+  [
+   "Kaartsticker: Nerveus",
+   "Gebruik dit om de kaartsticker 'Nerveus' te ontgrendelen. (Kan niet in de chat worden gebruikt.)"
+  ],
+  [
+   "Krat met aangepaste titel",
+   "Kies een titel of skinkaart:"
+  ],
+  [
+   "Krat met aangepaste marsskin",
+   "Kies een marsskin of skinkaart:"
+  ],
+  [
+   "Pootjesplaneet (permanent)",
+   "Ontgrendelt permanent de lijstskin Pootjesplaneet."
+  ],
+  [
+   "Pootjesplaneet (30d)",
+   "Ontgrendelt 30 dagen lang de lijstskin Pootjesplaneet."
+  ],
+  [
+   "Pootjesplaneet (14d)",
+   "Ontgrendelt 14 dagen lang de lijstskin Pootjesplaneet."
+  ],
+  [
+   "Pootjesplaneet (7d)",
+   "Ontgrendelt 7 dagen lang de lijstskin Pootjesplaneet."
+  ],
+  [
+   "Pootjesplaneet (3d)",
+   "Ontgrendelt 3 dagen lang de lijstskin Pootjesplaneet."
+  ],
+  [
+   "Pootjesplaneet (1d)",
+   "Ontgrendelt 1 dagen lang de lijstskin Pootjesplaneet."
+  ],
+  [
+   "Topspeler (permanent)",
+   "Ontgrendelt permanent de titel Topspeler."
+  ],
+  [
+   "Topspeler (30d)",
+   "Ontgrendelt 30 dagen lang de titel Topspeler."
+  ],
+  [
+   "Topspeler (14d)",
+   "Ontgrendelt 14 dagen lang de titel Topspeler."
+  ],
+  [
+   "Topspeler (7d)",
+   "Ontgrendelt 7 dagen lang de titel Topspeler."
+  ],
+  [
+   "Topspeler (3d)",
+   "Ontgrendelt 3 dagen lang de titel Topspeler."
+  ],
+  [
+   "Topspeler (1d)",
+   "Ontgrendelt 1 dag lang de titel Topspeler."
+  ],
+  [
+   "Heer der beschaving S3 (permanent)",
+   "Ontgrendelt permanent de 'Opkomende legende S3'-titel: Heer der beschaving S3."
+  ],
+  [
+   "Onverschrokken pionier S3 (permanent)",
+   "Ontgrendelt permanent de 'Opkomende legende S3'-titel: Onverschrokken pionier S3."
+  ],
+  [
+   "Opkomende ster S3 (permanent)",
+   "Ontgrendelt permanent de 'Opkomende legende S3'-titel: Opkomende ster S3."
+  ],
+  [
+   "Woorden der glorie S3 (permanent)",
+   "Ontgrendelt permanent de 'Opkomende legende S3'-chatwolk: Woorden der glorie S3."
+  ],
+  [
+   "Kroon der glorie S3 (permanent)",
+   "Ontgrendelt permanent de 'Opkomende legende S3'-avatarrand: Kroon der glorie S3."
+  ],
+  [
+   "Ultieme kroon (60d)",
+   "Ontgrendelt de lijstskin 'Opkomende legende: Ultieme kroon' 60 dagen lang."
+  ],
+  [
+   "Vorstlichtheerser",
+   "Deze machtige kolos, geboren in de diepten van een oeroude gletsjer, heeft de kracht van het noorderlicht tijdens talloze poolnachten geabsorbeerd. Als onbetwiste heerser van de poolhemel doet één enkele vleugelslag een storm opsteken die de hemel verduistert, terwijl een stortvloed van vlijmscherpe ijsveren de vijandelijke gelederen in een oogwenk doorboort. Alleen zij die sterk genoeg zijn om de honderd nieuw geopende niveaus van de ere-expeditie te overwinnen, kunnen zijn trouw verdienen en samen met hem het tij van de strijd keren."
+  ],
+  [
+   "Krat met aangepaste decoratie",
+   "Gebruik dit om een van de volgende beloningen te kiezen."
+  ],
+  [
+   "Krat met Pootjesstadstickers I",
+   "Gebruik dit om een van de volgende items te kiezen."
+  ],
+  [
+   "Krat met Pootjesstadstickers II",
+   "Gebruik dit om een van de volgende items te kiezen."
+  ],
+  [
+   "Zuurstok",
+   "🎄 Evenementen · Evenementen"
+  ],
+  [
+   "1 zoet water",
+   "Levert je nederzetting één zoetwatereenheid op"
+  ],
+  [
+   "10 zoet water",
+   "Levert je nederzetting 10 zoet water."
+  ],
+  [
+   "100 zoet water",
+   "Levert je nederzetting 100 zoet water."
+  ],
+  [
+   "1.000 zoet water",
+   "Levert je nederzetting 1.000 zoet water."
+  ],
+  [
+   "10.000 zoet water",
+   "Levert je nederzetting 10.000 zoet water."
+  ],
+  [
+   "100.000 zoet water",
+   "Levert je nederzetting 100.000 zoet water."
+  ],
+  [
+   "1.000.000 zoet water",
+   "Levert je nederzetting 1.000.000 zoet water."
+  ],
+  [
+   "1 brandstof",
+   "Levert je nederzetting één brandstofeenheid op"
+  ],
+  [
+   "10 brandstof",
+   "Levert je nederzetting 10 brandstof."
+  ],
+  [
+   "100 brandstof",
+   "Levert je nederzetting 100 brandstof."
+  ],
+  [
+   "1000 brandstof",
+   "Geeft je nederzetting 1000 brandstof."
+  ],
+  [
+   "10.000 brandstof",
+   "Levert je nederzetting 10.000 brandstof."
+  ],
+  [
+   "100.000 brandstof",
+   "Levert je nederzetting 100.000 brandstof."
+  ],
+  [
+   "1.000.000 brandstof",
+   "Geeft je Basis 1.000.000 brandstof."
+  ],
+  [
+   "Gouden eilandei",
+   "Een speciaal gouden ei dat wordt toegekend aan bevelhebbers die tijdens het huidige ‘Eilandparel-duel-evenement’ de MVP van hun troepenmacht worden. Het wordt automatisch gedeeld in de staatschat."
+  ],
+  [
+   "Sneeuwvloklimonade",
+   "🎄 Evenementen · Evenementen"
+  ],
+  [
+   "Dubbele boost",
+   "Wordt automatisch geactiveerd bij verkrijging en verdubbelt tijdelijk de afgelegde afstand."
+  ],
+  [
+   "Keuzekist kerstexpress",
+   "Kies een van de volgende items als beloning. Deze kist wordt omgezet wanneer het evenement afloopt:"
+  ],
+  [
+   "Markering (Eenhoorn)",
+   "Gebruikt om Eenhoorn te trainen."
+  ],
+  [
+   "Huisdierenei (Eenhoorn)",
+   "Broedt het aangewezen huisdier uit: Eenhoorn."
+  ],
+  [
+   "Sneeuwbal",
+   "Gooi sneeuwballen naar sneeuwmonsters in het 'Sneeuwballengevecht' om evenementbeloningen te verdienen."
+  ],
+  [
+   "Kortingsbon voor sneeuwbalpakket",
+   "Gebruik deze kortingsbon om korting te krijgen bij de aankoop van geselecteerde sneeuwbalpakketten."
+  ],
+  [
+   "Kristalmunt",
+   "Verdiend in het 'Sneeuwballengevecht'. Kan op de kristalmarkt worden ingewisseld voor beloningen."
+  ],
+  [
+   "Aangepaste deals",
+   "Kies een van de volgende beloningen:"
+  ],
+  [
+   "Cadeaucentrum van de sneeuwman (Permanent)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Cadeaucentrum van de sneeuwman (30d)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Cadeaucentrum van de sneeuwman (14d)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Cadeaucentrum van de sneeuwman (7d)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Cadeaucentrum van de sneeuwman (3d)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Cadeaucentrum van de sneeuwman (1d)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Sneeuwpoprendier (Permanent)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Sneeuwpoprendier (30d)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Sneeuwpoprendier (14d)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Sneeuwpoprendier (7d)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Sneeuwpoprendier (3d)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Sneeuwpoprendier (1d)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Kerstkrans (Permanent)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Kerstkrans (30d)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Kerstkrans (14d)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Kerstkrans (7d)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Kerstkrans (3d)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Kerstkrans (1d)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Kerstklokken (Permanent)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Ster van het kerstfeest (Permanent)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Rendiergroet (Permanent)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Warme kerst (Permanent)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Cadeaucentrum van de sneeuwman · Sneeuwkoning (Permanent)",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Kroon van de sneeuwkoning",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Lekker!",
+   "🎄 Evenementen · Evenementen • 🎄 Evenementen · Skin"
+  ],
+  [
+   "Oeps!",
+   "🎄 Evenementen · Evenementen • 🎄 Evenementen · Skin"
+  ],
+  [
+   "Bioscoop van de tijd (Permanent)",
+   "Decoratie · Skin"
+  ],
+  [
+   "Bioscoop van de tijd (30d)",
+   "Decoratie · Skin"
+  ],
+  [
+   "Bioscoop van de tijd (14d)",
+   "Decoratie · Skin"
+  ],
+  [
+   "Bioscoop van de tijd (7d)",
+   "Decoratie · Skin"
+  ],
+  [
+   "Bioscoop van de tijd (3d)",
+   "Decoratie · Skin"
+  ],
+  [
+   "Bioscoop van de tijd (1d)",
+   "Decoratie · Skin"
+  ],
+  [
+   "Popcornkruiser (Permanent)",
+   "Decoratie · Skin"
+  ],
+  [
+   "Popcornkruiser (30d)",
+   "Decoratie · Skin"
+  ],
+  [
+   "Popcornkruiser (14d)",
+   "Decoratie · Skin"
+  ],
+  [
+   "Popcornkruiser (7d)",
+   "Decoratie · Skin"
+  ],
+  [
+   "Popcornkruiser (3d)",
+   "Decoratie · Skin"
+  ],
+  [
+   "Popcornkruiser (1d)",
+   "Decoratie · Skin"
+  ],
+  [
+   "Opkomst van de peperkoekkoning",
+   "🎄 Evenementen · Decoratie"
+  ],
+  [
+   "Op hol geslagen rendier",
+   "🎄 Evenementen · Decoratie"
+  ],
+  [
+   "Regenboogschelphart (Permanent)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Regenboogschelphart (45d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Regenboogschelphart (30d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Regenboogschelphart (14d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Regenboogschelphart (7d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Regenboogschelphart (3d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Regenboogschelphart (1d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Kleurrijk surffeest (Permanent)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Kleurrijk surffeest (45d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Kleurrijk surffeest (30d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Kleurrijk surffeest (14d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Kleurrijk surffeest (7d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Kleurrijk surffeest (3d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Kleurrijk surffeest (1d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Legendarisch vertrek (Permanent)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Legendarisch vertrek (45d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Legendarisch vertrek (30d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Legendarisch vertrek (14d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Legendarisch vertrek (7d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Legendarisch vertrek (3d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Legendarisch vertrek (1d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Roep van de navigator (Permanent)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Roep van de navigator (45d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Roep van de navigator (30d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Roep van de navigator (14d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Roep van de navigator (7d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Roep van de navigator (3d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Roep van de navigator (1d)",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "S5 · Gouden zeereis",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Gale",
+   "Item · Helden"
+  ],
+  [
+   "Fragment van Gale",
+   "Item · Helden"
+  ],
+  [
+   "Fragment van de thuiskeerparachute",
+   "Helden · Gale · Speciale uitrusting"
+  ],
+  [
+   "Krat met aangepaste chatwolk",
+   "Kies een chatwolk of skinkaart:"
+  ],
+  [
+   "Kaartsticker · Uitglijden",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Kaartsticker · Paniek",
+   "🎄 Evenementen · Skin"
+  ],
+  [
+   "Diepzeeolie",
+   "Seizoen · Seizoen"
+  ],
+  [
+   "Apocalypsgitaar-fragmenten",
+   "Verbeter de speciale uitrusting van Rosie - Apocalypsgitaar"
+  ],
+  [
+   "Stormkruisboog-fragmenten",
+   "Verbeter de speciale uitrusting van Maddie - Stormkruisboog"
+  ],
+  [
+   "Obsidiaangranaat-fragmenten",
+   "Verbeter de speciale uitrusting van Ray - Obsidiaangranaat"
+  ],
+  [
+   "Zweep van Opleving-fragmenten",
+   "Verbeter de speciale uitrusting van Layla - Zweep van Opleving"
+  ],
+  [
+   "Voltstorm (fragment)",
+   "Wordt gebruikt om de speciale uitrusting van Nicola, de Voltstorm, te verbeteren."
+  ],
+  [
+   "Horizonjager (fragment)",
+   "Wordt gebruikt om de speciale uitrusting van Becca, de Horizonjager, te verbeteren."
+  ],
+  [
+   "Sterrenvuur (fragment)",
+   "Wordt gebruikt om de speciale uitrusting van Tony, het Sterrenvuur, te verbeteren."
+  ],
+  [
+   "Donderschildfragment",
+   "Wordt gebruikt om de speciale uitrusting van Mike, het Donderschild, te verbeteren."
+  ],
+  [
+   "Rimpeling (fragment)",
+   "Wordt gebruikt om de speciale uitrusting van Candy, de Rimpeling, te verbeteren."
+  ],
+  [
+   "Stormdoorboorder-fragment",
+   "Wordt gebruikt om de speciale uitrusting van Wright, de Stormdoorboorder, te verbeteren."
+  ],
+  [
+   "Haaienbeetknaller-fragment",
+   "Wordt gebruikt om Kiki's speciale uitrusting, de Haaienbeetknaller, te verbeteren"
+  ],
+  [
+   "Fenrirs hamer-fragment",
+   "Wordt gebruikt om de speciale uitrusting van Tara, Fenrirs hamer, te verbeteren."
+  ],
+  [
+   "Dwaasgeweer-fragment",
+   "Wordt gebruikt om de speciale uitrusting van Jacob, het Dwaasgeweer, te verbeteren."
+  ],
+  [
+   "Dondervuist-fragment",
+   "Wordt gebruikt om de speciale uitrusting van Tarzan, de Dondervuist, te verbeteren."
+  ],
+  [
+   "Godendoorboorder-fragment",
+   "Wordt gebruikt om de speciale uitrusting van Candy, de Godendoorboorder, te verbeteren."
+  ],
+  [
+   "IJsfort",
+   "Een eeuwig vorstkasteel dat zelfs tijdens de warmste zomers koel blijft."
+  ],
+  [
+   "Reuzeboom der geesten",
+   "De wortels zijn verbonden met de herinneringen van de aarde, terwijl de bladeren alle verhalen vertellen die zich hier hebben ontvouwen."
+  ],
+  [
+   "Heilig portaal",
+   "Een mysterieuze grenssteen die twee verschillende werelden lijkt te scheiden."
+  ],
+  [
+   "Diepzee-anker (fragment)",
+   "Kan worden gebruikt om de speciale uitrusting van Haai, het Diepzee-anker, te verbeteren"
+  ],
+  [
+   "Waterzwaardfragment",
+   "Kan worden gebruikt om de speciale uitrusting van Ragnar, het waterzwaard, te verbeteren"
+  ],
+  [
+   "Pyrokatapult-fragment",
+   "Wordt gebruikt om de speciale uitrusting van Knotty, de Pyrokatapult, te verbeteren."
+  ],
+  [
+   "Oceaanstem (fragment)",
+   "Gebruikt om de speciale uitrusting van Undine te verbeteren: Oceaanstem"
+  ],
+  [
+   "Kroon der glorie I (permanent)",
+   "Speelt de lijstskin 'Kroon der glorie I' permanent vrij."
+  ],
+  [
+   "Woorden der glorie I (permanent)",
+   "Speelt de chatwolk 'Woorden der glorie I' permanent vrij."
+  ],
+  [
+   "Hogedrukspuit (fragment)",
+   "Wordt gebruikt om de speciale uitrusting van Dave, de hogedrukspuit, te verbeteren."
+  ],
+  [
+   "Keuzekratten",
+   "Kies een item als beloning. Elke beloning kan slechts één keer worden geselecteerd. De skin 'Dondervleugel-reaper' kan alleen worden geselecteerd als je 'Vlammende reaper' al bezit."
+  ],
+  [
+   "Kroon der glorie II (permanent)",
+   "Speelt de lijstskin 'Kroon der glorie II' permanent vrij."
+  ],
+  [
+   "Woorden der glorie II (permanent)",
+   "Speelt de chatwolk 'Woorden der glorie II' permanent vrij."
+  ],
+  [
+   "Lavaklauwen-fragment",
+   "Wordt gebruikt om de speciale uitrusting van Lava, de lavaklauwen, te verbeteren."
+  ],
+  [
+   "Huisdierenei (Knabbel)",
+   "Broedt het aangewezen huisdier uit: Knabbel."
+  ],
+  [
+   "Huisdierenei (Hopper)",
+   "Broedt het aangewezen huisdier uit: Hopper."
+  ],
+  [
+   "Woedehoorn-fragment",
+   "Wordt gebruikt om de speciale uitrusting van Furiosa, de Woedehoorn, te verbeteren."
+  ],
+  [
+   "Surffeest (7d)",
+   "Decoratie · Skin"
+  ],
+  [
+   "Surffeest (3d)",
+   "Decoratie · Skin"
+  ],
+  [
+   "Communitybijdrager (30d)",
+   "Ontgrendelt de lijstskin 'Communitybijdrager' 30 dagen lang."
+  ],
+  [
+   "Huisdierenei (Bamboe)",
+   "Broedt het aangewezen huisdier uit: Bamboe."
+  ],
+  [
+   "Stout konijn Mk. I (fragment)",
+   "Wordt gebruikt om de speciale uitrusting van Alita, het Stoute konijn Mk. I, te verbeteren."
+  ],
+  [
+   "Golfbreker (fragment)",
+   "Wordt gebruikt om de speciale uitrusting van Mitch, de Golfbreker, te verbeteren."
+  ],
+  [
+   "Nucleaire-brandstof-weekpas-proefvoucher",
+   "Gebruik dit om 7 dagen lang de voordelen van de Nucleaire-brandstofweekpas te ontgrendelen."
+  ]
+ ],
+ "reward": [
+  "Sneeuwbal",
+  "Aangepaste hulpbronkrat, Lvl 2",
+  "Versneller 1 uur",
+  "Heldenvaardigheidsboek",
+  "Draftvoucher",
+  "Pompoenbom",
+  "100 brandstof",
+  "100 zoet water",
+  "Freja (fragment)",
+  "Geavanceerd rekruteringsfiche",
+  "Promotiemedaille",
+  "Class Cange Voucuer",
+  "Precisieblauwdruk",
+  "Strijdmedaille",
+  "Opnieuw smeden-hamer",
+  "Regenboogschelphart (45d)",
+  "Kleurrijk surffeest (45d)",
+  "Roep van de navigator (45d)",
+  "Speciale uitrustingsfiche",
+  "Koloscellen",
+  "500 alliantiezilver",
+  "Aangepaste hulpbronkrat, Lvl 1",
+  "Regenboogschelphart (30d)",
+  "Kleurrijk surffeest (30d)",
+  "Regenboogschelphart (14d)",
+  "Kleurrijk surffeest (14d)",
+  "Roep van de navigator (30d)",
+  "Roep van de navigator (14d)",
+  "Roep van de navigator (7d)",
+  "Legendarisch heldenfragment",
+  "Gloriemunt",
+  "Diamant",
+  "Geavanceerde verplaatser",
+  "Marsversneller I",
+  "Hittepunten"
+ ]
+}

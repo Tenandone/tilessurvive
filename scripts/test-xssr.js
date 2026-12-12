@@ -3,7 +3,9 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const {parseHTML}=require('linkedom'),X=require('./lib/xssr-catalog'),A=require('./build-hero-atlas');
 const ROOT=path.resolve(__dirname,'..'),read=f=>fs.readFileSync(path.join(ROOT,f),'utf8'),codes=require('../data/i18n/locales.json').locales.map(l=>l.code),R=require('../data/hero-atlas-routes.json'),D=require('../data/hero-atlas-client.json'),M=require('../data/v4-formation.json');
 test('retains every client identity, calculation model and trusted pet pairing',()=>{
- for(const f of ['data/hero-atlas-client.json','data/hero-pet-relations.json','data/v4-economy.json']){
+ const oldAtlas=JSON.parse(cp.execFileSync('git',['show','1b07e46e:data/hero-atlas-client.json'],{cwd:ROOT,encoding:'utf8',maxBuffer:32e6})),identity=h=>Object.fromEntries(['id','clientId','sourceId','identityId','baseClientId','variant','promotion'].map(k=>[k,h[k]]));
+ assert.deepEqual(D.heroes.map(identity),oldAtlas.heroes.map(identity),'Current numeric data must preserve every original identity and promotion link');assert.equal(D.version.game,'2.6.600');assert.equal(D.version.build,347);assert(require('./xssr-details-data').validate());
+ for(const f of ['data/hero-pet-relations.json','data/v4-economy.json']){
   const original=JSON.parse(cp.execFileSync('git',['show','1b07e46e:'+f],{cwd:ROOT,encoding:'utf8',maxBuffer:32e6}));
   // The reviewed building unification replaced A/B profiles only. Reconstruct
   // that exact projection and retain all non-building data from the old model.
@@ -14,7 +16,7 @@ test('retains every client identity, calculation model and trusted pet pairing',
  const verified=X.heroes().filter(h=>h.variant==='base'&&!h.officialOnly&&Number.isInteger(h.clientId)),identities=heroes=>heroes.map(h=>({id:h.id,clientId:h.clientId})).sort((a,b)=>a.id.localeCompare(b.id));
  assert.deepEqual(identities(M.heroes),identities(verified));for(const h of X.officialHeroes())assert(!M.heroes.some(row=>row.id===h.id),'Unverified numeric identities must not enter the formation model');
  for(const id of ['furiosa','alita']){assert(!D.heroes.some(h=>h.id===id));assert(M.heroes.some(h=>h.id===id));assert.equal(X.record(id).clientId,id==='furiosa'?25300243:25300244);}
- for(const id of ['mitch','vulcan'])assert(X.record(id),'Every documented new hero is catalogued');assert.equal(X.record('vulcan').clientId,null);assert.equal(X.record('mitch').clientId,25300245);
+ for(const id of ['mitch','vulcan','gale'])assert(X.record(id),'Every documented new hero is catalogued');assert.equal(X.record('vulcan').clientId,25300246);assert.equal(X.record('mitch').clientId,25300245);
 });
 test('all locales expose every documented X-SSR hero and compare without release status',()=>{
  const source=read('js/hero-atlas.js');for(const locale of codes){
@@ -28,13 +30,13 @@ test('all locales expose every documented X-SSR hero and compare without release
   const q=host.querySelector('[data-atlas-query]');q.value='퓨리오사';q.dispatchEvent(new Event('input'));assert.deepEqual([...host.querySelectorAll('.hero-atlas-card')].filter(n=>!n.hidden).map(n=>n.dataset.atlasId),['furiosa']);
  }
 });
-test('three source-backed guides provide four skills, ten ranks, twenty gear levels, two pets and search IDs across21locales',()=>{
+test('six source-backed guides provide four skills, ten ranks, sixty-one gear states and exact pet/search bindings across21locales',()=>{
  const localeRegistry=require('../data/i18n/locales.json').locales,G=require('./client-release-gate'),V=require('./xssr-details-data');
  for(const id of Object.keys(require('../data/xssr-details.json').heroes))for(const locale of codes){const r=R.heroes.find(h=>h.id===id),route=r.routes[locale],html=read(route.slice(1)+'index.html'),d=parseHTML(html).document,h=V.record(id);
   G.validateDocument(html,{locale,route,routes:r.routes,registry:localeRegistry});assert.equal(d.querySelector('h1').textContent,X.record(id).names[locale].value);
   assert.equal(d.querySelector('[data-hero-release]'),null);assert.equal(Number(d.querySelector('[data-hero-atlas-owned="xssr"]').dataset.clientHeroId),h.clientId);
   assert.equal(d.querySelectorAll('[data-xssr-skill]').length,4);assert.equal(d.querySelectorAll('[data-xssr-skill] img').length,h.skills.filter(s=>s.icon).length);assert.equal(d.querySelectorAll('[data-xssr-skill-level]').length,4);
-  assert.equal(d.querySelectorAll('[data-xssr-table="rank"] tbody tr').length,10);assert.equal(d.querySelectorAll('[data-xssr-table="gear"] tbody tr').length,20);assert.equal(d.querySelectorAll('[data-xssr-table^="skill-cost-"] tbody tr').length,147);assert.equal(d.querySelectorAll('[data-hp-hero="'+h.id+'"] .hp-card img').length,require('./hero-guide-pet-cards').groupsForHero(h.id).length);
+  assert.equal(d.querySelectorAll('[data-xssr-table="rank"] tbody tr').length,10);assert.equal(d.querySelectorAll('[data-gear-profile="'+id+'"] tbody tr').length,61);assert.equal(d.querySelectorAll('[data-xssr-table^="skill-cost-"] tbody tr').length,147);assert.equal(d.querySelectorAll('[data-hp-hero="'+h.id+'"] .hp-card img').length,require('./hero-guide-pet-cards').groupsForHero(h.id).length);
   const visible=d.querySelector('[data-xssr-detail]').cloneNode(true);visible.querySelectorAll('script').forEach(n=>n.remove());assert(!/undefined|NaN|\{\d+\}/.test(visible.textContent));for(const img of d.querySelectorAll('[data-hero-atlas-owned="xssr"] img'))assert(fs.existsSync(path.join(ROOT,img.getAttribute('src'))));
   const shard=JSON.parse(read('data/v3-search/'+locale+'.json')),row=shard.items.find(i=>i.url===route);assert.deepEqual(row.search.clientIds,[{kind:'hero',id:h.clientId}]);
  }
